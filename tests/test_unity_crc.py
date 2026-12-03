@@ -73,6 +73,7 @@ class ZeroCrcTest(unittest.TestCase):
 class FakeLoc:
     def __init__(self, sec):
         self.sec = sec
+        self.raw = {}                      # game.json цалкам (payload глядзіць from_original)
 
     def section(self, name):
         return self.sec
