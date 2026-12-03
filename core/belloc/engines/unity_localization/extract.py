@@ -29,6 +29,18 @@ def _one_bundle(bundles: str, pattern: str) -> str:
     return found[0]
 
 
+def need_last_resort(loc: Loc, hint: str, missing: int) -> None:
+    """Радкам без арыгінала патрэбна крыніца: last_resort = мова табліцы.
+
+    Без яго sync лічыць такія ключы зніклымі з гульні і выкідвае іх з табліц
+    разам з перакладам — таму лепш спыніцца да запісу source/.
+    """
+    if missing and loc.last_resort != hint:
+        raise SystemExit(
+            f"{loc.source_lang}: у {missing} радкоў арыгінала ў гульні няма — дадайце ў"
+            f' game.json "last_resort": "{hint}" (мова табліцы), інакш sync іх выкіне')
+
+
 def _extract_monolithic(loc: Loc, sec: dict, bundles: str, out: str, meta: dict) -> None:
     """Маналітная табліца + англійскі арыгінал з даных гульні."""
     from . import english, monolithic
@@ -45,20 +57,20 @@ def _extract_monolithic(loc: Loc, sec: dict, bundles: str, out: str, meta: dict)
     if not hint:
         raise SystemExit("monolithic_table: патрэбен preview_locale або hint_lang "
                          "(якая мова ляжыць у табліцы)")
-    _write_json(os.path.join(out, f"{hint}.json"), monolithic.split(table, rules, rest))
 
-    # англійская — з даных; дзе яе няма (літаральна няма ў гэтай версіі гульні),
-    # застаецца тэкст маналітнай табліцы: гэта падказка, а не арыгінал, і хэш такога
-    # радка не змяняецца ад пераходу на англійскую крыніцу
+    # англійская — з даных гульні; радкі, дзе яе няма, у source_lang.json не
+    # трапляюць: іх крыніца — сама табліца праз last_resort (sync пазначыць іх
+    # «крыніца: <мова>», і яны пойдуць на вычытку асобным спісам)
     eng = english.all_texts(base)
-    no_source = [key for key in table if key not in eng]
-    rows = {key: eng[key] if key in eng else table[key] for key in table}
+    rows, no_source = monolithic.source_rows(table, eng)
+    need_last_resort(loc, hint, len(no_source))
+    _write_json(os.path.join(out, f"{hint}.json"), monolithic.split(table, rules, rest))
     _write_json(os.path.join(out, f"{loc.source_lang}.json"), monolithic.split(rows, rules, rest))
-    meta.update(strings={hint: len(table), loc.source_lang: len(table)},
+    meta.update(strings={hint: len(table), loc.source_lang: len(rows)},
                 no_source={loc.source_lang: len(no_source)}, source_lang=loc.source_lang)
     print(f"{hint}: табліца «{table_name}», радкоў {len(table)}"
-          f" | {loc.source_lang}: англійская ёсць у {len(table) - len(no_source)},"
-          f" няма ў {len(no_source)}")
+          f" | {loc.source_lang}: англійская ёсць у {len(rows)},"
+          f" няма ў {len(no_source)} (крыніца — {hint}, last_resort)")
     for name, part in monolithic.split(table, rules, rest).items():
         print(f"  {name:12} {len(part):6}")
 

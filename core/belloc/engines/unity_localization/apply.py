@@ -22,6 +22,9 @@ def payload(loc: Loc) -> dict:
          "font_bundles": sec.get("font_bundles", []),
          "data_dir": sec.get("data_dir"), "font_assets": sec.get("font_assets", []),
          "crc_catalog": sec.get("crc_catalog")}
+    if loc.raw.get("from_original") and not sec.get("monolithic_table"):
+        # `[]` падстаўляе толькі _apply_monolithic; StringTable запісаў бы іх як ёсць
+        raise SystemExit("unity: from_original падтрымліваецца толькі з monolithic_table")
     if sec.get("crc_catalog"):
         p["schema"] = 2  # стары лаўнчар не абнуліў бы CRC — гульня адкінула б пераклад
     if sec.get("monolithic_table"):

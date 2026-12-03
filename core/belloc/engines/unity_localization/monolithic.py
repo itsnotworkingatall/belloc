@@ -55,6 +55,17 @@ def split(rows: dict[str, str], rules: dict[str, str], rest: str) -> dict[str, d
     return {name: vals for name, vals in out.items() if vals}
 
 
+def source_rows(table: dict[str, str], eng: dict[str, str]) -> tuple[dict[str, str], list[str]]:
+    """(арыгінал па ключах табліцы ў яе парадку, ключы без арыгінала).
+
+    Лішнія ключы `eng` (палі, якіх у табліцы няма) адсякаюцца: склад і парадак
+    радкоў задае табліца гульні. Радкі без арыгінала ў вынік не трапляюць — іх
+    крыніца сама табліца (last_resort), а не падробны «арыгінал».
+    """
+    rows = {key: eng[key] for key in table if key in eng}
+    return rows, [key for key in table if key not in eng]
+
+
 def original(src: dict[str, str], key: str, current: str) -> str:
     """Крыніца для `[]`: англійскі тэкст гульні, інакш бягучае значэнне табліцы.
 

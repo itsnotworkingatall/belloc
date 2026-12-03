@@ -18,17 +18,46 @@ from belloc import payload as payload_mod  # noqa: E402
 from belloc.engines import unity_localization  # noqa: E402
 from belloc.engines.unity_localization import catalog_bin, english, monolithic  # noqa: E402
 from belloc.engines.unity_localization.apply import _targets, payload  # noqa: E402
+from belloc.engines.unity_localization.extract import need_last_resort  # noqa: E402
 
 RULES = {"dialogue": "/dialog_lines$",
          "entities": r"/(?:character_full_name|fullDescription)$"}
 
 
 class FakeLoc:
-    def __init__(self, sec):
+    def __init__(self, sec, raw=None, last_resort=None, source_lang="en"):
         self.sec = sec
+        self.raw = raw or {}
+        self.last_resort = last_resort
+        self.source_lang = source_lang
 
     def section(self, name):
         return self.sec
+
+
+class SourceRowsTest(unittest.TestCase):
+    def test_table_order_and_missing(self):
+        table = {"c/dialog_lines": "в", "a/dialog_lines": "а", "b/dialog_lines": "б"}
+        eng = {"a/dialog_lines": "A", "c/dialog_lines": "C", "extra/field": "X"}
+        rows, missing = monolithic.source_rows(table, eng)
+        self.assertEqual(list(rows.items()), [("c/dialog_lines", "C"), ("a/dialog_lines", "A")])
+        self.assertEqual(missing, ["b/dialog_lines"])
+
+    def test_no_table_text_as_original(self):
+        rows, _ = monolithic.source_rows({"k": "табліца"}, {})
+        self.assertEqual(rows, {})
+
+
+class LastResortTest(unittest.TestCase):
+    def test_needed_when_rows_lack_original(self):
+        with self.assertRaises(SystemExit):
+            need_last_resort(FakeLoc({}), "ru", 3)
+        with self.assertRaises(SystemExit):
+            need_last_resort(FakeLoc({}, last_resort="de"), "ru", 3)
+
+    def test_fine_with_table_language_or_full_original(self):
+        need_last_resort(FakeLoc({}, last_resort="ru"), "ru", 3)
+        need_last_resort(FakeLoc({}), "ru", 0)
 
 
 class SplitTest(unittest.TestCase):
@@ -246,6 +275,14 @@ class PayloadTest(unittest.TestCase):
 
     def test_from_original_supported(self):
         self.assertTrue(getattr(unity_localization, "FROM_ORIGINAL", False))
+
+    def test_from_original_only_monolithic(self):
+        raw = {"from_original": ".+"}
+        with self.assertRaises(SystemExit):
+            payload(FakeLoc(self.BASE, raw=raw))
+        p = payload(FakeLoc({**self.BASE, "monolithic_table": "T", "table_bundle": "*.bundle"},
+                            raw=raw))
+        self.assertEqual(p["schema"], 3)
 
 
 class TargetsTest(unittest.TestCase):
