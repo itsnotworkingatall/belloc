@@ -1,0 +1,5649 @@
+{
+  "_about": "Гласарый BATTLETECH. bel — наш варыянт, de — афіцыйны нямецкі (падказка; для 26–40 % радкоў — крыніца), ru — афіцыйны рускі (падказка), gender: м/ж/н/мн. Рашэнне 2026-11-18: мехі і іншая тэхніка — лацінкай, без перакладу; планеты і сістэмы — транслітарацыя ў беларускім пісьме; фракцыі — апісальныя назвы перакладаюцца, імёны роду ці кіраўніка транслітаруюцца, брэнды — лацінкай; галіна рашэння — у note. Запоўнены G1 (тэрміны, інтэрфейс, скарачэнні, караблі, каманда кампаніі), лацінскія радкі G2a (мехі, названая тэхніка), планеты G2b (places) і фракцыі/зброя G2c; персанажы G3 — па пачках з вычыткай. Рашэнні, дзе ключ або заўвага — цытата тэксту гульні, — у local/battletech/glossary.local.json. Правілы транслітарацыі і фракцый — у STYLE.md.",
+  "_памер": "G1 — каля 150 запісаў; G2a — мехі і названая тэхніка лацінкай; G2b — 219 планет (унесеныя ў places); G2c — фракцыі і зброя (унесеныя; чарнавыя спісы застаюцца ў local/battletech/build/ для зверкі).",
+  "characters": {
+    "Kamea Arano": {
+      "bel": "Камея Арана",
+      "gender": "ж",
+      "ru": "Леди Камея Арано",
+      "de": "Lady Kamea Arano"
+    },
+    "Alexander Madeira": {
+      "bel": "Аляксандр Мадэйра",
+      "gender": "м",
+      "ru": "Лорд Александр Мадейра",
+      "de": "Lord Alexander Madeira"
+    },
+    "Darius Oliveira": {
+      "bel": "Дарыус Алівейра",
+      "gender": "м",
+      "ru": "Дариус Оливейра",
+      "de": "Darius Oliveira"
+    },
+    "Dr. Farah Murad": {
+      "bel": "доктар Фара Мурад",
+      "gender": "ж",
+      "ru": "Доктор Фара Мурад",
+      "de": "Dr. Farah Murad"
+    },
+    "Sumire Meyer": {
+      "bel": "Сумірэ Майер",
+      "gender": "ж",
+      "ru": "Сумирэ Мейер",
+      "de": "Sumire Meyer"
+    },
+    "Yang Virtanen": {
+      "bel": "Ян Віртанен",
+      "gender": "м",
+      "ru": "Ян Виртанен",
+      "de": "Yang Virtanen"
+    },
+    "Raju Montgomery": {
+      "bel": "Раджу Мантгомеры",
+      "gender": "м",
+      "note": "пазыўны Mastiff — рашэнне па пазыўных адкрытае"
+    },
+    "Santiago Espinosa": {
+      "bel": "Сант’яга Эспіноза",
+      "gender": "м"
+    },
+    "Victoria Espinosa": {
+      "bel": "Вікторыя Эспіноза",
+      "gender": "ж"
+    },
+    "Ana Maria Centrella": {
+      "bel": "Ана Марыя Сэнтрэла",
+      "gender": "ж",
+      "ru": "Леди Анна-Мария Сентрелла",
+      "de": "Lady Ana Maria Centrella"
+    },
+    "Simon Karosas": {
+      "bel": "Сайман Каросас",
+      "gender": "м"
+    },
+    "Samantha Gallas": {
+      "bel": "Саманта Галас",
+      "gender": "ж"
+    },
+    "Lady Suiko Nakano": {
+      "bel": "Суіка Накана",
+      "gender": "ж",
+      "ru": "Леди Сюико Накано",
+      "de": "Lady Suiko Nakano"
+    },
+    "Lady Mariko Nakano": {
+      "bel": "Марыка Накана",
+      "gender": "ж"
+    },
+    "Dame Catherine Humphreys": {
+      "bel": "дама Кацярына Хамфрыс",
+      "gender": "ж",
+      "ru": "Госпожа Катерина Хамфрис",
+      "de": "Dame Catherine Humphreys"
+    },
+    "Tamati Arano II": {
+      "bel": "вярхоўны лорд Тамаці Арана II",
+      "gender": "м",
+      "ru": "Верховный лорд Тамати Арано II",
+      "de": "High Lord Tamati Arano II.",
+      "note": "тытул High Lord — вярхоўны лорд (хваля 5b)"
+    },
+    "Darius": {
+      "bel": "Дарыус",
+      "gender": "м",
+      "note": "скарочаная форма; гл. Darius Oliveira",
+      "ru": "Дариус",
+      "de": "Darius"
+    },
+    "Dr. Murad": {
+      "bel": "доктар Мурад",
+      "gender": "ж",
+      "note": "скарочаная форма; гл. Dr. Farah Murad",
+      "ru": "Доктор Мурад",
+      "de": "Dr. Murad"
+    },
+    "Farah": {
+      "bel": "Фара",
+      "gender": "ж",
+      "note": "скарочаная форма; гл. Dr. Farah Murad",
+      "ru": "Фара",
+      "de": "farah"
+    },
+    "Sumire": {
+      "bel": "Сумірэ",
+      "gender": "ж",
+      "note": "скарочаная форма; гл. Sumire Meyer",
+      "ru": "Сумирэ",
+      "de": "Sumire"
+    },
+    "Yang": {
+      "bel": "Ян",
+      "gender": "м",
+      "note": "скарочаная форма; гл. Yang Virtanen",
+      "ru": "Ян",
+      "de": "Yang"
+    },
+    "Iron Sparrow": {
+      "bel": "Жалезны Верабей",
+      "gender": "м",
+      "note": "мянушка пірата (HBS BATTLETECH); у тэксце Iron Sparrow’s — прыналежны",
+      "ru": "Железный Воробей",
+      "de": "Iron Sparrow"
+    },
+    "Yoshito Okada": {
+      "bel": "Ёсіта Акада",
+      "gender": "м",
+      "note": "HBS BATTLETECH; пілот",
+      "ru": "Ёсито Окада",
+      "de": "Yoshito Okada"
+    },
+    "Okada": {
+      "bel": "Акада",
+      "gender": "м",
+      "note": "прозвішча; гл. Yoshito Okada",
+      "ru": "Окада",
+      "de": "Okada"
+    },
+    "Bront Shivraj": {
+      "bel": "Бронт Шыўрадж",
+      "gender": "м",
+      "note": "HBS BATTLETECH; у даных гульні lastName — «Shiv RAJ», ru — Шиврай (падказка)",
+      "ru": "Бронт Шиврай",
+      "de": "Bront Shivraj"
+    },
+    "Shivraj": {
+      "bel": "Шыўрадж",
+      "gender": "м",
+      "note": "прозвішча; гл. Bront Shivraj",
+      "ru": "Шиврай",
+      "de": "Shivraj"
+    },
+    "Murdoch Dhawan": {
+      "bel": "Мёрдак Дхаван",
+      "gender": "м",
+      "note": "HBS BATTLETECH; ru — Мёрдок (падказка)",
+      "ru": "Мёрдок Дхаван",
+      "de": "Murdoch Dhawan"
+    },
+    "Dhawan": {
+      "bel": "Дхаван",
+      "gender": "м",
+      "note": "прозвішча; гл. Murdoch Dhawan",
+      "ru": "Дхаван",
+      "de": "Dhawan"
+    },
+    "Basil Lees": {
+      "bel": "Базіль Ліс",
+      "gender": "м",
+      "note": "HBS BATTLETECH; у тэксце — Colonel Lees",
+      "ru": "Полковник Базиль Лис",
+      "de": "Basil Lees"
+    },
+    "Lees": {
+      "bel": "Ліс",
+      "gender": "м",
+      "note": "прозвішча; гл. Basil Lees",
+      "ru": "Лис",
+      "de": "Lees"
+    },
+    "Gallas": {
+      "bel": "Галас",
+      "note": "прозвішча; гл. Samantha Gallas",
+      "ru": "Галлас",
+      "de": "Gallas"
+    },
+    "Arano": {
+      "bel": "Арана",
+      "note": "прозвішча роду; гл. Kamea Arano, Tamati Arano II",
+      "ru": "Арано",
+      "de": "Arano"
+    },
+    "Centrella": {
+      "bel": "Сэнтрэла",
+      "note": "прозвішча; гл. Ana Maria Centrella",
+      "ru": "Сентрелла",
+      "de": "Centrella"
+    },
+    "Arslan": {
+      "bel": "Арслан",
+      "gender": "м",
+      "note": "імя; гл. Arslan’s Janissaries",
+      "ru": "Арслан",
+      "de": "Arslan"
+    },
+    "Tempest": {
+      "bel": "Бура",
+      "gender": "ж",
+      "note": "пазыўны (HBS BATTLETECH); не мех Tempest",
+      "ru": "Буря",
+      "de": "Tempest"
+    },
+    "Megan": {
+      "bel": "Меган",
+      "gender": "ж",
+      "note": "HBS BATTLETECH",
+      "ru": "Меган",
+      "de": "Megan"
+    },
+    "Elena Marisol-Chaplin": {
+      "bel": "Алена Марысоль-Чаплін",
+      "gender": "ж",
+      "note": "HBS BATTLETECH; Таўрыянскі Канкардат",
+      "ru": "Елена Марисоль-Чаплин",
+      "de": "Elena Marisol-Chaplin"
+    },
+    "Marisol-Chaplin": {
+      "bel": "Марысоль-Чаплін",
+      "note": "прозвішча; гл. Elena Marisol-Chaplin",
+      "ru": "Марисоль-Чаплин",
+      "de": "Marisol-Chaplin"
+    },
+    "Alban Stieglitz-Bradford": {
+      "bel": "Албан Штыгліц-Брэдфард",
+      "gender": "м",
+      "note": "HBS BATTLETECH; Ліранскі Альянс; ням. Stieglitz → Штыгліц",
+      "ru": "Албан Стиглиц-Брэдфорд",
+      "de": "Alban Stieglitz-Bradford"
+    },
+    "Stieglitz-Bradford": {
+      "bel": "Штыгліц-Брэдфард",
+      "note": "прозвішча; гл. Alban Stieglitz-Bradford",
+      "ru": "Стиглиц-Брэдфорд",
+      "de": "Stieglitz-Bradford"
+    },
+    "Aivars Balodis": {
+      "bel": "Айварс Балодзіс",
+      "gender": "м",
+      "note": "HBS BATTLETECH; Ліга Вольных Светаў",
+      "ru": "Айвар Балодис",
+      "de": "Aivars Balodis"
+    },
+    "Aivars": {
+      "bel": "Айварс",
+      "gender": "м",
+      "note": "імя; гл. Aivars Balodis",
+      "ru": "Айвар",
+      "de": "Aivars"
+    },
+    "Gaku Hironaka": {
+      "bel": "Гаку Хіранака",
+      "gender": "м",
+      "note": "HBS BATTLETECH; чын чу-і",
+      "ru": "Гаку Хиронака",
+      "de": "Gaku Hironaka"
+    },
+    "Hironaka": {
+      "bel": "Хіранака",
+      "gender": "м",
+      "note": "прозвішча; гл. Gaku Hironaka",
+      "ru": "Хиронака",
+      "de": "Hironaka"
+    },
+    "Daksis Rand": {
+      "bel": "Даксіс Рэнд",
+      "gender": "м",
+      "note": "транслітарацыя; у тэксце сустракаецца «Рэнд»;"
+    },
+    "Daksis": {
+      "bel": "Даксіс",
+      "gender": "м",
+      "note": "імя; гл. Daksis Rand;"
+    },
+    "Mencius": {
+      "bel": "Менцый",
+      "gender": "м",
+      "note": "транслітарацыя;"
+    },
+    "Oliveira": {
+      "bel": "Алівейра",
+      "note": "прозвішча; гл. Darius Oliveira;"
+    },
+    "Espinosa": {
+      "bel": "Эспіноза",
+      "note": "прозвішча; гл. Santiago Espinosa;"
+    },
+    "Helen Khulan": {
+      "bel": "Хелен Хулан",
+      "gender": "ж",
+      "note": "транслітарацыя;"
+    },
+    "Angus Khulan": {
+      "bel": "Ангус Хулан",
+      "gender": "м",
+      "note": "транслітарацыя;"
+    },
+    "Yuetu": {
+      "bel": "Юэту",
+      "note": "?: род і поўнае імя невядомыя;"
+    },
+    "Ostergaard": {
+      "bel": "Остэргаард",
+      "gender": "м",
+      "note": "?: хваля 2; антаганіст кампаніі"
+    },
+    "Brock Armstrong": {
+      "bel": "Брок Армстронг",
+      "gender": "м",
+      "note": "?: хваля 2; зорка шоу «Найміты»"
+    },
+    "Mastiff": {
+      "bel": "Мастыф",
+      "gender": "м",
+      "note": "?: пазыўны Раджу Мантгомеры"
+    },
+    "Grim Sybil": {
+      "bel": "Грым Сібіл",
+      "gender": "ж",
+      "note": "?: правадырка піратаў"
+    },
+    "Haust": {
+      "bel": "Хаўст",
+      "gender": "м",
+      "note": "?: капітан Дырэктарата"
+    },
+    "Ghaddar": {
+      "bel": "Гадар",
+      "gender": "м"
+    },
+    "Dagon": {
+      "bel": "Дагон",
+      "gender": "м"
+    },
+    "Markham": {
+      "bel": "Маркхэм",
+      "gender": "м",
+      "note": "?: камандзір, настаўнік гульца; напісанне — адкрытае пытанне"
+    },
+    "Iron Beard": {
+      "bel": "Жалезная Барада",
+      "gender": "ж",
+      "note": "?: мянушка кампаніі ў Яна; жаночая згода па «барадзе»"
+    },
+    "Samuel Dannen": {
+      "bel": "Сэмюэл Дэнэн",
+      "gender": "м"
+    },
+    "Justin Allard": {
+      "bel": "Джасцін Алард",
+      "gender": "м"
+    },
+    "Sheridan Courtney": {
+      "bel": "Шэрыдан Кортні",
+      "gender": "м",
+      "note": "?: генерал"
+    },
+    "Archangel": {
+      "bel": "Архангел",
+      "gender": "м",
+      "note": "?: пазыўны"
+    },
+    "Test9": {
+      "bel": "Тэст-9",
+      "gender": "м",
+      "note": "?: пазыўны"
+    },
+    "Morgan Kell": {
+      "bel": "Морган Кел",
+      "gender": "м",
+      "note": "?: заснавальнік Kell Hounds; падвоеная l — адна"
+    },
+    "Rance": {
+      "bel": "Рэнс",
+      "gender": "м",
+      "note": "?: целаахоўнік, антаганіст thePast_Betrayed"
+    },
+    "Vasquez": {
+      "bel": "Васкес",
+      "gender": "м",
+      "note": "?: стары вайсковы сябар гульца"
+    },
+    "Valravn": {
+      "bel": "Валраўн",
+      "gender": "ж",
+      "note": "?: камандзір наёмнай каманды"
+    },
+    "Scythia": {
+      "bel": "Скіфія",
+      "gender": "ж",
+      "note": "?: камандзір наёмнай каманды"
+    },
+    "Douglass": {
+      "bel": "Дуглас",
+      "gender": "м",
+      "note": "?: стары сябар гульца"
+    },
+    "Taranquil": {
+      "bel": "Таранквіл",
+      "gender": "ж",
+      "note": "?: камандзір наёмнай каманды; qu -> кв па STYLE"
+    },
+    "Rackam": {
+      "bel": "Ракам",
+      "gender": "м",
+      "note": "?: пірацкі камандзір"
+    },
+    "Carlyle": {
+      "bel": "Карлайл",
+      "gender": "м",
+      "ru": "Карлайл",
+      "de": "Carlyle",
+      "note": "?: contracts-11; Грэйсан Карлайл, Gray Death Legion"
+    },
+    "Grayson Carlyle": {
+      "bel": "Грэйсан Карлайл",
+      "gender": "м",
+      "ru": "Грейсон Карлайл",
+      "de": "Grayson Carlyle",
+      "note": "?: contracts-11; камандзір Gray Death Legion"
+    },
+    "Artemis": {
+      "bel": "Артэміда",
+      "gender": "ж",
+      "ru": "Артемида",
+      "de": "Artemis",
+      "note": "?: contracts-11; катэна на Argo, у гонар багіні палявання; не «Артэміс»"
+    },
+    "Dekker": {
+      "bel": "Дэкер",
+      "gender": "м",
+      "ru": "Деккер",
+      "de": "Dekker",
+      "note": "?: contracts-12; пілот"
+    },
+    "Gray Norton": {
+      "bel": "Грэй Нортан",
+      "gender": "м",
+      "ru": "Грей Нортон",
+      "de": "Gray Norton",
+      "note": "?: contracts-18; гулец Solaris"
+    },
+    "Clausewitz": {
+      "bel": "Клаўзевіц",
+      "gender": "м",
+      "ru": "Клаузевиц",
+      "de": "Clausewitz",
+      "note": "?: contracts-18; Карл фон Клаўзевіц"
+    },
+    "Patton": {
+      "bel": "Патан",
+      "gender": "м",
+      "ru": "Паттон",
+      "de": "Patton",
+      "note": "?: contracts-18; Джордж С. Патан"
+    },
+    "Kerensky": {
+      "bel": "Керанскі",
+      "gender": "м",
+      "ru": "Керенский",
+      "de": "Kerensky",
+      "note": "?: contracts-18; Aleksandr Kerensky — выдуманы генерал BattleTech (Sarna), не расійскі палітык Аляксандр Керанскі"
+    },
+    "Behemoth": {
+      "bel": "Бегемот",
+      "gender": "ж",
+      "ru": "Тяжеловес",
+      "de": "Behemoth",
+      "note": "?: contracts-18; пазыўны пілота"
+    },
+    "Glitch": {
+      "bel": "Глітч",
+      "gender": "ж",
+      "de": "Glitch",
+      "note": "?: contracts-18; пазыўны пілота, не перакладаць; склон «Глітча»"
+    },
+    "Medusa": {
+      "bel": "Медуза",
+      "gender": "м",
+      "ru": "Медуза",
+      "de": "Medusa",
+      "note": "?: contracts-19; пазыўны пілота"
+    },
+    "Karen Andris": {
+      "bel": "Карэн Андрыс",
+      "gender": "ж",
+      "ru": "Карен Андрис",
+      "note": "лейтэнант Дома Дэцымісаў; dialogue-01/04"
+    },
+    "Andris": {
+      "bel": "Андрыс",
+      "note": "прозвішча; гл. Karen Andris"
+    },
+    "Pontoon": {
+      "bel": "Пантон",
+      "gender": "ж",
+      "note": "пазыўны; dialogue-03"
+    },
+    "Guano": {
+      "bel": "Гуано",
+      "gender": "м",
+      "note": "пазыўны; dialogue-01/03"
+    },
+    "Marina Liao": {
+      "bel": "Марына Ляо",
+      "gender": "ж",
+      "note": "сувязная Капеланскай Канфедэрацыі; dialogue-08"
+    },
+    "Persephone Volkov": {
+      "bel": "Персефона Волкава",
+      "gender": "ж",
+      "note": "прапаведніца волкавітаў; dialogue-08"
+    },
+    "Davinder Singh": {
+      "bel": "Давіндэр Сінгх",
+      "gender": "м",
+      "note": "сувязны Лігі Свабодных Светаў; dialogue-08"
+    },
+    "Boris Tianyu": {
+      "bel": "Барыс Цянью",
+      "gender": "м",
+      "note": "падкамандзір; dialogue-08"
+    },
+    "Alexandria Cunningham": {
+      "bel": "Аляксандрыя Канінгэм",
+      "gender": "ж",
+      "note": "сувязная Федэратыўных Сонцаў; dialogue-08"
+    },
+    "Miguel Zapata": {
+      "bel": "Мігель Сапата",
+      "gender": "м",
+      "note": "правадыр уцекачоў; dialogue-08"
+    },
+    "Jesper": {
+      "bel": "Джэспер",
+      "gender": "м",
+      "note": "лорд Дома Бісет; dialogue-08"
+    },
+    "Garrilac": {
+      "bel": "Гарылак",
+      "gender": "м",
+      "note": "dialogue-08"
+    },
+    "Hanse Davion": {
+      "bel": "Ханс Дэвіян",
+      "gender": "м",
+      "note": "хваля 6 (03)"
+    },
+    "Maximilian Liao": {
+      "bel": "Максіміліян Ляо",
+      "gender": "м",
+      "note": "хваля 6 (03)"
+    },
+    "Tormax Liao": {
+      "bel": "Тормакс Ляо",
+      "gender": "м",
+      "note": "хваля 6 (03)"
+    },
+    "Hassid Ricol": {
+      "bel": "Хасід Рыкол",
+      "gender": "м",
+      "note": "Чырвоны герцаг; хваля 6 (03)"
+    },
+    "Royden Bisset": {
+      "bel": "Ройдэн Бісет",
+      "gender": "м",
+      "note": "Дом Бісет; хваля 6 (03)"
+    },
+    "Branca Madeira": {
+      "bel": "Бранка Мадэйра",
+      "gender": "ж",
+      "note": "Дом Мадэйраў; хваля 6 (03)"
+    },
+    "Henare Parata": {
+      "bel": "Хенарэ Парата",
+      "gender": "м",
+      "note": "Дом Паратаў; хваля 6 (03)"
+    },
+    "Sara Arano": {
+      "bel": "Сара Арана",
+      "gender": "ж",
+      "note": "жонка Тамаці Арана II; хваля 6 (03)"
+    },
+    "Samantha Calderon": {
+      "bel": "Саманта Кальдэрон",
+      "gender": "ж",
+      "note": "заснавальніца Таўрыянскага Канкардата; хваля 6 (03)"
+    },
+    "Kossandra Centrella": {
+      "bel": "Касандра Сэнтрэла",
+      "gender": "ж",
+      "note": "заснавальніца Магістрата Канопуса; хваля 6 (03)"
+    },
+    "Kyalla Centrella": {
+      "bel": "К’яла Сэнтрэла",
+      "gender": "ж",
+      "note": "магістрыса; хваля 6 (03)"
+    },
+    "Paula Trevaline": {
+      "bel": "Паўла Трэвалін",
+      "gender": "ж",
+      "note": "Лэдзі Смерць; хваля 6 (03)"
+    },
+    "Nokter Baumann": {
+      "bel": "Ноктэр Бауман",
+      "gender": "м",
+      "note": "у 02 крыніца — Notker; хваля 6"
+    },
+    "Alana Korvin Devall": {
+      "bel": "Алана Корвін Дэвал",
+      "gender": "ж",
+      "note": "хваля 6 (03)"
+    },
+    "Normann Aris": {
+      "bel": "Норман Арыс",
+      "gender": "м",
+      "note": "хваля 6 (03)"
+    },
+    "Gaku Magorian": {
+      "bel": "Гаку Магорыян",
+      "gender": "м",
+      "note": "хваля 6 (03)"
+    },
+    "Jerome Blake": {
+      "bel": "Джэром Блэйк",
+      "gender": "м",
+      "note": "заснавальнік ComStar; хваля 6 (03)"
+    },
+    "Minoru Kurita": {
+      "bel": "Мінору Курыта",
+      "gender": "м",
+      "note": "хваля 6 (03)"
+    },
+    "Shiro Kurita": {
+      "bel": "Сіро Курыта",
+      "gender": "м",
+      "note": "хваля 6 (03)"
+    },
+    "Takashi Kurita": {
+      "bel": "Такасі Курыта",
+      "gender": "м",
+      "note": "хваля 6 (03)"
+    },
+    "Yorinaga Kurita": {
+      "bel": "Ёрынага Курыта",
+      "gender": "м",
+      "note": "хваля 6 (03)"
+    },
+    "Serena Toussaint": {
+      "bel": "Серэна Тусант",
+      "gender": "ж",
+      "note": "хваля 6 (03)"
+    },
+    "Ademar Sadat": {
+      "bel": "Адэмар Садат",
+      "gender": "м",
+      "note": "хваля 6 (03)"
+    },
+    "Samantha Vincent": {
+      "bel": "Саманта Вінцэнт",
+      "gender": "ж",
+      "note": "хваля 6 (03)"
+    },
+    "Harrison Trimaldi": {
+      "bel": "Харысан Трымальдзі",
+      "gender": "м",
+      "note": "хваля 6 (03)"
+    },
+    "Calamar Gigante": {
+      "bel": "Каламар Гігантэ",
+      "gender": "м",
+      "note": "хваля 6 (02)"
+    },
+    "Janos Marik": {
+      "bel": "Янаш Марык",
+      "gender": "м",
+      "note": "капітан-генерал Лігі Свабодных Светаў"
+    },
+    "Julian Tiepolo": {
+      "bel": "Джуліян Т’епола",
+      "gender": "м",
+      "note": "прымус ComStar"
+    },
+    "Phil Burdock": {
+      "bel": "Філ Бёрдак",
+      "gender": "м"
+    },
+    "Thomas Calderon": {
+      "bel": "Томас Кальдэрон",
+      "gender": "м",
+      "note": "пратэктар Таўрыянскага Канкардата"
+    },
+    "Katrina Steiner": {
+      "bel": "Катрына Штайнер",
+      "gender": "ж",
+      "note": "архонт Ліранскай Садружнасці"
+    },
+    "Zin Ala": {
+      "bel": "Зін Ала",
+      "gender": "м"
+    },
+    "Reginald von Kaas": {
+      "bel": "Рэджыналд фон Каас",
+      "gender": "м"
+    },
+    "James Bixby": {
+      "bel": "Джэймс Біксбі",
+      "gender": "м"
+    },
+    "Brett Finnegan Bozeman": {
+      "bel": "Брэт Фінеган Боўзмен",
+      "gender": "м"
+    },
+    "Andaelas": {
+      "bel": "Андаэлас",
+      "gender": "м"
+    },
+    "Peter Chang": {
+      "bel": "Пітэр Чанг",
+      "gender": "м"
+    },
+    "Yumi": {
+      "bel": "Юмі",
+      "gender": "ж",
+      "ru": "Yumi",
+      "de": "Yumi",
+      "note": "пілот; кандыдат хвалі 10"
+    },
+    "Ayasha Hadley": {
+      "bel": "Аіша Хэдлі",
+      "gender": "ж",
+      "note": "кандыдат хвалі 10"
+    },
+    "Hadley": {
+      "bel": "Хэдлі",
+      "gender": "ж",
+      "note": "прозвішча асобна"
+    },
+    "Tetsuhara": {
+      "bel": "Тэцухара",
+      "gender": "м",
+      "note": "звяртаецца як «чу-і Тэцухара»"
+    },
+    "Jawad": {
+      "bel": "Джавад",
+      "gender": "м",
+      "note": "кандыдат хвалі 10"
+    },
+    "Rhee": {
+      "bel": "Ры",
+      "note": "род невядомы"
+    },
+    "Chestine": {
+      "bel": "Чэсцін",
+      "gender": "м",
+      "note": "кандыдат хвалі 10"
+    },
+    "Gurung": {
+      "bel": "Гурунг",
+      "gender": "м",
+      "note": "лорд Гурунг"
+    },
+    "Nephrite": {
+      "bel": "Нефрыт",
+      "gender": "м",
+      "note": "пазыўны/імя асобы"
+    },
+    "Victor Joss": {
+      "bel": "Віктар Джос",
+      "gender": "м",
+      "note": "генерал, маркграф тэатра Уаят"
+    },
+    "Bogdan Tubbs": {
+      "bel": "Багдан Табс",
+      "gender": "м",
+      "note": "кандыдат хвалі 10"
+    },
+    "Dominik Whistler Zhao": {
+      "bel": "Дамінік Уістлер Жао",
+      "gender": "м",
+      "note": "кандыдат хвалі 10"
+    },
+    "Orchid Thresher Zhao": {
+      "bel": "Архідэя Трэшэр Жао",
+      "gender": "ж",
+      "note": "кандыдат хвалі 10"
+    },
+    "Zhao": {
+      "bel": "Жао",
+      "note": "прозвішча асобна; род невядомы"
+    },
+    "Pearle": {
+      "bel": "Пёрл",
+      "note": "камандзір; радкі dialogue-01 і asset-rest-12"
+    },
+    "Carnby": {
+      "bel": "Карнбі",
+      "note": "камандзір Gwydion Company; род невядомы"
+    },
+    "Deadeye Unther": {
+      "bel": "Дэдай Унтэр",
+      "note": "пазыўны і прозвішча"
+    },
+    "Carronade": {
+      "bel": "Каранэйд",
+      "note": "пазыўны; род невядомы"
+    },
+    "Iris Steiner": {
+      "bel": "Ірыс Штайнер",
+      "gender": "ж",
+      "note": "герцагіня, маркграф тэатра Кавана"
+    },
+    "Luthendorff": {
+      "bel": "Лютэндорф",
+      "gender": "ж",
+      "de": "Luthendorff",
+      "note": "прозвішча; ж, не скланяецца (Карына Лютэндорф)"
+    },
+    "Corina": {
+      "bel": "Карына",
+      "gender": "ж",
+      "de": "Corina"
+    },
+    "Damestroir": {
+      "bel": "Дамэструар",
+      "de": "Damestroir",
+      "note": "прозвішча; не скланяецца"
+    },
+    "Wallo": {
+      "bel": "Уола",
+      "gender": "м",
+      "de": "Wallo",
+      "note": "прозвішча; род па здагадцы"
+    },
+    "Modge": {
+      "bel": "Модж",
+      "gender": "м",
+      "de": "Modge"
+    },
+    "Binton": {
+      "bel": "Бінтан",
+      "gender": "м",
+      "de": "Binton"
+    },
+    "Matis": {
+      "bel": "Маціс",
+      "gender": "м",
+      "de": "Matis"
+    },
+    "Dianthe": {
+      "bel": "Дыянта",
+      "gender": "ж",
+      "de": "Dianthe"
+    },
+    "Crenshaw": {
+      "bel": "Крэншоў",
+      "gender": "м",
+      "de": "Crenshaw"
+    },
+    "Aganos": {
+      "bel": "Аганас",
+      "de": "Aganos"
+    },
+    "Onovo": {
+      "bel": "Аново",
+      "de": "Onovo"
+    },
+    "Corinna Aliberti": {
+      "bel": "Карына Аліберці",
+      "gender": "ж",
+      "de": "Corinna Aliberti",
+      "note": "герцагіня; хваля 15"
+    },
+    "Janis Song": {
+      "bel": "Яніс Сонг",
+      "gender": "ж",
+      "de": "Janis Song",
+      "note": "падпалкоўніца CCAF; хваля 15"
+    },
+    "Jeremy McLain": {
+      "bel": "Джэрэмі Маклэйн",
+      "de": "Jeremy McLain",
+      "note": "генерал-маёр САЗЛ, 19-я армія; хваля 17"
+    },
+    "Evren Yavuz": {
+      "bel": "Эўрэн Явуз",
+      "de": "Evren Yavuz",
+      "note": "сё-са, камандзір атрада DEST; хваля 17"
+    },
+    "Atepa Sweeney": {
+      "bel": "Атэпа Свіні",
+      "de": "Atepa Sweeney",
+      "note": "мянушка Аішы Хэдлі; хваля 17"
+    },
+    "Alistair Dobrescu": {
+      "bel": "Алістэр Добрэску",
+      "de": "Alistair Dobrescu",
+      "note": "капітан-генерал Ліранскай Садружнасці; хваля 17"
+    },
+    "Dobrescu": {
+      "bel": "Добрэску",
+      "de": "Dobrescu",
+      "note": "прозвішча; гл. Alistair Dobrescu; хваля 17"
+    },
+    "Sweeney": {
+      "bel": "Свіні",
+      "de": "Sweeney",
+      "note": "прозвішча; мянушка Аішы Хэдлі; хваля 17"
+    },
+    "Arjun": {
+      "bel": "Арджун",
+      "gender": "м",
+      "de": "Arjun",
+      "note": "імя; хваля 18"
+    },
+    "Michael Woods": {
+      "bel": "Майкл Вудс",
+      "gender": "м",
+      "de": "Michael Woods",
+      "note": "пілот; хваля 18"
+    },
+    "Patrick Kell": {
+      "bel": "Патрык Кел",
+      "gender": "м",
+      "de": "Patrick Kell",
+      "note": "хваля 18"
+    }
+  },
+  "places": {
+    "Addasar": {
+      "bel": "Адасар",
+      "ru": "Аддасар",
+      "de": "Addasar"
+    },
+    "Adrar": {
+      "bel": "Адрар",
+      "ru": "Адрар",
+      "de": "Adrar"
+    },
+    "Aea": {
+      "bel": "Эа",
+      "ru": "Эа",
+      "de": "Aea"
+    },
+    "Ahlat": {
+      "bel": "Аглат",
+      "ru": "Ахлат",
+      "de": "Ahlat"
+    },
+    "Alamagordo": {
+      "bel": "Аламагорда",
+      "ru": "Аламогордо",
+      "de": "Alamagordo"
+    },
+    "Alexandria": {
+      "bel": "Александрыя",
+      "ru": "Александрия",
+      "de": "Alexandria"
+    },
+    "Alloway": {
+      "bel": "Алоўэй",
+      "ru": "Эллоуэй",
+      "de": "Alloway"
+    },
+    "Amu Darya": {
+      "bel": "Амудар’я",
+      "ru": "Амударья",
+      "de": "Amu Darya"
+    },
+    "Andarmax": {
+      "bel": "Андармакс",
+      "ru": "Андармакс",
+      "de": "Andarmax"
+    },
+    "Antias": {
+      "bel": "Анціас",
+      "ru": "Антиас",
+      "de": "Antias"
+    },
+    "Aomen": {
+      "bel": "Аомен",
+      "ru": "Аомынь",
+      "de": "Aomen"
+    },
+    "Appian": {
+      "bel": "Апіан",
+      "ru": "Аппиан",
+      "de": "Appian"
+    },
+    "Aquagea": {
+      "bel": "Аквагі",
+      "ru": "Аквагея",
+      "de": "Aquagea"
+    },
+    "Argos": {
+      "bel": "Аргос",
+      "ru": "Аргос",
+      "de": "Argos"
+    },
+    "Arn": {
+      "bel": "Арн",
+      "ru": "Арн",
+      "de": "Arn"
+    },
+    "Artru": {
+      "bel": "Артру",
+      "ru": "Артру",
+      "de": "Artru"
+    },
+    "Athna": {
+      "bel": "Атна",
+      "ru": "Атна",
+      "de": "Athna"
+    },
+    "Atreus Prime": {
+      "bel": "Атрэус Прым",
+      "ru": "Атрей Прайм",
+      "de": "Atreus Prime"
+    },
+    "Balawat": {
+      "bel": "Балават",
+      "ru": "Балават",
+      "de": "Balawat"
+    },
+    "Barras": {
+      "bel": "Барас",
+      "ru": "Баррас",
+      "de": "Barras"
+    },
+    "Bellatrix": {
+      "bel": "Белатрыкс",
+      "ru": "Беллатрикс",
+      "de": "Bellatrix"
+    },
+    "Bellerophon": {
+      "bel": "Белерафон",
+      "ru": "Беллерофон",
+      "de": "Bellerophon"
+    },
+    "Bergtatt": {
+      "bel": "Бергтат",
+      "ru": "Бергтатт",
+      "de": "Bergtatt"
+    },
+    "Bonavista": {
+      "bel": "Бонавіста",
+      "ru": "Бонависта",
+      "de": "Bonavista"
+    },
+    "Borden": {
+      "bel": "Бордэн",
+      "ru": "Борден",
+      "de": "Borden"
+    },
+    "Borka": {
+      "bel": "Борка",
+      "ru": "Борка",
+      "de": "Borka"
+    },
+    "Bringdam": {
+      "bel": "Брынгдам",
+      "ru": "Брингдам",
+      "de": "Bringdam"
+    },
+    "Brinton": {
+      "bel": "Брынтан",
+      "ru": "Бринтон",
+      "de": "Brinton"
+    },
+    "Brisbane": {
+      "bel": "Брысбан",
+      "ru": "Брисбен",
+      "de": "Brisbane"
+    },
+    "Brixtana": {
+      "bel": "Брыкстана",
+      "ru": "Брикстана",
+      "de": "Brixtana"
+    },
+    "Brockway": {
+      "bel": "Броквэй",
+      "ru": "Броквей",
+      "de": "Brockway"
+    },
+    "Bromhead": {
+      "bel": "Бромгід",
+      "ru": "Бромхед",
+      "de": "Bromhead"
+    },
+    "Buenos Aires": {
+      "bel": "Буэнас-Айрэс",
+      "ru": "Буэнос-Айрес",
+      "de": "Buenos Aires"
+    },
+    "Burton": {
+      "bel": "Буртан",
+      "ru": "Бертон",
+      "de": "Burton"
+    },
+    "Calseraigne": {
+      "bel": "Калсерэйн",
+      "ru": "Кальсерень",
+      "de": "Calseraigne"
+    },
+    "Camadeirre": {
+      "bel": "Камадэйр",
+      "ru": "Камадир",
+      "de": "Camadeirre"
+    },
+    "Carmichael": {
+      "bel": "Кармічэл",
+      "ru": "Кармайкл",
+      "de": "Carmichael"
+    },
+    "Carthage": {
+      "bel": "Картаг",
+      "ru": "Карфаген",
+      "de": "Carthage"
+    },
+    "Cassilda": {
+      "bel": "Касільда",
+      "ru": "Кассильда",
+      "de": "Cassilda"
+    },
+    "Cate's Hold": {
+      "bel": "Кэйтс Холд",
+      "ru": "Крепость Кейта",
+      "de": "Cate's Hold"
+    },
+    "Cavalor": {
+      "bel": "Кавалор",
+      "ru": "Кавалор",
+      "de": "Cavalor"
+    },
+    "Chandan": {
+      "bel": "Чандан",
+      "ru": "Чандан",
+      "de": "Chandan"
+    },
+    "Chennai": {
+      "bel": "Чэнай",
+      "ru": "Ченнаи",
+      "de": "Chennai"
+    },
+    "Claybrooke": {
+      "bel": "Клэйбрук",
+      "ru": "Клейбрук",
+      "de": "Claybrooke"
+    },
+    "Cluff's Stand": {
+      "bel": "Клуфс Стэнд",
+      "ru": "Опора Клаффа",
+      "de": "Cluff's Stand"
+    },
+    "Columbine": {
+      "bel": "Калумбін",
+      "ru": "Коломбина",
+      "de": "Columbine"
+    },
+    "Corodiz": {
+      "bel": "Кародзіз",
+      "ru": "Кородиз",
+      "de": "Corodiz"
+    },
+    "Coromodir": {
+      "bel": "Карамадзір",
+      "ru": "Коромодир",
+      "de": "Coromodir"
+    },
+    "Cursa": {
+      "bel": "Курса",
+      "ru": "Курса",
+      "de": "Cursa"
+    },
+    "Cygnus": {
+      "bel": "Сігнус",
+      "ru": "Лебедь",
+      "de": "Cygnus"
+    },
+    "Dainmar Majoris": {
+      "bel": "Дэйнмар Маджорыс",
+      "ru": "Дейнмар Майорис",
+      "de": "Dainmar Majoris"
+    },
+    "Daol": {
+      "bel": "Даол",
+      "ru": "Даол",
+      "de": "Daol"
+    },
+    "Decatur": {
+      "bel": "Дэкатур",
+      "ru": "Декатур",
+      "de": "Decatur"
+    },
+    "Desolate Plains": {
+      "bel": "Дэсолэйт Плэйнс",
+      "ru": "Безлюдные равнины",
+      "de": "Trostlose Ebene"
+    },
+    "Detroit": {
+      "bel": "Дэтройт",
+      "ru": "Детройт",
+      "de": "Detroit"
+    },
+    "Dicon": {
+      "bel": "Дзікон",
+      "ru": "Дикон",
+      "de": "Dicon"
+    },
+    "Diefenbaker": {
+      "bel": "Дзіфенбакер",
+      "ru": "Дифенбакер",
+      "de": "Diefenbaker"
+    },
+    "Drozan": {
+      "bel": "Дрозан",
+      "ru": "Дрозен",
+      "de": "Drozan"
+    },
+    "Dunianshire": {
+      "bel": "Дуніаншыр",
+      "ru": "Дунианшир",
+      "de": "Dunianshire"
+    },
+    "Early Dawn": {
+      "bel": "Эрлі Даўн",
+      "ru": "Ранний рассвет",
+      "de": "Early Dawn"
+    },
+    "Egress": {
+      "bel": "Эгрэс",
+      "ru": "Исток",
+      "de": "Egress"
+    },
+    "Electra": {
+      "bel": "Электра",
+      "ru": "Электра",
+      "de": "Electra"
+    },
+    "Enkra": {
+      "bel": "Энкра",
+      "ru": "Энкра",
+      "de": "Enkra"
+    },
+    "Espia": {
+      "bel": "Эспіа",
+      "ru": "Эспия",
+      "de": "Espia"
+    },
+    "Fagerholm": {
+      "bel": "Фагерголм",
+      "ru": "Фагерхольм",
+      "de": "Fagerholm"
+    },
+    "Fjaldr": {
+      "bel": "Ф’ялдр",
+      "ru": "Фьялдр",
+      "de": "Fjaldr"
+    },
+    "Flannagan's Nebulea": {
+      "bel": "Фланаганс Небула",
+      "ru": "Туманность Фланнагана",
+      "de": "Flannagans Nebel"
+    },
+    "Flaum": {
+      "bel": "Флаум",
+      "ru": "Флаум",
+      "de": "Flaum"
+    },
+    "Flintoft": {
+      "bel": "Флінтофт",
+      "ru": "Флинтофт",
+      "de": "Flintoft"
+    },
+    "Frazer": {
+      "bel": "Фразер",
+      "ru": "Фрейзер",
+      "de": "Frazer"
+    },
+    "Fronc": {
+      "bel": "Фронс",
+      "ru": "Фронк",
+      "de": "Fronc"
+    },
+    "Gangtok": {
+      "bel": "Гангток",
+      "ru": "Гангток",
+      "de": "Gangtok"
+    },
+    "Gardnaus": {
+      "bel": "Гарднаўс",
+      "ru": "Гарднаус",
+      "de": "Gardnaus"
+    },
+    "Gaucin": {
+      "bel": "Гаўчын",
+      "ru": "Гаусин",
+      "de": "Gaucin"
+    },
+    "Ghorepani": {
+      "bel": "Горапані",
+      "ru": "Горепани",
+      "de": "Ghorepani"
+    },
+    "Girondas": {
+      "bel": "Гірондас",
+      "ru": "Жиронда",
+      "de": "Girondas"
+    },
+    "Glentworth": {
+      "bel": "Глентуорт",
+      "ru": "Глентворт",
+      "de": "Glentworth"
+    },
+    "Granera": {
+      "bel": "Гранера",
+      "ru": "Гранера",
+      "de": "Granera"
+    },
+    "Guldra": {
+      "bel": "Гулдра",
+      "ru": "Гульдра",
+      "de": "Guldra"
+    },
+    "Gunthar": {
+      "bel": "Гунтар",
+      "ru": "Гюнтер",
+      "de": "Gunthar"
+    },
+    "Hastur": {
+      "bel": "Гастур",
+      "ru": "Хастур",
+      "de": "Hastur"
+    },
+    "Heliat": {
+      "bel": "Геліат",
+      "ru": "Гелиат",
+      "de": "Heliat"
+    },
+    "Hellespont": {
+      "bel": "Гелеспонт",
+      "ru": "Геллеспонт",
+      "de": "Hellespont"
+    },
+    "Herotitus": {
+      "bel": "Героцітус",
+      "ru": "Геротитус",
+      "de": "Herotitus"
+    },
+    "Hibuarius": {
+      "bel": "Гібуарыус",
+      "ru": "Гибуариус",
+      "de": "Hibuarius"
+    },
+    "Horsham": {
+      "bel": "Горшам",
+      "ru": "Хоршем",
+      "de": "Horsham"
+    },
+    "Hurik": {
+      "bel": "Гурык",
+      "ru": "Гурик",
+      "de": "Hurik"
+    },
+    "Ichlangis": {
+      "bel": "Ічлангіс",
+      "ru": "Ихлангис",
+      "de": "Ichlangis"
+    },
+    "Illiushin": {
+      "bel": "Ільюшын",
+      "ru": "Ильюшин",
+      "de": "Illiushin"
+    },
+    "Independence": {
+      "bel": "Індэпэндэнс",
+      "ru": "Индепенденс",
+      "de": "Independence"
+    },
+    "Ingonish": {
+      "bel": "Інгоніш",
+      "ru": "Ингониш",
+      "de": "Ingonish"
+    },
+    "Ishtar": {
+      "bel": "Іштар",
+      "ru": "Иштар",
+      "de": "Ishtar"
+    },
+    "Itica": {
+      "bel": "Іціка",
+      "ru": "Итика",
+      "de": "Itica"
+    },
+    "Itrom": {
+      "bel": "Ітром",
+      "ru": "Итром",
+      "de": "Itrom"
+    },
+    "Itsbur": {
+      "bel": "Ітсбур",
+      "ru": "Итсбур",
+      "de": "Itsbur"
+    },
+    "Jacomarle": {
+      "bel": "Джакомарл",
+      "ru": "Жакомарль",
+      "de": "Jacomarle"
+    },
+    "Jacson": {
+      "bel": "Джаксан",
+      "ru": "Яксон",
+      "de": "Jacson"
+    },
+    "Jamestown": {
+      "bel": "Джэймстаўн",
+      "ru": "Джеймстаун",
+      "de": "Jamestown"
+    },
+    "Jansen's Hold": {
+      "bel": "Янсенс Холд",
+      "ru": "Крепость Янсена",
+      "de": "Jansen's Hold"
+    },
+    "Joppa": {
+      "bel": "Ёппа",
+      "ru": "Иоппа",
+      "de": "Joppa"
+    },
+    "Katinka": {
+      "bel": "Кацінка",
+      "ru": "Катинка",
+      "de": "Katinka"
+    },
+    "Katla": {
+      "bel": "Катла",
+      "ru": "Катла",
+      "de": "Katla"
+    },
+    "Kazu": {
+      "bel": "Казу",
+      "ru": "Кадзу",
+      "de": "Kazu"
+    },
+    "Kern": {
+      "bel": "Керн",
+      "ru": "Керн",
+      "de": "Kern"
+    },
+    "Kimi": {
+      "bel": "Кімі",
+      "ru": "Кими",
+      "de": "Kimi"
+    },
+    "Krakatau": {
+      "bel": "Кракатау",
+      "ru": "Кракатау",
+      "de": "Krakatau"
+    },
+    "Kurvasa": {
+      "bel": "Курваша",
+      "ru": "Курваса",
+      "de": "Kurvasa"
+    },
+    "Laconis": {
+      "bel": "Лаконіс",
+      "ru": "Лаконис",
+      "de": "Laconis"
+    },
+    "Landmark": {
+      "bel": "Лэндмарк",
+      "ru": "Ландмарк",
+      "de": "Landmark"
+    },
+    "Larsha": {
+      "bel": "Ларша",
+      "ru": "Ларша",
+      "de": "Larsha"
+    },
+    "Leyda": {
+      "bel": "Лэіда",
+      "ru": "Лейда",
+      "de": "Leyda"
+    },
+    "Lindsay": {
+      "bel": "Ліндсэй",
+      "ru": "Линдзи",
+      "de": "Lindsay"
+    },
+    "Linhauiguan": {
+      "bel": "Лінуайгуань",
+      "ru": "Линуайгуань",
+      "de": "Linhauiguan"
+    },
+    "Liu's Memory": {
+      "bel": "Ліу Мэморы",
+      "ru": "Воспоминания Лю",
+      "de": "Lius Erinnerung"
+    },
+    "Lochmantle": {
+      "bel": "Лочмантл",
+      "ru": "Лохмантл",
+      "de": "Lochmantle"
+    },
+    "Lopez": {
+      "bel": "Лопез",
+      "ru": "Лопез",
+      "de": "Lopez"
+    },
+    "Lucknow": {
+      "bel": "Лукноў",
+      "ru": "Лакно",
+      "de": "Lucknow"
+    },
+    "Lurgatan": {
+      "bel": "Лургатан",
+      "ru": "Ларгатан",
+      "de": "Lurgatan"
+    },
+    "Lyreton": {
+      "bel": "Лірэтан",
+      "ru": "Лиретон",
+      "de": "Lyreton"
+    },
+    "MacLeod's Land": {
+      "bel": "Маклеодс Лэнд",
+      "ru": "Земля Маклауда",
+      "de": "MacLeods Land"
+    },
+    "Madras": {
+      "bel": "Мадрас",
+      "ru": "Мадрас",
+      "de": "Madras"
+    },
+    "Maia": {
+      "bel": "Мая",
+      "ru": "Майя",
+      "de": "Maia"
+    },
+    "Maldive": {
+      "bel": "Малдзівы",
+      "ru": "Мальдивы",
+      "de": "Maldive"
+    },
+    "Mandalas": {
+      "bel": "Мандалас",
+      "ru": "Мандалас",
+      "de": "Mandalas"
+    },
+    "Mangzhangdian": {
+      "bel": "Мангзгангдзіан",
+      "ru": "Манчжандянь",
+      "de": "Mangzhangdian"
+    },
+    "Mantharaka": {
+      "bel": "Мантарака",
+      "ru": "Мантарака",
+      "de": "Mantharaka"
+    },
+    "Mattisskogen": {
+      "bel": "Маціскоген",
+      "ru": "Маттисскоген",
+      "de": "Mattisskogen"
+    },
+    "Mazdru": {
+      "bel": "Маздру",
+      "ru": "Маздру",
+      "de": "Mazdru"
+    },
+    "McEvans' Sacrifice": {
+      "bel": "Макэванс Сакрыфайс",
+      "ru": "Жертва Макэванс",
+      "de": "McEvans' Sacrifice"
+    },
+    "Mechdur": {
+      "bel": "Мечдур",
+      "ru": "Мешдур",
+      "de": "Mechdur"
+    },
+    "Mendham": {
+      "bel": "Мендгам",
+      "ru": "Мендэм",
+      "de": "Mendham"
+    },
+    "Menke": {
+      "bel": "Менка",
+      "ru": "Менке",
+      "de": "Menke"
+    },
+    "Merdal": {
+      "bel": "Мердал",
+      "ru": "Мердал",
+      "de": "Merdal"
+    },
+    "Merlin": {
+      "bel": "Мерлін",
+      "ru": "Мерлин",
+      "de": "Merlin"
+    },
+    "Merope": {
+      "bel": "Мероп",
+      "ru": "Меропа",
+      "de": "Merope"
+    },
+    "Midale": {
+      "bel": "Мідал",
+      "ru": "Мидейл",
+      "de": "Midale"
+    },
+    "Midthun": {
+      "bel": "Мідтун",
+      "ru": "Мидтун",
+      "de": "Midthun"
+    },
+    "Mitchel": {
+      "bel": "Мічэл",
+      "ru": "Митчел",
+      "de": "Mitchel"
+    },
+    "Mithron": {
+      "bel": "Мітрон",
+      "ru": "Митрон",
+      "de": "Mithron"
+    },
+    "Muridox": {
+      "bel": "Мурыдокс",
+      "ru": "Муридокс",
+      "de": "Muridox"
+    },
+    "Murris": {
+      "bel": "Мурыс",
+      "ru": "Муррис",
+      "de": "Murris"
+    },
+    "Mystras": {
+      "bel": "Містрас",
+      "ru": "Мистра",
+      "de": "Mystras"
+    },
+    "Naryn": {
+      "bel": "Нарын",
+      "ru": "Нарын",
+      "de": "Naryn"
+    },
+    "New Abilene": {
+      "bel": "Нью-Абілен",
+      "ru": "Нью-Абилин",
+      "de": "New Abilene"
+    },
+    "New Ganymede": {
+      "bel": "Нью-Ганімед",
+      "ru": "Новый Ганимед",
+      "de": "New Ganymede"
+    },
+    "New Roland": {
+      "bel": "Нью-Роланд",
+      "ru": "Нью-Роланд",
+      "de": "New Roland"
+    },
+    "New Vallis": {
+      "bel": "Нью-Валіс",
+      "ru": "Нью-Вале",
+      "de": "New Vallis"
+    },
+    "New Vandenburg": {
+      "bel": "Нью-Вандэнбург",
+      "ru": "Нью-Вандербург",
+      "de": "New Vandenburg"
+    },
+    "Niomede": {
+      "bel": "Ніомед",
+      "ru": "Ниомед",
+      "de": "Niomede"
+    },
+    "Non Diz": {
+      "bel": "Нон Дзіз",
+      "ru": "Нон Диз",
+      "de": "Non Diz"
+    },
+    "Nukus": {
+      "bel": "Нукус",
+      "ru": "Нукус",
+      "de": "Nukus"
+    },
+    "Ordino": {
+      "bel": "Ордзіна",
+      "ru": "Ордино",
+      "de": "Ordino"
+    },
+    "Paf": {
+      "bel": "Паф",
+      "ru": "Паф",
+      "de": "Paf"
+    },
+    "Panzyr": {
+      "bel": "Панцыр",
+      "ru": "Панцирь",
+      "de": "Panzyr"
+    },
+    "Payia": {
+      "bel": "Пая",
+      "ru": "Пайя",
+      "de": "Payia"
+    },
+    "Pell": {
+      "bel": "Пел",
+      "ru": "Пелл",
+      "de": "Pell"
+    },
+    "Peratallada": {
+      "bel": "Ператалада",
+      "ru": "Ператаллада",
+      "de": "Peratallada"
+    },
+    "Pernik": {
+      "bel": "Пернік",
+      "ru": "Перник",
+      "de": "Pernik"
+    },
+    "Pilpala": {
+      "bel": "Пілпала",
+      "ru": "Пилпала",
+      "de": "Pilpala"
+    },
+    "Pinard": {
+      "bel": "Пінард",
+      "ru": "Пинар",
+      "de": "Pinard"
+    },
+    "Piriapolis": {
+      "bel": "Пірыаполіс",
+      "ru": "Пириаполис",
+      "de": "Piriapolis"
+    },
+    "Pojos": {
+      "bel": "Похас",
+      "ru": "Поджос",
+      "de": "Pojos"
+    },
+    "Portland": {
+      "bel": "Портланд",
+      "ru": "Портленд",
+      "de": "Portland"
+    },
+    "Primus": {
+      "bel": "Прымус",
+      "ru": "Примус",
+      "de": "Primus"
+    },
+    "Principia": {
+      "bel": "Прынцыпія",
+      "ru": "Принципия",
+      "de": "Principia"
+    },
+    "Prix": {
+      "bel": "Прыкс",
+      "ru": "При",
+      "de": "Prix"
+    },
+    "Pyrrhus": {
+      "bel": "Пір",
+      "ru": "Пирр",
+      "de": "Pyrrhus"
+    },
+    "Qalzi": {
+      "bel": "Калзі",
+      "ru": "Кельзи",
+      "de": "Qalzi"
+    },
+    "Quimberton": {
+      "bel": "Квімбертан",
+      "ru": "Куимбертон",
+      "de": "Quimberton"
+    },
+    "Regis Roost": {
+      "bel": "Рэгіс Руст",
+      "ru": "Насест Региса",
+      "de": "Regis Roost"
+    },
+    "Renfield": {
+      "bel": "Рэнфілд",
+      "ru": "Ренфилд",
+      "de": "Renfield"
+    },
+    "Renown": {
+      "bel": "Рэнаўн",
+      "ru": "Ренаун",
+      "de": "Renown"
+    },
+    "Repulse": {
+      "bel": "Рэпулс",
+      "ru": "Репалс",
+      "de": "Repulse"
+    },
+    "Ridgebrook": {
+      "bel": "Рыджбрук",
+      "ru": "Риджбрук",
+      "de": "Ridgebrook"
+    },
+    "Robsart": {
+      "bel": "Робсарт",
+      "ru": "Робсарт",
+      "de": "Robsart"
+    },
+    "Rockwellawan": {
+      "bel": "Раквэлаван",
+      "ru": "Роквеллаван",
+      "de": "Rockwellawan"
+    },
+    "Rollis": {
+      "bel": "Роліс",
+      "ru": "Роллис",
+      "de": "Rollis"
+    },
+    "Rosendal": {
+      "bel": "Розэндал",
+      "ru": "Розендаль",
+      "de": "Rosendal"
+    },
+    "Ryans Fate": {
+      "bel": "Раянс Фэйт",
+      "ru": "Жребий Райана",
+      "de": "Ryans Fate"
+    },
+    "Ryerson": {
+      "bel": "Райерсан",
+      "ru": "Райерсон",
+      "de": "Ryerson"
+    },
+    "Sacromonte": {
+      "bel": "Сакромонт",
+      "ru": "Сакромонте",
+      "de": "Sacromonte"
+    },
+    "Sadurni": {
+      "bel": "Садурні",
+      "ru": "Садурни",
+      "de": "Sadurni"
+    },
+    "Salardion": {
+      "bel": "Салардзіон",
+      "ru": "Салардион",
+      "de": "Salardion"
+    },
+    "Samantha": {
+      "bel": "Саманта",
+      "ru": "Саманта",
+      "de": "Samantha"
+    },
+    "Sax": {
+      "bel": "Сакс",
+      "ru": "Сакс",
+      "de": "Sax"
+    },
+    "Segerica": {
+      "bel": "Сегерыка",
+      "ru": "Седжерика",
+      "de": "Segerica"
+    },
+    "Shaun": {
+      "bel": "Шон",
+      "ru": "Шон",
+      "de": "Shaun"
+    },
+    "Shaunavon": {
+      "bel": "Шаўнавон",
+      "ru": "Шонавон",
+      "de": "Shaunavon"
+    },
+    "Shiba": {
+      "bel": "Шыба",
+      "ru": "Сиба",
+      "de": "Shiba"
+    },
+    "Sindalin": {
+      "bel": "Сіндалін",
+      "ru": "Синдалин",
+      "de": "Sindalin"
+    },
+    "Smithon": {
+      "bel": "Смітан",
+      "ru": "Смиттон",
+      "de": "Smithon"
+    },
+    "Spencer": {
+      "bel": "Спэнсар",
+      "ru": "Спенсер",
+      "de": "Spencer"
+    },
+    "Spitz": {
+      "bel": "Шпіц",
+      "ru": "Шпиц",
+      "de": "Spitz"
+    },
+    "Sunnywood": {
+      "bel": "Саннівуд",
+      "ru": "Саннивуд",
+      "de": "Sunnywood"
+    },
+    "Tarragona": {
+      "bel": "Тарагона",
+      "ru": "Таррагона",
+      "de": "Tarragona"
+    },
+    "Taurus": {
+      "bel": "Таўрус",
+      "ru": "Таурус",
+      "de": "Taurus"
+    },
+    "Thurrock": {
+      "bel": "Турок",
+      "ru": "Таррок",
+      "de": "Thurrock"
+    },
+    "Tincalunas": {
+      "bel": "Цінкалунас",
+      "ru": "Тинкалунас",
+      "de": "Tincalunas"
+    },
+    "Tiverton": {
+      "bel": "Цівертан",
+      "ru": "Тивертон",
+      "de": "Tiverton"
+    },
+    "Turin": {
+      "bel": "Турын",
+      "ru": "Турин",
+      "de": "Turin"
+    },
+    "Tyrlon": {
+      "bel": "Цірлан",
+      "ru": "Тирлон",
+      "de": "Tyrlon"
+    },
+    "Umgard": {
+      "bel": "Умгард",
+      "ru": "Умгард",
+      "de": "Umgard"
+    },
+    "Untran": {
+      "bel": "Унтран",
+      "ru": "Унтран",
+      "de": "Untran"
+    },
+    "Valdives": {
+      "bel": "Валдзівы",
+      "ru": "Вальдивы",
+      "de": "Valdives"
+    },
+    "Vard": {
+      "bel": "Вард",
+      "ru": "Вард",
+      "de": "Vard"
+    },
+    "Victoria": {
+      "bel": "Вікторыя",
+      "ru": "Виктория",
+      "de": "Victoria"
+    },
+    "Villanueva": {
+      "bel": "Віланува",
+      "ru": "Виллануева",
+      "de": "Villanueva"
+    },
+    "Viribium": {
+      "bel": "Вірыбіум",
+      "ru": "Вирибиум",
+      "de": "Viribium"
+    },
+    "Ward": {
+      "bel": "Уард",
+      "ru": "Уорд",
+      "de": "Ward"
+    },
+    "Weitinger": {
+      "bel": "Уэйцінгер",
+      "ru": "Вайтингер",
+      "de": "Weitinger"
+    },
+    "Weldry": {
+      "bel": "Уэлдры",
+      "ru": "Велдри",
+      "de": "Weldry"
+    },
+    "Wrentham": {
+      "bel": "Урэнтам",
+      "ru": "Рэнтем",
+      "de": "Wrentham"
+    },
+    "Wyeth's Glory": {
+      "bel": "Уйетс Глоры",
+      "ru": "Слава Уайета",
+      "de": "Wyeth's Glory"
+    },
+    "Xanthe III": {
+      "bel": "Ксант-ІІІ",
+      "ru": "Ксант-III",
+      "de": "Xanthe III"
+    },
+    "Yuris": {
+      "bel": "Юрыс",
+      "ru": "Юрис",
+      "de": "Yuris"
+    },
+    "Zangul": {
+      "bel": "Жангул",
+      "ru": "Жангуль",
+      "de": "Zangul"
+    },
+    "Zanzibar": {
+      "bel": "Занзібар",
+      "ru": "Занзибар",
+      "de": "Zanzibar"
+    },
+    "Zathras": {
+      "bel": "Затрас",
+      "ru": "Затрас",
+      "de": "Zathras"
+    },
+    "Úr Cruinne": {
+      "bel": "Ур-Круін",
+      "ru": "Ур-Круинн",
+      "de": "Úr Cruinne"
+    },
+    "Parata": {
+      "bel": "Парата",
+      "note": "транслітарацыя;"
+    },
+    "Solaris": {
+      "bel": "Салярыс",
+      "note": "транслітарацыя;"
+    },
+    "Lopt": {
+      "bel": "Лопт",
+      "note": "транслітарацыя;"
+    },
+    "Nassau Heights": {
+      "bel": "вышыні Нассау",
+      "gender": "мн",
+      "ru": "Высоты Нассау",
+      "note": "?: хваля 2; Нассау — па ўзусе"
+    },
+    "Perdition": {
+      "bel": "Пердышэн",
+      "gender": "м",
+      "note": "?: планета"
+    },
+    "Axylus": {
+      "bel": "Аксілус",
+      "gender": "м",
+      "note": "?: планета"
+    },
+    "Icebox": {
+      "bel": "Лядоўня",
+      "gender": "ж",
+      "note": "?: мянушка турмы; альтэрнатывы «Халадзільня», «Айсбокс»"
+    },
+    "Rotorua": {
+      "bel": "Раторуа",
+      "gender": "н",
+      "note": "?: мястэчка"
+    },
+    "Sakhara Academy": {
+      "bel": "акадэмія Сахара",
+      "gender": "ж"
+    },
+    "Spica": {
+      "bel": "Спіка",
+      "gender": "ж",
+      "note": "?: планета"
+    },
+    "Schwartz": {
+      "bel": "Шварц",
+      "gender": "ж",
+      "ru": "Шварц",
+      "de": "Schwartz",
+      "note": "?: contracts-11; сістэма"
+    },
+    "Cordia City": {
+      "bel": "Кордыя",
+      "note": "сталіца Аўрыганскага Краю; dialogue-05/06"
+    },
+    "Terra": {
+      "bel": "Тэра",
+      "gender": "ж",
+      "note": "планета Зямля; не «Зямля» ў назве планеты (хваля 6)"
+    },
+    "St. Ives": {
+      "bel": "Сент-Айвз",
+      "gender": "м",
+      "note": "планета і полк; хваля 6"
+    },
+    "New Avalon": {
+      "bel": "Нью-Авалон",
+      "gender": "м",
+      "note": "хваля 6"
+    },
+    "Luthien": {
+      "bel": "Лутыен",
+      "gender": "м",
+      "note": "сталіца Аб’яднання Дракона; хваля 6"
+    },
+    "Kittery": {
+      "bel": "Кітэры",
+      "gender": "м",
+      "note": "хваля 6"
+    },
+    "Leamington": {
+      "bel": "Лемінгтан",
+      "gender": "м",
+      "note": "хваля 6"
+    },
+    "Bryant": {
+      "bel": "Браянт",
+      "gender": "м",
+      "note": "хваля 6"
+    },
+    "Kosciusko": {
+      "bel": "Касцюшка",
+      "gender": "м",
+      "note": "хваля 6"
+    },
+    "Demeter": {
+      "bel": "Дэметра",
+      "gender": "ж",
+      "note": "хваля 6"
+    },
+    "Zaniah": {
+      "bel": "Занія",
+      "gender": "ж",
+      "note": "хваля 6"
+    },
+    "Verthandi": {
+      "bel": "Верзандзі",
+      "gender": "м",
+      "note": "хваля 6"
+    },
+    "Capella": {
+      "bel": "Капела",
+      "gender": "ж",
+      "note": "ад яе — Capellan/капеланскі; хваля 6"
+    },
+    "Pleiades": {
+      "bel": "Плеяды",
+      "gender": "мн",
+      "note": "зорнае скопішча; хваля 6"
+    },
+    "Shibukawa": {
+      "bel": "Сібукава",
+      "gender": "ж",
+      "note": "хваля 6"
+    },
+    "New Durban": {
+      "bel": "Нью-Дурбан",
+      "gender": "м",
+      "note": "хваля 6"
+    },
+    "Imperial City": {
+      "bel": "Імператарскі горад",
+      "gender": "м",
+      "note": "хваля 6"
+    },
+    "Tortuga Dominions": {
+      "bel": "Дамініёны Тартугі",
+      "gender": "мн",
+      "note": "пірацкае каралеўства; хваля 6"
+    },
+    "Trellwan": {
+      "bel": "Трэлван",
+      "gender": "м",
+      "note": "хваля 6"
+    },
+    "Rasalhague": {
+      "bel": "Расалхаг",
+      "gender": "м",
+      "note": "планета/рэгіён; хваля 7"
+    },
+    "Regulus": {
+      "bel": "Рэгулус",
+      "gender": "м",
+      "note": "планета; прыметнік — рэгуланскі; хваля 7"
+    },
+    "New Jakobstad": {
+      "bel": "Нью-Якабстад",
+      "gender": "м",
+      "note": "хваля 7"
+    },
+    "New Vulci": {
+      "bel": "Нью-Вульчы",
+      "gender": "м",
+      "note": "хваля 7"
+    },
+    "New Walland Marsh": {
+      "bel": "Нью-Уоландскае балота",
+      "gender": "н",
+      "note": "балотная мясцовасць на планеце New Walland (месца сустрэчы), не планета; хваля 7"
+    },
+    "Joramander": {
+      "bel": "Джарамандэр",
+      "gender": "м",
+      "note": "газавы гігант; хваля 7"
+    },
+    "Rodigo": {
+      "bel": "Радыга",
+      "gender": "м",
+      "note": "хваля 7"
+    },
+    "Shaul Khala": {
+      "bel": "Шаўл Хала",
+      "gender": "м",
+      "note": "хваля 7"
+    },
+    "Ljugarn": {
+      "bel": "Л’югарн",
+      "gender": "м",
+      "note": "хваля 7"
+    },
+    "St. Loris": {
+      "bel": "Сент-Лорыс",
+      "gender": "м",
+      "note": "хваля 7"
+    },
+    "New Syrtis": {
+      "bel": "Нью-Сіртыс",
+      "gender": "м",
+      "note": "хваля 7"
+    },
+    "Yorii": {
+      "bel": "Ёрыі",
+      "gender": "м",
+      "note": "хваля 7"
+    },
+    "Mallory's World": {
+      "bel": "свет Мэлары",
+      "gender": "м",
+      "note": "хваля 7"
+    },
+    "Red Roost": {
+      "bel": "Чырванае гняздо",
+      "gender": "н",
+      "note": "крэпасць Дома Хуланаў; «гняздо» (рашэнне ўласніка); хваля 7"
+    },
+    "St. Marinus House": {
+      "bel": "Дом Святога Марынуса",
+      "gender": "м",
+      "note": "абіцель на Заніі; хваля 7"
+    },
+    "New Samarkand": {
+      "bel": "Нью-Самарканд",
+      "gender": "м",
+      "note": "хваля 7"
+    },
+    "Trell": {
+      "bel": "Трэл",
+      "gender": "м",
+      "note": "планета"
+    },
+    "Shantia Province": {
+      "bel": "Правінцыя Шантыя",
+      "gender": "ж"
+    },
+    "Anvelt": {
+      "bel": "Анвельт",
+      "gender": "м",
+      "ru": "АНВЕЛЬТ",
+      "de": "ANVELT",
+      "note": "планета"
+    },
+    "Arc-Royal": {
+      "bel": "Арк-Роял",
+      "gender": "м",
+      "note": "планета"
+    },
+    "Gulkana": {
+      "bel": "Гулкана",
+      "gender": "ж",
+      "note": "планета"
+    },
+    "Meacham": {
+      "bel": "Мічам",
+      "gender": "м",
+      "note": "планета"
+    },
+    "Tharkad": {
+      "bel": "Таркад",
+      "gender": "м",
+      "note": "сталічная планета Ліранскай Садружнасці"
+    },
+    "Hahnsak": {
+      "bel": "Хансак",
+      "gender": "м",
+      "note": "планета"
+    },
+    "Old Kentucky": {
+      "bel": "Олд-Кентукі",
+      "gender": "м",
+      "note": "планета"
+    },
+    "Somerset": {
+      "bel": "Сомерсет",
+      "gender": "м",
+      "note": "планета"
+    },
+    "Albion": {
+      "bel": "Альбіён",
+      "gender": "м",
+      "note": "планета і вайсковая акадэмія Дэвіянаў"
+    },
+    "Hesperus": {
+      "bel": "Гесперус",
+      "gender": "м",
+      "note": "планета"
+    },
+    "Bellevue": {
+      "bel": "Бельвю",
+      "note": "планета"
+    },
+    "Praxton": {
+      "bel": "Праксан",
+      "gender": "м",
+      "note": "планета"
+    },
+    "Weingarten": {
+      "bel": "Вайнгартэн",
+      "gender": "м",
+      "note": "планета"
+    },
+    "The Edge": {
+      "bel": "Эдж",
+      "gender": "м",
+      "note": "планета"
+    },
+    "Hardisey's Haven": {
+      "bel": "Хардзісейс Хавен",
+      "gender": "м",
+      "note": "планета"
+    },
+    "New Hessen": {
+      "bel": "Нью-Гесэн",
+      "gender": "м",
+      "note": "планета"
+    },
+    "Thule": {
+      "bel": "Туле",
+      "gender": "м",
+      "note": "планета"
+    },
+    "Circinus": {
+      "bel": "Цырцынус",
+      "gender": "м",
+      "note": "планета; не скланяецца"
+    },
+    "Rio": {
+      "bel": "Рыа",
+      "gender": "н",
+      "note": "планета"
+    },
+    "Robinson": {
+      "bel": "Робінсан",
+      "gender": "м",
+      "note": "планета"
+    },
+    "Galax": {
+      "bel": "Галакс",
+      "gender": "м",
+      "note": "планета"
+    },
+    "Chara III": {
+      "bel": "Чара III",
+      "gender": "ж",
+      "note": "планета; рымская лічба лацінкай"
+    },
+    "Arcturus": {
+      "bel": "Арктур",
+      "gender": "м",
+      "note": "планета"
+    },
+    "Tortuga Prime": {
+      "bel": "Тартуга Прайм",
+      "gender": "ж",
+      "note": "планета"
+    },
+    "Erod's Escape": {
+      "bel": "Эрадс Эскейп",
+      "gender": "м",
+      "note": "планета"
+    },
+    "Oriente": {
+      "bel": "Арыентэ",
+      "gender": "н",
+      "note": "планета"
+    },
+    "Galatea": {
+      "bel": "Галатэя",
+      "gender": "ж",
+      "note": "планета"
+    },
+    "Delacruz": {
+      "bel": "Дэлакрус",
+      "gender": "м",
+      "note": "планета"
+    },
+    "Shirotori": {
+      "bel": "Сіраторы",
+      "gender": "м",
+      "note": "планета"
+    },
+    "Draconis March": {
+      "bel": "Драконіс Марч",
+      "gender": "м",
+      "note": "вайсковая акруга Федэратыўных Сонцаў; рашэнне ўласніка 2026-11-22"
+    },
+    "Heinlein": {
+      "bel": "Хайнлайн",
+      "gender": "м",
+      "note": "планета"
+    },
+    "Specula": {
+      "bel": "Спекула",
+      "gender": "ж",
+      "note": "спадарожнік у сістэме Ёппы"
+    },
+    "Londinium": {
+      "bel": "Лондыніум",
+      "gender": "м",
+      "note": "планета"
+    },
+    "Thamel": {
+      "bel": "Тамэль",
+      "gender": "м",
+      "note": "колонія; пераназваная ва Уйетс Глоры"
+    },
+    "Cavanaugh Theater": {
+      "bel": "тэатр Кавана",
+      "de": "Cavanaugh Theater",
+      "note": "адміністрацыйная акруга; у корпусе — «маркграф тэатра Кавана»; хваля 15"
+    },
+    "New Rennes": {
+      "bel": "Нью-Рэн",
+      "de": "New Rennes",
+      "note": "планета; хваля 17"
+    },
+    "Lompoc": {
+      "bel": "Ломпак",
+      "de": "Lompoc",
+      "note": "планета; хваля 17"
+    },
+    "Pomme De Terre": {
+      "bel": "Пом-дэ-Тэр",
+      "de": "Pomme De Terre",
+      "note": "аграрны свет; хваля 17"
+    },
+    "New Macao": {
+      "bel": "Нью-Макаа",
+      "de": "New Macao",
+      "note": "планета; хваля 17"
+    },
+    "Dar-es-Salaam": {
+      "bel": "Дар-эс-Салам",
+      "de": "Dar-es-Salaam",
+      "note": "планета; хваля 17"
+    },
+    "Yance": {
+      "bel": "Янс",
+      "de": "Yance",
+      "note": "планета; «Янс I» — радзіма Чорнага Жняца"
+    },
+    "Tamarind": {
+      "bel": "Тамарынд",
+      "de": "Tamarind",
+      "note": "Герцагства Тамарынд; хваля 18"
+    }
+  },
+  "factions": {
+    "Federated Suns": {
+      "bel": "Федэратыўныя Сонцы",
+      "gender": "мн",
+      "note": "апісальная назва: пераклад",
+      "ru": "Федерация солнц",
+      "de": "Föderation der Vereinigten Sonnen"
+    },
+    "Lyran Commonwealth": {
+      "bel": "Ліранская Садружнасць",
+      "gender": "ж",
+      "note": "апісальная назва: пераклад",
+      "ru": "Лиранское содружество",
+      "de": "das Lyranische Commonwealth"
+    },
+    "Lyran Alliance": {
+      "bel": "Ліранскі Альянс",
+      "gender": "м",
+      "note": "апісальная назва: пераклад"
+    },
+    "Draconis Combine": {
+      "bel": "Аб’яднанне Дракона",
+      "gender": "н",
+      "note": "апісальная назва: пераклад",
+      "ru": "СИНДИКАТ ДРАКОНА",
+      "de": "DRACONIS-KOMBINAT"
+    },
+    "Capellan Confederation": {
+      "bel": "Капеланская Канфедэрацыя",
+      "gender": "ж",
+      "note": "апісальная назва: пераклад; Capellan — ад Капелы",
+      "ru": "Капелланская конфедерация",
+      "de": "die Konföderation Capella"
+    },
+    "Free Worlds League": {
+      "bel": "Ліга Свабодных Светаў",
+      "gender": "ж",
+      "note": "апісальная назва: пераклад",
+      "ru": "Лига Свободных Миров",
+      "de": "Liga Freier Welten"
+    },
+    "Taurian Concordat": {
+      "bel": "Таўрыянскі Канкардат",
+      "gender": "м",
+      "note": "апісальная назва: пераклад; Taurian — ад Таўруса",
+      "ru": "Таурианский конкордат",
+      "de": "Taurus-Konkordat"
+    },
+    "Magistracy of Canopus": {
+      "bel": "Магістрат Канопуса",
+      "gender": "ж",
+      "note": "апісальная назва: пераклад",
+      "ru": "Магистрат Канопуса",
+      "de": "Magistrat Canopus"
+    },
+    "Aurigan Coalition": {
+      "bel": "Аўрыганская Кааліцыя",
+      "gender": "ж",
+      "note": "апісальная назва: пераклад",
+      "ru": "Ауриганская коалиция",
+      "de": "Auriga-Koalition"
+    },
+    "Aurigan Directorate": {
+      "bel": "Аўрыганскі Дырэктарат",
+      "gender": "м",
+      "note": "апісальная назва: пераклад",
+      "ru": "Ауриганский Директорат",
+      "de": "Auriga-Direktorat"
+    },
+    "Arano Restoration": {
+      "bel": "Рэстаўрацыя Арана",
+      "gender": "ж",
+      "note": "апісанне перакладзена, імя роду транслітаравана",
+      "ru": "лоялисты Арано",
+      "de": "die Arano-Restauration"
+    },
+    "ComStar": {
+      "bel": "ComStar",
+      "note": "брэнд: лацінкай",
+      "ru": "«КомСтар»",
+      "de": "ComStar"
+    },
+    "Kell Hounds": {
+      "bel": "Kell Hounds",
+      "gender": "мн",
+      "note": "лацінкай",
+      "ru": "«Гончие Келла»",
+      "de": "Kell Hounds"
+    },
+    "Gray Death Legion": {
+      "bel": "Gray Death Legion",
+      "gender": "м",
+      "note": "лацінкай",
+      "ru": "«Серый легион смерти»",
+      "de": "Gray Death Legion"
+    },
+    "Black Widow Company": {
+      "bel": "Black Widow Company",
+      "gender": "ж",
+      "note": "лацінкай",
+      "ru": "Рота Чёрной Вдовы",
+      "de": "Black-Widow-Kompanie"
+    },
+    "Baumann Group": {
+      "bel": "Baumann Group",
+      "gender": "ж",
+      "note": "лацінкай",
+      "ru": "«Бауманн Груп»",
+      "de": "Baumann Group"
+    },
+    "Black Caldera Defense": {
+      "bel": "Black Caldera Defense",
+      "gender": "ж",
+      "note": "лацінкай",
+      "ru": "Оборона Чёрной кальдеры",
+      "de": "Black Caldera Defense"
+    },
+    "House Davion": {
+      "bel": "Дом Дэвіянаў",
+      "gender": "м",
+      "note": "імя роду: транслітарацыя",
+      "ru": "Дом Давион",
+      "de": "Haus Davion"
+    },
+    "House Kurita": {
+      "bel": "Дом Курыта",
+      "gender": "м",
+      "note": "імя роду: транслітарацыя; яп.",
+      "ru": "ДОМ КУРИТА",
+      "de": "Haus Kurita"
+    },
+    "House Liao": {
+      "bel": "Дом Ляо",
+      "gender": "м",
+      "note": "імя роду: транслітарацыя; кіт.",
+      "ru": "Дом Ляо",
+      "de": "Haus Liao"
+    },
+    "House Steiner": {
+      "bel": "Дом Штайнераў",
+      "gender": "м",
+      "note": "імя роду: транслітарацыя; ням.",
+      "ru": "Дом Штайнер",
+      "de": "Haus Steiner"
+    },
+    "House Marik": {
+      "bel": "Дом Марыкаў",
+      "gender": "м",
+      "note": "імя роду: транслітарацыя",
+      "ru": "Дом Марик",
+      "de": "Haus Marik"
+    },
+    "House Arano": {
+      "bel": "Дом Арана",
+      "gender": "м",
+      "note": "імя роду: транслітарацыя",
+      "ru": "Дом Арано",
+      "de": "Haus Arano"
+    },
+    "House Calderon": {
+      "bel": "Дом Кальдэронаў",
+      "gender": "м",
+      "note": "імя роду: транслітарацыя",
+      "ru": "Дом Кальдерон",
+      "de": "Haus Calderon"
+    },
+    "House Centrella": {
+      "bel": "Дом Сэнтрэлаў",
+      "gender": "м",
+      "note": "імя роду: транслітарацыя",
+      "ru": "Дом Сентрелла",
+      "de": "Haus Centrella"
+    },
+    "House Espinosa": {
+      "bel": "Дом Эспінозаў",
+      "gender": "м",
+      "note": "імя роду: транслітарацыя",
+      "ru": "Дом Эспиноза",
+      "de": "Haus Espinosa"
+    },
+    "House Karosas": {
+      "bel": "Дом Каросасаў",
+      "gender": "м",
+      "note": "імя роду: транслітарацыя",
+      "ru": "Дом Каросас",
+      "de": "Haus Karosas"
+    },
+    "House Gallas": {
+      "bel": "Дом Галасаў",
+      "gender": "м",
+      "note": "імя роду: транслітарацыя",
+      "ru": "Дом Галлас",
+      "de": "Haus Gallas"
+    },
+    "House Decimis": {
+      "bel": "Дом Дэцымісаў",
+      "gender": "м",
+      "note": "імя роду: транслітарацыя",
+      "ru": "Дом Децимис",
+      "de": "Haus Decimis"
+    },
+    "House Parata": {
+      "bel": "Дом Паратаў",
+      "gender": "м",
+      "note": "імя роду: транслітарацыя",
+      "ru": "Дом Парата",
+      "de": "Haus Parata"
+    },
+    "House Madeira": {
+      "bel": "Дом Мадэйраў",
+      "gender": "м",
+      "note": "імя роду: транслітарацыя",
+      "ru": "Дом Мадейра",
+      "de": "Haus Madeira"
+    },
+    "House Humphreys": {
+      "bel": "Дом Хамфрысаў",
+      "gender": "м",
+      "note": "імя роду: транслітарацыя",
+      "ru": "Дом Хамфрис",
+      "de": "Haus Humphreys"
+    },
+    "Founding Houses": {
+      "bel": "Дамы-заснавальнікі",
+      "gender": "мн",
+      "note": "апісальная назва: пераклад",
+      "ru": "Великие дома Ауриганской коалиции",
+      "de": "Gründerhäuser"
+    },
+    "Davion": {
+      "bel": "Дэвіян",
+      "gender": "м",
+      "note": "імя роду: транслітарацыя",
+      "ru": "Давион",
+      "de": "Davion"
+    },
+    "Steiner": {
+      "bel": "Штайнер",
+      "gender": "м",
+      "note": "імя роду: транслітарацыя; ням. напісанне",
+      "ru": "Штайнер",
+      "de": "Steiner"
+    },
+    "Kurita": {
+      "bel": "Курыта",
+      "gender": "м",
+      "note": "імя роду: транслітарацыя; яп.",
+      "ru": "Курита",
+      "de": "Kurita"
+    },
+    "Liao": {
+      "bel": "Ляо",
+      "gender": "м",
+      "note": "імя роду: транслітарацыя; кіт.",
+      "ru": "Ляо",
+      "de": "Liao"
+    },
+    "Marik": {
+      "bel": "Марык",
+      "gender": "м",
+      "note": "імя роду: транслітарацыя",
+      "ru": "Марик",
+      "de": "Marik"
+    },
+    "Magistracy": {
+      "bel": "Магістрат",
+      "gender": "м",
+      "note": "скарочаная назва: пераклад",
+      "ru": "Магистрат",
+      "de": "Magistrat"
+    },
+    "Directorate": {
+      "bel": "Дырэктарат",
+      "gender": "м",
+      "note": "скарочаная назва: пераклад",
+      "ru": "Директорат",
+      "de": "Direktorat"
+    },
+    "Restoration": {
+      "bel": "Рэстаўрацыя",
+      "gender": "ж",
+      "note": "скарочаная назва: пераклад",
+      "ru": "Лоялисты",
+      "de": "Restauration"
+    },
+    "Abandoned": {
+      "bel": "Пакінутыя",
+      "gender": "мн",
+      "note": "агульная пазнака",
+      "ru": "Заброшенные",
+      "de": "Aufgegeben"
+    },
+    "Andurien": {
+      "bel": "Андурыен",
+      "gender": "м",
+      "note": "скарочаная назва; транслітарацыя",
+      "ru": "Андурьен",
+      "de": "Andurien"
+    },
+    "Baumann": {
+      "bel": "Бауман",
+      "gender": "м",
+      "note": "лацінкай; дэманім Baumann Group",
+      "ru": "Бауманн",
+      "de": "Baumann"
+    },
+    "BCD": {
+      "bel": "BCD",
+      "gender": "ж",
+      "note": "скарачэнне Black Caldera Defense; лацінкай",
+      "ru": "ЗЧВ",
+      "de": "BCD"
+    },
+    "Betrayers": {
+      "bel": "Здраднікі",
+      "gender": "мн",
+      "note": "апісальная назва: пераклад",
+      "ru": "Предатели",
+      "de": "Verräter"
+    },
+    "Bounty Hunter": {
+      "bel": "Bounty Hunter",
+      "gender": "м",
+      "note": "апісальная назва: пераклад",
+      "ru": "Охотник за головами",
+      "de": "Kopfgeldjäger"
+    },
+    "Bounty Hunter Associates": {
+      "bel": "Паплечнікі Bounty Hunter'а",
+      "gender": "мн",
+      "note": "апісальная назва: пераклад",
+      "ru": "Партнёры Охотника за головами",
+      "de": "Partner des Kopfgeldjägers"
+    },
+    "Brockway refugees": {
+      "bel": "Уцекачы з Броквэя",
+      "gender": "мн",
+      "note": "апісанне перакладзена, Brockway — транслітарацыя",
+      "ru": "Беженцы из Броквея",
+      "de": "Brockway-Flüchtlinge"
+    },
+    "Canopian": {
+      "bel": "канопскі",
+      "note": "дэманім ад Magistracy of Canopus; не блытаць з назвай Канопус",
+      "de": "canopisch"
+    },
+    "Capellan": {
+      "bel": "капеланскі",
+      "note": "дэманім ад Capellan Confederation",
+      "ru": "Капелланская конфедерация",
+      "de": "Capella"
+    },
+    "Dawn": {
+      "bel": "Dawn",
+      "gender": "ж",
+      "note": "лацінкай; дэманім Emerald Dawn",
+      "ru": "Рассвет",
+      "de": "Dawn"
+    },
+    "Duchy of Andurien": {
+      "bel": "Герцагства Андурыена",
+      "gender": "н",
+      "note": "апісанне перакладзена, Andurien — транслітарацыя",
+      "ru": "Герцогство Андурьен",
+      "de": "Herzogtum von Andurien"
+    },
+    "Ed Corbu": {
+      "bel": "Эд Корбу",
+      "gender": "м",
+      "note": "імя: транслітарацыя",
+      "ru": "Эд Корбу",
+      "de": "Ed Corbu"
+    },
+    "Ed's": {
+      "bel": "Эд",
+      "gender": "м",
+      "note": "дэманім ад Ed Corbu; у ru — Эд",
+      "ru": "Эд",
+      "de": "Eds"
+    },
+    "Emerald Dawn": {
+      "bel": "Emerald Dawn",
+      "gender": "ж",
+      "note": "лацінкай",
+      "ru": "«Изумрудный рассвет»",
+      "de": "Emerald Dawn"
+    },
+    "Flak Jackals": {
+      "bel": "Flak Jackals",
+      "gender": "мн",
+      "note": "лацінкай",
+      "ru": "Шакалы",
+      "de": "Flak Jackals"
+    },
+    "Gray Death": {
+      "bel": "Gray Death",
+      "gender": "м",
+      "note": "лацінкай; дэманім Gray Death Legion",
+      "ru": "Серая смерть",
+      "de": "von Gray Death"
+    },
+    "Horvat": {
+      "bel": "Горват",
+      "gender": "м",
+      "note": "скарочаная назва; імя: транслітарацыя",
+      "ru": "Хорват",
+      "de": "Horvat"
+    },
+    "Hostile Mercenaries": {
+      "bel": "Варожыя найміты",
+      "gender": "мн",
+      "note": "апісальная назва: пераклад",
+      "ru": "Враждебные наёмники",
+      "de": "Feindselige Söldner"
+    },
+    "Hostile Mercs": {
+      "bel": "Варожыя найміты",
+      "gender": "мн",
+      "note": "скарочаная назва: пераклад",
+      "ru": "Враждебные наёмники",
+      "de": "Feindselige Söldner"
+    },
+    "House Khulan": {
+      "bel": "Дом Хуланаў",
+      "gender": "м",
+      "note": "імя роду: транслітарацыя",
+      "ru": "Дом Хулан",
+      "de": "Haus Khulan"
+    },
+    "House Nakano": {
+      "bel": "Дом Накана",
+      "gender": "м",
+      "note": "імя роду: транслітарацыя; яп.",
+      "ru": "Дом Накано",
+      "de": "Haus Nakano"
+    },
+    "House Nakano's": {
+      "bel": "Дом Накана",
+      "gender": "м",
+      "note": "прыналежная форма; гл. House Nakano",
+      "ru": "Дом Накано",
+      "de": "von Haus Nakano"
+    },
+    "KellHounds": {
+      "bel": "Kell Hounds",
+      "gender": "мн",
+      "note": "лацінкай; тое ж, што Kell Hounds",
+      "ru": "«Гончие Келла»",
+      "de": "Kell Hounds"
+    },
+    "Khulan": {
+      "bel": "Хулан",
+      "gender": "м",
+      "note": "скарочаная назва; транслітарацыя",
+      "ru": "Хулан",
+      "de": "Khulan"
+    },
+    "Kuritan": {
+      "bel": "курытанскі",
+      "note": "дэманім ад House Kurita",
+      "ru": "Курита",
+      "de": "Kurita"
+    },
+    "local government": {
+      "bel": "Мясцовая ўлада",
+      "gender": "ж",
+      "note": "апісальная назва: пераклад",
+      "ru": "Местное правительство",
+      "de": "Lokale Regierung"
+    },
+    "Locals": {
+      "bel": "Тутэйшыя",
+      "gender": "мн",
+      "note": "апісальная назва: пераклад",
+      "ru": "Местные жители",
+      "de": "Einheimische"
+    },
+    "Lyran": {
+      "bel": "ліранскі",
+      "note": "дэманім ад Lyran Commonwealth",
+      "ru": "Лиранское содружество",
+      "de": "Lyra"
+    },
+    "Majesty": {
+      "bel": "Majesty",
+      "gender": "ж",
+      "note": "лацінкай; дэманім Majesty Metals & Manufacturing",
+      "ru": "Majesty",
+      "de": "Majesty"
+    },
+    "Majesty Metals & Manufacturing": {
+      "bel": "Majesty Metals & Manufacturing",
+      "gender": "ж",
+      "note": "лацінкай",
+      "ru": "Majesty Metals & Manufacturing",
+      "de": "Majesty Metals & Manufacturing"
+    },
+    "Marauders": {
+      "bel": "Marauders",
+      "gender": "мн",
+      "note": "лацінкай; дэманім Mason's Marauders",
+      "ru": "«Мародёры»",
+      "de": "Marauders"
+    },
+    "Mason's Marauders": {
+      "bel": "Mason's Marauders",
+      "gender": "мн",
+      "note": "лацінкай",
+      "ru": "Мародёры Мэйсона",
+      "de": "Masons Marodeure"
+    },
+    "Moderbjorn": {
+      "bel": "Moderbjorn",
+      "gender": "м",
+      "note": "лацінкай",
+      "ru": "Медведица",
+      "de": "Moderbjörn"
+    },
+    "Moderbjörn": {
+      "bel": "Moderbjörn",
+      "gender": "м",
+      "note": "лацінкай; дэманім Moderbjorn",
+      "ru": "Медведица",
+      "de": "Moderbjörn"
+    },
+    "Nautilus": {
+      "bel": "Nautilus",
+      "gender": "м",
+      "note": "лацінкай; дэманім Nautilus Base Defenses",
+      "ru": "«Наутилус»",
+      "de": "Nautilus"
+    },
+    "Nautilus Base Defenses": {
+      "bel": "Nautilus Base Defenses",
+      "gender": "мн",
+      "note": "лацінкай",
+      "ru": "Оборона базы «Наутилус»",
+      "de": "Verteidigung der Nautilus-Basis"
+    },
+    "Paladin Protection": {
+      "bel": "Paladin Protection",
+      "gender": "ж",
+      "note": "лацінкай; скарочаная назва Paladin Protection, LLC",
+      "ru": "«Паладин»",
+      "de": "Paladin Protection"
+    },
+    "Paladin Protection, LLC": {
+      "bel": "Paladin Protection, LLC",
+      "gender": "ж",
+      "note": "лацінкай",
+      "ru": "Охрана «Паладин»",
+      "de": "Paladin Protection, LLC"
+    },
+    "pirate": {
+      "bel": "Пірат",
+      "gender": "м",
+      "note": "апісальная назва: пераклад",
+      "ru": "Пират",
+      "de": "Pirat"
+    },
+    "pirates": {
+      "bel": "Піраты",
+      "gender": "мн",
+      "note": "апісальная назва: пераклад",
+      "ru": "Пираты",
+      "de": "Piraten"
+    },
+    "Razorback Company": {
+      "bel": "Razorback Company",
+      "gender": "ж",
+      "note": "лацінкай",
+      "ru": "Рота «Вепрь»",
+      "de": "Razorback Company"
+    },
+    "Razorbacks": {
+      "bel": "Razorbacks",
+      "gender": "мн",
+      "note": "лацінкай; дэманім Razorback Company",
+      "ru": "«Вепри»",
+      "de": "Razorbacks"
+    },
+    "Red Hare": {
+      "bel": "Red Hare",
+      "gender": "м",
+      "note": "лацінкай; дэманім Red Hare Irregulars",
+      "ru": "Красный заяц",
+      "de": "Red Hare"
+    },
+    "Red Hare Irregulars": {
+      "bel": "Red Hare Irregulars",
+      "gender": "мн",
+      "note": "лацінкай",
+      "ru": "«Красный заяц»",
+      "de": "Red Hare Irregulars"
+    },
+    "Security Solutions": {
+      "bel": "Security Solutions",
+      "gender": "ж",
+      "note": "лацінкай",
+      "ru": "«Охранные решения»",
+      "de": "von Security Solutions"
+    },
+    "Security Solutions, Inc.": {
+      "bel": "Security Solutions, Inc.",
+      "gender": "ж",
+      "note": "лацінкай",
+      "ru": "«Охранные решения»",
+      "de": "Security Solutions, Inc."
+    },
+    "Sian": {
+      "bel": "Сіань",
+      "gender": "м",
+      "note": "дэманім Sian Triumphant; транслітарацыя",
+      "ru": "Сиан",
+      "de": "Sian"
+    },
+    "Sian Triumphant": {
+      "bel": "Sian Triumphant",
+      "gender": "м",
+      "note": "лацінкай",
+      "ru": "Сианский победитель",
+      "de": "Sian siegreich"
+    },
+    "Steel Beast": {
+      "bel": "Steel Beast",
+      "gender": "м",
+      "note": "лацінкай",
+      "ru": "Стальной Зверь",
+      "de": "Steel Beast"
+    },
+    "Taurian": {
+      "bel": "таўрыянскі",
+      "note": "дэманім ад Taurian Concordat",
+      "ru": "Конкордат",
+      "de": "Taurus"
+    },
+    "Taurians": {
+      "bel": "Таўрыяне",
+      "gender": "мн",
+      "note": "назва жыхароў Taurian Concordat",
+      "ru": "Таурианцы",
+      "de": "Taurianer"
+    },
+    "Tournament of Champions": {
+      "bel": "Турнір чэмпіёнаў",
+      "gender": "м",
+      "note": "апісальная назва: пераклад",
+      "ru": "Турнир чемпионов",
+      "de": "Turnier der Champions"
+    },
+    "Trustworthy Client": {
+      "bel": "Надзейны кліент",
+      "gender": "м",
+      "note": "апісальная назва: пераклад",
+      "ru": "Надёжный клиент",
+      "de": "Vertrauenswürdiger Kunde"
+    },
+    "Unknown": {
+      "bel": "Невядома",
+      "gender": "н",
+      "note": "агульная пазнака",
+      "ru": "неизвестно",
+      "de": "UNBEKANNT"
+    },
+    "Arslan's Janissaries": {
+      "bel": "Arslan's Janissaries",
+      "gender": "мн",
+      "note": "наёмнае падраздзяленне (HBS BATTLETECH)",
+      "ru": "Янычары Арслана",
+      "de": "Arslans Janissaries"
+    },
+    "House Bisset": {
+      "bel": "Дом Бісет",
+      "gender": "м",
+      "note": "імя роду; dialogue-08"
+    },
+    "Federated Commonwealth": {
+      "bel": "Федэратыўная Садружнасць",
+      "gender": "ж",
+      "note": "апісальная назва: пераклад; хваля 6"
+    },
+    "Rim Worlds Republic": {
+      "bel": "Рэспубліка Ускраінных Светаў",
+      "gender": "ж",
+      "note": "апісальная назва: пераклад; не «Рымская»; хваля 6"
+    },
+    "Great Houses": {
+      "bel": "Вялікія Дамы",
+      "gender": "мн",
+      "note": "кіруючыя дамы Унутранай Сферы; хваля 6"
+    },
+    "Warrior Houses": {
+      "bel": "Дамы воінаў",
+      "gender": "мн",
+      "note": "Капеланская Канфедэрацыя; хваля 6"
+    },
+    "Wolf's Dragoons": {
+      "bel": "Wolf's Dragoons",
+      "gender": "мн",
+      "note": "лацінкай; група наймітаў"
+    },
+    "Jackals": {
+      "bel": "Jackals",
+      "gender": "мн",
+      "note": "лацінкай; кароткая форма ад Flak Jackals"
+    },
+    "Outworld Alliance": {
+      "bel": "Альянс Знешніх Светаў",
+      "gender": "м",
+      "note": "апісальная назва: пераклад"
+    },
+    "Circinus Federation": {
+      "bel": "Федэрацыя Цырцынус",
+      "gender": "ж",
+      "note": "апісальная назва: пераклад"
+    },
+    "Alliance Grenadiers": {
+      "bel": "Грэнадзёры Альянса",
+      "gender": "мн"
+    },
+    "Black Warriors": {
+      "bel": "Чорныя воіны",
+      "gender": "мн"
+    },
+    "Arm of the Dragon": {
+      "bel": "Рука Дракона",
+      "gender": "ж",
+      "note": "фармаванне Аб’яднання Дракона"
+    },
+    "Sons of Grace": {
+      "bel": "Сыны Грэйс",
+      "gender": "мн",
+      "note": "?: Grace — імя ці «ласка»; рашэнне ўласніка"
+    },
+    "Capellans": {
+      "bel": "капеланцы",
+      "gender": "мн",
+      "note": "дэманім-назоўнік; прыметнік — Capellan → капеланскі"
+    },
+    "Terran Hegemony": {
+      "bel": "Тэранская Гегемонія",
+      "gender": "ж",
+      "note": "апісальная назва: пераклад"
+    },
+    "Canopians": {
+      "bel": "канопцы",
+      "de": "Canopier",
+      "note": "дэманім-назоўнік ад Magistracy of Canopus; прыметнік — Canopian → канопскі; хваля 15"
+    },
+    "Oberon Confederation": {
+      "bel": "Канфедэрацыя Оберон",
+      "de": "Oberon-Konföderation",
+      "note": "дзяржава Пераферыі; хваля 16"
+    }
+  },
+  "mechs": {
+    "Atlas": {
+      "bel": "Atlas",
+      "note": "лацінкай; не скланяецца",
+      "ru": "Atlas",
+      "de": "Atlas"
+    },
+    "Atlas II AS7-D-HT": {
+      "bel": "Atlas II AS7-D-HT",
+      "note": "лацінкай; не скланяецца",
+      "ru": "Atlas II AS7-D-HT",
+      "de": "Atlas II AS7-D-HT"
+    },
+    "Blackjack": {
+      "bel": "Blackjack",
+      "note": "лацінкай; не скланяецца",
+      "ru": "Blackjack",
+      "de": "Blackjack"
+    },
+    "BattleMaster": {
+      "bel": "BattleMaster",
+      "note": "лацінкай; не скланяецца",
+      "ru": "BattleMaster",
+      "de": "BattleMaster"
+    },
+    "Catapult": {
+      "bel": "Catapult",
+      "note": "лацінкай; не скланяецца",
+      "ru": "Катапульта",
+      "de": "Der Catapult"
+    },
+    "Cataphract": {
+      "bel": "Cataphract",
+      "note": "лацінкай; не скланяецца",
+      "ru": "Cataphract",
+      "de": "Cataphract"
+    },
+    "Centurion": {
+      "bel": "Centurion",
+      "note": "лацінкай; не скланяецца",
+      "ru": "Centurion",
+      "de": "Centurion"
+    },
+    "Dragon": {
+      "bel": "Dragon",
+      "note": "лацінкай; не скланяецца",
+      "ru": "Dragon",
+      "de": "Dragon"
+    },
+    "Enforcer": {
+      "bel": "Enforcer",
+      "note": "лацінкай; не скланяецца",
+      "ru": "Enforcer",
+      "de": "Enforcer"
+    },
+    "Griffin": {
+      "bel": "Griffin",
+      "note": "лацінкай; не скланяецца",
+      "ru": "Griffin",
+      "de": "Griffin"
+    },
+    "Highlander HGN-732B": {
+      "bel": "Highlander HGN-732B",
+      "note": "лацінкай; не скланяецца",
+      "ru": "Highlander HGN-732b",
+      "de": "Highlander HGN-732b"
+    },
+    "JagerMech": {
+      "bel": "JagerMech",
+      "note": "лацінкай; не скланяецца",
+      "ru": "JagerMech",
+      "de": "JagerMech"
+    },
+    "Jenner": {
+      "bel": "Jenner",
+      "note": "лацінкай; не скланяецца",
+      "ru": "Jenner",
+      "de": "Jenner"
+    },
+    "Locust": {
+      "bel": "Locust",
+      "note": "лацінкай; не скланяецца",
+      "ru": "Locust",
+      "de": "Locust"
+    },
+    "Marauder": {
+      "bel": "Marauder",
+      "note": "лацінкай; не скланяецца",
+      "ru": "Marauder",
+      "de": "Marauder"
+    },
+    "Orion": {
+      "bel": "Orion",
+      "note": "лацінкай; не скланяецца",
+      "ru": "Orion",
+      "de": "Orion"
+    },
+    "Panther": {
+      "bel": "Panther",
+      "note": "лацінкай; не скланяецца",
+      "ru": "Panther",
+      "de": "Panther"
+    },
+    "Shadow Hawk": {
+      "bel": "Shadow Hawk",
+      "note": "лацінкай; не скланяецца",
+      "ru": "Shadow Hawk",
+      "de": "Shadow Hawk"
+    },
+    "Thunderbolt": {
+      "bel": "Thunderbolt",
+      "note": "лацінкай; не скланяецца",
+      "ru": "Thunderbolt",
+      "de": "Thunderbolt"
+    },
+    "Trebuchet": {
+      "bel": "Trebuchet",
+      "note": "лацінкай; не скланяецца",
+      "ru": "Trebuchet",
+      "de": "Trebuchet"
+    },
+    "UrbanMech": {
+      "bel": "UrbanMech",
+      "note": "лацінкай; не скланяецца",
+      "ru": "UrbanMech",
+      "de": "UrbanMech"
+    },
+    "Warhammer": {
+      "bel": "Warhammer",
+      "note": "лацінкай; не скланяецца",
+      "ru": "Warhammer",
+      "de": "Warhammer"
+    },
+    "Wolverine": {
+      "bel": "Wolverine",
+      "note": "лацінкай; не скланяецца",
+      "ru": "Wolverine",
+      "de": "Wolverine"
+    },
+    "Zeus": {
+      "bel": "Zeus",
+      "note": "лацінкай; не скланяецца",
+      "ru": "Zeus",
+      "de": "Zeus"
+    },
+    "Raven": {
+      "bel": "Raven",
+      "note": "лацінкай; не скланяецца;"
+    },
+    "Urbie": {
+      "bel": "Urbie",
+      "note": "?: мянушка UrbanMech; лацінкай"
+    },
+    "Yojimbo": {
+      "bel": "Yojimbo",
+      "de": "Yojimbo",
+      "note": "мех; лацінкай; не скланяецца; хваля 15"
+    },
+    "Hatchetman": {
+      "bel": "Hatchetman",
+      "de": "Hatchetman",
+      "note": "мех; лацінкай; не скланяецца; хваля 16"
+    },
+    "King Crab": {
+      "bel": "King Crab",
+      "de": "King Crab",
+      "note": "мех; лацінкай; не скланяецца; хваля 16"
+    },
+    "Bull Shark": {
+      "bel": "Bull Shark",
+      "de": "Bull Shark",
+      "note": "мех; лацінкай; не скланяецца; хваля 17"
+    }
+  },
+  "vehicles": {
+    "Demolisher": {
+      "bel": "Demolisher",
+      "note": "лацінкай; не скланяецца",
+      "ru": "«Крушитель»",
+      "de": "Demolisher"
+    },
+    "Striker": {
+      "bel": "Striker",
+      "note": "лацінкай; не скланяецца",
+      "ru": "Штурмовик",
+      "de": "Striker"
+    },
+    "Bulldog": {
+      "bel": "Bulldog",
+      "note": "лацінкай; не скланяецца",
+      "ru": "«Бульдог»",
+      "de": "Bulldog"
+    },
+    "Galleon": {
+      "bel": "Galleon",
+      "note": "лацінкай; не скланяецца",
+      "ru": "«Галеон»",
+      "de": "Galleon"
+    },
+    "Schrek PPC Carrier": {
+      "bel": "Schrek PPC Carrier",
+      "note": "лацінкай; не скланяецца",
+      "ru": "ПИЧ-установка «Шрек»",
+      "de": "Schrek-PPK-Träger"
+    },
+    "Sleipnir": {
+      "bel": "Sleipnir",
+      "note": "лацінкай; не скланяецца",
+      "ru": "«Слейпнир»",
+      "de": "Sleipnir"
+    },
+    "Manticore": {
+      "bel": "Manticore",
+      "note": "лацінкай; не скланяецца",
+      "ru": "«Мантикора»",
+      "de": "Manticore"
+    },
+    "Swift Wind": {
+      "bel": "Swift Wind",
+      "note": "лацінкай; не скланяецца",
+      "ru": "«Быстроход»",
+      "de": "Swift Wind"
+    },
+    "Vargr": {
+      "bel": "Vargr",
+      "note": "лацінкай; не скланяецца",
+      "ru": "Варг",
+      "de": "Vargr"
+    },
+    "Sleipnir APC": {
+      "bel": "Sleipnir APC",
+      "note": "лацінкай; не скланяецца",
+      "ru": "БТР «Слейпнир»",
+      "de": "Sleipnir MTW"
+    },
+    "Vargr APC": {
+      "bel": "Vargr APC",
+      "note": "лацінкай; не скланяецца",
+      "ru": "БТР «Варг»",
+      "de": "Vargr MTW"
+    }
+  },
+  "ships": {
+    "Argo": {
+      "bel": "Argo",
+      "gender": "н",
+      "note": "лацінкай",
+      "ru": "«Арго»",
+      "de": "Argo"
+    },
+    "Hysteria": {
+      "bel": "Hysteria",
+      "gender": "ж",
+      "note": "лацінкай",
+      "ru": "Hysteria",
+      "de": "Hysteria"
+    },
+    "Leopard": {
+      "bel": "Leopard",
+      "gender": "м",
+      "note": "лацінкай",
+      "ru": "«Леопард»",
+      "de": "Leopard"
+    },
+    "Dobrev": {
+      "bel": "Dobrev",
+      "gender": "н",
+      "note": "лацінкай;"
+    },
+    "Newgrange": {
+      "bel": "Newgrange",
+      "note": "?: лацінкай"
+    },
+    "Iberia": {
+      "bel": "Iberia",
+      "note": "?: лацінкай"
+    },
+    "Delfinas": {
+      "bel": "Delfinas",
+      "note": "?: лацінкай"
+    },
+    "Four-Headed Dragon": {
+      "bel": "Four-Headed Dragon",
+      "note": "?: лацінкай"
+    },
+    "Coronach": {
+      "bel": "Coronach",
+      "note": "лацінкай; ADV Coronach"
+    },
+    "Union": {
+      "bel": "Union",
+      "gender": "м",
+      "ru": "«Юнион»",
+      "de": "Union",
+      "note": "клас шатла; лацінкай"
+    },
+    "Salamanca": {
+      "bel": "Salamanca",
+      "de": "Salamanca",
+      "note": "карабель; лацінкай; хваля 15"
+    }
+  },
+  "items": {
+    "Autocannon": {
+      "bel": "гармата",
+      "gender": "ж",
+      "ru": "Автопушка",
+      "de": "Autokanone"
+    },
+    "Laser": {
+      "bel": "лазер",
+      "gender": "м",
+      "ru": "Лазер",
+      "de": "Laser"
+    },
+    "Missile": {
+      "bel": "ракета",
+      "gender": "ж",
+      "ru": "Ракетное",
+      "de": "Rakete"
+    },
+    "PPC": {
+      "bel": "PPC",
+      "note": "абрэвіятура лацінкай; поўная назва — гармата-выпраменьвальнік часціц",
+      "ru": "ПИЧ",
+      "de": "PPK"
+    },
+    "LRM": {
+      "bel": "LRM",
+      "gender": "мн",
+      "note": "ракеты далёкага бою; скарачэнне — не зацверджана",
+      "ru": "РБД",
+      "de": "LSR"
+    },
+    "SRM": {
+      "bel": "SRM",
+      "gender": "мн",
+      "note": "ракеты бліжняга бою; скарачэнне — не зацверджана",
+      "ru": "РМД",
+      "de": "KSR"
+    },
+    "Gauss Rifle": {
+      "bel": "гармата Гауса",
+      "gender": "ж",
+      "ru": "Гаусс",
+      "de": "Gaußgeschütz"
+    },
+    "Flamer": {
+      "bel": "агнямёт",
+      "gender": "м",
+      "ru": "Огнемёт",
+      "de": "Flammer"
+    },
+    "MG": {
+      "bel": "кулямёт",
+      "gender": "м",
+      "ru": "Пулемёт",
+      "de": "MG"
+    },
+    "Melee": {
+      "bel": "бліжні бой",
+      "gender": "м",
+      "ru": "Ближний бой",
+      "de": "Nahkampf"
+    },
+    "DFA": {
+      "bel": "смерць з неба",
+      "gender": "ж",
+      "note": "Death From Above; скарачэнне — не зацверджана",
+      "ru": "Смерть с небес",
+      "de": "TS"
+    },
+    "ECM": {
+      "bel": "ECM",
+      "gender": "ж",
+      "ru": "ECM",
+      "de": "EGM"
+    },
+    "Jump Jet": {
+      "bel": "Jump Jet",
+      "gender": "м",
+      "note": "лацінкай"
+    },
+    "Heat Sink": {
+      "bel": "цеплаадвод",
+      "gender": "м",
+      "ru": "Радиатор",
+      "de": "Wärmetauscher"
+    },
+    "AC/2": {
+      "bel": "AC/2",
+      "note": "код узбраення лацінкай",
+      "ru": "АП-2",
+      "de": "AK/2"
+    },
+    "AC/5": {
+      "bel": "AC/5",
+      "note": "код узбраення лацінкай",
+      "ru": "АП-5",
+      "de": "AK/5"
+    },
+    "AC/10": {
+      "bel": "AC/10",
+      "note": "код узбраення лацінкай",
+      "ru": "АП-10",
+      "de": "AK/10"
+    },
+    "AC/20": {
+      "bel": "AC/20",
+      "note": "код узбраення лацінкай",
+      "ru": "АП-20",
+      "de": "AK/20"
+    },
+    "AC/2 +": {
+      "bel": "AC/2 +",
+      "note": "код узбраення лацінкай; «+» — лепшая якасць",
+      "ru": "АП-2 +",
+      "de": "AK/2 +"
+    },
+    "AC/2 + +": {
+      "bel": "AC/2 + +",
+      "note": "код узбраення лацінкай; «+ +» — найлепшая якасць",
+      "ru": "АП-2 + +",
+      "de": "AK/2 + +"
+    },
+    "AC/2 Ammo": {
+      "bel": "боепрыпасы AC/2",
+      "gender": "мн",
+      "ru": "Боеприпасы АП/2",
+      "de": "AK/2-Munition"
+    },
+    "AC/5 +": {
+      "bel": "AC/5 +",
+      "note": "код узбраення лацінкай; «+» — лепшая якасць",
+      "ru": "АП-5 +",
+      "de": "AK/5 +"
+    },
+    "AC/5 + +": {
+      "bel": "AC/5 + +",
+      "note": "код узбраення лацінкай; «+ +» — найлепшая якасць",
+      "ru": "AП-5 + +",
+      "de": "AK/5 + +"
+    },
+    "AC/5 Ammo": {
+      "bel": "боепрыпасы AC/5",
+      "gender": "мн",
+      "ru": "Боеприпасы АП/5",
+      "de": "AK/5-Munition"
+    },
+    "AC/10 +": {
+      "bel": "AC/10 +",
+      "note": "код узбраення лацінкай; «+» — лепшая якасць",
+      "ru": "АП-10 +",
+      "de": "AK/10 +"
+    },
+    "AC/10 + +": {
+      "bel": "AC/10 + +",
+      "note": "код узбраення лацінкай; «+ +» — найлепшая якасць",
+      "ru": "АП-10 + +",
+      "de": "AK/10 + +"
+    },
+    "AC/10 Ammo": {
+      "bel": "боепрыпасы AC/10",
+      "gender": "мн",
+      "ru": "Боеприпасы АП/10",
+      "de": "AK/10-Munition"
+    },
+    "AC/20 +": {
+      "bel": "AC/20 +",
+      "note": "код узбраення лацінкай; «+» — лепшая якасць",
+      "ru": "АП-20 +",
+      "de": "AK/20 +"
+    },
+    "AC/20 + +": {
+      "bel": "AC/20 + +",
+      "note": "код узбраення лацінкай; «+ +» — найлепшая якасць",
+      "ru": "АП-20 + +",
+      "de": "AK/20 + +"
+    },
+    "AC/20 Ammo": {
+      "bel": "боепрыпасы AC/20",
+      "gender": "мн",
+      "ru": "Боеприпасы АП/20",
+      "de": "AK/20-Munition"
+    },
+    "ER PPC": {
+      "bel": "ER PPC",
+      "note": "ER = павышаная далёкасць; лацінкай",
+      "ru": "ПИЧ УД",
+      "de": "ER PPK"
+    },
+    "ER PPC +": {
+      "bel": "ER PPC +",
+      "note": "«+» — лепшая якасць",
+      "ru": "ПИЧ УД +",
+      "de": "ER-PPK +"
+    },
+    "PPC +": {
+      "bel": "PPC +",
+      "note": "«+» — лепшая якасць",
+      "ru": "ПИЧ +",
+      "de": "PPK +"
+    },
+    "L Laser": {
+      "bel": "вялікі лазер",
+      "gender": "м",
+      "note": "L = large (вялікі)",
+      "ru": "Б. лазер",
+      "de": "S-Laser"
+    },
+    "L Laser +": {
+      "bel": "вялікі лазер +",
+      "gender": "м",
+      "note": "«+» — лепшая якасць",
+      "ru": "Б. лазер +",
+      "de": "S-Laser +"
+    },
+    "L Laser + +": {
+      "bel": "вялікі лазер + +",
+      "gender": "м",
+      "note": "«+ +» — найлепшая якасць",
+      "ru": "Б. лазер + +",
+      "de": "S-Laser + +"
+    },
+    "M Laser": {
+      "bel": "сярэдні лазер",
+      "gender": "м",
+      "note": "M = medium (сярэдні)",
+      "ru": "С. лазер",
+      "de": "M-Laser"
+    },
+    "M Laser +": {
+      "bel": "сярэдні лазер +",
+      "gender": "м",
+      "note": "«+» — лепшая якасць",
+      "ru": "С. лазер +",
+      "de": "M-Laser +"
+    },
+    "M Laser + +": {
+      "bel": "сярэдні лазер + +",
+      "gender": "м",
+      "note": "«+ +» — найлепшая якасць",
+      "ru": "С. лазер + +",
+      "de": "M-Laser + +"
+    },
+    "S Laser": {
+      "bel": "малы лазер",
+      "gender": "м",
+      "note": "S = small (малы)",
+      "ru": "М. лазер",
+      "de": "L-Laser"
+    },
+    "S Laser +": {
+      "bel": "малы лазер +",
+      "gender": "м",
+      "note": "«+» — лепшая якасць",
+      "ru": "М. лазер +",
+      "de": "L-Laser +"
+    },
+    "S Laser + +": {
+      "bel": "малы лазер + +",
+      "gender": "м",
+      "note": "«+ +» — найлепшая якасць",
+      "ru": "М. лазер + +",
+      "de": "L-Laser + +"
+    },
+    "ER L Laser": {
+      "bel": "ER вялікі лазер",
+      "gender": "м",
+      "note": "ER = павышаная далёкасць; лацінкай",
+      "ru": "Б. лазер УД",
+      "de": "ER-S-Laser"
+    },
+    "ER L Laser +": {
+      "bel": "ER вялікі лазер +",
+      "gender": "м",
+      "note": "«+» — лепшая якасць",
+      "ru": "Б. лазер УД +",
+      "de": "ER-S-Laser +"
+    },
+    "ER M Laser": {
+      "bel": "ER сярэдні лазер",
+      "gender": "м",
+      "note": "ER = павышаная далёкасць; лацінкай",
+      "ru": "С. лазер УД",
+      "de": "ER-M-Laser"
+    },
+    "ER M Laser +": {
+      "bel": "ER сярэдні лазер +",
+      "gender": "м",
+      "note": "«+» — лепшая якасць",
+      "ru": "С. лазер УД +",
+      "de": "ER-M-Laser +"
+    },
+    "ER S Laser": {
+      "bel": "ER малы лазер",
+      "gender": "м",
+      "note": "ER = павышаная далёкасць; лацінкай",
+      "ru": "М. лазер УД",
+      "de": "ER-L-Laser"
+    },
+    "ER S Laser +": {
+      "bel": "ER малы лазер +",
+      "gender": "м",
+      "note": "«+» — лепшая якасць",
+      "ru": "М. лазер УД +",
+      "de": "ER-L-Laser +"
+    },
+    "L Pulse": {
+      "bel": "вялікі імпульсны лазер",
+      "gender": "м",
+      "note": "Pulse = імпульсны",
+      "ru": "Б. имп. лазер",
+      "de": "S-Impuls"
+    },
+    "L Pulse +": {
+      "bel": "вялікі імпульсны лазер +",
+      "gender": "м",
+      "note": "«+» — лепшая якасць",
+      "ru": "Б. имп. лазер +",
+      "de": "S-Impuls +"
+    },
+    "M Pulse": {
+      "bel": "сярэдні імпульсны лазер",
+      "gender": "м",
+      "note": "Pulse = імпульсны",
+      "ru": "С. имп. лазер",
+      "de": "M-Impuls"
+    },
+    "M Pulse +": {
+      "bel": "сярэдні імпульсны лазер +",
+      "gender": "м",
+      "note": "«+» — лепшая якасць",
+      "ru": "С. имп. лазер +",
+      "de": "M-Impuls +"
+    },
+    "S Pulse": {
+      "bel": "малы імпульсны лазер",
+      "gender": "м",
+      "note": "Pulse = імпульсны",
+      "ru": "М. имп. лазер",
+      "de": "L-Impuls"
+    },
+    "S Pulse +": {
+      "bel": "малы імпульсны лазер +",
+      "gender": "м",
+      "note": "«+» — лепшая якасць",
+      "ru": "М. имп. лазер +",
+      "de": "L-Impuls +"
+    },
+    "AI Laser": {
+      "bel": "ШІ-лазер",
+      "gender": "м",
+      "note": "AI = штучны інтэлект",
+      "ru": "ИИ-лазер",
+      "de": "KI-Laser"
+    },
+    "LRM5": {
+      "bel": "LRM5",
+      "gender": "мн",
+      "note": "лацінкай; LRM — ракеты далёкага бою",
+      "ru": "РБД-5",
+      "de": "LSR-5"
+    },
+    "LRM5 +": {
+      "bel": "LRM5 +",
+      "gender": "мн",
+      "note": "лацінкай; «+» — лепшая якасць",
+      "ru": "РБД-5 +",
+      "de": "LSR-5 +"
+    },
+    "LRM5 + +": {
+      "bel": "LRM5 + +",
+      "gender": "мн",
+      "note": "лацінкай; «+ +» — найлепшая якасць",
+      "ru": "РБД-5 + +",
+      "de": "LSR-5 + +"
+    },
+    "LRM10": {
+      "bel": "LRM10",
+      "gender": "мн",
+      "note": "лацінкай; LRM — ракеты далёкага бою",
+      "ru": "РБД-10",
+      "de": "LSR-10"
+    },
+    "LRM10 +": {
+      "bel": "LRM10 +",
+      "gender": "мн",
+      "note": "лацінкай; «+» — лепшая якасць",
+      "ru": "РБД-10 +",
+      "de": "LSR-10 +"
+    },
+    "LRM10 + +": {
+      "bel": "LRM10 + +",
+      "gender": "мн",
+      "note": "лацінкай; «+ +» — найлепшая якасць",
+      "ru": "РБД-10 + +",
+      "de": "LSR-10 + +"
+    },
+    "LRM15": {
+      "bel": "LRM15",
+      "gender": "мн",
+      "note": "лацінкай; LRM — ракеты далёкага бою",
+      "ru": "РБД-15",
+      "de": "LSR-15"
+    },
+    "LRM15 +": {
+      "bel": "LRM15 +",
+      "gender": "мн",
+      "note": "лацінкай; «+» — лепшая якасць",
+      "ru": "РБД-15 +",
+      "de": "LSR-15 +"
+    },
+    "LRM15 + +": {
+      "bel": "LRM15 + +",
+      "gender": "мн",
+      "note": "лацінкай; «+ +» — найлепшая якасць",
+      "ru": "РБД-15 + +",
+      "de": "LSR-15 + +"
+    },
+    "LRM20": {
+      "bel": "LRM20",
+      "gender": "мн",
+      "note": "лацінкай; LRM — ракеты далёкага бою",
+      "ru": "РБД-20",
+      "de": "LSR-20"
+    },
+    "LRM20 +": {
+      "bel": "LRM20 +",
+      "gender": "мн",
+      "note": "лацінкай; «+» — лепшая якасць",
+      "ru": "РБД-20 +",
+      "de": "LSR-20 +"
+    },
+    "LRM20 + +": {
+      "bel": "LRM20 + +",
+      "gender": "мн",
+      "note": "лацінкай; «+ +» — найлепшая якасць",
+      "ru": "РБД-20 + +",
+      "de": "LSR-20 + +"
+    },
+    "LRM Ammo": {
+      "bel": "боепрыпасы LRM",
+      "gender": "мн",
+      "note": "лацінкай",
+      "ru": "Боеприпасы РБД",
+      "de": "LSR-Munition"
+    },
+    "SRM2": {
+      "bel": "SRM2",
+      "gender": "мн",
+      "note": "лацінкай; SRM — ракеты бліжняга бою",
+      "ru": "РМД-2",
+      "de": "KSR-2"
+    },
+    "SRM2 +": {
+      "bel": "SRM2 +",
+      "gender": "мн",
+      "note": "лацінкай; «+» — лепшая якасць",
+      "ru": "РМД-2 +",
+      "de": "KSR-2 +"
+    },
+    "SRM2 + +": {
+      "bel": "SRM2 + +",
+      "gender": "мн",
+      "note": "лацінкай; «+ +» — найлепшая якасць",
+      "ru": "РМД-2 + +",
+      "de": "KSR-2 + +"
+    },
+    "SRM4": {
+      "bel": "SRM4",
+      "gender": "мн",
+      "note": "лацінкай; SRM — ракеты бліжняга бою",
+      "ru": "РМД-4",
+      "de": "KSR-4"
+    },
+    "SRM4 +": {
+      "bel": "SRM4 +",
+      "gender": "мн",
+      "note": "лацінкай; «+» — лепшая якасць",
+      "ru": "РМД-4 +",
+      "de": "KSR-4 +"
+    },
+    "SRM4 + +": {
+      "bel": "SRM4 + +",
+      "gender": "мн",
+      "note": "лацінкай; «+ +» — найлепшая якасць",
+      "ru": "РМД-4 + +",
+      "de": "KSR-4 + +"
+    },
+    "SRM6": {
+      "bel": "SRM6",
+      "gender": "мн",
+      "note": "лацінкай; SRM — ракеты бліжняга бою",
+      "ru": "РМД-6",
+      "de": "KSR-6"
+    },
+    "SRM6 +": {
+      "bel": "SRM6 +",
+      "gender": "мн",
+      "note": "лацінкай; «+» — лепшая якасць",
+      "ru": "РМД-6 +",
+      "de": "KSR-6 +"
+    },
+    "SRM6 + +": {
+      "bel": "SRM6 + +",
+      "gender": "мн",
+      "note": "лацінкай; «+ +» — найлепшая якасць",
+      "ru": "РМД-6 + +",
+      "de": "KSR-6 + +"
+    },
+    "SRM Ammo": {
+      "bel": "боепрыпасы SRM",
+      "gender": "мн",
+      "note": "лацінкай",
+      "ru": "Боеприпасы РМД",
+      "de": "KSR-Munition"
+    },
+    "MG +": {
+      "bel": "кулямёт +",
+      "gender": "м",
+      "note": "«+» — лепшая якасць",
+      "ru": "Пулемёт +",
+      "de": "MG +"
+    },
+    "MG Ammo": {
+      "bel": "боепрыпасы да кулямёта",
+      "gender": "мн",
+      "ru": "Пулем. патроны",
+      "de": "MG-Munition"
+    },
+    "Flamer +": {
+      "bel": "агнямёт +",
+      "gender": "м",
+      "note": "«+» — лепшая якасць",
+      "ru": "Огнемёт +",
+      "de": "Flammer +"
+    },
+    "Flamer Ammo": {
+      "bel": "паліва для агнямёта",
+      "gender": "н",
+      "note": "паліва, не боепрыпасы",
+      "ru": "Огнемётное топливо",
+      "de": "Flammermunition"
+    },
+    "Gauss Ammo": {
+      "bel": "боепрыпасы да гарматы Гауса",
+      "gender": "мн",
+      "ru": "Боеприпасы Гаусса",
+      "de": "Gaußmunition"
+    },
+    "AMS Ammo": {
+      "bel": "боепрыпасы AMS",
+      "gender": "мн",
+      "note": "AMS — лацінкай",
+      "ru": "Боеприпасы ПРС",
+      "de": "RAS-Munition"
+    },
+    "AUTOPILOT": {
+      "bel": "аўтапілот",
+      "gender": "м",
+      "ru": "Автопилот",
+      "de": "AUTOPILOT"
+    },
+    "Assault Jump Jet (A)": {
+      "bel": "Assault Jump Jet (A)",
+      "gender": "м",
+      "note": "лацінкай",
+      "ru": "Штурмовой прыжковый двигатель (Ш)",
+      "de": "Überschwere Sprungdüse (Ü)"
+    },
+    "Heavy Jump Jet (H)": {
+      "bel": "Heavy Jump Jet (H)",
+      "gender": "м",
+      "note": "лацінкай",
+      "ru": "Тяжёлый прыжковый двигатель (Т)",
+      "de": "Schwere Sprungdüse (S)"
+    },
+    "Standard Jump Jet (S)": {
+      "bel": "Standard Jump Jet (S)",
+      "gender": "м",
+      "note": "лацінкай",
+      "ru": "Стандартный прыжковый двигатель (С)",
+      "de": "Standard-Sprungdüse (St)"
+    },
+    "Dalban": {
+      "bel": "Dalban",
+      "note": "брэнд; лацінкай;"
+    },
+    "Victory Industries": {
+      "bel": "Victory Industries",
+      "note": "брэнд; лацінкай;"
+    },
+    "Heat Bank": {
+      "bel": "тэрмабанк",
+      "gender": "м",
+      "note": "?: не 'цеплавы банк'; кароткі подпіс 'тэрмабанк'"
+    },
+    "Thermal Exchanger": {
+      "bel": "цеплаабменнік",
+      "gender": "м",
+      "note": "?: розны з Heat Sink (цеплаадвод)"
+    },
+    "Coolant": {
+      "bel": "ахаладжальнік",
+      "gender": "м",
+      "note": "?: вадкасць; не цеплаадвод (Heat Sink)"
+    },
+    "Coolant Pool": {
+      "bel": "рэзервуар з ахаладжальнікам",
+      "gender": "м"
+    },
+    "Coolant Splash": {
+      "bel": "брызгі ахаладжальніка",
+      "gender": "мн"
+    },
+    "Medipatch": {
+      "bel": "медыпластыр",
+      "gender": "м",
+      "note": "?: contracts-20"
+    },
+    "gyroslug rifle": {
+      "bel": "гіраскапічная вінтоўка",
+      "gender": "ж",
+      "note": "?: contracts-19"
+    },
+    "Alrakis Tigerfalcon": {
+      "bel": "алракійскі тыграсокал",
+      "gender": "м",
+      "note": "?: contracts-13; экзатычная птушка, не мех"
+    },
+    "Ammo Bin": {
+      "bel": "скрыня з боепрыпасамі",
+      "gender": "ж",
+      "note": "не «складанка»; хваля 6 (01)"
+    },
+    "Ambergrist Vermouth": {
+      "bel": "вермут «Амбергрыст»",
+      "gender": "м",
+      "note": "напой; хваля 6 (02)"
+    },
+    "Blood Chit": {
+      "bel": "крывавы талон",
+      "gender": "м",
+      "note": "ComStar; хваля 6 (02)"
+    },
+    "Pulse Laser": {
+      "bel": "імпульсны лазер",
+      "gender": "м",
+      "note": "хваля 7"
+    },
+    "Gyro": {
+      "bel": "гіраскап",
+      "gender": "м",
+      "note": "хваля 7"
+    },
+    "TTS": {
+      "bel": "СНС",
+      "gender": "ж",
+      "note": "сістэма навядзення і сачэння; хваля 7"
+    },
+    "Rangefinder": {
+      "bel": "далёкамер",
+      "gender": "м",
+      "note": "хваля 7"
+    },
+    "Drive Train": {
+      "bel": "хадавая частка",
+      "gender": "ж",
+      "note": "хваля 7"
+    },
+    "neurohelmet": {
+      "bel": "нейрашлем",
+      "gender": "м"
+    },
+    "myomer": {
+      "bel": "міямер",
+      "gender": "м",
+      "note": "тэрмін BattleTech"
+    }
+  },
+  "terms": {
+    "BattleMech": {
+      "bel": "баявы мех",
+      "gender": "м",
+      "note": "?: 'Mech — мех",
+      "ru": "Боевой мех",
+      "de": "BattleMech"
+    },
+    "MechWarrior": {
+      "bel": "мехварыёр",
+      "gender": "м",
+      "note": "?: жаночая форма — мехварыёрка; рашэнне адкрытае",
+      "ru": "Мехвоин",
+      "de": "MechKrieger"
+    },
+    "AgroMech": {
+      "bel": "аграмех",
+      "gender": "м",
+      "ru": "Агромех",
+      "de": "AgroMech"
+    },
+    "DropShip": {
+      "bel": "шатл",
+      "gender": "м",
+      "ru": "Десантный корабль",
+      "de": "Landungsschiff"
+    },
+    "JumpShip": {
+      "bel": "джампшып",
+      "gender": "м",
+      "ru": "Транспорт",
+      "de": "Sprungsch."
+    },
+    "JumpShips": {
+      "bel": "джампшыпы",
+      "gender": "мн",
+      "ru": "Транспортные корабли",
+      "de": "Sprungschiffe"
+    },
+    "Inner Sphere": {
+      "bel": "Унутраная Сфера",
+      "gender": "ж",
+      "ru": "Внутренняя Сфера",
+      "de": "Innere Sphäre"
+    },
+    "Rimward Periphery": {
+      "bel": "Ускраінная Перыферыя",
+      "gender": "ж",
+      "ru": "ОКРАИННАЯ ПЕРИФЕРИЯ",
+      "de": "PERIPHERIE"
+    },
+    "Deep Periphery": {
+      "bel": "Глыбокая Перыферыя",
+      "gender": "ж",
+      "ru": "Дальняя Периферия",
+      "de": "Peripheriestaaten"
+    },
+    "Star League": {
+      "bel": "Зорная Ліга",
+      "gender": "ж",
+      "ru": "Звёздная лига",
+      "de": "Sternenbund"
+    },
+    "Succession Wars": {
+      "bel": "Войны за спадчыну",
+      "gender": "мн",
+      "ru": "Войны за престол",
+      "de": "Nachfolgekriege"
+    },
+    "First Succession War": {
+      "bel": "Першая вайна за спадчыну",
+      "gender": "ж",
+      "ru": "Первая война за престол",
+      "de": "Erster Nachfolgekrieg"
+    },
+    "Third Succession War": {
+      "bel": "Трэцяя вайна за спадчыну",
+      "gender": "ж",
+      "ru": "Третья война за престол",
+      "de": "Dritter Nachfolgekrieg"
+    },
+    "Amaris Civil War": {
+      "bel": "Грамадзянская вайна Амарыса",
+      "gender": "ж",
+      "ru": "Гражданская война Амариса",
+      "de": "Amaris-Bürgerkrieg"
+    },
+    "Aurigan Reach": {
+      "bel": "Аўрыганскі Край",
+      "gender": "м",
+      "ru": "Ауриганский Предел",
+      "de": "Auriga-Sektor"
+    },
+    "Mercenary Review Board": {
+      "bel": "Рада праверкі наймітаў",
+      "gender": "ж",
+      "ru": "Ревизионная комиссия наёмников",
+      "de": "Söldnerprüfungskommission"
+    },
+    "MRB": {
+      "bel": "РПН",
+      "gender": "ж",
+      "note": "?: скарачэнне ад «Рада праверкі наймітаў»",
+      "ru": "РКН",
+      "de": "SPK"
+    },
+    "C-Bill": {
+      "bel": "C-Bill",
+      "gender": "м",
+      "note": "валюта; лацінкай",
+      "ru": "Деньги",
+      "de": "C-Note"
+    },
+    "C-Bills": {
+      "bel": "C-Bills",
+      "gender": "мн",
+      "note": "валюта; лацінкай",
+      "ru": "Деньги",
+      "de": "C-Noten"
+    },
+    "LosTech": {
+      "bel": "страчаныя тэхналогіі",
+      "gender": "мн",
+      "ru": "Утерянные технологии",
+      "de": "LosTech"
+    },
+    "Memory Core": {
+      "bel": "Архіў памяці",
+      "gender": "м",
+      "ru": "Модуль памяти",
+      "de": "Kernspeicher"
+    },
+    "Hiring Hall": {
+      "bel": "біржа наймітаў",
+      "gender": "ж",
+      "ru": "Биржа труда",
+      "de": "Rekrutierungshalle"
+    },
+    "Black Market": {
+      "bel": "чорны рынак",
+      "gender": "м",
+      "ru": "Чёрный рынок",
+      "de": "Schwarzmarkt"
+    },
+    "Commander": {
+      "bel": "камандзір",
+      "gender": "м",
+      "ru": "Командир",
+      "de": "Commander"
+    },
+    "Morale": {
+      "bel": "баявы дух",
+      "gender": "м",
+      "ru": "Боевой дух",
+      "de": "Moral"
+    },
+    "Heat": {
+      "bel": "нагрэў",
+      "gender": "м",
+      "ru": "нгв",
+      "de": "Wär"
+    },
+    "Armor": {
+      "bel": "браня",
+      "gender": "ж",
+      "ru": "Броня",
+      "de": "Panzerung"
+    },
+    "Structure": {
+      "bel": "структура",
+      "gender": "ж",
+      "ru": "структура",
+      "de": "Struktur"
+    },
+    "Gunnery": {
+      "bel": "стральба",
+      "gender": "ж",
+      "ru": "Стрельба",
+      "de": "Waffen"
+    },
+    "Piloting": {
+      "bel": "пілатаванне",
+      "gender": "н",
+      "ru": "Пилотирование",
+      "de": "Steuerung"
+    },
+    "Guts": {
+      "bel": "стойкасць",
+      "gender": "ж",
+      "ru": "Стойкость",
+      "de": "Mut"
+    },
+    "Tactics": {
+      "bel": "тактыка",
+      "gender": "ж",
+      "ru": "Тактика",
+      "de": "Taktik"
+    },
+    "Health": {
+      "bel": "здароўе",
+      "gender": "н",
+      "ru": "Здоровье",
+      "de": "Gesundheit"
+    },
+    "Scout": {
+      "bel": "выведчык",
+      "gender": "м",
+      "note": "роля меха; дзеяслоў scout у мэтах — «разведаць», не памылка лінтэра",
+      "ru": "Дозорный",
+      "de": "Späher"
+    },
+    "Skirmisher": {
+      "bel": "застрэльнік",
+      "gender": "м",
+      "note": "роля меха",
+      "ru": "Застрельщик",
+      "de": "Scharmützler"
+    },
+    "Recon": {
+      "bel": "выведка",
+      "gender": "ж",
+      "ru": "Разведчик",
+      "de": "Aufklärer"
+    },
+    "Gladiator": {
+      "bel": "гладыятар",
+      "gender": "м",
+      "note": "роля меха",
+      "ru": "Гладиатор",
+      "de": "Gladiator"
+    },
+    "Pilot": {
+      "bel": "пілот",
+      "gender": "м",
+      "ru": "Пилот",
+      "de": "Pilot"
+    },
+    "Drop Tonnage": {
+      "bel": "таннаж дэсанта",
+      "gender": "м",
+      "ru": "Масса десанта",
+      "de": "Einsatzgewicht"
+    },
+    "Difficulty Rating": {
+      "bel": "узровень складанасці",
+      "gender": "м",
+      "ru": "Уровень сложности",
+      "de": "Schwierigkeitsgrad"
+    },
+    "Medical Points": {
+      "bel": "медыцынскія ачкі",
+      "gender": "мн",
+      "ru": "Медицинские очки",
+      "de": "Med-Punkte"
+    },
+    "Tech Points": {
+      "bel": "тэхнічныя ачкі",
+      "gender": "мн",
+      "ru": "Технические очки",
+      "de": "Tech-Punkte"
+    },
+    "Priority Mission": {
+      "bel": "прыярытэтная місія",
+      "gender": "ж",
+      "ru": "Приоритетное",
+      "de": "Hauptmission"
+    },
+    "Restoration Mission": {
+      "bel": "місія Рэстаўрацыі",
+      "gender": "ж",
+      "ru": "Задание Реставрации",
+      "de": "Restaurationsmission"
+    },
+    "Contract Salvage": {
+      "bel": "трафеі па кантракце",
+      "gender": "мн",
+      "ru": "Контракт: добыча",
+      "de": "Auftragsschrottmenge"
+    },
+    "Consecutive Drops": {
+      "bel": "паслядоўныя высадкі",
+      "gender": "мн",
+      "ru": "Серия высадок",
+      "de": "Aufeinanderfolgende Landungen"
+    },
+    "High Spirits": {
+      "bel": "бадзёры настрой",
+      "gender": "м",
+      "ru": "хорошее настроение",
+      "de": "Gut gelaunt"
+    },
+    "Low Spirits": {
+      "bel": "дрэнны настрой",
+      "gender": "м",
+      "ru": "плохое настроение",
+      "de": "niedergeschlagen"
+    },
+    "In Orbit": {
+      "bel": "на арбіце",
+      "note": "прыслоўе",
+      "ru": "НА ОРБИТЕ",
+      "de": "Im Orbit"
+    },
+    "Ammunition Transport": {
+      "bel": "транспарт боепрыпасаў",
+      "gender": "м",
+      "note": "?: агульная назва, не пазначэнне (праверыць у гульні)",
+      "ru": "Транспорт с боеприпасами",
+      "de": "Munitionstransporter"
+    },
+    "Mobile HQ": {
+      "bel": "мабільны штаб",
+      "gender": "м",
+      "note": "?: агульная назва, не пазначэнне (праверыць у гульні)",
+      "ru": "Мобильный штаб",
+      "de": "Mobiles HQ"
+    },
+    "Armored Mobile HQ": {
+      "bel": "браніраваны мабільны штаб",
+      "gender": "м",
+      "note": "?: агульная назва (праверыць у гульні)",
+      "ru": "Бронированный мобильный штаб",
+      "de": "Gepanzertes mobiles HQ"
+    },
+    "LRM Carrier": {
+      "bel": "устаноўка LRM",
+      "gender": "ж",
+      "note": "?: агульная назва (праверыць у гульні)",
+      "ru": "РБД-установка",
+      "de": "LSR-Träger"
+    },
+    "SRM Carrier": {
+      "bel": "устаноўка SRM",
+      "gender": "ж",
+      "note": "?: агульная назва (праверыць у гульні)",
+      "ru": "РМД-установка",
+      "de": "KSR-Träger"
+    },
+    "LRM Turret": {
+      "bel": "турэль LRM",
+      "gender": "ж",
+      "note": "?: агульная назва (праверыць у гульні)",
+      "ru": "РБД-турель",
+      "de": "LSR-Geschützturm"
+    },
+    "Wheeled APC": {
+      "bel": "колавы БТР",
+      "gender": "м",
+      "note": "?: агульная назва (праверыць у гульні)",
+      "ru": "Колёсный БТР",
+      "de": "Bereifter MTW"
+    },
+    "Target Dummy": {
+      "bel": "вучэбная цэль",
+      "gender": "ж",
+      "note": "?: агульная назва (праверыць у гульні)",
+      "ru": "Учебная цель",
+      "de": "Trainingspuppe"
+    },
+    "Test Turret": {
+      "bel": "тэставая турэль",
+      "gender": "ж",
+      "note": "?: агульная назва (праверыць у гульні)",
+      "ru": "Тестовая турель",
+      "de": "Testgeschützturm"
+    },
+    "Armored Swift Wind": {
+      "bel": "браніраваны Swift Wind",
+      "gender": "м",
+      "note": "апісанне перакладзена, назва лацінкай",
+      "ru": "Бронированный «Быстроход»",
+      "de": "Gepanzerter Swift Wind"
+    },
+    "SLDF Heavy Drone": {
+      "bel": "цяжкі дрон САЗЛ",
+      "gender": "м",
+      "note": "?: агульная назва (праверыць у гульні)",
+      "ru": "Тяжёлый дрон СОЗЛ",
+      "de": "Schwere SBVS-Drohne"
+    },
+    "SLDF Medium Drone": {
+      "bel": "сярэдні дрон САЗЛ",
+      "gender": "м",
+      "note": "?: агульная назва (праверыць у гульні)",
+      "ru": "Средний дрон СОЗЛ",
+      "de": "Mittlere SBVS-Drohne"
+    },
+    "Heavy LRM Turret": {
+      "bel": "цяжкая турэль LRM",
+      "gender": "ж",
+      "note": "?: агульная назва (праверыць у гульні)",
+      "ru": "Тяжёлая РБД-турель",
+      "de": "Schwerer LSR-Geschützturm"
+    },
+    "Light LRM Turret": {
+      "bel": "лёгкая турэль LRM",
+      "gender": "ж",
+      "note": "?: агульная назва (праверыць у гульні)",
+      "ru": "Лёгкая РБД-турель",
+      "de": "Leichter LSR-Geschützturm"
+    },
+    "Standard LRM Turret": {
+      "bel": "стандартная турэль LRM",
+      "gender": "ж",
+      "note": "?: агульная назва (праверыць у гульні)",
+      "ru": "Стандартная РБД-турель",
+      "de": "Standard-LSR-Geschützturm"
+    },
+    "Heavy Laser Turret": {
+      "bel": "цяжкая лазерная турэль",
+      "gender": "ж",
+      "note": "?: агульная назва (праверыць у гульні)",
+      "ru": "Тяжёлая лазерная турель",
+      "de": "Schwerer Laser-Geschützturm"
+    },
+    "Medium Laser Turret": {
+      "bel": "сярэдняя лазерная турэль",
+      "gender": "ж",
+      "note": "?: агульная назва (праверыць у гульні)",
+      "ru": "Средняя лазерная турель",
+      "de": "Mittlerer Laser-Geschützturm"
+    },
+    "Light Laser Turret": {
+      "bel": "лёгкая лазерная турэль",
+      "gender": "ж",
+      "note": "?: агульная назва (праверыць у гульні)",
+      "ru": "Лёгкая лазерная турель",
+      "de": "Leichter Laser-Geschützturm"
+    },
+    "Heavy Sniper Turret": {
+      "bel": "цяжкая снайперская турэль",
+      "gender": "ж",
+      "note": "?: агульная назва (праверыць у гульні)",
+      "ru": "Тяжёлая снайперская турель",
+      "de": "Schwerer Scharfschützen-Geschützturm"
+    },
+    "Light Sniper Turret": {
+      "bel": "лёгкая снайперская турэль",
+      "gender": "ж",
+      "note": "?: агульная назва (праверыць у гульні)",
+      "ru": "Лёгкая снайперская турель",
+      "de": "Leichter Scharfschützen-Geschützturm"
+    },
+    "Standard Sniper Turret": {
+      "bel": "стандартная снайперская турэль",
+      "gender": "ж",
+      "note": "?: агульная назва (праверыць у гульні)",
+      "ru": "Стандартная снайперская турель",
+      "de": "Standard-Scharfschützen-Geschützturm"
+    },
+    "Heavy Shredder Turret": {
+      "bel": "цяжкая шрэдэр-турэль",
+      "gender": "ж",
+      "note": "?: агульная назва (праверыць у гульні)",
+      "ru": "Тяжёлая дезинтегрирующая турель",
+      "de": "Schwerer Schredder-Geschützturm"
+    },
+    "Light Shredder Turret": {
+      "bel": "лёгкая шрэдэр-турэль",
+      "gender": "ж",
+      "note": "?: агульная назва (праверыць у гульні)",
+      "ru": "Лёгкая дезинтегрирующая турель",
+      "de": "Leichter Schredder-Geschützturm"
+    },
+    "Standard Shredder Turret": {
+      "bel": "стандартная шрэдэр-турэль",
+      "gender": "ж",
+      "note": "?: агульная назва (праверыць у гульні)",
+      "ru": "Стандартная дезинтегрирующая турель",
+      "de": "Standard-Schredder-Geschützturm"
+    },
+    "Light Standard Turret": {
+      "bel": "лёгкая стандартная турэль",
+      "gender": "ж",
+      "note": "?: агульная назва (праверыць у гульні)",
+      "ru": "Лёгкая стандартная турель",
+      "de": "Leichter Standard-Geschützturm"
+    },
+    "Concordat": {
+      "bel": "Канкардат",
+      "gender": "м",
+      "note": "скарочаная назва; гл. Taurian Concordat",
+      "ru": "Конкордат",
+      "de": "Konkordat"
+    },
+    "FedRat": {
+      "bel": "федэраст",
+      "gender": "м",
+      "note": "зняважлівае для жыхароў Федэратыўных Сонцаў; RU Федосол",
+      "ru": "Федосол",
+      "de": "Davie"
+    },
+    "Firmir": {
+      "bel": "Firmir",
+      "gender": "м",
+      "note": "брэнд зброі; лацінкай",
+      "ru": "Фирмир",
+      "de": "Firmir"
+    },
+    "Flashpoint": {
+      "bel": "Флэшпоінт",
+      "gender": "м",
+      "note": "?: напісанне;"
+    },
+    "Mech": {
+      "bel": "мех",
+      "gender": "м",
+      "note": "?: 'Mech у крыніцы — мех; не 'мэх'; MechWarrior — мехварыёр"
+    },
+    "MechTech": {
+      "bel": "мехтэхнік",
+      "gender": "м",
+      "note": "?: пасада і рэйтынг у інтэрфейсе"
+    },
+    "Mech Location": {
+      "bel": "частка меха",
+      "gender": "ж",
+      "note": "?: не 'лакацыя'"
+    },
+    "Mech Bay": {
+      "bel": "мех-ангар",
+      "gender": "м",
+      "note": "?: так ужо ў корпусе; не 'мехбай'"
+    },
+    "Mech Lab": {
+      "bel": "Мехлаб",
+      "gender": "м",
+      "note": "?: кароткі падпіс у інтэрфейсе; у тэксце — 'мехлаб', у склоне 'у мехлабе'"
+    },
+    "Chassis": {
+      "bel": "корпус",
+      "gender": "м",
+      "note": "?: не 'каркас'"
+    },
+    "Lance": {
+      "bel": "ланс",
+      "gender": "м",
+      "note": "?: баявая адзінка; не 'ўзвод', не 'лэнс'"
+    },
+    "Freelancer": {
+      "bel": "вольны найміт",
+      "gender": "м",
+      "note": "?: не 'фрылансер'"
+    },
+    "Employer": {
+      "bel": "наймальнік",
+      "gender": "м",
+      "note": "?: той, хто нанімае; не блытаць з 'найміт'"
+    },
+    "Scrap": {
+      "bel": "разабраць",
+      "alt": [
+        "разборка",
+        "разборкі",
+        "разабраны"
+      ],
+      "note": "?: дзеянне — 'разабраць', назоўнік — 'разборка'"
+    },
+    "Scrap Value": {
+      "bel": "вартасць разборкі",
+      "gender": "ж"
+    },
+    "Not Stock": {
+      "bel": "не стандартны",
+      "gender": "м",
+      "note": "?: 'серыйны' — калька, адхілена"
+    },
+    "Overweight": {
+      "bel": "перагруз",
+      "gender": "м"
+    },
+    "Underweight": {
+      "bel": "недабор вагі",
+      "gender": "м"
+    },
+    "acc": {
+      "bel": "дакл.",
+      "note": "скарачэнне ад accuracy; кропка — абавязковая"
+    },
+    "KF Drive": {
+      "bel": "KF-рухавік",
+      "gender": "м",
+      "note": "?: код KF — лацінкай, слова — па-беларуску"
+    },
+    "Marauders": {
+      "bel": "Marauders",
+      "note": "?: назва атрада; лацінкай"
+    },
+    "Fury": {
+      "bel": "лютасць",
+      "gender": "ж",
+      "note": "?: баявы рэсурс, як у ui-01"
+    },
+    "Vigilance": {
+      "bel": "пільнасць",
+      "gender": "ж"
+    },
+    "Precision Strike": {
+      "bel": "дакладны ўдар",
+      "gender": "м"
+    },
+    "Sensor Lock": {
+      "bel": "сэнсарны захват",
+      "gender": "м"
+    },
+    "Stealth": {
+      "bel": "скрытнасць",
+      "gender": "ж",
+      "note": "?: не 'маскіроўка'"
+    },
+    "Guarded": {
+      "bel": "абарона",
+      "gender": "ж",
+      "note": "?: стан; так ужо ў корпусе"
+    },
+    "Entrenched": {
+      "bel": "акапанне",
+      "gender": "н"
+    },
+    "Evasion": {
+      "bel": "ухіленне",
+      "gender": "н"
+    },
+    "Biome": {
+      "bel": "біём",
+      "gender": "м"
+    },
+    "Rough Terrain": {
+      "bel": "цяжкапраходная мясцовасць",
+      "gender": "ж"
+    },
+    "Heraldry": {
+      "bel": "геральдыка",
+      "gender": "ж"
+    },
+    "Ironman Mode": {
+      "bel": "рэжым «Жалезны чалавек»",
+      "gender": "м"
+    },
+    "Signature": {
+      "bel": "сігнатура",
+      "gender": "ж"
+    },
+    "Initiative": {
+      "bel": "ініцыятыва",
+      "gender": "ж"
+    },
+    "SLDF": {
+      "bel": "САЗЛ",
+      "gender": "м",
+      "note": "?: скарачэнне; ужо ў 'SLDF Heavy Drone'"
+    },
+    "DropPod": {
+      "bel": "дэсантная капсула",
+      "gender": "ж",
+      "note": "?: не 'дроппод'"
+    },
+    "Med Bay": {
+      "bel": "медблок",
+      "gender": "м",
+      "ru": "лазарет",
+      "note": "?: ui-03; кароткі подпіс; не 'лазарэт' і не 'медыцынскі адсек'"
+    },
+    "MedTech": {
+      "bel": "медтэхнік",
+      "gender": "м",
+      "ru": "медтехник",
+      "note": "?: ui-03; па аналогіі з MechTech — мехтэхнік"
+    },
+    "Battle Pod": {
+      "bel": "баявая капсула",
+      "gender": "ж",
+      "de": "Kampfkapsel",
+      "ru": "боевой модуль",
+      "note": "?: ui-03; трэнажорная капсула; не 'боевы модуль'"
+    },
+    "Mech cubicle": {
+      "bel": "мех-бокс",
+      "gender": "м",
+      "de": "Mech-Alkoven",
+      "ru": "бокс для меха",
+      "note": "?: ui-03; у тэксце — 'мех-боксы'"
+    },
+    "Alpha Pod": {
+      "bel": "Альфа-модуль",
+      "gender": "м",
+      "de": "Alphakapsel",
+      "ru": "Отсек «Альфа»",
+      "note": "?: ui-03; pod — модуль; не 'пад'"
+    },
+    "Beta Pod": {
+      "bel": "Бэта-модуль",
+      "gender": "м",
+      "de": "Betakapsel",
+      "ru": "Отсек «Бета»",
+      "note": "?: ui-03; pod — модуль"
+    },
+    "Gamma Pod": {
+      "bel": "Гама-модуль",
+      "gender": "м",
+      "de": "Gammakapsel",
+      "ru": "Отсек «Гамма»",
+      "note": "?: ui-03; pod — модуль"
+    },
+    "Habitat Pod": {
+      "bel": "жылы модуль",
+      "gender": "м",
+      "note": "?: ui-02"
+    },
+    "Hospital Bay": {
+      "bel": "шпітальны блок",
+      "gender": "м",
+      "de": "Krankendeck",
+      "ru": "Госпитальный модуль",
+      "note": "?: ui-03; адрозніваць ад Med Bay — медблок"
+    },
+    "Lounge": {
+      "bel": "салон",
+      "gender": "м",
+      "de": "Aufenthaltsraum",
+      "ru": "зона отдыха",
+      "note": "?: ui-03; кароткі подпіс; не 'зала адпачынку'"
+    },
+    "Machine Shop": {
+      "bel": "механічная майстэрня",
+      "gender": "ж",
+      "de": "Maschinenwerkstatt",
+      "ru": "Цех",
+      "note": "?: ui-03"
+    },
+    "Hydroponic Garden": {
+      "bel": "гідрапонны сад",
+      "gender": "м",
+      "de": "Hydroponischer Garten",
+      "ru": "Гидропонный сад",
+      "note": "?: ui-03"
+    },
+    "Low-G Pool": {
+      "bel": "басейн з нізкай гравітацыяй",
+      "gender": "м",
+      "de": "Niedrig-G-Pool",
+      "ru": "Бассейн с низкой гравитацией",
+      "note": "?: ui-03"
+    },
+    "Training Module": {
+      "bel": "трэніровачны модуль",
+      "gender": "м",
+      "de": "Trainingsmodul",
+      "ru": "Обучающий модуль",
+      "note": "?: ui-03"
+    },
+    "Refit Harness": {
+      "bel": "строфы для пераабсталявання",
+      "gender": "мн",
+      "de": "Mech-Halterung",
+      "ru": "Подвесные системы",
+      "note": "?: ui-03; строфы, на якіх трымаюць мех падчас пераабсталявання"
+    },
+    "Jump Point": {
+      "bel": "пункт скачку",
+      "gender": "м",
+      "de": "Sprungpunkt",
+      "ru": "точка прыжка",
+      "note": "?: ui-03; не 'пункт джампа'"
+    },
+    "Tri-vid": {
+      "bel": "тры-від",
+      "gender": "м",
+      "de": "Tri-Vid",
+      "note": "?: ui-03; не 'трохмернае відэа'"
+    },
+    "Experience": {
+      "bel": "вопыт",
+      "gender": "м",
+      "ru": "опыт",
+      "note": "?: ui-03; ачкі/статыстыка; у іншым сэнсе — таксама 'вопыт'"
+    },
+    "Reputation": {
+      "bel": "рэпутацыя",
+      "gender": "ж",
+      "ru": "репутация",
+      "note": "?: ui-03"
+    },
+    "Injuries": {
+      "bel": "траўмы",
+      "gender": "мн",
+      "ru": "травмы",
+      "note": "?: ui-03"
+    },
+    "Injury": {
+      "bel": "траўма",
+      "gender": "ж",
+      "ru": "травма",
+      "note": "?: ui-03"
+    },
+    "Tags": {
+      "bel": "пазнакі",
+      "gender": "мн",
+      "ru": "метки",
+      "note": "?: ui-03; статусныя пазнакі; не 'тэгі'"
+    },
+    "Company": {
+      "bel": "група",
+      "gender": "ж",
+      "ru": "рота",
+      "note": "?: ui-01/ui-03; група наймітаў; не 'рота'; company-sized — памеру роты (вайсковая адзінка)"
+    },
+    "Convoy": {
+      "bel": "канвой",
+      "gender": "м",
+      "ru": "конвой",
+      "note": "?: хваля 2; склоны: канвоя, канвою, канвоем"
+    },
+    "Outpost": {
+      "bel": "аванпост",
+      "gender": "м",
+      "ru": "аванпост",
+      "note": "?: хваля 2; не «фарпост»"
+    },
+    "Depot": {
+      "bel": "склад",
+      "gender": "м",
+      "ru": "склад",
+      "note": "?: хваля 2; не «дэпо»"
+    },
+    "Supply Convoy": {
+      "bel": "канвой з прыпасамі",
+      "gender": "м",
+      "ru": "конвой снабжения",
+      "note": "?: хваля 2"
+    },
+    "Penal Convoy": {
+      "bel": "канвой зняволеных",
+      "gender": "м",
+      "ru": "конвой заключённых",
+      "note": "?: хваля 2"
+    },
+    "Salvage team": {
+      "bel": "трафейная каманда",
+      "gender": "ж",
+      "ru": "трофейная команда",
+      "note": "?: хваля 2"
+    },
+    "Salvage crew": {
+      "bel": "трафейная каманда",
+      "gender": "ж",
+      "ru": "трофейная команда",
+      "note": "?: хваля 2"
+    },
+    "Rally Point": {
+      "bel": "пункт збору",
+      "gender": "м",
+      "ru": "точка сбора",
+      "note": "?: хваля 2"
+    },
+    "Blocking Force": {
+      "bel": "блакіруючы атрад",
+      "gender": "м",
+      "ru": "блокирующий отряд",
+      "note": "?: хваля 2"
+    },
+    "Listening Post": {
+      "bel": "пост праслухоўвання",
+      "gender": "м",
+      "ru": "пост прослушивания",
+      "note": "?: хваля 2"
+    },
+    "Detention Center": {
+      "bel": "цэнтр утрымання",
+      "gender": "м",
+      "ru": "центр содержания",
+      "note": "?: хваля 2"
+    },
+    "Motor Pool": {
+      "bel": "парк машын",
+      "gender": "м",
+      "ru": "автопарк",
+      "note": "?: хваля 2; не «аўтапарк»"
+    },
+    "Maintenance Base": {
+      "bel": "база абслугоўвання",
+      "gender": "ж",
+      "ru": "база обслуживания",
+      "note": "?: хваля 2"
+    },
+    "Lodgement": {
+      "bel": "плацдарм",
+      "gender": "м",
+      "ru": "плацдарм",
+      "note": "?: хваля 2"
+    },
+    "Rabble Rouser": {
+      "bel": "падбухторшчык",
+      "gender": "м",
+      "ru": "смутьян",
+      "note": "?: хваля 2"
+    },
+    "Holo-vid": {
+      "bel": "галавід",
+      "gender": "м",
+      "ru": "головидео",
+      "note": "?: хваля 2; Tri-vid — «тры-від»"
+    },
+    "VIP": {
+      "bel": "VIP",
+      "ru": "VIP",
+      "note": "?: хваля 2; лацінкай, не скланяецца"
+    },
+    "Mercenary": {
+      "bel": "найміт",
+      "gender": "м",
+      "ru": "наёмник",
+      "note": "?: 2026-11-21, рашэнне ўласніка; прыметнік — «наёмны»"
+    },
+    "Mercenaries": {
+      "bel": "найміты",
+      "gender": "мн",
+      "ru": "наёмники",
+      "note": "?: множны лік да Mercenary"
+    },
+    "Mercenary company": {
+      "bel": "група наймітаў",
+      "gender": "ж",
+      "ru": "отряд наёмников",
+      "note": "?: Company — «група»"
+    },
+    "Locura": {
+      "bel": "Локура",
+      "gender": "ж",
+      "note": "?: вірус; склон «Локуру»"
+    },
+    "Periphery Pox": {
+      "bel": "перыферыйная воспа",
+      "gender": "ж",
+      "note": "?: хвароба"
+    },
+    "Stronghold": {
+      "bel": "крэпасць",
+      "gender": "ж",
+      "note": "?: Castle Nautilus — крэпасць Nautilus"
+    },
+    "Spotter": {
+      "bel": "наводчык",
+      "gender": "м",
+      "note": "?: артылерыйскі тэрмін"
+    },
+    "Engine Room Rustgut": {
+      "bel": "«Іржавы кішэчнік»",
+      "gender": "м",
+      "note": "?: самагон Яна"
+    },
+    "Review Board": {
+      "bel": "Рада праверкі",
+      "gender": "ж",
+      "ru": "Совет по найму",
+      "note": "?: MRB — РПН; Mercenary Review Board — Рада праверкі наймітаў"
+    },
+    "Power Conduits": {
+      "bel": "энергаканалы",
+      "gender": "мн",
+      "note": "?: ui-03"
+    },
+    "Power surge": {
+      "bel": "скачок напружання",
+      "gender": "м"
+    },
+    "Mess": {
+      "bel": "сталовая",
+      "gender": "ж",
+      "note": "?: contracts-06"
+    },
+    "Quarters": {
+      "bel": "каюты",
+      "gender": "мн",
+      "note": "?: contracts-06"
+    },
+    "Mech Tech Skill": {
+      "bel": "ачкі навыку мехтэхніка",
+      "gender": "мн"
+    },
+    "senior staff": {
+      "bel": "старшыя супрацоўнікі",
+      "gender": "мн",
+      "note": "?: 07/09"
+    },
+    "Liked by": {
+      "bel": "павага",
+      "note": "?: лесвіца рэпутацыі 05"
+    },
+    "Disliked by": {
+      "bel": "непрыязь",
+      "note": "?: лесвіца рэпутацыі 05"
+    },
+    "Hated by": {
+      "bel": "нянавісць",
+      "note": "?: лесвіца рэпутацыі 05"
+    },
+    "Loathed by": {
+      "bel": "агіда",
+      "note": "?: лесвіца рэпутацыі 05"
+    },
+    "Barracks": {
+      "bel": "казармы",
+      "gender": "мн",
+      "ru": "Казармы",
+      "de": "Kaserne",
+      "note": "?: 03/06/ui-03; памяшканне Argo; у тэксце магчымы адзіночны склон «казарма»"
+    },
+    "Navigation": {
+      "bel": "навігацыйная рубка",
+      "gender": "ж",
+      "note": "?: contracts-10; памяшканне Argo; не «навігацыя» і не «штурманская»"
+    },
+    "Arcade": {
+      "bel": "гульнявая зала",
+      "gender": "ж",
+      "ru": "Игровой зал",
+      "de": "Spielhalle",
+      "note": "?: ui-03; contracts-10"
+    },
+    "Command Center": {
+      "bel": "камандны цэнтр",
+      "gender": "м",
+      "ru": "Командный центр",
+      "de": "Kommandozentrale",
+      "note": "?: 03/06/08/10/12; не «цэнтр кіравання» (у 03 гэта дыспетчарская шатлаў)"
+    },
+    "Klutz": {
+      "bel": "Няўклюднасць",
+      "gender": "ж",
+      "ru": "Неуклюжесть",
+      "de": "Tollpatsch",
+      "note": "?: contracts-11; рыса мехварыёра"
+    },
+    "Dependable": {
+      "bel": "Надзейнасць",
+      "gender": "ж",
+      "ru": "Надёжность",
+      "de": "Zuverlässig",
+      "note": "?: contracts-10/11; рыса мехварыёра"
+    },
+    "Bookish": {
+      "bel": "Кніжнасць",
+      "gender": "ж",
+      "ru": "Книжный червь",
+      "de": "Bücherwurm",
+      "note": "?: contracts-12; рыса мехварыёра"
+    },
+    "Memorial Wall": {
+      "bel": "Сцяна памяці",
+      "gender": "ж",
+      "note": "?: contracts-15; сцяна на Argo"
+    },
+    "observation deck": {
+      "bel": "назіральная палуба",
+      "gender": "ж",
+      "note": "?: contracts-15; памяшканне Argo"
+    },
+    "all-terrain vehicle": {
+      "bel": "пазадарожнік",
+      "gender": "м",
+      "note": "?: contracts-15"
+    },
+    "Agriculture World": {
+      "bel": "аграрны свет",
+      "gender": "м",
+      "note": "?: contracts-19; тып планеты"
+    },
+    "Manufacturing World": {
+      "bel": "прамысловы свет",
+      "gender": "м",
+      "note": "?: 09/10; тып планеты"
+    },
+    "brig": {
+      "bel": "карцар",
+      "gender": "м",
+      "note": "?: contracts-19"
+    },
+    "Power Interlock": {
+      "bel": "блакіроўка сілкавання",
+      "gender": "ж",
+      "note": "?: contracts-18"
+    },
+    "bioscanner": {
+      "bel": "біясканар",
+      "gender": "м",
+      "note": "?: contracts-18"
+    },
+    "voiceprint": {
+      "bel": "адбітак голасу",
+      "gender": "м",
+      "note": "?: contracts-18"
+    },
+    "shuttle bay": {
+      "bel": "ангар шатла",
+      "gender": "м",
+      "note": "?: contracts-20"
+    },
+    "grand-matriarch": {
+      "bel": "матрыярх",
+      "gender": "м",
+      "note": "?: contracts-20"
+    },
+    "Dishonest": {
+      "bel": "Няшчырасць",
+      "gender": "ж",
+      "note": "?: 13/16/17; рыса мехварыёра"
+    },
+    "Drunk": {
+      "bel": "П’янства",
+      "gender": "н",
+      "note": "?: 13/15; рыса/стан"
+    },
+    "hazard pay": {
+      "bel": "надбаўка за рызыку",
+      "gender": "ж",
+      "note": "dialogue-03"
+    },
+    "High Lord": {
+      "bel": "вярхоўны лорд",
+      "gender": "м",
+      "note": "тытул; dialogue-05"
+    },
+    "High Lady": {
+      "bel": "вярхоўная лэдзі",
+      "gender": "ж",
+      "note": "тытул; dialogue-01/04/05"
+    },
+    "HPG": {
+      "bel": "ГПГ",
+      "gender": "м",
+      "note": "гіперпульсавы генератар; скарачэнне — кірыліцай"
+    },
+    "Precentor": {
+      "bel": "прэцэнтар",
+      "gender": "м",
+      "note": "ComStar; хваля 6"
+    },
+    "Magestrix": {
+      "bel": "магістрыса",
+      "gender": "ж",
+      "note": "Магістрат Канопуса; хваля 6"
+    },
+    "Founding Council": {
+      "bel": "Савет Домаў-заснавальнікаў",
+      "gender": "м",
+      "note": "Аўрыганская Кааліцыя; хваля 6"
+    },
+    "Concord of Kapteyn": {
+      "bel": "Каптэйнскае пагадненне",
+      "gender": "н",
+      "note": "дагавор 3024; хваля 6"
+    },
+    "Ares Conventions": {
+      "bel": "Арэскія канвенцыі",
+      "gender": "мн",
+      "note": "хваля 6"
+    },
+    "Kearny-Fuchida drive": {
+      "bel": "рухавік Керні-Фушыды",
+      "gender": "м",
+      "note": "скарочана KF-рухавік; хваля 6"
+    },
+    "Project Triage": {
+      "bel": "праект Triage",
+      "gender": "м",
+      "note": "?: triage — сартаванне, не перакладаць"
+    },
+    "Heat Generation": {
+      "bel": "цеплавыдзяленне",
+      "gender": "н",
+      "note": "хваля 6 (02)"
+    },
+    "Heat Capacity": {
+      "bel": "ёмістасць нагрэву",
+      "gender": "ж",
+      "note": "хваля 6 (02)"
+    },
+    "Heat Sinking": {
+      "bel": "адвод нагрэву",
+      "gender": "м",
+      "note": "здольнасць; не прадмет Heat Sink; хваля 6 (02)"
+    },
+    "Stability Damage": {
+      "bel": "шкода ўстойлівасці",
+      "gender": "ж",
+      "note": "хваля 6 (02)"
+    },
+    "Stability Defense": {
+      "bel": "абарона ўстойлівасці",
+      "gender": "ж",
+      "note": "хваля 6 (02)"
+    },
+    "Hit Defense": {
+      "bel": "абарона ад траплення",
+      "gender": "ж",
+      "note": "хваля 6 (01/02); не блытаць з Evasion — ухіленне"
+    },
+    "Base Weapon Hit": {
+      "bel": "базавая дакладнасць стральбы",
+      "gender": "ж",
+      "note": "статыстычны подпіс; хваля 6 (01)"
+    },
+    "Base Melee Hit": {
+      "bel": "базавая дакладнасць у бліжнім баі",
+      "gender": "ж",
+      "note": "статыстычны подпіс; хваля 6 (01)"
+    },
+    "Indirect Fire": {
+      "bel": "непрамы агонь",
+      "gender": "м",
+      "note": "хваля 6 (01)"
+    },
+    "Multi-target": {
+      "bel": "некалькі цэляў",
+      "note": "здольнасць; хваля 6 (01)"
+    },
+    "Operating Costs": {
+      "bel": "выдаткі на ўтрыманне",
+      "gender": "мн",
+      "note": "хваля 6 (02)"
+    },
+    "Expense Level": {
+      "bel": "узровень выдаткаў",
+      "gender": "м",
+      "note": "хваля 6 (02)"
+    },
+    "Financial Review": {
+      "bel": "фінансавы агляд",
+      "gender": "м",
+      "note": "назва экрана; хваля 6 (02)"
+    },
+    "Ship Upgrades": {
+      "bel": "паляпшэнні карабля",
+      "gender": "мн",
+      "note": "хваля 6 (02)"
+    },
+    "Career Rank": {
+      "bel": "ранг кар’еры",
+      "gender": "м",
+      "note": "хваля 6 (02)"
+    },
+    "Score modifier": {
+      "bel": "мадыфікатар ачкоў",
+      "gender": "м",
+      "note": "хваля 6 (02)"
+    },
+    "Bad Faith": {
+      "bel": "нядобрасумленнасць",
+      "gender": "ж",
+      "note": "тып кантракта; хваля 6 (02)"
+    },
+    "Good Faith": {
+      "bel": "добрасумленнасць",
+      "gender": "ж",
+      "note": "тып кантракта; хваля 6 (02)"
+    },
+    "Hardpoint": {
+      "bel": "пункт мацавання",
+      "gender": "м",
+      "note": "хваля 7"
+    },
+    "Unfieldable": {
+      "bel": "небаяздольны",
+      "note": "хваля 7"
+    },
+    "Yardship": {
+      "bel": "карабель-верф",
+      "gender": "м",
+      "note": "хваля 7"
+    },
+    "Misjump": {
+      "bel": "збой скачку",
+      "gender": "м",
+      "note": "хваля 7"
+    },
+    "Critical": {
+      "bel": "крытычнае трапленне",
+      "gender": "н",
+      "note": "хваля 7"
+    },
+    "Long-Range Missiles": {
+      "bel": "ракеты далёкага бою",
+      "gender": "мн",
+      "note": "рашэнне ўласніка 2026-11-22"
+    },
+    "Short-Range Missiles": {
+      "bel": "ракеты бліжняга бою",
+      "gender": "мн",
+      "note": "рашэнне ўласніка 2026-11-22"
+    },
+    "Operation Liberation": {
+      "bel": "Аперацыя «Вызваленне»",
+      "gender": "ж",
+      "note": "хваля 7"
+    },
+    "Age of War": {
+      "bel": "Эпоха Вайны",
+      "gender": "ж",
+      "note": "хваля 7"
+    },
+    "Reunification War": {
+      "bel": "Вайна за ўз’яднанне",
+      "gender": "ж",
+      "note": "хваля 7"
+    },
+    "Sarna Mandate": {
+      "bel": "Сарнскі мандат",
+      "gender": "м",
+      "note": "хваля 7"
+    },
+    "Stasis Tube": {
+      "bel": "стазісная капсула",
+      "gender": "ж",
+      "note": "хваля 7"
+    },
+    "Rumble Seat": {
+      "bel": "дадатковае сядзенне",
+      "gender": "н",
+      "note": "хваля 7"
+    },
+    "janissary": {
+      "bel": "янычар",
+      "gender": "м"
+    },
+    "Archon": {
+      "bel": "архонт",
+      "gender": "м",
+      "note": "тытул кіраўніка Ліранскай Садружнасці"
+    },
+    "Captain-General": {
+      "bel": "капітан-генерал",
+      "gender": "м",
+      "note": "тытул кіраўніка Лігі Свабодных Светаў"
+    },
+    "Korvin Doctrine": {
+      "bel": "Дактрына Корвіна",
+      "gender": "ж"
+    },
+    "Subcommander": {
+      "bel": "намеснік камандзіра",
+      "gender": "м",
+      "note": "ранг; адзіная форма — намеснік камандзіра"
+    },
+    "chu-i": {
+      "bel": "чу-і",
+      "gender": "м",
+      "note": "ранг; лацінкай у крыніцы"
+    },
+    "Tech Sample": {
+      "bel": "тэхнічны ўзор",
+      "gender": "м",
+      "note": "місійны аб'ект"
+    },
+    "Evac Zone": {
+      "bel": "зона эвакуацыі",
+      "gender": "ж",
+      "note": "устойліва ва ўсім корпусе"
+    },
+    "Reinforcement Wave": {
+      "bel": "хваля падмацавання",
+      "gender": "ж",
+      "note": "місійная падзея"
+    },
+    "Checkpoint": {
+      "bel": "кантрольная кропка",
+      "gender": "ж",
+      "note": "устойліва ва ўсім корпусе"
+    },
+    "margrave": {
+      "bel": "маркграф",
+      "gender": "м",
+      "note": "тытул"
+    },
+    "Extravagant": {
+      "bel": "Марнатраўства",
+      "gender": "н",
+      "ru": "Богато",
+      "de": "Extravagant",
+      "note": "рыса/ўзровень выдаткаў"
+    },
+    "Disgruntled": {
+      "bel": "Незадаволенасць",
+      "gender": "ж",
+      "ru": "Недовольство",
+      "de": "Verärgert",
+      "note": "рыса/стан"
+    },
+    "Headhunting": {
+      "bel": "Паляванне за галовамі",
+      "gender": "ж",
+      "note": "назва місіі/серыі",
+      "ru": "ОХОТА ЗА ГОЛОВАМИ",
+      "de": "KOPFJAGD"
+    },
+    "Tai-i": {
+      "bel": "тай-і",
+      "de": "Tai-i",
+      "note": "ранг; у сярэдзіне сказа малымі; хваля 15"
+    },
+    "FrankenMech": {
+      "bel": "Франкенмех",
+      "de": "FrankenMech",
+      "note": "сабраны з разнастайных частак мех; хваля 16"
+    },
+    "Kommandant-General": {
+      "bel": "камандант-генерал",
+      "de": "Kommandant-General",
+      "note": "чын Ліранскай Садружнасці (так і ў англійскім тэксце); не блытаць з Captain-General → капітан-генерал (кіраўнік Лігі Свабодных Светаў)"
+    },
+    "Hauptmann-General": {
+      "bel": "гаўптман-генерал",
+      "de": "Hauptmann-General",
+      "note": "чын Ліранскай Садружнасці; у англійскім тэксце — Hauptmann-General; не «капітан-генерал» — гэта тытул кіраўніка Лігі Свабодных Светаў (Captain-General); хваля 17"
+    },
+    "Black Reaper": {
+      "bel": "Чорны Жнец",
+      "gender": "м",
+      "de": "Black Reaper",
+      "note": "драпежнік Янса I; у нямецкай крыніцы лацінкай"
+    }
+  }
+}
