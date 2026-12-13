@@ -71,6 +71,7 @@ import sys
 import unicodedata
 from collections import Counter, defaultdict
 from dataclasses import dataclass
+from pathlib import Path
 
 from ..ortho import word_problems
 
@@ -84,6 +85,43 @@ INLINE_RE = re.compile(r"<\s*/?\s*(?:shy|i|b|em|strong)\s*>", re.I)
 SHY_RE = re.compile(r"<\s*/?\s*shy\s*>", re.I)
 PLACEHOLDER_RE = re.compile(r"\{[^{}]*\}|%[sdif]")
 CYR_WORD_RE = re.compile(r"[А-Яа-яЁёІіЎў][А-Яа-яЁёІіЎў'’-]*")
+
+# ---------------------------------------------------------------- гукавыя словы
+# Выклічнікі і гукаперайманні — закрыты клас. Спіс падтрымлівае:
+#   хм     — дакладна
+#   хм+    — апошняя літара можа паўтарацца (хм, хмм, хммм)
+#   ха~    — апошняя група можа паўтарацца (ха, ха-ха, ха-ха-ха)
+# Зорка (*) забароненая: яна дазваляла любыя канчаткі і хавала памылкі.
+SOUND_RULES: list[re.Pattern] = []
+_sound_path = Path(__file__).with_name("ortho_sound.txt")
+if _sound_path.exists():
+    for _line in _sound_path.read_text(encoding="utf-8").splitlines():
+        _w = _line.strip().lower()
+        if not _w or _w.startswith("#"):
+            continue
+        if _w.endswith("*"):
+            raise SystemExit("ortho_sound.txt: зорка (*) забароненая — "
+                             "ужывайце + (паўтор літары) або ~ (паўтор групы)")
+        if _w.endswith("+"):
+            _base = _w[:-1]
+            if not _base:
+                continue
+            SOUND_RULES.append(re.compile("^" + re.escape(_base) + "+$"))
+        elif _w.endswith("~"):
+            _base = _w[:-1]
+            if not _base:
+                continue
+            SOUND_RULES.append(re.compile(
+                "^" + re.escape(_base) + "(?:-?" + re.escape(_base) + ")*$"))
+        else:
+            SOUND_RULES.append(re.compile("^" + re.escape(_w) + "$"))
+
+
+def is_sound_word(w: str) -> bool:
+    """Толькі па спісе; ніякіх здагадак па форме."""
+    lw = unicodedata.normalize("NFC", w).lower().replace("’", "'")
+    lw = "".join(ch for ch in lw if not unicodedata.combining(ch))
+    return any(rule.match(lw) for rule in SOUND_RULES)
 # лацінскае слова разам з дыякрытыкай: без яе «Dâr» распадалася б
 # на «D» і «r» і давала два ілжэспрацоўванні замест аднаго слова
 LAT_WORD_RE = re.compile(r"[A-Za-zÀ-ɏ][A-Za-zÀ-ɏ'-]*")
@@ -440,7 +478,7 @@ def check_ushort(seg):
 def check_ortho(seg, allow):
     text = clean_markup(seg.dst_body)
     for w in CYR_WORD_RE.findall(text):
-        if allow.allows(w):
+        if is_sound_word(w):
             continue
         for msg in word_problems(w):
             yield f"{msg} — {excerpt(seg.dst)}"
