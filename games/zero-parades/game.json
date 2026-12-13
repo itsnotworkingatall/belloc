@@ -4,9 +4,6 @@
   "steam_appid": 2863680,
   "source_lang": "en",
   "hint_lang": "ru",
-  "extra_hints": [
-    "en_src"
-  ],
   "lint_args": [
     "--tag-re",
     "(?<!<)</?(?:shy|b|em|strong|color(?:=[^<>]*)?)>",
@@ -21,7 +18,21 @@
       "en",
       "ru"
     ],
-    "preview_locale": "ru"
+    "preview_locale": "ru",
+    "monolithic_table": "ruLocalizationTable",
+    "table_bundle": "g5ibkj7vdwf2g67g_assets_all*.bundle",
+    "tables": {
+      "dialogue": "/dialog_lines",
+      "entities": "character_full_name|fullDescription|gearModifiers"
+    },
+    "rest_table": "system",
+    "crc_catalog_bin": "ZeroParades_Data/StreamingAssets/aa/catalog.bin",
+    "hash_file": "ZeroParades_Data/StreamingAssets/aa/catalog.hash",
+    "font_bundles": [
+      "75429db092795189989d1c242e57b595.bundle",
+      "997bd53a567ef5d457721758bc6bcd16.bundle"
+    ]
   },
-  "from_original": "(?s)\\[[^]]*\\]|.+"
+  "from_original": "(?s)\\[[^]]*\\]|.+",
+  "last_resort": "ru"
 }
