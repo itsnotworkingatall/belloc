@@ -5,7 +5,7 @@ basic_dress_shirt.gearModifiers.skillModifiers[0]/description,85ec4a4f179e54b7,�
 basic_dress_shirt.gearModifiers.skillModifiers[1]/description,ae44bd58f6e438b9,Спачатку думаць,
 basic_trousers/character_full_name,adb70f1169cde7f4,Цёмныя штаны па фігуры,
 basic_trousers/fullDescription,6e6bfc34549ebb1b,"Дастаткова абцягнутыя, каб азначаць сур'ёзныя намеры, але скроеныя так, каб не адцягваць увагі. У такіх штанах можна прымаць лёсавызначальныя рашэнні ў мясцовай палітыцы.",
-basic_trousers.gearModifiers.personaModifiers[0]/description,aa40f2a4e57de1e5,Жорсткая аброць,
+basic_trousers.gearModifiers.personaModifiers[0]/description,aa40f2a4e57de1e5,Жорсткая аброць,крыніца: ru
 basic_trousers.gearModifiers.skillModifiers[0]/description,7d306f1e3571907c,Рыторыка напралом,
 basic_trousers.gearModifiers.skillModifiers[1]/description,dd3e195201e975c4,Толькі справы,
 black_gloves/character_full_name,93414d4301fdcb90,Вытанчаныя чорныя пальчаткі,
@@ -79,7 +79,7 @@ carabinerogloves/fullDescription,dea99dda9ade4317,"Чорная цялячая �
 carabinerogloves.gearModifiers.skillModifiers[0]/description,b9b93bbec5f7e92e,Лаўцы злачынцаў,
 colourbloc_jacket/character_full_name,7b09c48cee6ffc0b,Разнаколерная куртка,
 colourbloc_jacket/fullDescription,9e050d114e64c39d,"Стыльны блейзер — на мяжы авангарду, але з бяспечнага боку. Тканіна шчыльнейшая і цвярдзейшая, чым выглядае.",
-colourbloc_jacket.gearModifiers.personaModifiers[0]/description,80f384c1c9a440f3,Храматычны кантроль,
+colourbloc_jacket.gearModifiers.personaModifiers[0]/description,80f384c1c9a440f3,Храматычны кантроль,крыніца: ru
 colourbloc_jacket.gearModifiers.skillModifiers[0]/description,643b61937c6ebca1,Кавалкавыя ўспаміны,
 colourbloc_jacket.gearModifiers.skillModifiers[1]/description,c4334d4203818f91,Тут бяспечна,
 colourbloc_jacket.gearModifiers.skillModifiers[2]/description,6873e37cd168f230,Скаванасць,
@@ -92,7 +92,7 @@ cowboy_boots/fullDescription,304049b115fffc48,"Некалі гэтыя боты 
 cowboy_boots.gearModifiers.skillModifiers[0]/description,0cf9cb2734db2fac,Неонавыя ночы,
 fur_coat/character_full_name,401713a9357d855d,Штучнае футра,
 fur_coat/fullDescription,5b629c573b7fe4c1,"У пластыкавай шкуры Жывёлы Вечарынак ты можаш прыняць яе абліцца — круціцца, усміхацца і крывіць твар. Калі ты памрэш у гэтым футры, будзеш жыць вечна.",
-fur_coat.gearModifiers.personaModifiers[0]/description,6d02f94d99fad835,Какаінавая эстэтыка,
+fur_coat.gearModifiers.personaModifiers[0]/description,6d02f94d99fad835,Какаінавая эстэтыка,крыніца: ru
 fur_coat.gearModifiers.skillModifiers[0]/description,ed39dfedbc14d230,Заканадаўніца,
 fur_coat.gearModifiers.skillModifiers[1]/description,b0c80009d5d2906e,Трэмачкі дзівы,
 handlebar_moustache/character_full_name,8d692d01d1cb41f3,Набор для ўкладкі валасоў Mister Artista,
@@ -101,7 +101,7 @@ handlebar_moustache.gearModifiers.skillModifiers[0]/description,dc1efd8fd7c9ed03
 handlebar_moustache.gearModifiers.skillModifiers[1]/description,7093606a1588db1c,Не па-гäнгу,
 harlequin_shoes/character_full_name,3e3bf2005fa2bfe0,Туфлі арлекіна,
 harlequin_shoes/fullDescription,05b55c5d9865f72e,Туфлі ў клетку для спрытнай хады. Эфект крыху паслабляе жорсткая скура.,
-harlequin_shoes.gearModifiers.personaModifiers[0]/description,f93bed64c4908625,Падманлівая раўнавага,
+harlequin_shoes.gearModifiers.personaModifiers[0]/description,f93bed64c4908625,Падманлівая раўнавага,крыніца: ru
 harlequin_shoes.gearModifiers.skillModifiers[0]/description,0b1497ceb52897cc,Прамая пастава,
 harlequin_shoes.gearModifiers.skillModifiers[1]/description,4cdfeffcbaadae66,Яшчэ не разношаныя,
 headphones/character_full_name,0109f1b53ae381c7,Навушнікі з прабегам,
@@ -194,7 +194,7 @@ ombre_harness.gearModifiers.skillModifiers[0]/description,056bcbfd7e0f37f1,Зв�
 ombre_harness.gearModifiers.skillModifiers[1]/description,693f10ab36214e49,Тугая фіксацыя,
 party_wig/character_full_name,b5e81defb61ef25a,Парык для вечарынкі,
 party_wig/fullDescription,94d350e64d2df82b,"Патрабуй увагі. Запомніся сваімі рухамі і ўсім сінтэтычна-ружовым валассем, якое пакінеш пасля сябе.",
-party_wig.gearModifiers.personaModifiers[0]/description,66931945cd83f2ab,Пад успышкамі сафітаў,
+party_wig.gearModifiers.personaModifiers[0]/description,66931945cd83f2ab,Пад успышкамі сафітаў,крыніца: ru
 party_wig.gearModifiers.skillModifiers[0]/description,5e5875f35024bb38,Пачатак размовы,
 party_wig.gearModifiers.skillModifiers[1]/description,b072debe5b83e9eb,Без паўтонаў,
 pelota_hat/character_full_name,a610e1c82613a335,Кепка для пелоты,
@@ -239,7 +239,7 @@ priest_skirt/fullDescription,c0c4139bb4f04acb,"Сучасная версія с�
 priest_skirt.gearModifiers.skillModifiers[0]/description,45f46aff032b79cb,Вышэйшая сіла,
 puffy_sleeve_shirt/character_full_name,3f7ee406553f7efa,Кашуля з пышнымі рукавамі,
 puffy_sleeve_shirt/fullDescription,13931f1fac7806c2,Артыстычна. Андрагінна. З лёгкім намёкам на пірата.,
-puffy_sleeve_shirt.gearModifiers.personaModifiers[0]/description,8c9aca7e68298297,Раздзьмутая рэпутацыя,
+puffy_sleeve_shirt.gearModifiers.personaModifiers[0]/description,8c9aca7e68298297,Раздзьмутая рэпутацыя,крыніца: ru
 puffy_sleeve_shirt.gearModifiers.skillModifiers[0]/description,d3d6445675cf2c16,Павуцінная харэаграфія,
 purple_collared_shirt/character_full_name,f1ed8431fc892b43,Кашуля з фіялетавым каўнерыкам,
 purple_collared_shirt/fullDescription,f6da8a4a82e71b7b,Свабодны шоўк з узорам ламінарыевых лясоў. Унутры медальёна на каўняры нешта бразгае.,
@@ -299,7 +299,7 @@ track_top/fullDescription,6f3d8988cea2e66e,"Агрэсіўна-чырвоны п
 track_top.gearModifiers.skillModifiers[0]/description,21e61cdc649f3990,Сімвал настальгіі,
 twinkle_lights/character_full_name,45566775ba3d1ae1,Мігатлівыя агеньчыкі,
 twinkle_lights/fullDescription,da5be9dca70486eb,"Зіхаці, зіхаці, дзетка. У святы ўпрыгожся, як дахавы жолаб.",
-twinkle_lights.gearModifiers.personaModifiers[0]/description,cde11b7f58e55c7c,Пыльны анёл,
+twinkle_lights.gearModifiers.personaModifiers[0]/description,cde11b7f58e55c7c,Пыльны анёл,крыніца: ru
 twinkle_lights.gearModifiers.skillModifiers[0]/description,905a7d09c766be23,Асветленае наваколле,
 twinkle_lights.gearModifiers.skillModifiers[1]/description,4e7c8b72bd9ce4d9,Далёкая цемра,
 two_strap_sandals/character_full_name,38b28f6e284b5a4b,Сандалі з двума раменьчыкамі,
