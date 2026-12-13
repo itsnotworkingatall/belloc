@@ -40,6 +40,42 @@ _SPECIAL = {"йа": "я", "йя": "я"}
 _YOT_AFTER_CONS = re.compile(rf"[{CONSONANTS}]й")
 _VOWELS = "аеёіоуыэюя"
 
+# Скарочаныя асновы, пасля якіх «і» на стыку — нармальнае напісанне
+# (разведінфармацыя, медінстытут, дзяржінспекцыя).
+_ABBREV_STEMS = (
+    "развед", "дзярж", "спец", "мед", "ваен", "галоў", "сельгас",
+    "эка", "мота", "аўта", "вела", "кіна", "фота", "тэле", "радыё",
+    "відэа", "аўдыя", "электра", "энерга", "нафта", "газа", "буд",
+    "прам", "фін", "сац", "паліт", "фіз", "хім", "бія", "геа",
+    "агра", "зоа", "вет", "тур", "спорт", "культ", "пед", "юр",
+)
+# Толькі асновы з «-сот-»: яны самі даюць патрэбныя «о». Шырэйшыя асновы
+# («трох», «паў») прапускалі б апячаткі тыпу «трохсодгадовая».
+_NUMERAL_O_STEMS = (
+    "двухсот", "трохсот", "чатырохсот", "пяцісот", "шасцісот",
+    "сямісот", "васьмісот", "дзевяцісот",
+)
+
+
+def _compound_soft_ok(low: str, i: int, bg: str) -> bool:
+    """Стык скарочанай асновы і наступнай часткі: д + і."""
+    if bg[1] != "і":
+        return False
+    return any(low.startswith(s) and i == len(s) - 1 and bg[0] == s[-1]
+               for s in _ABBREV_STEMS)
+
+
+def _numeral_compound(low: str) -> bool:
+    """Аснова з «-сот-» + другая частка; адзіночнае слова не хаваем."""
+    return any(low.startswith(s) and len(low) > len(s) + 2
+               for s in _NUMERAL_O_STEMS)
+
+
+def _nai_ya_ok(low: str, i: int, bg: str) -> bool:
+    """«най-» перад галоснай: найагіднейшы, найяснейшы."""
+    return (bg in _SPECIAL and i == 2 and low.startswith("най")
+            and low[3:4] in _VOWELS)
+
 
 def _parts(word: str) -> list[str]:
     return [p for p in re.split(r"[-'’]", word) if p]
@@ -63,17 +99,21 @@ def word_problems(word: str) -> list[str]:
                 bg = low[i:i + 2]
                 fix = _SOFT.get(bg[0], {}).get(bg[1])
                 if fix:
+                    if _compound_soft_ok(low, i, bg):
+                        continue
                     alt = ""
                     if bg[0] in "дт":
                         alt = f" (або «{bg[0]}{_HARD_VOWEL[bg[1]]}»)"
                     add(f"«{bg}» — немагчымае спалучэнне, трэба «{fix}»{alt}")
                 elif bg in _SPECIAL and (i == 0 or low[i - 1] in _VOWELS):
+                    if _nai_ya_ok(low, i, bg):
+                        continue
                     add(f"«{bg}» — немагчымае спалучэнне, трэба «{_SPECIAL[bg]}»")
             for m in _YOT_AFTER_CONS.finditer(low):
                 add(f"«{m.group()}» — «й» пасля зычнай немагчымы")
         # два «о» — звычайна склад слова (водаправод, трохвугольнік), таму
         # ловім толькі відавочнае: тры і болей
-        if low.count("о") >= 3 and not raw.isupper():
+        if low.count("о") >= 3 and not raw.isupper() and not _numeral_compound(low):
             add(f"«{raw}»: {low.count('о')} літары «о» — пад націскам бывае адно")
     return out
 
