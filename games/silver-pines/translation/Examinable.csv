@@ -2,7 +2,7 @@ key,src_hash,bel,note
 Examinable_Prompt_Yes,85a39ab345d672ff,Так,
 Examinable_Prompt_No,1ea442a134b2a184,Не,
 Examinable_Prompt_Cancel,19766ed6ccb2f4a3,Скасаваць,
-Shared_Door_DestroyablePadlock,51ad232670d11e99,Навясны замок заіржавеў наглуха. Мне яго не адамкнуць.,
+Shared_Door_DestroyablePadlock,e3a541268e975c24,Заіржавеў наглуха.,
 Diner_Jukebox_1,e4ea8bbf15a63f54,Музычны аўтамат поўны пласцінак з настальгіяй па пяцідзясятых. ,
 Diner_Jukebox_2,41c990668795944a,Уключыць?,
 Shared_KeypadLocked_1,253e8fa2636d0245,"Дзверы замкнёныя. Каб адчыніць, патрэбны код.",
@@ -336,3 +336,4 @@ Downtown_Market_St_Sewer_Examinable_A_1,d96b4203422eba53,Люк наглуха �
 Apartment_BG_Map,280d53803c167e6a,Карта жылога дома «Юніян».,
 Sewer_Tank_Gate_Bell_A_1,a32c4a7c34a21ba8,У рэзервуары на металічным ланцугу вісіць звон.,
 Examine_NeedShovel,631863f6545acad0,"Каб тут капаць, патрэбна рыдлёўка.",
+Shared_LockedFromTheOtherSide,1f0991be293bb7a6,Дзверы адчыняюцца толькі з таго боку.,

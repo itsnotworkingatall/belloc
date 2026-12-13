@@ -6,6 +6,8 @@ local/
 .venv/
 __pycache__/
 *.pyc
+*.egg-info/
+*.egg-link
 
 # зборка exe
 build/
@@ -15,3 +17,7 @@ dist/
 # лакальныя налады і worktree Claude Code (шляхі машыны)
 .claude/worktrees/
 .claude/settings.local.json
+
+# блакіроўка belloc wiki (на час запісу слоўніка)
+dicts/*.lock
+dicts/*.tmp

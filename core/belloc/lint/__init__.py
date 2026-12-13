@@ -735,7 +735,9 @@ def check_dupes(segs):
         if seg.src is None:
             continue
         norm = " ".join(seg.src.split())
-        groups[norm].setdefault(seg.dst.strip(), seg)
+        # прабелы і пераносы, як і ў арыгінале, не лічацца: субцітры
+        # пераносяць радок там, дзе дыялог яго не пераносіць
+        groups[norm].setdefault(" ".join(seg.dst.split()), seg)
     findings = []
     for norm, variants in groups.items():
         if len(variants) > 1:

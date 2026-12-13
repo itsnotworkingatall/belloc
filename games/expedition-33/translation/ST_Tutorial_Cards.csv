@@ -1,0 +1,570 @@
+key,src_hash,bel,note
+BASICS_BreakBar_Description,f756aff519d3f199,"Ва ўсіх ворагаў ёсць <Emphasis.Bold>шкала злому</>, размешчаная пад шкалой здароўя.
+<Emphasis.Bold>Шкала злому</> запаўняецца, калі вораг атрымлівае шкоду з любой крыніцы, прапарцыйна атрыманай шкодзе.
+Навыкі з некалькімі трапленнямі менш запаўняюць <Emphasis.Bold>шкалу злому</>.
+
+Калі <Emphasis.Bold>шкала злому</> поўная, ворага можна <keyword id=""Break"">зламаць</> пэўнымі навыкамі, напрыклад <Emphasis.Bold>Звышзарадам</>.
+
+<keyword id=""Break"">Зламаны</> вораг атрымлівае на 20% больш шкоды і, як правіла, на 1 ход становіцца <keyword id=""StatusEffect_Stunned"">аглушаным</>.",
+BASICS_BreakBar_Title,286868219c0f4ff4,Шкала злому,
+BASICS_BuffsDebuffs_Description,fad523311fe31bdf,"<keyword id=""Buff_Regen_Left"">Рэгенерацыя</> ў пачатку ходу лечыць персанажа на 10% максімальнага здароўя.
+<keyword id=""Buff_Powerful_Left"">Моц</> павялічвае шкоду персанажа на 25%.
+<keyword id=""Buff_Rush_Left"">Паскарэнне</> павялічвае хуткасць персанажа на 33%.
+<keyword id=""Buff_Shell_Left"">Панцыр</> памяншае атрыманую персанажам шкоду на 20%.
+
+<keyword id=""Buff_Powerless_Left"">Бяссілле</> памяншае нанесеную персанажам шкоду на 20%.
+<keyword id=""Buff_Slow_Left"">Запаволенне</> зніжае хуткасць персанажа на 25%.
+<keyword id=""Buff_Defenseless_Left"">Безабароннасць</> павялічвае атрыманую персанажам шкоду на 25%.",
+BASICS_BuffsDebuffs_Title,29c2979968fd8024,Узмацненні і аслабленні,
+BASICS_ElementalAffinities_Description,2f471b7a9d034a9e,"Большасць ворагаў мае стыхійныя схільнасці:
+- <Emphasis.Bold>Уразлівасць</>: атрымлівае на 50% больш шкоды
+- <Emphasis.Bold>Устойлівасць</>: атрымлівае на 50% менш шкоды
+- <Emphasis.Bold>Імунітэт</>: не атрымлівае шкоды
+- <Emphasis.Bold>Паглынанне</>: аднаўляе здароўе замест таго, каб атрымліваць шкоду
+
+Даведвайцеся пра схільнасці ворагаў і карыстайцеся імі, каб наносіць як мага больш шкоды.",
+BASICS_ElementalAffinities_Title,a704eedea8c9766c,Стыхійныя схільнасці,
+BASICS_StatusEffects_Description,d09e07eca38ef58e,"<keyword id=""StatusEffect_Burn_Left"">Апёк</> наносіць шкоду ў пачатку ходу персанажа.
+Можна атрымаць некалькі апёкаў адразу — гэта павялічвае шкоду ад апёку.
+<keyword id=""StatusEffect_Frozen_Left"">Замарозка</> не дае персанажу хадзіць некалькі ходаў запар.
+Замарозка знікае, калі персанаж атрымлівае шкоду.
+<keyword id=""StatusEffect_Stunned_Left"">Аглушэнне</> не дае персанажу хадзіць.
+<keyword id=""StatusEffect_Inverted_Left"">Інверсія</> не дае лячыць персанажа.
+Калі персанажа ў інверсіі лечаць, ён замест гэтага атрымлівае шкоду.
+<keyword id=""StatusEffect_Mark_Left"">Метка</> павялічвае наступную шкоду, атрыманую персанажам, на 50%.
+Метка дзейнічае толькі на адно трапленне.
+<keyword id=""StatusEffect_Charmed_Left"">Чары</> не даюць персанажу хадзіць.
+Замест гэтага персанаж атакуе аднаго са сваіх саюзнікаў.
+<keyword id=""StatusEffect_Blight_Left"">Гніль</> зніжае максімальнае здароўе персанажа.
+Можна атрымаць некалькі накладанняў гнілі. Кожнае зніжае максімальнае здароўе на 10%.
+<keyword id=""StatusEffect_Berserk_Left"">Берсерк</> кожны ход павялічвае шкоду персанажа.
+Назапашваецца да 12 разоў, кожнае накладанне павялічвае шкоду на 5%.
+<keyword id=""StatusEffect_Cursed_Left"">Праклён</> забівае персанажа, калі сканчаецца яго дзеянне.
+<keyword id=""StatusEffect_Bound_Left"">Путы</> не даюць персанажу ўхіляцца.
+<keyword id=""StatusEffect_Exhausted_Left"">Знясіленне</> не дае персанажу атрымліваць <keyword id=""APShard"">АД</> з любых крыніц.
+<keyword id=""StatusEffect_Dizzied_Left"">Галавакружэнне</> перашкаджае персанажу прыцэльвацца.
+<keyword id=""StatusEffect_Silenced_Left"">Немата</> не дае персанажу ўжываць навыкі.
+<keyword id=""StatusEffect_Enraged_Left"">Лютасць</> прымушае персанажа хадзіць двойчы запар.
+<keyword id=""StatusEffect_Barbapapa"">Цукровая вата</> зніжае да 1 шкоду ад наступнага траплення навыкам або атакай (за кожнае накладанне).",
+BASICS_StatusEffects_Title,f34bbcbc4eaf1408,Станы,
+CARD_Attack_Description,b2d1897273e13026,"Паспрабуйце атакаваць, каб атрымаць 1 <keyword id=""APShard"">АД</>",
+CARD_Attack_Title,4cd548f3cc29cf9c,Атака,
+CARD_Attributes_1_Description,557847f99415b025,"Кожны персанаж атрымлівае 3 ачкі параметраў за ўзровень. Ачкі можна выдаткаваць на павышэнне параметраў:
+
+- <Emphasis.Bold>Жывучасць</> павялічвае запас здароўя персанажа.
+
+- <Emphasis.Bold>Сіла</> павялічвае шкоду персанажа.
+
+- <Emphasis.Bold>Спрыт</> у асноўным павялічвае хуткасць персанажа ў баі.
+
+- <Emphasis.Bold>Абарона</> ў асноўным памяншае атрыманую шкоду.
+
+- <Emphasis.Bold>Удача</> ў асноўным павялічвае шанец крытычнага ўдару персанажа.",
+CARD_Attributes_1_Title,4b0ed88f7d99420f,Параметры,
+CARD_Attributes_2_Description,a44e2676f7decff4,"З дапамогай рэтушы можна скінуць параметры.
+Усе выдаткаваныя ачкі вернуцца, і іх можна будзе размеркаваць нанова.",
+CARD_Attributes_2_Title,4b0ed88f7d99420f,Параметры,
+CARD_Attributes_3_Description,e621afb44ca7bba3,Можна хутка пераключацца паміж усімі персанажамі атрада.,
+CARD_Attributes_3_Title,4b0ed88f7d99420f,Параметры,
+CARD_BattleTutorialCompleted_Description,3d912a31b7fe831e,"Вы засвоілі асновы бою, але Маэль хоча яшчэ трохі праверыць вашы ўменні.
+
+<Emphasis.Bold>Пастарайцеся!</>",
+CARD_BattleTutorialCompleted_Title,b8e75fc5c5733521,Навучанне працягваецца,
+CARD_BattleWheel_Description,4edd6eaf6c61388a,"У свой ход персанаж можа атакаваць, прыцэліцца, ужыць навык або прадмет.
+Навыкі расходуюць <keyword id=""APShard"">АД</>.
+
+<keyword id=""APShard"">АД</> можна атрымаць базавай атакай або парыраваннем.",
+CARD_BattleWheel_Title,5415496030f786da,Баявое кола,
+CARD_BoulderBreak_Description,1b1bd29d07ddd0b7,"Часам шлях вам перагароджваюць фарбавыя шыпы.
+
+Цяпер іх можна разбіваць з дапамогай <input enhancedaction=""HitInWorldAction"" context=""IMC_Locomotion_Default_ALS""/>, адкрываючы схаваныя сцежкі з нечаканымі выпрабаваннямі і ўзнагародамі.",
+CARD_BoulderBreak_Title,a7a2ed667d0bc634,Разбіванне фарбы,"?: у гласарыі «Paint Break — гл. ніжэй», але артыкула няма; механіка даследавання (разбіваць фарбавыя глыбы)"
+CARD_Camp_Description,ff1774f94c6ffc7d,"У лагеры можна адпачыць і <Emphasis.Bold>пагаварыць з таварышамі па атрадзе</>.
+
+Каб пакінуць лагер, падыдзіце да <Emphasis.Bold>вогнішча</>.",
+CARD_Camp_Title,3016539813b70937,Лагер,
+CARD_Camping_Description,8917ddf1f55e8550,"Перайсці ў <Emphasis.Bold>лагер</> можна ў любы момант, калі вы на Кантыненце.
+
+Націсніце <input enhancedaction=""WorldMap_CampAction"" context=""IMC_Locomotion_Default_ALS""/>, каб стаць лагерам.",
+CARD_Camping_Title,c15349bf7fce73c1,Адпачынак у лагеры,
+CARD_CharacterOverview_1_Description,7de196610a775556,"Агляд персанажа паказвае ўсе звесткі пра аднаго персанажа.
+
+Адсюль можна рабіць розныя дзеянні — напрыклад, мяняць рыштунак або гардэроб.",
+CARD_CharacterOverview_1_Title,f1fe9c57dd454675,Агляд персанажа,
+CARD_CharacterOverview_2_Description,202588d101b0cdee,Змяніце экіпіраваную зброю персанажа.,
+CARD_CharacterOverview_2_Title,1710782c5d15b913,Зброя,
+CARD_CharacterOverview_3_Description,9832730a84f680a2,"Змяніце экіпіраваныя пікто персанажа, выбраўшы любую з гэтых ячэек.",
+CARD_CharacterOverview_3_Title,b7004b85948d7926,Пікто,
+CARD_CharacterOverview_4_Description,e916b8136e752958,"Змяніце экіпіраваныя навыкі персанажа, выбраўшы любую ячэйку навыку.",
+CARD_CharacterOverview_4_Title,66d0f523a379b2de,Навыкі,
+CARD_CharacterOverview_5_Description,d22f6a022de69440,"Экіпіруйце вывучаныя люміны, выбраўшы любую ячэйку люміны.",
+CARD_CharacterOverview_5_Title,822736f7db53b12b,Люміна,
+CARD_CharacterOverview_6_Description,07d75fc31ffb95cd,Змяніце строй і прычоску персанажа.,
+CARD_CharacterOverview_6_Title,c9ce92f011b1fe24,Гардэроб,
+CARD_ChromaElixir_Description,fd5168d2de68c607,"Калі Экспедыцыя ў кепскім стане, скарыстайцеся <Emphasis.Bold>эліксірам хромы</>, каб цалкам вылечыць усіх удзельнікаў.
+
+Эліксіры хромы аднаўляюцца ля сцягоў Экспедыцыі.
+
+Утрымлівайце <input enhancedaction=""IA_UI_HealParty"" context=""IMC_UI_HealParty""/>, каб ужыць <Emphasis.Bold>эліксір хромы</>",
+CARD_ChromaElixir_Title,1a9aacc67abd17a8,Эліксіры хромы,
+CARD_Curator_Description,e6dfc9b1090c3b9d,"Куратар можа <Emphasis.Bold>паляпшаць вашу зброю</> з дапамогай <Emphasis.Bold>каталізатараў хромы</>.
+
+Паляпшэнне павышае сілу атакі зброі і яе залежнасць ад параметраў, а на пэўных узроўнях рэдкасці можа адкрываць новыя пасіўныя эфекты.
+
+Для паляпшэння зброі рознай якасці патрэбныя розныя каталізатары хромы.",
+CARD_Curator_Title,61c91d99533e1b87,Куратар,
+CARD_Dodge_Description,78ab9218272676f7,"Падчас атакі ворага ўхіліцеся ў патрэбны момант, каб пазбегнуць шкоды.
+
+Калі ўхіліцца ў апошні момант, атрымаецца ідэальнае ўхіленне.
+
+Націсніце <input enhancedaction=""IA_Battle_Defense_Dodge"" context=""IMC_BattleDefense""/>, каб ухіліцца.",
+CARD_Dodge_Title,9444f216899dc20b,Ухіленне,
+CARD_ElementalAffinities_Description,f957a09d1a5c6465,"Брамнік уразлівы да <keyword id=""Element_Ice"">лёду</> і атрымаў на 50% больш шкоды ад <Emphasis.Bold>Ледзяной дзіды</>.
+
+Большасць ворагаў мае стыхійныя схільнасці:
+- <Emphasis.Bold>Уразлівасць</>: атрымлівае на 50% больш шкоды
+- <Emphasis.Bold>Устойлівасць</>: атрымлівае на 50% менш шкоды
+- <Emphasis.Bold>Імунітэт</>: не атрымлівае шкоды
+- <Emphasis.Bold>Паглынанне</>: аднаўляе здароўе замест таго, каб атрымліваць шкоду
+
+Знаходзьце схільнасці ворагаў і карыстайцеся імі, каб наносіць як мага больш шкоды.",
+CARD_ElementalAffinities_Title,a704eedea8c9766c,Стыхійныя схільнасці,
+CARD_EnemyTurn_Description,467c2ab5c4645884,"Звычайна ворагі робяць адно дзеянне за ход.
+Падчас іх атакі вы можаце абараняцца.
+
+Цяпер атакуе Маэль.",
+CARD_EnemyTurn_Title,59f10d99f0a6dae6,Ход ворага,
+CARD_EsquieCar_Description,0aab0a69d91a5b30,"Клікаць Эск’е на Кантыненце можна ў любы момант — націсніце <input enhancedaction=""WorldMap_MountAction"" context=""IMC_Locomotion_Default_ALS""/>
+
+Эск’е дапаможа вам прайсці цяжкую мясцовасць. Знайдзіце іншыя камяні, каб палепшыць здольнасці Эск’е!",
+CARD_EsquieCar_Title,1de94ba21bfa976a,Эск’е,
+CARD_ExpeditionFlag_Description,cc60dc0486bf32bd,"У падарожжы вы будзеце знаходзіць <Emphasis.Bold>сцягі Экспедыцыі</>, пастаўленыя папярэднімі экспедыцыямі.
+
+Ля <Emphasis.Bold>сцягоў Экспедыцыі</> можна вылечыцца, папоўніць прадметы, вывучыць новыя навыкі і размеркаваць ачкі параметраў персанажаў.
+
+За кожны ўзровень персанажы атрымліваюць 1 <Emphasis.Bold>ачко навыку</> і 3 <Emphasis.Bold>ачкі параметраў</>.",
+CARD_ExpeditionFlag_Title,e4c1596b36aad001,Сцяг Экспедыцыі,
+CARD_ExpeditionOverview_1_Description,c9d96dc2f361106d,"Агляд Экспедыцыі дае доступ да дзённікаў, інвентару і бягучага атрада.",
+CARD_ExpeditionOverview_1_Title,2e5c63603d19a403,Агляд Экспедыцыі,
+CARD_ExpeditionOverview_2_Description,2a6883a58704f1bc,"Знойдзеныя дзённікі мінулых экспедыцый захоўваюцца тут, іх можна чытаць па-за боем. З іх можна даведацца пра лёс папярэдніх экспедыцый.",
+CARD_ExpeditionOverview_2_Title,c20c37564e3f3409,Дзённікі,
+CARD_ExpeditionOverview_3_Description,fe0b44196b9a2f7d,"Інвентар паказвае ўсе прадметы, сабраныя дагэтуль.",
+CARD_ExpeditionOverview_3_Title,758f487fe8e9fcc5,Інвентар,
+CARD_ExpeditionOverview_4_Description,847562229fe0599c,"Тут паказана хрома Экспедыцыі.
+Хрому можна абменьваць на тавары ў гандляроў.",
+CARD_ExpeditionOverview_4_Title,e83fa5da7e2e725f,Хрома,
+CARD_ExpeditionOverview_5_Description,b7e90f46a6f7ecb1,"Тут паказаны расходныя рэчы Экспедыцыі.
+Колькасць ужыванняў расходных рэчаў абмежаваная, але яна аднаўляецца пры адпачынку ля сцяга Экспедыцыі.",
+CARD_ExpeditionOverview_5_Title,7cb53ac08582f52d,Расходныя рэчы,
+CARD_ExpeditionOverview_6_Description,d44e036d8f092fb6,"Выберыце персанажа, каб паглядзець і змяніць яго бягучы рыштунак.",
+CARD_ExpeditionOverview_6_Title,6fac39e2845bb812,Персанажы,
+CARD_ExpeditionResources_1_Description,2ed3eafe468c63d3,"Куратар можа павялічваць колькасць ачкоў люміны кожнага персанажа і паляпшаць фарбы, узмацняючы іх дзеянне.",
+CARD_ExpeditionResources_1_Title,84c80ef4a6865674,Рэсурсы Экспедыцыі,
+CARD_ExpeditionResources_2_Description,c9f156c520442895,"Каб дадаць персанажу ачко люміны, патрэбны 1 Колер люміны.
+
+Колькасць ачкоў люміны ў персанажа не абмежаваная.",
+CARD_ExpeditionResources_2_Title,84c80ef4a6865674,Рэсурсы Экспедыцыі,
+CARD_ExpeditionResources_3_Description,d5761507c9e4f4be,"Для паляпшэння фарбаў патрэбныя асаблівыя прадметы. Для кожнай фарбы — свой прадмет.
+
+Паляпшэнне робіць фарбы больш дзейснымі.
+
+Кожную фарбу можна палепшыць толькі двойчы.",
+CARD_ExpeditionResources_3_Title,84c80ef4a6865674,Рэсурсы Экспедыцыі,
+CARD_ExplorationOverlay_Input_Description,b923476c8cdfb503,"Можна хутка зірнуць на стан Экспедыцыі і ўжыць <Emphasis.Bold>эліксір хромы</>, каб аднавіць здароўе, не перапыняючы даследавання.
+
+Націсніце <input enhancedaction=""IA_UI_Exploration_ShowTeamStatus"" context=""IMC_UI_Menu""/>, каб паказаць стан Экспедыцыі.",
+CARD_ExplorationOverlay_Input_Title,04af40a0d77cfbca,Стан Экспедыцыі,
+CARD_ExplorationOverlay_Left_Description,2229151c14e520cc,"Стан Экспедыцыі паказвае:
+
+- Назву бягучай мясцовасці
+- Бягучую мэту Экспедыцыі
+- Кнопкі кіравання для даследавання",
+CARD_ExplorationOverlay_Left_Title,04af40a0d77cfbca,Стан Экспедыцыі,
+CARD_ExplorationOverlay_Right_Description,4d335e13f3184a98,"А таксама:
+
+- Бягучае здароўе Экспедыцыі
+- Колькасць эліксіраў хромы",
+CARD_ExplorationOverlay_Right_Title,04af40a0d77cfbca,Стан Экспедыцыі,
+CARD_FirstParry_Description,39b1f9df6d3cd178,"Падчас атакі ворага можна таксама <Emphasis.Bold>парыраваць</>.
+
+<Emphasis.Bold>Парыраванне</> патрабуе таго ж моманту, што і ідэальнае ўхіленне, але яно складанейшае за звычайнае ўхіленне.
+
+Парыраванне не толькі ратуе ад шкоды, але і аднаўляе 1 <keyword id=""APShard"">АД</>.
+
+Націсніце <input enhancedaction=""IA_Battle_Defense_Parry"" context=""IMC_BattleDefense""/>, каб <Emphasis.Bold>парыраваць</>.",
+CARD_FirstParry_Title,e5567f841f437ac9,Парыраванне,
+CARD_FirstStrike_Description,da39a94bf16212f2,"Атакуйце ворага першым з дапамогай <input enhancedaction=""HitInWorldAction"" context=""IMC_Locomotion_Default_ALS""/>, каб атрымаць перавагу ў баі.",
+CARD_FirstStrike_Title,41acea51a292ebc0,Першы ўдар,
+CARD_Flight_Description,d50e015ba14d4a2d,"У свой ход можна ўтрымліваць <input enhancedaction=""IA_Battle_Flee"" context=""IMC_Battle_PlayerTurn""/>, каб <Emphasis.Bold>уцячы</> ад большасці ворагаў.
+
+Калі гэта дзеянне ўключана, Экспедыцыя <Emphasis.Bold>ўцячэ</> з бою, як толькі ўсе персанажы сходзяць па адным разе.",EN мае памылку «Flee</> Flee the fight» — перакладзена без паўтору
+CARD_Flight_Title,d839f0fdd5d94c9b,Уцёкі,
+CARD_FlyingEnemies_Description,dd1a69cc74db0675,"<Emphasis.Bold>Лятучыя</> ворагі ўхіляюцца ад большай часткі шкоды ад атак і навыкаў.
+
+<Emphasis.Bold>Стрэлы</> супраць такіх ворагаў больш дзейсныя.
+
+Паспрабуйце <Emphasis.Bold>стрэліць</> у лятуна.",
+CARD_FlyingEnemies_Description_Basics,598192b402f95d9c,"<Emphasis.Bold>Лятучыя</> ворагі ўхіляюцца ад большай часткі шкоды ад атак і навыкаў.
+
+<Emphasis.Bold>Стрэлы</> супраць такіх ворагаў больш дзейсныя.",
+CARD_FlyingEnemies_Title,850d21e132188a97,Лятучыя ворагі,
+CARD_FreeAim_Description,ffe4ade9181e917a,"Стрэлы з вольнага прыцэлу добра падыходзяць, каб пацэліць у <Emphasis.Bold>лятучых ворагаў</> або ў <Emphasis.Bold>слабае месца ворага</>.
+
+Паспрабуйце <Emphasis.Bold>прыцэліцца</>.",
+CARD_FreeAim_Title,28496187c105bc67,Вольны прыцэл,
+CARD_FreeAimShot_Description,46a540aed973f7d7,"Стрэл каштуе 1 <keyword id=""APShard"">АД</>
+
+Цэльцеся ў слабае месца дзіданосца, каб нанесці больш шкоды.
+
+Націсніце <input enhancedaction=""IA_Battle_FreeAim_Shoot"" context=""IMC_Battle_FreeAim""/>, каб стрэліць.",
+CARD_FreeAimShot_Title,ebb0e8aedf812969,Стрэл з вольнага прыцэлу,
+CARD_GradientAttack_Description,64fe87f27dfdaa66,"Цяпер вы можаце выкарыстоўваць <Emphasis.Bold>градыентныя атакі</>.
+
+Кожнае <keyword id=""APShard"">АД</>, выдаткаванае на навык, запаўняе градыентную шкалу.
+
+Калі шкала запоўніцца, вы атрымаеце 1 <Emphasis.Bold>градыентны зарад</> — з яго дапамогай любы персанаж можа выканаць <Emphasis.Bold>градыентную атаку</>.",
+CARD_GradientAttack_Title,c434576d22411aae,Градыентная атака,
+CARD_GradientCounterExplanation_Description,755ec40b14603fd4,"Некаторыя ворагі ўмеюць выконваць градыентныя атакі. Градыентныя атакі магутныя, і абараніцца ад іх можна толькі градыентнай контратакай.",
+CARD_GradientCounterExplanation_Title,468ee340ac271adf,Градыентная контратака,
+CARD_GradientCounterInput_Description,19d9b82ec3625ecf,"Націсніце <input enhancedaction=""IA_Battle_Defense_GradientCounter"" context=""IMC_BattleDefense""/>, каб выканаць градыентную контратаку.",
+CARD_GradientCounterInput_Title,468ee340ac271adf,Градыентная контратака,
+CARD_GroupCounter_Description,10618a0af9cc4580,"Некаторыя ворагі могуць атакаваць <Emphasis.Bold>усю Экспедыцыю</> адразу.
+
+Націсніце <input enhancedaction=""IA_Battle_Defense_Parry"" context=""IMC_BattleDefense""/>, каб парыраваць і правесці <Emphasis.Bold>контратаку Экспедыцыі</>.",
+CARD_GroupCounter_Title,32ca392dedc583eb,Контратака Экспедыцыі,
+CARD_GustaveOvercharge_Description,265fc439abd0d874,"<Emphasis.Bold>Шкала звышзараду</> Гюстава поўная!
+
+Ужывіце навык <Emphasis.Bold>Звышзарад</>, каб нанесці разбуральны ўдар.",
+CARD_GustaveOvercharge_Title,f286c6470617441d,Звышзарад Гюстава,
+CARD_GustaveUniqueMecha_Description,d7339a0c7243d71e,"Стартавыя навыкі Гюстава — <Emphasis.Bold>Націск Люм’ера</> і <Emphasis.Bold>Звышзарад</>.
+
+Атакамі і навыкамі ён запаўняе шкалу <keyword id=""Gustave_Charges"">звышзараду</>, а потым наносіць разбуральны ўдар навыкам <Emphasis.Bold>Звышзарад</>.
+
+Ужывіце навык <Emphasis.Bold>Націск Люм’ера</>, каб атрымаць <keyword id=""Gustave_Charges"">зарады</>",
+CARD_GustaveUniqueMecha_Description_Basics,75e1f701ad322555,"Стартавыя навыкі Гюстава — <Emphasis.Bold>Націск Люм’ера</> і <Emphasis.Bold>Звышзарад</>.
+
+Атакамі і навыкамі ён запаўняе шкалу <keyword id=""Gustave_Charges"">звышзараду</>, а потым наносіць разбуральны ўдар навыкам <Emphasis.Bold>Звышзарад</>.",
+CARD_GustaveUniqueMecha_Title,f286c6470617441d,Звышзарад Гюстава,
+CARD_JumpCounter_Description,fefb9dcacbdc71fd,"Пасля скачка можна правесці <Emphasis.Bold>контратаку ў скачку</>.
+
+Націсніце <input enhancedaction=""IA_Battle_Defense_JumpCounter"" context=""IMC_BattleDefense""/>, каб контратакаваць.",
+CARD_JumpCounter_Title,419312b5a08db2a3,Контратака ў скачку,
+CARD_JumpExplanation_Description,d8c2db7b1bb4c153,"Атакі, перад якімі з’яўляецца <keyword id=""JumpFlare"">ўспышка скачка</>, трэба <Emphasis.Bold>пераскокваць</>.
+
+Такія атакі нельга парыраваць, і ад іх нельга ўхіліцца.",
+CARD_JumpExplanation_Title,9ee0ca3e24d60ea0,Скачок,
+CARD_JumpInput_Description,c43992acfe77df1b,"Націсніце <input enhancedaction=""IA_Battle_Defense_Jump"" context=""IMC_BattleDefense""/>, каб скокнуць.",
+CARD_JumpInput_Title,9ee0ca3e24d60ea0,Скачок,
+CARD_Lumina_Description,d1a5eb21abd27bc3,"Кожны персанаж можа вывучаць <Emphasis.Bold>люміны</>, звязаныя з кожным пікто.
+Люміны экіпіруюцца ў <Emphasis.Bold>меню люмін</> за <Emphasis.Bold>ачкі люміны</> і даюць свае эфекты, нават калі адпаведнае пікто не экіпіравана.
+
+Каб экіпіраваць люміну, націсніце <input enhancedaction=""IA_UI_Menu_Game"" context=""IMC_UI_Menu""/>",
+CARD_Lumina_Description_Basics,3510f0c9c34d2062,"Кожны персанаж можа вывучаць <Emphasis.Bold>люміны</>, звязаныя з кожным пікто.
+Люміны экіпіруюцца ў <Emphasis.Bold>меню люмін</> за <Emphasis.Bold>ачкі люміны</> і даюць свае эфекты, нават калі адпаведнае пікто не экіпіравана.",
+CARD_Lumina_Title,822736f7db53b12b,Люміна,
+CARD_LuminaMenu_1_Description,9e61841992945559,"<Emphasis.Bold>Люміны</> — гэта <Emphasis.Bold>пасіўныя эфекты</>, якія можна актываваць, калі вы асвоіце адпаведнае <Emphasis.Bold>пікто</>.
+
+Пікто лічыцца асвоеным пасля чатырох перамог у баях, у якіх яно было экіпіравана.
+
+<Emphasis.Bold>Люміны вывучаюцца для ўсіх персанажаў</> адначасова, і <Emphasis.Bold>іх могуць актываваць некалькі персанажаў</>.",
+CARD_LuminaMenu_1_Title,822736f7db53b12b,Люміна,
+CARD_LuminaMenu_2_Description,16c4d00ae0806d82,"Тут паказаны даступныя <Emphasis.Bold>люміны</>.
+
+Па-за боем вы можаце ў любы момант <Emphasis.Bold>актываваць</> і <Emphasis.Bold>дэактываваць люміны як заўгодна</>.
+
+<Emphasis.Bold>Люміны</>, актываваныя экіпіраванымі пікто, дэактываваць нельга.",
+CARD_LuminaMenu_2_Title,822736f7db53b12b,Люміна,
+CARD_LuminaMenu_3_Description,d0948d259a58e605,"Тут паказана колькасць даступных <Emphasis.Bold>ачкоў люміны</>.
+
+Каб актываваць кожную <Emphasis.Bold>люміну</>, патрэбная пэўная колькасць ачкоў.
+
+Чым больш ачкоў у персанажа, тым больш <Emphasis.Bold>люмін</> ён можа актываваць адначасова.
+
+Кожны персанаж атрымлівае <Emphasis.Bold>1 ачко люміны за ўзровень</>, а яшчэ больш можна знайсці, даследуючы свет.",
+CARD_LuminaMenu_3_Title,822736f7db53b12b,Люміна,
+CARD_LuminaMenu_4_Description,1ca1ba73c8534929,<Emphasis.Bold>Фільтры і сартаванне</> дапамагаюць хутчэй знаходзіць патрэбныя люміны.,
+CARD_LuminaMenu_4_Title,822736f7db53b12b,Люміна,
+CARD_LuneIceLanceCast_Description,93c912bb3294d9be,"Стартавыя навыкі Люнэ — <Emphasis.Bold>Ледзяная дзіда</> і <Emphasis.Bold>Спапяленне</>.
+
+<Emphasis.Bold>Ледзяная дзіда</> — <keyword id=""Element_Ice"">ледзяны</> навык, які стварае адну <keyword id=""Stain_Ice"">пляму лёду</> і адну <keyword id=""Stain_Light"">пляму святла</>
+
+Ужывіце <Emphasis.Bold>Ледзяную дзіду</>, каб стварыць плямы.",
+CARD_LuneIceLanceCast_Title,85d7b19f21dd3d5d,Стварэнне плям,
+CARD_LuneSecondTurn_Description,055cd43fee63729b,"Цяпер у Люнэ 1 <keyword id=""Stain_Ice"">пляма лёду</> і 1 <keyword id=""Stain_Light"">пляма святла</>
+
+<Emphasis.Bold>Спапяленне</> паглыне <keyword id=""Stain_Ice"">пляму лёду</> Люнэ і нанясе больш шкоды.
+
+Плямы святла паглынаюцца, калі няма патрэбных стыхійных плям.
+
+
+Ужывіце <Emphasis.Bold>Спапяленне</>, каб накласці на ворага апёк.",
+CARD_LuneSecondTurn_Title,3775563a4135258a,Паглынанне плям,
+CARD_LuneUniqueMechanic_Description,33cf9bf585de1430,"Навыкі Люнэ ствараюць <Emphasis.Bold>стыхійныя плямы</>.
+
+Яе навыкі таксама <Emphasis.Bold>паглынаюць</> пэўныя плямы, каб узмацніць свой эфект.
+
+Ёсць 5 тыпаў плям:
+<keyword id=""Stain_Ice_Left"">лёду</>, <keyword id=""Stain_Fire_Left"">агню</>, <keyword id=""Stain_Lightning_Left"">маланкі</>, <keyword id=""Stain_Earth_Left"">зямлі</> і <keyword id=""Stain_Light_Left"">святла</>.
+
+<keyword id=""Stain_Light_Left"">Плямы святла</> можна паглынаць замест любой іншай плямы.
+
+Чаргуйце стыхіі, каб выціснуць з яе навыкаў максімум.",
+CARD_LuneUniqueMechanic_Title,84930bfa7454f15a,Плямы Люнэ,
+CARD_MaelleOffensiveSwitch_Description,d15341a0ef25f254,"Стартавыя навыкі Маэлі — <Emphasis.Bold>Пераход у атаку</>, <Emphasis.Bold>Іскра</> і <Emphasis.Bold>Прарыў</>.
+
+<Emphasis.Bold>Пераход у атаку</> пераводзіць Маэль у <keyword id=""Stance_Offensive"">Атакавальную стойку</>.
+
+<Emphasis.Bold>Іскра</> і <Emphasis.Bold>Прарыў</> пераводзяць яе ў <keyword id=""Stance_Defensive"">Абарончую стойку</>
+
+Ужывіце навык <Emphasis.Bold>Пераход у атаку</>, каб перайсці ў <keyword id=""Stance_Offensive"">Атакавальную стойку</>",
+CARD_MaelleOffensiveSwitch_Title,d1da638dcc195f29,Пераход у атаку,
+CARD_MaelleSecondTurn_Description,c4e7a3328b410878,"У <keyword id=""Stance_Offensive"">Атакавальнай стойцы</> Маэль наносіць больш шкоды, але і атрымлівае больш.
+
+У канцы ходу Маэль застанецца <keyword id=""Stance_Stanceless"">без стойкі</>, калі не ўжыве навык, які пераводзіць яе ў <Emphasis.Bold>іншую стойку</>, або не скарыстаецца <Emphasis.Bold>базавай атакай</>.
+
+Ужывіце навык, які пераводзіць Маэль у <keyword id=""Stance_Defensive"">Абарончую стойку</>",
+CARD_MaelleSecondTurn_Title,e3447057d9299cc0,Атакавальная стойка,
+CARD_MaelleSparkCast_Description,5a8c561ad3481daf,"У <keyword id=""Stance_Offensive"">Атакавальнай стойцы</> <Emphasis.Bold>Іскра</> мае дадатковыя эфекты: яна накладае на цэль больш апёкаў, і цэль атрымлівае больш шкоды ад апёку.
+
+Пасля <Emphasis.Bold>Іскры</> Маэль пяройдзе ў <keyword id=""Stance_Defensive"">Абарончую стойку</>
+
+Ужывіце <Emphasis.Bold>Іскру</>, каб скарыстацца яе эфектамі ў <keyword id=""Stance_Offensive"">Атакавальнай стойцы</>.",
+CARD_MaelleSparkCast_Title,529bc3b07127ecb7,Іскра,
+CARD_MaelleUniqueMechanic_Battle_Description,0aa038852d574136,"Навыкі Маэлі мяняюць яе <Emphasis.Bold>баявую стойку</>.
+
+- <keyword id=""Stance_Defensive"">Абарончая стойка</>: атрымлівае менш шкоды і 1 <keyword id=""APShard"">АД</> за кожнае парыраванне або ўхіленне.
+- <keyword id=""Stance_Offensive"">Атакавальная стойка</>: наносіць больш шкоды, але і атрымлівае больш.
+- <keyword id=""Stance_Virtuose"">Віртуозная стойка</>: наносіць значна больш шкоды.
+
+Пераход у новую стойку таксама дае Маэлі 1 <keyword id=""APShard"">АД</>
+
+Мяняйце <Emphasis.Bold>стойкі</> без перапынку, каб выціснуць з яе навыкаў максімум.",
+CARD_MaelleUniqueMechanic_Description,c29246d12155ac3d,"Навыкі Маэлі мяняюць яе <Emphasis.Bold>баявую стойку</>.
+
+- У <keyword id=""Stance_Defensive"">Абарончай стойцы</> яна атрымлівае менш шкоды і 1 <keyword id=""APShard"">АД</> за кожнае парыраванне або ўхіленне.
+- У <keyword id=""Stance_Offensive"">Атакавальнай стойцы</> яна наносіць больш шкоды, але і атрымлівае больш.
+- У <keyword id=""Stance_Virtuose"">Віртуознай стойцы</> яна наносіць значна больш шкоды.
+- Пераход у любую з гэтых 3 стоек <img id=""Stance_Offensive""/><img id=""Stance_Defensive""/><img id=""Stance_Virtuose""/> таксама дае Маэлі 1 <keyword id=""APShard"">АД</>
+
+<Emphasis.Bold>Базавая атака</> ў <keyword id=""Stance_Offensive"">Атакавальнай стойцы</> або ў <keyword id=""Stance_Defensive"">Абарончай стойцы</> пераводзіць яе ў супрацьлеглую стойку.
+Калі Маэль пераходзіць у стойку, у якой ужо знаходзіцца, яна застаецца <keyword id=""Stance_Stanceless"">без стойкі</> — гэта не дае ні бонусаў, ні штрафаў.
+
+Мяняйце <Emphasis.Bold>стойкі</> без перапынку, каб выціснуць з яе навыкаў максімум.",
+CARD_MaelleUniqueMechanic_Title,b14e64cad2e6804c,Стойкі Маэлі,
+CARD_Merchants_Description,db5c9babb22c5b03,"<Emphasis.Bold>Жэстралі-гандляры</> вандруюць па свеце і прапануюць рэдкія і магутныя артэфакты ў абмен на хрому.
+
+Аднак найлепшыя тавары яны трымаюць толькі для наймацнейшых ваяроў.
+
+Уразіце гандляра, <Emphasis.Bold>перамогшы яго ў двубоі</>, і ён адкрые вам свой сакрэтны асартымент.",
+CARD_Merchants_Title,5909e90a0f61630e,Гандляры,
+CARD_MonocoPostTuto_Description,495a3f10401ab8fc,"Вы толькі што перамаглі пілігрыма і забралі яго нагу — цяпер Манако можа вывучыць навык <Emphasis.Bold>Лячэнне пілігрыма</>.
+
+Адкрыйце меню навыкаў, каб экіпіраваць <Emphasis.Bold>новы навык</> Манако.",
+CARD_MonocoPostTuto_Title,c7368d3018dab642,Неўронавыя навыкі Манако,
+CARD_MonocoSkillLearning_Description,7b4232136d53584c,"Манако збірае ногі неўронаў, калі <Emphasis.Bold>ў момант іх гібелі ён у атрадзе</>.
+
+Ворагі, ногі якіх можна забраць, маюць значок <img id=""MonocoCaptureIcon""/> побач са шкалой здароўя.
+
+Перамога над імі дазволіць Манако <Emphasis.Bold>вывучыць навык гэтага неўрона</>.
+
+Цяпер Звярынае кола стаіць на <keyword id=""MonocoMask_Caster"">Чарадзейскай масцы</>
+У Манако пакуль няма <keyword id=""MonocoMask_Caster"">чарадзейскіх навыкаў</>, але перамога над пілігрымам адкрые адзін з іх.",
+CARD_MonocoSkillLearning_Title,c7368d3018dab642,Неўронавыя навыкі Манако,
+CARD_MonocoSkills_Description,24e330cee23d23a8,"Стартавыя навыкі Манако — <Emphasis.Bold>Комба шалье</> і <Emphasis.Bold>Удары сталакта</>.
+
+Звярынае кола стаіць на <keyword id=""MonocoMask_Heavy"">Цяжкай масцы</>, таму <Emphasis.Bold>Удары сталакта</> ўзмоцненыя і наносяць дадатковую шкоду.
+
+Ужывіце навык <Emphasis.Bold>Удары сталакта</>, каб пасунуць стрэлку Звярынага кола на 4 маскі наперад.",
+CARD_MonocoSkills_Title,f9dd6931d69494a0,Звярынае кола Манако,
+CARD_MonocoUniqueMechanic_Description,02e7b6c624d09f64,"Навыкі Манако пасоўваюць стрэлку <Emphasis.Bold>Звярынага кола</> наперад.
+
+Кожная маска на коле ўзмацняе пэўныя навыкі. <keyword id=""MonocoMask_Almighty"">Усемагутная маска</> ўзмацняе ўсе навыкі.
+
+Узмоцненыя навыкі мацнейшыя або атрымліваюць дадатковыя эфекты.",
+CARD_MonocoUniqueMechanic_Title,f9dd6931d69494a0,Звярынае кола Манако,
+CARD_PaintCage_Description,36f890abaced4a9c,"У фарбавых клетках ляжыць рэдкая здабыча. Каб адамкнуць клетку, знайдзіце 3 яе замкі і стрэльце ў іх.",
+CARD_PaintCage_Title,8bc4169d0aaf4c3e,Фарбавая клетка,
+CARD_ParryCounter_Description,5624083c659cc783,"Калі парыраваць кожнае трапленне варожай атакі, вы правядзеце магутную <Emphasis.Bold>контратаку</>.
+
+Націсніце <input enhancedaction=""IA_Battle_Defense_Parry"" context=""IMC_BattleDefense""/>, каб парыраваць.",
+CARD_ParryCounter_Title,a78cfdf4acfc2942,Контратака,
+CARD_Petank_Description,e8a7b981e2ca5448,"Падчас даследавання вам могуць трапіцца петанкі. У адрозненне ад іншых неўронаў, петанкі ўцякаюць і стараюцца пазбегнуць сустрэчы з вамі.
+
+Але калі вам удасца ўступіць з імі ў бой і перамагчы, вы атрымаеце багатую ўзнагароду.",
+CARD_Petank_Title,0c1347b840fe46c3,Петанк,
+CARD_Pictos_Description,0855260adc766550,"<Emphasis.Bold>Пікто</> можна экіпіраваць, каб павысіць характарыстыкі персанажа. Пікто вышэйшага ўзроўню даюць лепшыя характарыстыкі.
+
+Яны таксама даюць пасіўныя эфекты — <Emphasis.Bold>люміны</>.",
+CARD_Pictos_Title,b7004b85948d7926,Пікто,
+CARD_PictosMenu_1_Description,58ff16741dd69552,"У гэтым меню можна паглядзець спіс даступных <Emphasis.Bold>пікто</> і змяніць экіпіраваныя <Emphasis.Bold>пікто</> персанажа.
+
+<Emphasis.Bold>Пікто</> — важная частка <Emphasis.Bold>рыштунку</>.",
+CARD_PictosMenu_1_Title,b7004b85948d7926,Пікто,
+CARD_PictosMenu_2_Description,d3429a028f0d9718,"Тут паказаны экіпіраваныя <Emphasis.Bold>пікто</>.
+Кожны персанаж можа мець <Emphasis.Bold>3 экіпіраваныя пікто</> адначасова.
+
+Два персанажы не могуць адначасова экіпіраваць адно і тое ж пікто.",
+CARD_PictosMenu_2_Title,b7004b85948d7926,Пікто,
+CARD_PictosMenu_3_Description,1ba00f533c17d66f,Спіс пікто можна сартаваць гэтымі спосабамі.,
+CARD_PictosMenu_3_Title,b7004b85948d7926,Пікто,
+CARD_PictosMenu_4_Description,8b927c1110524dc6,"Пасля <Emphasis.Bold>чатырох перамог у баях</> з экіпіраваным пікто вы яго <Emphasis.Bold>асвоіце</>.
+
+Кожнае пікто мае ўнікальны <Emphasis.Bold>пасіўны эфект</> — <Emphasis.Bold>люміну</>.
+
+Асвоіўшы пікто, вы зможаце <Emphasis.Bold>актываваць яго люміну, не экіпіруючы само пікто</>.",
+CARD_PictosMenu_4_Title,b7004b85948d7926,Пікто,
+CARD_QTE_Description,ac93bce86ce80769,"Калі націснуць <input enhancedaction=""IA_Battle_QTE"" context=""IMC_Battle_QTE""/> у патрэбны момант, эфект навыку ўзмоцніцца (больш шкоды або дадатковыя бонусы).
+
+Трапце ў момант «Ідэальна», каб эфект быў яшчэ мацнейшы.",
+CARD_QTE_Title,aa2eccd7649cbb2d,QTE,"абрэвіятура лацінкай, як у ru; у апісаннях — «хуткія падзеі (QTE)»"
+CARD_ScielApplyForetell_Description,d13f645105336c12,"Стартавыя навыкі Сіэлі — <Emphasis.Bold>Засяроджанае прадказанне</> і <Emphasis.Bold>Разрэз змроку</>.
+
+<Emphasis.Bold>Засяроджанае прадказанне</> накладае 5 <keyword id=""Foretell"">прадказанняў</> і стварае 1 <keyword id=""Foretell_Sun"">сонечны зарад</>
+
+Пачніце з навыку <Emphasis.Bold>Засяроджанае прадказанне</>, каб накласці <keyword id=""Foretell"">прадказанні</> і атрымаць 1 <keyword id=""Foretell_Sun"">сонечны зарад</>",
+CARD_ScielApplyForetell_Title,06f41f3f99d8ffc0,Прадказанне Сіэлі,
+CARD_ScielConsumeForetell_Description,dffa7b5f041cf41a,"<Emphasis.Bold>Засяроджанае прадказанне</> дало 1 <keyword id=""Foretell_Sun"">сонечны зарад</> і наклала 5 прадказанняў.
+
+Пакуль актыўны <keyword id=""Foretell_Sun"">сонечны</> або <keyword id=""Foretell_Moon"">месяцовы зарад</>, Сіэль атрымлівае дадатковыя эфекты:
+
+<keyword id=""Foretell_Sun"">Сонечны зарад</>: +1 <keyword id=""APShard"">АД</> за кожнае паглынутае <keyword id=""Foretell"">прадказанне</>.
+<keyword id=""Foretell_Moon"">Месяцовы зарад</>: +1 <keyword id=""APShard"">АД</> за кожнае накладзенае <keyword id=""Foretell"">прадказанне</>.",
+CARD_ScielConsumeForetell_Title,06f41f3f99d8ffc0,Прадказанне Сіэлі,
+CARD_ScielGrimPrediction_Description,43607b94319a8508,"<Emphasis.Bold>Разрэз змроку</> паглынае ўсе прадказанні на мэце, каб нанесці больш шкоды. Ён таксама стварае 1 <keyword id=""Foretell_Moon"">месяцовы зарад</>
+
+<Emphasis.Bold>Засяроджанае прадказанне</> наклала на цэль 5 прадказанняў. Паколькі ў Сіэлі ўжо ёсць 1 <keyword id=""Foretell_Sun"">сонечны зарад</>, <Emphasis.Bold>Разрэз змроку</> верне ёй 5 <keyword id=""APShard"">АД</>
+
+Ужывіце <Emphasis.Bold>Разрэз змроку</>, каб паглынуць прадказанні, атрымаць 5 <keyword id=""APShard"">АД</> і стварыць 1 <keyword id=""Foretell_Moon"">месяцовы зарад</>",
+CARD_ScielGrimPrediction_Title,06f41f3f99d8ffc0,Прадказанне Сіэлі,
+CARD_ScielTwilight_Description,e42c9663e3288dc8,"Калі ў пачатку ходу ў Сіэлі ёсць і <keyword id=""Foretell_Moon"">месяцовы</>, і <keyword id=""Foretell_Sun"">сонечны</> зарад, яна паглынае іх і ўваходзіць у <keyword id=""Foretell_Twilight"">змрок</> на 2 ходы.
+
+У <keyword id=""Foretell_Twilight"">змроку</>:
+
+- Сіэль накладае ўдвая больш прадказанняў.
+- Максімальная колькасць прадказанняў на адным ворагу павялічваецца з 10 да 20.
+- Шкода павялічваецца ў залежнасці ад колькасці паглынутых <keyword id=""Foretell_Sun"">сонечных</> і <keyword id=""Foretell_Moon"">месяцовых</> зарадаў.
+
+Выкарыстоўвайце <keyword id=""Foretell_Twilight"">змрок</> як мага лепш, каб накласці больш прадказанняў і нанесці больш шкоды.",
+CARD_ScielTwilight_Title,06f41f3f99d8ffc0,Прадказанне Сіэлі,
+CARD_ScielUniqueMechanic_Battle_Description,071f0e6a6bb29377,"Сіэль можа накладаць на ворагаў і паглынаць <keyword id=""Foretell"">прадказанні</> (да 10 на аднаго ворага).
+
+Навыкі, якія накладаюць <keyword id=""Foretell"">прадказанні</>, ствараюць <keyword id=""Foretell_Sun"">сонечныя зарады</>.
+Навыкі, якія паглынаюць <keyword id=""Foretell"">прадказанні</>, ствараюць <keyword id=""Foretell_Moon"">месяцовыя зарады</>.",
+CARD_ScielUniqueMechanic_Description,0233c8b8276c87bd,"Некаторыя навыкі Сіэлі накладаюць на ворагаў <Emphasis.Bold>прадказанні</> (да 10 на аднаго ворага). Яны ствараюць <keyword id=""Foretell_Sun"">сонечныя зарады</>
+Іншыя навыкі могуць паглынаць накладзеныя прадказанні, каб узмацніць свой эфект. Яны ствараюць <keyword id=""Foretell_Moon"">месяцовыя зарады</>
+
+Калі ў Сіэлі ёсць <keyword id=""Foretell_Sun"">сонечныя</> і <keyword id=""Foretell_Moon"">месяцовыя зарады</>, яна паглынае ўсе зарады і ўваходзіць у <keyword id=""Foretell_Twilight"">змрок</>
+<keyword id=""Foretell_Twilight"">Змрок</> доўжыцца 2 ходы і дае такія эфекты:
+- павялічвае шкоду ў залежнасці ад колькасці паглынутых зарадаў
+- падвойвае прадказанні, накладзеныя навыкамі
+- павялічвае мяжу прадказанняў на аднаго ворага да 20",
+CARD_ScielUniqueMechanic_Title,06f41f3f99d8ffc0,Прадказанне Сіэлі,
+CARD_SecondParry_Description,f028bccb47c43137,"Націсніце <input enhancedaction=""IA_Battle_Defense_Parry"" context=""IMC_BattleDefense""/>, каб парыраваць зноў.",
+CARD_SecondParry_Title,e5567f841f437ac9,Парыраванне,
+CARD_Shields_Description,b8650bce1fb4d07f,"Некаторыя ворагі маюць <keyword id=""Shield"">шчыты</>, якія іх абараняюць.
+
+Кожны <keyword id=""Shield"">шчыт</> цалкам блакуе адно трапленне.",
+CARD_Shields_Title,36786280d525703d,Шчыты,
+CARD_SkillCard_Description,a48548c0deebd01b,"На кнопках навыкаў ёсць розныя звесткі: назва, кошт у <keyword id=""APShard"">АД</> і апісанне эфекту.",
+CARD_SkillCard_Title,1d6c06896131604a,Картка навыку,
+CARD_SkillTree_1_Description,b83c1d3b1360ed60,"Кожны персанаж атрымлівае 1 ачко навыку за ўзровень. Ачкі можна выдаткаваць на вывучэнне новых навыкаў.
+
+Кожны навык каштуе розную колькасць ачкоў навыкаў.
+
+Навык можна вывучыць, толькі калі ён суседнічае з ужо вывучанымі.",
+CARD_SkillTree_1_Title,530099fe5a98705f,Дрэва навыкаў,
+CARD_SkillTree_2_Description,23e8eddcef8c6beb,"З дапамогай рэтушы можна скінуць дрэва навыкаў персанажа.
+Усе навыкі (акрамя стартавых) будуць забытыя, а ачкі навыкаў вернуцца для новага размеркавання.",
+CARD_SkillTree_2_Title,530099fe5a98705f,Дрэва навыкаў,
+CARD_SkillTree_3_Description,e621afb44ca7bba3,Можна хутка пераключацца паміж усімі персанажамі атрада.,
+CARD_SkillTree_3_Title,530099fe5a98705f,Дрэва навыкаў,
+CARD_SkillWheel_Description,f04079d60db1d337,"<keyword id=""APShard"">АД</> персанажа можна выдаткоўваць на навыкі.
+
+Кожны персанаж можа мець да 6 экіпіраваных навыкаў.
+
+Паспрабуйце ўжыць навык.",
+CARD_SkillWheel_Description_Basics,1380a1650df8b203,"<keyword id=""APShard"">АД</> персанажа можна выдаткоўваць на навыкі.
+
+Кожны персанаж можа мець да 6 экіпіраваных навыкаў.",
+CARD_SkillWheel_Title,a923381f32006170,Кола навыкаў,
+CARD_StatusEffect_Barbapapa_Description,8aa8113c04732bfc,За кожнае накладанне цукровай ваты шкода ад наступнага траплення навыкам або атакай зніжаецца да 1.,
+CARD_StatusEffect_Barbapapa_Title,1fbc5203c4f870a2,Цукровая вата,
+CARD_StatusEffect_Berserk_Description,399613f874d69d25,"Берсерк — стан, які кожны ход павялічвае шкоду персанажа.
+
+Назапашваецца да 12 разоў, кожнае накладанне павялічвае шкоду на 5%.",
+CARD_StatusEffect_Berserk_Title,08bd7cbf4b138e67,Берсерк,
+CARD_StatusEffect_Blight_Description,d6821388ccf0c1ce,"Гніль — стан, які зніжае максімальнае здароўе персанажа.
+
+Можна атрымаць некалькі накладанняў гнілі. Кожнае зніжае максімальнае здароўе на 10%.",
+CARD_StatusEffect_Blight_Title,f4ba436410ceedd1,Гніль,
+CARD_StatusEffect_Bound_Description,05ae77f0ad94a4f0,"Путы — стан, які не дае персанажу ўхіляцца.",
+CARD_StatusEffect_Bound_Title,d06cc9afdf7a5bed,Путы,
+CARD_StatusEffect_Burn_Description,6528524c02c636ce,"Апёк — стан, які наносіць шкоду ў пачатку ходу персанажа.
+
+Можна атрымаць некалькі апёкаў адразу — гэта павялічвае шкоду ад апёку.",
+CARD_StatusEffect_Burn_Title,926c5b4314047434,Апёк,
+CARD_StatusEffect_Charm_Description,3967382bea559fde,"Чары — стан, які не дае персанажу хадзіць.
+Замест гэтага персанаж атакуе аднаго са сваіх саюзнікаў.",
+CARD_StatusEffect_Charm_Title,cb202ce740ea23b0,Чары,
+CARD_StatusEffect_Cursed_Description,8be4492c357632aa,"Праклён — стан, які забівае персанажа, калі сканчаецца яго дзеянне.",
+CARD_StatusEffect_Cursed_Title,05816dcff51e5d1f,Праклён,
+CARD_StatusEffect_Defenseless_Description,581a7da57753015a,"Безабароннасць — аслабленне, якое павялічвае атрыманую персанажам шкоду на 25%.",
+CARD_StatusEffect_Defenseless_Title,1fb7e8c07d300297,Безабароннасць,
+CARD_StatusEffect_Dizzy_Description,381aee9cab1ba2a9,"Галавакружэнне — стан, які перашкаджае персанажу прыцэльвацца.",
+CARD_StatusEffect_Dizzy_Title,1a216279f69d14c9,Галавакружэнне,
+CARD_StatusEffect_Exhaust_Description,0842f4e52446d220,"Знясіленне — стан, які не дае персанажу атрымліваць <keyword id=""APShard"">АД</> з любых крыніц.",
+CARD_StatusEffect_Exhaust_Title,a51ee30495b32b91,Знясіленне,
+CARD_StatusEffect_Freeze_Description,d36a116d76a122f0,"Замарозка — стан, які не дае персанажу хадзіць некалькі ходаў.
+
+Замарозка знікае, калі персанаж атрымлівае шкоду.",
+CARD_StatusEffect_Freeze_Title,509b1035c55fa2eb,Замарозка,
+CARD_StatusEffect_Inverted_Description,0a45cfbc12410db4,"Інверсія — стан, які не дае лячыць персанажа.
+
+Калі персанажа ў інверсіі лечаць, ён замест гэтага атрымлівае шкоду.",
+CARD_StatusEffect_Inverted_Title,7a2f99b751adea95,Інверсія,
+CARD_StatusEffect_Marked_Description,aec4a8f3e0f0fef2,"Метка — стан, які павялічвае наступную шкоду, атрыманую персанажам, на 50%.
+
+Метка дзейнічае толькі на адно трапленне.",
+CARD_StatusEffect_Marked_Title,d7cda0ca2c8586e5,Метка,
+CARD_StatusEffect_Powerful_Description,c748e0a78cbd9e14,"Моц — узмацненне, якое павялічвае шкоду персанажа на 25%.",
+CARD_StatusEffect_Powerful_Title,ef338400bdd199a7,Моц,
+CARD_StatusEffect_Powerless_Description,9d075ac6f72140c8,"Бяссілле — аслабленне, якое зніжае шкоду персанажа на 20%.",
+CARD_StatusEffect_Powerless_Title,b4dc000f0bcabc24,Бяссілле,
+CARD_StatusEffect_Rage_Description,3da26793e6990bd1,"Лютасць — стан, які прымушае персанажа хадзіць двойчы запар.",
+CARD_StatusEffect_Rage_Title,110049cc8ca88c81,Лютасць,
+CARD_StatusEffect_Regen_Description,1e0f23f5d3feabd8,"Рэгенерацыя — узмацненне, якое ў пачатку ходу лечыць персанажа на 10% яго максімальнага здароўя.",
+CARD_StatusEffect_Regen_Title,ab98e5d7e5cda3be,Рэгенерацыя,
+CARD_StatusEffect_Rush_Description,e2b813431fab05ee,"Паскарэнне — узмацненне, якое павялічвае хуткасць персанажа на 33%.",
+CARD_StatusEffect_Rush_Title,34ebcd9fcba8b656,Паскарэнне,
+CARD_StatusEffect_Shell_Description,49768c4864993a65,"Панцыр — узмацненне, якое памяншае атрыманую персанажам шкоду на 20%.",
+CARD_StatusEffect_Shell_Title,a733285486d54383,Панцыр,
+CARD_StatusEffect_Silence_Description,0f3fd6bbf80bc923,"Немата — стан, які не дае персанажу ўжываць навыкі.",
+CARD_StatusEffect_Silence_Title,6c61fe498281f421,Немата,
+CARD_StatusEffect_Slow_Description,3f49f543f9b5797d,"Запаволенне — аслабленне, якое зніжае хуткасць персанажа на 25%.",
+CARD_StatusEffect_Slow_Title,4b2bebbf33aeb7ae,Запаволенне,
+CARD_StatusEffect_Stun_Description,46dca58a395a0347,"Аглушэнне — стан, які не дае персанажу хадзіць.",
+CARD_StatusEffect_Stun_Title,4b63b96ae5c589ab,Аглушэнне,
+CARD_Targeting_Description,450744665b29b52a,Пры выбары цэлі можна змяніць або пацвердзіць цэль бягучага дзеяння.,
+CARD_Targeting_Title,dfa4ae555e8f2e61,Выбар цэлі,
+CARD_Timeline_Description,c3bdd7d9148c30e0,Персанажы ходзяць па чарзе. Парадак хадоў паказвае шкала «Чарга хадоў» злева.,
+CARD_Timeline_Title,9dcff98e275f0cb9,Чарга хадоў,
+CARD_VersoUniqueMechanic_Description,80f86f18ac12be3c,"Версо атрымлівае <Emphasis.Bold>дасканаласць</> кожны раз, калі наносіць шкоду, парыруе або ўхіляецца.
+
+Чым вышэйшы ранг дасканаласці, тым больш шкоды ён наносіць. Некаторыя навыкі на пэўных рангах дасканаласці маюць дадатковыя эфекты.
+
+Любая атрыманая шкода адбірае 1 ранг дасканаласці (раз за ход ворага).",
+CARD_VersoUniqueMechanic_Title,54bb4966a92ccb93,Дасканаласць Версо,
+CARD_Weapons_Description,1333c620029d09ba,"Зброя — галоўная крыніца <Emphasis.Bold>сілы атакі</>.
+
+Пасіўныя эфекты зброі <Emphasis.Bold>нельга вывучыць як люміну</>, і яны дзейнічаюць, толькі калі зброя экіпіравана.
+
+Акрамя таго, <Emphasis.Bold>шкода зброі залежыць ад некаторых вашых параметраў</>.
+Напрыклад, калі зброя залежыць ад спрыту, то чым больш спрыту ў персанажа, тым больш шкоды яна наносіць.
+Сілу гэтай залежнасці паказвае літара — ад D да S.",
+CARD_Weapons_Title,aafc7b0e9b9e48bd,Зброя,
+CARD_WeaponUpgrade_Description,803f510eefed7a82,"Куратар можа <Emphasis.Bold>паляпшаць зброю</>.
+
+Спіс даступнай зброі бягучага персанажа паказаны злева.
+
+Яго можна сартаваць па сіле, па ўзроўні або па алфавіце.",
+CARD_WeaponUpgrade_Title,ca56105c68ec1d90,Паляпшэнне зброі,

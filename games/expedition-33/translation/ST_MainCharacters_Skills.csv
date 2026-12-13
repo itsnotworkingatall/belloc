@@ -1,0 +1,1002 @@
+key,src_hash,bel,note
+Lune_CripplingTsunami_Description_Long,dde873a3ebb04ebe,"Наносіць усім ворагам сярэднюю шкоду <keyword id=""Element_Ice"">лёдам</>. 1 трапленне.
+Накладае <keyword id=""Buff_Slow"">запаволенне</> на 3 ходы.
+<keyword id=""Consume_Generic"">Паглынае</> <img id=""Stain_Earth""/><img id=""Stain_Lightning""/><img id=""Stain_Fire""/>, каб значна павялічыць шкоду.",
+Lune_CripplingTsunami_Description_Short,482ab7ec78a46a3e,"Сярэдняя шкода <keyword id=""Element_Ice"">лёдам</> усім ворагам. 1 трапленне.
+Накладае <keyword id=""Buff_Slow"">запаволенне</>
+<keyword id=""Consume_Generic"">Паглынае</> <img id=""Stain_Earth""/><img id=""Stain_Lightning""/><img id=""Stain_Fire""/>: значна павялічаная шкода.",
+Lune_CripplingTsunami_Name,87f8a54dbfe51fe1,Скоўвальнае цунамі,
+Lune_CrustalCrush_Description_Long,bd839b56ad0bfd14,"Наносіць адной мэце вялікую шкоду <keyword id=""Element_Earth"">зямлёй</> і <keyword id=""BreakDamage"">шкоду злому</>. 5 трапленняў.
+<keyword id=""Consume_Lightning"">Паглынае</> <img id=""Stain_Lightning""/><img id=""Stain_Lightning""/>: павялічаная шкода.",
+Lune_CrustalCrush_Description_Short,1e594acbcdfd989f,"Вялікая шкода <keyword id=""Element_Earth"">зямлёй</> і <keyword id=""BreakDamage"">шкода злому</>. 5 трапленняў.
+<keyword id=""Consume_Lightning"">Паглынае</> <img id=""Stain_Lightning""/><img id=""Stain_Lightning""/>: павялічаная шкода.",
+Lune_CrustalCrush_Name,9758a7543797d1b7,Раскол кары,
+Lune_Cure_Description_Long,8c81777047a10af3,"Здымае ўсе станы з выбранага саюзніка.
+<keyword id=""Consume_Ice"">Паглынае</> <img id=""Stain_Ice""/><img id=""Stain_Ice""/>, каб таксама даць 3 <keyword id=""APShard"">АД</>",
+Lune_Cure_Description_Short,3cc3d394b64c6da4,"Здымае ўсе станы з выбранага саюзніка.
+<keyword id=""Consume_Ice"">Паглынае</> <img id=""Stain_Ice""/><img id=""Stain_Ice""/>: дае 3 <keyword id=""APShard"">АД</>",
+Lune_Cure_Name,f22b5280088582f7,Ацаленне,
+Lune_Earthquake_Description_Long,6df8b52193e59594,"Наносіць усім ворагам невялікую шкоду <keyword id=""Element_Earth"">зямлёй</>. 1 трапленне.
+<keyword id=""Consume_Lightning"">Паглынае</> <img id=""Stain_Lightning""/>, каб павялічыць шкоду.",
+Lune_Earthquake_Description_Short,afd45de05814fdac,"Невялікая шкода <keyword id=""Element_Earth"">зямлёй</> усім ворагам. 1 трапленне.
+<keyword id=""Consume_Lightning"">Паглынае</> <img id=""Stain_Lightning""/>: павялічаная шкода.",
+Lune_Earthquake_Name,b44d382c76ec3afc,Уздым зямлі,
+Lune_EarthSpike_Description_Long,17a71f14753e03a5,"Наносіць адной мэце сярэднюю шкоду <keyword id=""Element_Earth"">зямлёй</>. 2 трапленні.
+Можа <keyword id=""Break"">зламаць</>
+<keyword id=""Consume_Generic"">Паглынае</> <img id=""Stain_Lightning""/><img id=""Stain_Ice""/><img id=""Stain_Fire""/>, каб значна павялічыць шкоду.",
+Lune_EarthSpike_Description_Short,de2a0737e56037f2,"Сярэдняя шкода <keyword id=""Element_Earth"">зямлёй</>. 2 трапленні.
+Можа <keyword id=""Break"">зламаць</>
+<keyword id=""Consume_Generic"">Паглынае</> <img id=""Stain_Lightning""/><img id=""Stain_Ice""/><img id=""Stain_Fire""/>: значна павялічаная шкода.",
+Lune_EarthSpike_Name,e9d9e09ac2a9c3b2,Абвал,
+Lune_Electrify_Description_Long,fe14d9e7004b32ec,"Наносіць адной мэце невялікую шкоду <keyword id=""Element_Lightning"">маланкай</>. 3 трапленні.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> дадаюць яшчэ адно трапленне.
+<keyword id=""Consume_Fire"">Паглынае</> <img id=""Stain_Fire""/>, каб стварыць адну пляму святла<img id=""Stain_Light""/>",
+Lune_Electrify_Description_Short,4db7ac93b944e64f,"Невялікая шкода <keyword id=""Element_Lightning"">маланкай</>. 3 трапленні.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> дадаюць яшчэ адно трапленне.
+<keyword id=""Consume_Fire"">Паглынае</> <img id=""Stain_Fire""/>, каб стварыць адну пляму святла<img id=""Stain_Light""/>",
+Lune_Electrify_Name,57e2f2d0448c8c8e,Электрызацыя,
+Lune_ElementalGenesis_Description_Long,2817653eeb0fc524,"Наносіць усім ворагам велізарную шкоду. 8 трапленняў.
+Кожнае трапленне наносіць шкоду выпадковай стыхіяй.
+Можна ўжыць толькі з <img id=""Stain_Lightning""/><img id=""Stain_Earth""/><img id=""Stain_Fire""/><img id=""Stain_Ice""/>",
+Lune_ElementalGenesis_Description_Short,108b66c458c56ed9,"Велізарная шкода ўсім ворагам. 8 трапленняў.
+Кожнае трапленне наносіць шкоду выпадковай стыхіяй.
+Можна ўжыць толькі з <img id=""Stain_Lightning""/><img id=""Stain_Earth""/><img id=""Stain_Fire""/><img id=""Stain_Ice""/>",
+Lune_ElementalGenesis_Name,f58efd8c712c5754,Нараджэнне стыхій,
+Lune_ElementalTrick_Description_Long,2bab9fca7e2562ae,"Наносіць адной мэце невялікую шкоду <keyword id=""Element_Ice"">лёдам</>, <keyword id=""Element_Fire"">агнём</>, <keyword id=""Element_Lightning"">маланкай</> і <keyword id=""Element_Earth"">зямлёй</>. 4 трапленні.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> ствараюць адпаведную пляму.",
+Lune_ElementalTrick_Description_Short,527b15aac08100e4,"Невялікая шкода <keyword id=""Element_Ice"">лёдам</>, <keyword id=""Element_Fire"">агнём</>, <keyword id=""Element_Lightning"">маланкай</> і <keyword id=""Element_Earth"">зямлёй</>. 4 трапленні.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> ствараюць адпаведную пляму.",
+Lune_ElementalTrick_Name,0b7c145e3aedbc13,Стыхійны фокус,
+Lune_FireRage_Description_Long,7c12e11bc4a19d90,"Кожны ход наносіць усім ворагам усё большую шкоду <keyword id=""Element_Fire"">агнём</>, пакуль Люнэ не атрымае шкоду.
+Калі навык перапынены, Люнэ становіцца аглушанай.
+<keyword id=""Consume_Ice"">Паглынае</> <img id=""Stain_Ice""/><img id=""Stain_Ice""/>: павялічаная шкода.",
+Lune_FireRage_Description_Short,7c12e11bc4a19d90,"Кожны ход наносіць усім ворагам усё большую шкоду <keyword id=""Element_Fire"">агнём</>, пакуль Люнэ не атрымае шкоду.
+Калі навык перапынены, Люнэ становіцца аглушанай.
+<keyword id=""Consume_Ice"">Паглынае</> <img id=""Stain_Ice""/><img id=""Stain_Ice""/>: павялічаная шкода.",
+Lune_FireRage_Name,e629e8eaf718e6d5,Лютасць агню,
+Lune_HealingLight_Description_Long,6d6038adb5302861,"<keyword id=""Heal"">Лечыць</> выбранага саюзніка на 30-50% здароўя і здымае станы.
+<keyword id=""Consume_Earth"">Паглынае</> <img id=""Stain_Earth""/> <img id=""Stain_Earth""/>: каштуе 0 <keyword id=""APShard"">АД</>",
+Lune_HealingLight_Description_Short,6f18f5b93c90ee9f,"<keyword id=""Heal"">Лечыць</> выбранага саюзніка на 30-50% здароўя і здымае станы.
+<keyword id=""Consume_Earth"">Паглынае</> <img id=""Stain_Earth""/><img id=""Stain_Earth""/>: каштуе 0 <keyword id=""APShard"">АД</>",
+Lune_HealingLight_Name,260317ba6b0851c6,Гаючае святло,
+Lune_Hell_Description_Long,2f2fe43ec6e1c331,"Наносіць усім ворагам вельмі вялікую шкоду <keyword id=""Element_Fire"">агнём</>, якая накладае 5 <keyword id=""StatusEffect_Burn"">апёкаў</> за кожнае трапленне. 2 трапленні.
+Пры няўдачы наносіць шкоду самой Люнэ.
+<keyword id=""Consume_Generic"">Паглынае</> <img id=""Stain_Ice""/><img id=""Stain_Earth""/><img id=""Stain_Lightning""/>: значна павялічаная шкода.",
+Lune_Hell_Description_Short,62d61a6b480a6074,"Вельмі вялікая шкода <keyword id=""Element_Fire"">агнём</> усім ворагам, якая накладае 5 <keyword id=""StatusEffect_Burn"">апёкаў</> за кожнае трапленне. 2 трапленні.
+Пры няўдачы наносіць шкоду самой Люнэ.
+<keyword id=""Consume_Generic"">Паглынае</> <img id=""Stain_Ice""/><img id=""Stain_Earth""/><img id=""Stain_Lightning""/>: значна павялічаная шкода.",
+Lune_Hell_Name,8d586f8b60df1ad7,Пекла,
+Lune_IceGust_Description_Long,e09b7e3840c0d466,"Наносіць адной мэце сярэднюю шкоду <keyword id=""Element_Ice"">лёдам</> і <keyword id=""Buff_Slow"">запавольвае</> яе. 1 трапленне.
+<keyword id=""Consume_Earth"">Паглынае</> <img id=""Stain_Earth""/>, каб нанесці больш шкоды.",
+Lune_IceGust_Description_Short,d36b2dfb32ab29d8,"Сярэдняя шкода <keyword id=""Element_Ice"">лёдам</>. <keyword id=""Buff_Slow"">Запавольвае</> цэль. 1 трапленне.
+<keyword id=""Consume_Earth"">Паглынае</> <img id=""Stain_Earth""/>: павялічаная шкода.",
+Lune_IceGust_Name,aa8b3e29151ddb00,Ледзяная дзіда,
+Lune_Immolation_Description_Long,cbeb1c4598b2d531,"Наносіць адной мэце невялікую шкоду <keyword id=""Element_Fire"">агнём</> і накладае 3 <keyword id=""StatusEffect_Burn"">апёкі</>. 1 трапленне.
+Накладае яшчэ 2 <keyword id=""StatusEffect_Burn"">апёкі</>, калі цэль <keyword id=""StatusEffect_Mark"">пазначаная</>
+<keyword id=""Consume_Ice"">Паглынае</> <img id=""Stain_Ice""/>, каб павялічыць шкоду.",
+Lune_Immolation_Description_Short,0ca5a5a25eec4252,"Невялікая шкода <keyword id=""Element_Fire"">агнём</>, якая накладае 3 <keyword id=""StatusEffect_Burn"">апёкі</>. 1 трапленне.
+<img id=""StatusEffect_Mark""/>: накладае яшчэ 2 <keyword id=""StatusEffect_Burn"">апёкі</>
+<keyword id=""Consume_Ice"">Паглынае</> <img id=""Stain_Ice""/>: павялічаная шкода.",
+Lune_Immolation_Name,913ae163503ad752,Спапяленне,
+Lune_LightningDance_Description_Long,4506ef708656c7fd,"Наносіць адной мэце вельмі вялікую шкоду <keyword id=""Element_Lightning"">маланкай</>. 6 трапленняў.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> дадаюць яшчэ адно трапленне.
+<keyword id=""Consume_Generic"">Паглынае</> <img id=""Stain_Earth""/><img id=""Stain_Ice""/><img id=""Stain_Fire""/>: значна павялічаная шкода.",
+Lune_LightningDance_Description_Short,9ce705467c981305,"Вельмі вялікая шкода <keyword id=""Element_Lightning"">маланкай</>. 6 трапленняў.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> дадаюць яшчэ адно трапленне.
+<keyword id=""Consume_Generic"">Паглынае</> <img id=""Stain_Earth""/><img id=""Stain_Ice""/><img id=""Stain_Fire""/>: значна павялічаная шкода.",
+Lune_LightningDance_Name,bc8667a674620a57,Танец маланак,
+Lune_Mayhem_Description_Long,747c7923795b50c0,"Паглынае ўсе плямы<img id=""Stain_Generic""/> і наносіць мэце вялікую стыхійную шкоду.
+Можа <keyword id=""Break"">зламаць</>, калі паглынуты 4 плямы.",
+Lune_Mayhem_Description_Short,9cdf64757c3d0ea6,"<keyword id=""Consume_Generic"">Паглынае</> ўсе плямы<img id=""Stain_Generic""/> і наносіць мэце вялікую стыхійную шкоду.
+Можа <keyword id=""Break"">зламаць</>, калі паглынуты 4 плямы.",
+Lune_Mayhem_Name,f3612c1978492809,Хаос,
+Lune_Rebirth_Description_Long,64c071009b0a2ec8,"Ажыўляе саюзніка з 30-70% здароўя і 2 дадатковымі <keyword id=""APShard"">АД</>
+<keyword id=""Consume_Lightning"">Паглынае</> <img id=""Stain_Lightning""/><img id=""Stain_Lightning""/><img id=""Stain_Lightning""/>: каштуе 0 <keyword id=""APShard"">АД</>",
+Lune_Rebirth_Description_Short,fcfc9e5e80e5b92f,"Ажыўляе саюзніка з 30-70% здароўя і +2 <keyword id=""APShard"">АД</>
+<keyword id=""Consume_Lightning"">Паглынае</> <img id=""Stain_Lightning""/><img id=""Stain_Lightning""/><img id=""Stain_Lightning""/>: каштуе 0 <keyword id=""APShard"">АД</>",
+Lune_Rebirth_Name,5a9307f8e7923872,Адраджэнне,
+Lune_Revitalization_Description_Long,a455644372e2392c,"<keyword id=""Heal"">Лечыць</> 1-3 саюзнікаў на 40-60% здароўя.
+<keyword id=""Consume_Fire"">Паглынае</> <img id=""Stain_Fire""/><img id=""Stain_Fire""/><img id=""Stain_Fire""/>, каб таксама накласці <keyword id=""Buff_Regen"">рэгенерацыю</>, якая лечыць у пачатку ходу на працягу 3 хадоў.",
+Lune_Revitalization_Description_Short,3e432ce30356f41b,"<keyword id=""Heal"">Лечыць</> 1-3 саюзнікаў на 40-60% здароўя.
+<keyword id=""Consume_Fire"">Паглынае</> <img id=""Stain_Fire""/><img id=""Stain_Fire""/><img id=""Stain_Fire""/>: накладае <keyword id=""Buff_Regen"">рэгенерацыю</>",
+Lune_Revitalization_Name,15fc1daebbdc0738,Акрыянне,
+Lune_SkyBreak_Description_Long,f1087cb521605307,"Наносіць усім ворагам велізарную шкоду. 1 трапленне.
+Стыхія залежыць ад таго, якіх плям у Люнэ найбольш.
+Можа <keyword id=""Break"">зламаць</>",
+Lune_SkyBreak_Description_Short,3ebaa82ab773fd20,"Велізарная шкода ўсім ворагам. 1 трапленне.
+Стыхія залежыць ад таго, якіх плям у Люнэ найбольш.
+Можа <keyword id=""Break"">зламаць</>",
+Lune_SkyBreak_Name,5a41f4a12f2631bb,Раскол нябёс,
+Lune_StormCaller_Description_Long,3f31f6452263954f,"Усе ворагі атрымліваюць сярэднюю шкоду <keyword id=""Element_Lightning"">маланкай</> у канцы свайго ходу і невялікую шкоду <keyword id=""Element_Lightning"">маланкай</>, калі атрымліваюць шкоду.
+Працягласць: 3 ходы.
+<keyword id=""Consume_Fire"">Паглынае</> <img id=""Stain_Fire""/><img id=""Stain_Fire""/>, каб у канцы ходу маланка біла двойчы.",
+Lune_StormCaller_Description_Short,b06caa8dd52c955c,"Усе ворагі атрымліваюць сярэднюю шкоду <keyword id=""Element_Lightning"">маланкай</> у канцы ходу і невялікую шкоду <keyword id=""Element_Lightning"">маланкай</> пры атрыманні шкоды.
+<keyword id=""Consume_Fire"">Паглынае</> <img id=""Stain_Fire""/><img id=""Stain_Fire""/>: маланка б’е двойчы.",
+Lune_StormCaller_Name,bc2c59c818db8039,Покліч буры,
+Lune_Terraquake_Description_Long,330dd3f6314687f4,"Кожны ход наносіць усім ворагам невялікую шкоду <keyword id=""Element_Earth"">зямлёй</> і <keyword id=""BreakDamage"">шкоду злому</>.
+Таксама павялічвае ўсю атрыманую <keyword id=""Break"">шкоду злому</> на 50%.
+Працягласць: 3 ходы.
+<keyword id=""Consume_Lightning"">Паглынае</> <img id=""Stain_Lightning""/><img id=""Stain_Lightning""/>, каб павялічыць працягласць да 5 хадоў.",
+Lune_Terraquake_Description_Short,70cdf28e04c62abb,"Кожны ход наносіць усім ворагам невялікую шкоду <keyword id=""Element_Earth"">зямлёй</> і <keyword id=""BreakDamage"">шкоду злому</>.
+Таксама павялічвае атрыманую <keyword id=""Break"">шкоду злому</> на 50%.
+<keyword id=""Consume_Lightning"">Паглынае</> <img id=""Stain_Lightning""/><img id=""Stain_Lightning""/>: працягласць павялічваецца з 3 да 5 хадоў.",
+Lune_Terraquake_Name,06f28febca33db1e,Землятрус,
+Lune_ThermalTransfer_Description_Long,a215374022eb5315,"Наносіць адной мэце невялікую шкоду <keyword id=""Element_Ice"">лёдам</>. 2 трапленні.
+Дае 4 <keyword id=""APShard"">АД</>, калі цэль <keyword id=""StatusEffect_Burn"">у агні</>
+<keyword id=""Consume_Earth"">Паглынае</> <img id=""Stain_Earth""/><img id=""Stain_Earth""/>: ходзіць яшчэ раз.",
+Lune_ThermalTransfer_Description_Short,36386bc2a95353bd,"Невялікая шкода <keyword id=""Element_Ice"">лёдам</>. 2 трапленні. Дае 4 <keyword id=""APShard"">АД</>, калі цэль <keyword id=""StatusEffect_Burn"">у агні</>
+<keyword id=""Consume_Earth"">Паглынае</> <img id=""Stain_Earth""/><img id=""Stain_Earth""/>: ходзіць яшчэ раз.",
+Lune_ThermalTransfer_Name,f8467345d93f2cd3,Цеплаабмен,
+Lune_Thunderfall_Description_Long,d26f0b8b8b9cc430,"Наносіць выпадковым ворагам сярэднюю шкоду <keyword id=""Element_Lightning"">маланкай</>. 2-6 трапленняў.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> дадаюць яшчэ адно трапленне.
+<keyword id=""Consume_Fire"">Паглынае</> <img id=""Stain_Fire""/>, каб павялічыць шкоду.",
+Lune_Thunderfall_Description_Short,3c28b708785be378,"Сярэдняя шкода <keyword id=""Element_Lightning"">маланкай</> выпадковым ворагам. 2-6 трапленняў.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> дадаюць яшчэ адно трапленне.
+<keyword id=""Consume_Fire"">Паглынае</> <img id=""Stain_Fire""/>: павялічаная шкода.",
+Lune_Thunderfall_Name,988f2fd672cc84da,Громапад,
+Lune_TreeOfLife_Description_Long,2554f934b745e528,"Здымае ўсе станы і <keyword id=""Heal"">лечыць</> усіх саюзнікаў.",
+Lune_TreeOfLife_Description_Short,2554f934b745e528,"Здымае ўсе станы і <keyword id=""Heal"">лечыць</> усіх саюзнікаў.",
+Lune_TreeOfLife_Name,79d37739a63a9acb,Дрэва жыцця,
+Lune_Tremor_Description_Long,1c191a4ab95cf9f0,"Наносіць усім ворагам вялікую шкоду <keyword id=""Element_Earth"">зямлёй</>. 1 трапленне.
+Здымае ўсе <keyword id=""Shield"">шчыты</> ворагаў",
+Lune_Tremor_Description_Short,f9072b54d0bc45c4,"Вялікая шкода <keyword id=""Element_Earth"">зямлёй</> усім ворагам. 1 трапленне.
+Здымае ўсе <keyword id=""Shield"">шчыты</> ворагаў",
+Lune_Tremor_Name,12b9e407bcba8980,Штуршок,
+Lune_Typhoon_Description_Long,47a571ad46760c49,"У пачатку ходу наносіць усім ворагам вялікую шкоду <keyword id=""Element_Ice"">лёдам</> і <keyword id=""Heal"">лечыць</> саюзнікаў.
+<keyword id=""Consume_Earth"">Паглынае</> <img id=""Stain_Earth""/><img id=""Stain_Earth""/>: працягласць павялічваецца з 3 да 5 хадоў.",
+Lune_Typhoon_Description_Short,7a19c0f560ca93c0,"Вялікая шкода <keyword id=""Element_Ice"">лёдам</> усім ворагам і <keyword id=""Heal"">лячэнне</> саюзнікаў кожны ход.
+<keyword id=""Consume_Earth"">Паглынае</> <img id=""Stain_Earth""/><img id=""Stain_Earth""/>: працягласць павялічваецца з 3 да 5 хадоў.",
+Lune_Typhoon_Name,c3e110326e31ad6f,Тайфун,
+Lune_Wildfire_Description_Long,907e32d250b06dbc,"Наносіць усім ворагам сярэднюю шкоду <keyword id=""Element_Fire"">агнём</>. 1 трапленне.
+Накладае 3 <keyword id=""StatusEffect_Burn"">апёкі</>
+<keyword id=""Consume_Ice"">Паглынае</> <img id=""Stain_Ice""/><img id=""Stain_Ice""/>: павялічаная шкода.",
+Lune_Wildfire_Description_Short,8586950fd14ba5e4,"Рызыкоўная сярэдняя шкода <keyword id=""Element_Fire"">агнём</> усім ворагам. 1 трапленне.
+Накладае 3 <keyword id=""StatusEffect_Burn"">апёкі</>
+<keyword id=""Consume_Ice"">Паглынае</> <img id=""Stain_Ice""/><img id=""Stain_Ice""/>: павялічаная шкода.",
+Lune_Wildfire_Name,3e97c4c7a878394b,Лясны пажар,
+Maelle_BreakingRules_Description_Long,f1f69388cdd7a604,"Наносіць невялікую <keyword id=""Element_Physical"">фізічную</> шкоду адной мэце. 2 трапленні.
+Знішчае ўсе <keyword id=""Shield"">шчыты</> цэлі. Дае 1 <keyword id=""APShard"">АД</> за кожны знішчаны шчыт.
+Калі на мэце <keyword id=""Buff_Defenseless"">безабароннасць</>, ходзіць яшчэ раз.",
+Maelle_BreakingRules_Description_Short,c6b573dd84ca70da,"Невялікая <keyword id=""Element_Physical"">фізічная</> шкода. 2 трапленні.
+Знішчае <keyword id=""Shield"">шчыты</> і дае 1 <keyword id=""APShard"">АД</> за кожны шчыт.
+Калі на мэце <keyword id=""Buff_Defenseless"">безабароннасць</>, ходзіць яшчэ раз.",
+Maelle_BreakingRules_Name,4663af791b0a6495,Парушэнне правілаў,
+Maelle_BurningCanvas_Description_Long,919949c7fc8d7a49,"Наносіць вялікую шкоду <keyword id=""Element_Void"">пустэчай</> адной мэце. 5 трапленняў.
+Накладае 1 <keyword id=""StatusEffect_Burn"">апёк</> за кожнае трапленне. Шкода расце за кожны <keyword id=""StatusEffect_Burn"">апёк</> на мэце.",
+Maelle_BurningCanvas_Description_Short,6d645c39bdb08bfe,"Вялікая шкода <keyword id=""Element_Void"">пустэчай</> адной мэце. 5 трапленняў.
+Накладае 1 <keyword id=""StatusEffect_Burn"">апёк</> за кожнае трапленне. Шкода расце за кожны <keyword id=""StatusEffect_Burn"">апёк</> на мэце.",
+Maelle_BurningCanvas_Name,449cfac2262c88a2,Палатно ў агні,
+Maelle_Degagement_Description_Long,f1773df670ba6652,"Наносіць невялікую шкоду <keyword id=""Element_Fire"">агнём</> адной мэце. 1 трапленне.
+Цэль на 2 хады становіцца ўразлівай да <keyword id=""Element_Fire"">агню</>.",
+Maelle_Degagement_Description_Short,cc4fbe686a3ddd67,"Невялікая шкода <keyword id=""Element_Fire"">агнём</>. 1 трапленне.
+Цэль на 2 хады становіцца ўразлівай да <keyword id=""Element_Fire"">агню</>.",
+Maelle_Degagement_Name,c11756ac066c5491,Дэгажэ,"?: фехтавальны тэрмін dégagement (перавод зброі); транслітарацыя дзеля французскага каларыту, ru — «Высвобождение»"
+Maelle_Egide_Description_Long,27249129effa3a24,"На 2 хады бярэ на сябе шкоду, прызначаную саюзнікам.
+Пры атрыманні <keyword id=""Buff_Shell"">панцыра</> дзеянне падаўжаецца на 1 ход.",
+Maelle_Egide_Description_Short,09c15a5bce73648d,"На 2 хады бярэ на сябе шкоду, прызначаную саюзнікам.
+Пры атрыманні <keyword id=""Buff_Shell"">панцыра</> дзеянне падаўжаецца на 1 ход.",
+Maelle_Egide_Name,de308e1def3bba4f,Эгіда,
+Maelle_FencersFlurry_Description_Long,e4755e2405e25dba,"Наносіць сярэднюю шкоду ўсім ворагам. 1 трапленне.
+Выкарыстоўвае стыхію зброі.
+Накладае <keyword id=""Buff_Defenseless"">безабароннасць</> на 1 ход.",
+Maelle_FencersFlurry_Description_Short,a0026ac5848ecaef,"Сярэдняя шкода ({DynamicElement}) усім ворагам. 1 трапленне.
+Накладае <keyword id=""Buff_Defenseless"">безабароннасць</> на 1 ход.",
+Maelle_FencersFlurry_Name,76c09309ef9ae223,Фехтавальны шквал,
+Maelle_FireRise_Description_Long,ecd8ad40d6223092,"Наносіць невялікую <keyword id=""Element_Physical"">фізічную</> шкоду адной мэце. 1 трапленне.
+Пераходзіць у <keyword id=""Stance_Virtuose"">Віртуозную стойку</>, калі цэль <keyword id=""StatusEffect_Burn"">у агні</>.
+Аднаўляе ад 0 да 2 <keyword id=""APShard"">АД</>.",
+Maelle_FireRise_Description_Short,fcf018dd438699e6,"Невялікая <keyword id=""Element_Physical"">фізічная</> шкода. 1 трапленне.
+Пераходзіць у <keyword id=""Stance_Virtuose"">Віртуозную стойку</>, калі цэль <keyword id=""StatusEffect_Burn"">у агні</>.
+Аднаўляе 0-2 <keyword id=""APShard"">АД</>.",
+Maelle_FireRise_Name,51bc3d662c4a1c78,Хуткі крок,
+Maelle_FleuretFury_Description_Long,d0bcef435fff97a8,"Наносіць вялікую <keyword id=""Element_Physical"">фізічную</> шкоду адной мэце. 3 трапленні.
+Калі Маэль у <keyword id=""Stance_Virtuose"">Віртуознай стойцы</>, застаецца ў <keyword id=""Stance_Virtuose"">Віртуознай стойцы</>.
+Можа <keyword id=""Break"">зламаць</>.",
+Maelle_FleuretFury_Description_Short,26fd8e11a80dbf6c,"Вялікая <keyword id=""Element_Physical"">фізічная</> шкода. 3 трапленні.
+Калі Маэль у <keyword id=""Stance_Virtuose"">Віртуознай стойцы</>, застаецца ў <keyword id=""Stance_Virtuose"">Віртуознай стойцы</>.
+Можа <keyword id=""Break"">зламаць</>.",
+Maelle_FleuretFury_Name,38b9a35b5b32bfd5,Шал рапіры,
+Maelle_Gommage_Description_Long,47146e3890e17810,"Забівае слабыя цэлі.
+Астатнім наносіць велізарную шкоду <keyword id=""Element_Void"">пустэчай</>. 1 трапленне.",
+Maelle_Gommage_Description_Short,47146e3890e17810,"Забівае слабыя цэлі.
+Астатнім наносіць велізарную шкоду <keyword id=""Element_Void"">пустэчай</>. 1 трапленне.",
+Maelle_Gommage_Name,6c6208a52be49ab2,Гамаж,
+Maelle_GuardDown_Description_Long,d4a59a4f2da9cd85,"Накладае <keyword id=""Buff_Defenseless"">безабароннасць</> на ўсіх ворагаў на 3 хады.",
+Maelle_GuardDown_Description_Short,297d67b5f843d3c3,"Накладае <keyword id=""Buff_Defenseless"">безабароннасць</> на ўсіх ворагаў.",
+Maelle_GuardDown_Name,e1df44772bdd3f51,Без аховы,
+Maelle_GuardUp_Description_Long,e92f94b8b3082cd4,"Накладае на 1-3 саюзнікаў <keyword id=""Buff_Shell"">панцыр</>, які зніжае атрыманую шкоду, на 3 хады.",
+Maelle_GuardUp_Description_Short,e92f94b8b3082cd4,"Накладае на 1-3 саюзнікаў <keyword id=""Buff_Shell"">панцыр</>, які зніжае атрыманую шкоду, на 3 хады.",
+Maelle_GuardUp_Name,dce8d4319d1b60c3,Пад аховай,
+Maelle_GustaveSMemoire_Description_Long,0af0fbfc8473aeca,"Наносіць вялікую шкоду <keyword id=""Element_Lightning"">маланкай</> адной мэце. 8 трапленняў.
+Павялічаная шкода <keyword id=""StatusEffect_Mark"">пазначаным</> цэлям.
+Не здымае метку.",
+Maelle_GustaveSMemoire_Description_Short,27ec2c097bcadd09,"Вялікая шкода <keyword id=""Element_Lightning"">маланкай</>. 8 трапленняў.
+Павялічаная шкода <keyword id=""StatusEffect_Mark"">пазначаным</> цэлям.
+Не здымае метку.",
+Maelle_GustaveSMemoire_Name,73e09667186d0d92,Даніна Гюставу,
+Maelle_InvigoratingFire_Description_Long,7d70c03225beb81f,"Наносіць сярэднюю <keyword id=""Element_Physical"">фізічную</> шкоду адной мэце. 2 трапленні.
+Паглынае да 10 <keyword id=""StatusEffect_Burn"">апёкаў</>, каб павялічыць шкоду.",
+Maelle_InvigoratingFire_Description_Short,7860659dc0103d99,"Сярэдняя <keyword id=""Element_Physical"">фізічная</> шкода. 2 трапленні.
+Паглынае да 10 <keyword id=""StatusEffect_Burn"">апёкаў</>, каб павялічыць шкоду.",
+Maelle_InvigoratingFire_Name,5ff4daffa814af24,Узгаранне,
+Maelle_LastChance_Description_Long,22d2c61a4dc80ce1,"Зніжае ўласнае здароўе да 1, але цалкам аднаўляе <keyword id=""APShard"">АД</>.
+Пераходзіць у <keyword id=""Stance_Virtuose"">Віртуозную стойку</>.",
+Maelle_LastChance_Description_Short,22d2c61a4dc80ce1,"Зніжае ўласнае здароўе да 1, але цалкам аднаўляе <keyword id=""APShard"">АД</>.
+Пераходзіць у <keyword id=""Stance_Virtuose"">Віртуозную стойку</>.",
+Maelle_LastChance_Name,68b30892ae3a696e,Апошні шанец,
+Maelle_MezzoForte_Description_Long,8515a5bad495a096,"Зноў уваходзіць у бягучую стойку і дае 2-4 <keyword id=""APShard"">АД</>.",
+Maelle_MezzoForte_Description_Short,8515a5bad495a096,"Зноў уваходзіць у бягучую стойку і дае 2-4 <keyword id=""APShard"">АД</>.",
+Maelle_MezzoForte_Name,14a793233b822598,Мецо-фортэ,
+Maelle_MomentumStrike_Description_Long,2a1205411dd3c5f5,"Наносіць вялікую шкоду адной мэце. 1 трапленне.
+Выкарыстоўвае стыхію зброі.
+Павялічаная шкода <keyword id=""StatusEffect_Mark"">пазначаным</> цэлям.
+<keyword id=""Stance_Virtuose"">Віртуозная стойка</>: каштуе 4 <keyword id=""APShard"">АД</>.",
+Maelle_MomentumStrike_Description_Short,d08f43103c11ff47,"Вялікая шкода ({DynamicElement}). 1 трапленне.
+Павялічаная шкода <keyword id=""StatusEffect_Mark"">пазначаным</> цэлям.
+<keyword id=""Stance_Virtuose"">Віртуозная стойка</>: каштуе 4 <keyword id=""APShard"">АД</>.",
+Maelle_MomentumStrike_Name,2f594c0e95bc98c8,Імпульсны ўдар,
+Maelle_OffensiveSwitch_Description_Long,bd7eb9a7f3e22b29,"Наносіць невялікую шкоду адной мэце і накладае <keyword id=""Buff_Defenseless"">безабароннасць</> на 3 хады. 1 трапленне.
+Выкарыстоўвае стыхію зброі.",
+Maelle_OffensiveSwitch_Description_Short,dfbc24c5d494cfb5,"Невялікая шкода ({DynamicElement}). Накладае <keyword id=""Buff_Defenseless"">безабароннасць</>. 1 трапленне.",
+Maelle_OffensiveSwitch_Name,d1da638dcc195f29,Пераход у атаку,
+Maelle_Payback_Description_Long,b9bf53a5c80c1a51,"Наносіць вельмі вялікую <keyword id=""Element_Physical"">фізічную</> шкоду адной мэце. 1 трапленне.
+Кошт у <keyword id=""APShard"">АД</> змяншаецца за кожную атаку, парыраваную з мінулага ходу.
+Можа <keyword id=""Break"">зламаць</>.",
+Maelle_Payback_Description_Short,d74fd292ca7545ca,"Вельмі вялікая <keyword id=""Element_Physical"">фізічная</> шкода. 1 трапленне.
+Кошт у <keyword id=""APShard"">АД</> змяншаецца за кожную атаку, парыраваную з мінулага ходу.
+Можа <keyword id=""Break"">зламаць</>.",
+Maelle_Payback_Name,debb0b1b8f38af9c,Расплата,
+Maelle_Percee_Description_Long,5aaa02bc91ed1db9,"Наносіць сярэднюю <keyword id=""Element_Physical"">фізічную</> шкоду адной мэце. 1 трапленне.
+Павялічаная шкода <keyword id=""StatusEffect_Mark"">пазначаным</> цэлям.
+<keyword id=""Stance_Virtuose"">Віртуозная стойка</>: каштуе 2 <keyword id=""APShard"">АД</>.",
+Maelle_Percee_Description_Short,f4d9f77996fbedfe,"Сярэдняя <keyword id=""Element_Physical"">фізічная</> шкода. 1 трапленне.
+<img id=""StatusEffect_Mark""/>: павялічаная шкода.
+<keyword id=""Stance_Virtuose"">Віртуозная стойка</>: каштуе 2 <keyword id=""APShard"">АД</>.",
+Maelle_Percee_Name,7cbf2df6a5826980,Прарыў,
+Maelle_PhantomStrike_Description_Long,0e934b940b7e2eb6,"Наносіць вельмі вялікую шкоду <keyword id=""Element_Void"">пустэчай</> усім ворагам. 4 трапленні.
+Таксама дае +35% градыентнага зараду.",
+Maelle_PhantomStrike_Description_Short,2c3112d7e17985b7,"Вельмі вялікая шкода <keyword id=""Element_Void"">пустэчай</> усім ворагам. 4 трапленні.
+Таксама дае +35% градыентнага зараду.",
+Maelle_PhantomStrike_Name,43019a314ad72128,Прывідны ўдар,
+Maelle_PhoenixFlame_Description_Long,d869d4851c5c0726,"Накладае 10 <keyword id=""StatusEffect_Burn"">апёкаў</> на ўсіх ворагаў і ажыўляе ўсіх саюзнікаў з 50-70% здароўя.",
+Maelle_PhoenixFlame_Description_Short,d869d4851c5c0726,"Накладае 10 <keyword id=""StatusEffect_Burn"">апёкаў</> на ўсіх ворагаў і ажыўляе ўсіх саюзнікаў з 50-70% здароўя.",
+Maelle_PhoenixFlame_Name,6f9d99587d2f7208,Полымя фенікса,
+Maelle_Pyrolyse_Description_Long,26a3363216b7fc15,"Наносіць велізарную шкоду <keyword id=""Element_Fire"">агнём</> адной мэце. 3 трапленні.
+Накладае 5 <keyword id=""StatusEffect_Burn"">апёкаў</> за кожнае трапленне.
+<keyword id=""Stance_Offensive"">Атакавальная стойка</>: накладае яшчэ 2 <keyword id=""StatusEffect_Burn"">апёкі</> за кожнае трапленне.",
+Maelle_Pyrolyse_Description_Short,fba78d967adcd6b4,"Велізарная шкода <keyword id=""Element_Fire"">агнём</>. 3 трапленні.
+Накладае 5 <keyword id=""StatusEffect_Burn"">апёкаў</> за кожнае трапленне.
+<keyword id=""Stance_Offensive"">Атакавальная стойка</>: накладае яшчэ 2 <keyword id=""StatusEffect_Burn"">апёкі</> за кожнае трапленне.",
+Maelle_Pyrolyse_Name,ff08f2a0ac27e373,Піроліз,
+Maelle_RainOfFire_Description_Long,30ac80950aa68224,"Наносіць сярэднюю шкоду <keyword id=""Element_Fire"">агнём</> адной мэце. 2 трапленні.
+Накладае 3 <keyword id=""StatusEffect_Burn"">апёкі</> за кожнае трапленне.
+<keyword id=""Stance_Defensive"">Абарончая стойка</>: накладае яшчэ 2 <keyword id=""StatusEffect_Burn"">апёкі</> за кожнае трапленне.",
+Maelle_RainOfFire_Description_Short,6edacf22d252a926,"Сярэдняя шкода <keyword id=""Element_Fire"">агнём</>, накладае 3 <keyword id=""StatusEffect_Burn"">апёкі</> за кожнае трапленне. 2 трапленні.
+<img id=""Stance_Defensive""/>: накладае яшчэ 2 <keyword id=""StatusEffect_Burn"">апёкі</> за кожнае трапленне.",
+Maelle_RainOfFire_Name,7fb1f0e816b0e206,Вогненны дождж,
+Maelle_Revenge_Description_Long,3d157585a2ab3896,"Наносіць вялікую шкоду <keyword id=""Element_Fire"">агнём</> адной мэце. 1 трапленне.
+Шкода расце за кожны ўдар, атрыманы з мінулага ходу.
+Можа <keyword id=""Break"">зламаць</>.",
+Maelle_Revenge_Description_Short,163e4658b9775412,"Вялікая шкода <keyword id=""Element_Fire"">агнём</>. 1 трапленне.
+Шкода расце за кожны ўдар, атрыманы з мінулага ходу.
+Можа <keyword id=""Break"">зламаць</>.","EN Short: «this turn», Long: «since the previous turn» — звёў да Long (як RU), каб Short і Long не разыходзіліся"
+Maelle_Revenge_Name,631cb8a984d071a3,Помста,
+Maelle_Spark_Description_Long,198893174a2e7faf,"Наносіць невялікую шкоду <keyword id=""Element_Fire"">агнём</> адной мэце. 1 трапленне.
+Накладае 3 <keyword id=""StatusEffect_Burn"">апёкі</>.
+<keyword id=""Stance_Offensive"">Атакавальная стойка</>: накладае яшчэ 2 <keyword id=""StatusEffect_Burn"">апёкі</>.",
+Maelle_Spark_Description_Short,cefe5e388dbecba2,"Невялікая шкода <keyword id=""Element_Fire"">агнём</>. 1 трапленне.
+Накладае 3 <keyword id=""StatusEffect_Burn"">апёкі</>.
+<img id=""Stance_Offensive""/>: накладае яшчэ 2 <keyword id=""StatusEffect_Burn"">апёкі</>.",
+Maelle_Spark_Name,529bc3b07127ecb7,Іскра,
+Maelle_Stendhal_Description_Long,46d9795084cf471e,"Наносіць велізарную шкоду <keyword id=""Element_Void"">пустэчай</> адной мэце. 1 трапленне.
+Здымае з сябе <keyword id=""Shield"">шчыты</> і накладае на сябе <keyword id=""Buff_Defenseless"">безабароннасць</>.",
+Maelle_Stendhal_Description_Short,ffc051f451a538fb,"Велізарная шкода <keyword id=""Element_Void"">пустэчай</>. 1 трапленне.
+Здымае з сябе <keyword id=""Shield"">шчыты</> і накладае на сябе <keyword id=""Buff_Defenseless"">безабароннасць</>.",
+Maelle_Stendhal_Name,07d7aa38ad0efe49,Стэндаль,
+Maelle_SwordBallet_Description_Long,95aac19693bd1583,"Наносіць велізарную шкоду адной мэце. 5 трапленняў.
+Выкарыстоўвае стыхію зброі.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> наносяць двайную шкоду.",
+Maelle_SwordBallet_Description_Short,4fa1d2c7270d82dd,"Велізарная шкода ({DynamicElement}). 5 трапленняў.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> наносяць двайную шкоду.",
+Maelle_SwordBallet_Name,a8dff82fa3568045,Балет клінка,
+Maelle_VirtuoseStrike_Description_Long,7633c61c34988be2,"Наносіць вялікую <keyword id=""Element_Physical"">фізічную</> шкоду адной мэце. 5 трапленняў.",
+Maelle_VirtuoseStrike_Description_Short,4286b274924ed610,"Вялікая <keyword id=""Element_Physical"">фізічная</> шкода. 5 трапленняў.",
+Maelle_VirtuoseStrike_Name,518dc35fa0d7ba20,Віртуозны ўдар,
+Maelle_WeAreMe_Description_Long,d159a478baf76e32,"Наносіць вельмі вялікую шкоду <keyword id=""Element_Void"">пустэчай</> адной мэце. 2 трапленні.",
+Maelle_WeAreMe_Description_Short,c8b6909443f69923,"Вельмі вялікая шкода <keyword id=""Element_Void"">пустэчай</> адной мэце. 2 трапленні.",
+Maelle_WeAreMe_Name,a0f4eb8861580ea2,Мы — гэта я,
+Monoco_AbbestMelee_Description_Long,3a5ac6c94ad77696,"Наносіць невялікую <keyword id=""Element_Physical"">фізічную</> шкоду адной мэце. 1 трапленне.
+Ходзіць яшчэ раз.
+<keyword id=""MonocoMask_Agile_Left"">Спрытная маска</>: каштуе 0 <keyword id=""APShard"">АД</>.",
+Monoco_AbbestMelee_Description_Short,c03addbe8b72792e,"Невялікая <keyword id=""Element_Physical"">фізічная</> шкода. 1 трапленне.
+Ходзіць яшчэ раз.
+<keyword id=""MonocoMask_Agile_Left"">Спрытная маска</>: каштуе 0 <keyword id=""APShard"">АД</>.",
+Monoco_AbbestMelee_Name,9c8965e1d1df784b,Вецер абеста,
+Monoco_AberrationBurningLight_Description_Long,2fd0bf722ca29e3a,"Наносіць вялікую шкоду <keyword id=""Element_Light"">святлом</> усім ворагам. 2 трапленні.
+Накладае 4 <keyword id=""StatusEffect_Burn"">апёкі</> за кожнае трапленне.
+<keyword id=""MonocoMask_Agile_Left"">Спрытная маска</>: накладае яшчэ 2 <keyword id=""StatusEffect_Burn"">апёкі</> за кожнае трапленне.",
+Monoco_AberrationBurningLight_Description_Short,2fd0bf722ca29e3a,"Наносіць вялікую шкоду <keyword id=""Element_Light"">святлом</> усім ворагам. 2 трапленні.
+Накладае 4 <keyword id=""StatusEffect_Burn"">апёкі</> за кожнае трапленне.
+<keyword id=""MonocoMask_Agile_Left"">Спрытная маска</>: накладае яшчэ 2 <keyword id=""StatusEffect_Burn"">апёкі</> за кожнае трапленне.",
+Monoco_AberrationBurningLight_Name,e91fe978b00bf92c,Святло аберацыі,
+Monoco_BalletCharm_Description_Long,18b575345fbbc307,"Наносіць невялікую шкоду <keyword id=""Element_Light"">святлом</> адной мэце. 1 трапленне.
+Накладае на цэль <keyword id=""Buff_Powerless"">бяссілле</> на 3 хады.
+<keyword id=""MonocoMask_Caster_Left"">Чарадзейская маска</>: павялічаная шкода.",
+Monoco_BalletCharm_Description_Short,5c215a967dce93e1,"Невялікая шкода <keyword id=""Element_Light"">святлом</>. 1 трапленне.
+Накладае на цэль <keyword id=""Buff_Powerless"">бяссілле</>.
+<keyword id=""MonocoMask_Caster_Left"">Чарадзейская маска</>: павялічаная шкода.",
+Monoco_BalletCharm_Name,fcfb8d72ad6ae8dd,Чары балерыны,
+Monoco_BenisseurMortar_Description_Long,0aa17bf0d4160672,"Наносіць сярэднюю шкоду <keyword id=""Element_Ice"">лёдам</> адной мэце. 3 трапленні.
+Надзявае <keyword id=""MonocoMask_Almighty"">Усемагутную маску</>, калі цэль <keyword id=""StatusEffect_Mark"">пазначаная</>.
+<keyword id=""MonocoMask_Caster_Left"">Чарадзейская маска</>: павялічаная шкода.",
+Monoco_BenisseurMortar_Description_Short,72f6e9526df6bb15,"Сярэдняя шкода <keyword id=""Element_Ice"">лёдам</>. 3 трапленні.
+<img id=""StatusEffect_Mark""/>: надзявае <keyword id=""MonocoMask_Almighty"">Усемагутную маску</>.
+<keyword id=""MonocoMask_Caster_Left"">Чарадзейская маска</>: павялічаная шкода.",
+Monoco_BenisseurMortar_Name,307eabb9762e786f,Марціра блаславіцеля,
+Monoco_BoucheclierShield_Description_Long,311891f05cd25fb4,"Накладае <keyword id=""Buff_Shell"">панцыр</> на 1-3 саюзнікаў на 3 хады.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: таксама накладае 1 <keyword id=""Shield"">шчыт</>.",
+Monoco_BoucheclierShield_Description_Short,2b7d9843bf1eb43b,"Накладае <keyword id=""Buff_Shell"">панцыр</> на 1-3 саюзнікаў.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: таксама накладае 1 <keyword id=""Shield"">шчыт</>.",
+Monoco_BoucheclierShield_Name,2c3d4a3c23aebe9a,Умацаванне шчытарота,
+Monoco_BraseleurHammerSmash_Description_Long,a750c57be3222035,"Наносіць сярэднюю шкоду <keyword id=""Element_Fire"">агнём</> адной мэце і накладае 3 <keyword id=""StatusEffect_Burn"">апёкі</>. 2 трапленні.
+<keyword id=""MonocoMask_Balanced_Left"">Ураўнаважаная маска</>: павялічаная шкода.",
+Monoco_BraseleurHammerSmash_Description_Short,5b15636cbb0bf7ea,"Сярэдняя шкода <keyword id=""Element_Fire"">агнём</>, накладае 3 <keyword id=""StatusEffect_Burn"">апёкі</>. 2 трапленні.
+<keyword id=""MonocoMask_Balanced_Left"">Ураўнаважаная маска</>: павялічаная шкода.",
+Monoco_BraseleurHammerSmash_Name,567cd8cba2b91832,Удар медніка,
+Monoco_BreakPoint_Description_Long,bf689ca992b5b0ef,"Наносіць велізарную шкоду адной мэце. 1 трапленне.
+Выкарыстоўвае стыхію зброі.
+Запаўняе шкалу злому цэлі і <keyword id=""Break"">ламае</> яе.",
+Monoco_BreakPoint_Description_Short,047df0270cf693d5,"Велізарная шкода ({DynamicElement}). 1 трапленне.
+Запаўняе шкалу злому цэлі і <keyword id=""Break"">ламае</> яе.",
+Monoco_BreakPoint_Name,6adfabaa99e42ad0,Кропка злому,
+Monoco_BrulerAnchorSmash_Description_Long,4bc1f2e351407063,"Наносіць сярэднюю <keyword id=""Element_Physical"">фізічную</> шкоду адной мэце. 3 трапленні.
+Можа <keyword id=""Break"">зламаць</>.
+<keyword id=""MonocoMask_Caster_Left"">Чарадзейская маска</>: павялічаная шкода.",
+Monoco_BrulerAnchorSmash_Description_Short,ee15d6919dba1ca6,"Сярэдняя <keyword id=""Element_Physical"">фізічная</> шкода. 3 трапленні.
+Можа <keyword id=""Break"">зламаць</>.
+<keyword id=""MonocoMask_Caster_Left"">Чарадзейская маска</>: павялічаная шкода.",
+Monoco_BrulerAnchorSmash_Name,0dd87591d6103746,Таран брулера,
+Monoco_ChalierRelentlessSword_Description_Long,00ff72efc77c75e2,"Наносіць вялікую <keyword id=""Element_Physical"">фізічную</> шкоду адной мэце. 6 трапленняў.
+Перарываецца пры памылцы.
+<keyword id=""MonocoMask_Balanced_Left"">Ураўнаважаная маска</>: павялічаная шкода.",
+Monoco_ChalierRelentlessSword_Description_Short,213082699a785ca2,"Вялікая <keyword id=""Element_Physical"">фізічная</> шкода. 6 трапленняў.
+Перарываецца пры памылцы.
+<keyword id=""MonocoMask_Balanced_Left"">Ураўнаважаная маска</>: павялічаная шкода.",
+Monoco_ChalierRelentlessSword_Name,d74a284b30bfdad5,Комба шалье,
+Monoco_ChapelierAxeSlash_Description_Long,c104248c9b0623d1,"Наносіць вялікую <keyword id=""Element_Physical"">фізічную</> шкоду ўсім ворагам. 3 трапленні.
+Накладае <keyword id=""StatusEffect_Mark"">метку</>.
+<keyword id=""MonocoMask_Agile_Left"">Спрытная маска</>: павялічаная шкода.",
+Monoco_ChapelierAxeSlash_Description_Short,7d38f101308d7ce8,"Вялікая <keyword id=""Element_Physical"">фізічная</> шкода ўсім ворагам. 3 трапленні.
+Накладае <keyword id=""StatusEffect_Mark"">метку</>.
+<keyword id=""MonocoMask_Agile_Left"">Спрытная маска</>: павялічаная шкода.",
+Monoco_ChapelierAxeSlash_Name,8ad881d5eb75794a,Разрэз капялюшніка,
+Monoco_ChevaliereBAoECombo_Description_Long,30ffd80a3bd4bfca,"Наносіць вялікую <keyword id=""Element_Physical"">фізічную</> шкоду ўсім ворагам. 3 трапленні.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> наносяць двайную шкоду.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: павялічаная шкода.",
+Monoco_ChevaliereBAoECombo_Description_Short,800d2dd51528c395,"Вялікая <keyword id=""Element_Physical"">фізічная</> шкода ўсім ворагам. 3 трапленні.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> наносяць двайную шкоду.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: павялічаная шкода.",
+Monoco_ChevaliereBAoECombo_Name,adc4a40b1d943c7e,Выпады рыцаркі,
+Monoco_ChevaliereCaC_Description_Long,db36613239dde643,"Наносіць адной мэце <keyword id=""Element_Physical"">фізічную</> шкоду праз <keyword id=""Shield"">шчыты</>. 6 трапленняў.
+Шкода расце за кожны <keyword id=""Shield"">шчыт</> на мэце.
+<keyword id=""MonocoMask_Agile_Left"">Спрытная маска</>: павялічаная шкода.",
+Monoco_ChevaliereCaC_Description_Short,e18993810999095d,"<keyword id=""Element_Physical"">Фізічная</> шкода адной мэце праз <keyword id=""Shield"">шчыты</>. 6 трапленняў.
+Шкода расце за кожны <keyword id=""Shield"">шчыт</> на мэце.
+<keyword id=""MonocoMask_Agile_Left"">Спрытная маска</>: павялічаная шкода.",
+Monoco_ChevaliereCaC_Name,31e7648c722340f7,Укол рыцаркі,
+Monoco_ChevaliereFrozenCombo_Description_Long,37dbea88f6fbae4e,"Наносіць вялікую шкоду <keyword id=""Element_Ice"">лёдам</> усім ворагам. 3 трапленні.
+Накладае на цэлі <keyword id=""Buff_Slow"">запаволенне</> на 3 хады.
+<keyword id=""MonocoMask_Balanced_Left"">Ураўнаважаная маска</>: павялічаная шкода.",
+Monoco_ChevaliereFrozenCombo_Description_Short,5dfde0616f16463f,"Вялікая шкода <keyword id=""Element_Ice"">лёдам</> усім ворагам. 3 трапленні.
+Накладае <keyword id=""Buff_Slow"">запаволенне</>.
+<keyword id=""MonocoMask_Balanced_Left"">Ураўнаважаная маска</>: павялічаная шкода.",
+Monoco_ChevaliereFrozenCombo_Name,b1a1dbb42d5075b1,Лёд рыцаркі,
+Monoco_ClairEnfeeble_Description_Long,ac41d463e23930d0,"Наносіць сярэднюю шкоду <keyword id=""Element_Light"">святлом</> усім ворагам. 1 трапленне.
+Накладае <keyword id=""Buff_Powerless"">бяссілле</> на 3 хады.
+<keyword id=""MonocoMask_Balanced_Left"">Ураўнаважаная маска</>: павялічаная шкода.",
+Monoco_ClairEnfeeble_Description_Short,cb51fe333419b416,"Сярэдняя шкода <keyword id=""Element_Light"">святлом</> усім ворагам. 1 трапленне.
+Накладае <keyword id=""Buff_Powerless"">бяссілле</>.
+<keyword id=""MonocoMask_Balanced_Left"">Ураўнаважаная маска</>: павялічаная шкода.",
+Monoco_ClairEnfeeble_Name,5021bab4bca45af0,Аслабленне Святла,
+Monoco_ContorsionnisteAngryBlast_Description_Long,d9b4b12e520352cd,"Наносіць сярэднюю <keyword id=""Element_Physical"">фізічную</> шкоду ўсім ворагам. 1 трапленне.
+<keyword id=""Heal"">Лечыць</> усіх саюзнікаў на 10% здароўя за кожнага паражанага ворага.
+<keyword id=""MonocoMask_Balanced_Left"">Ураўнаважаная маска</>: павялічаная шкода.",
+Monoco_ContorsionnisteAngryBlast_Description_Short,84ac279facc0b62a,"Сярэдняя <keyword id=""Element_Physical"">фізічная</> шкода ўсім ворагам. 1 трапленне.
+<keyword id=""Heal"">Лечыць</> усіх саюзнікаў на 10% здароўя за кожнага паражанага ворага.
+<keyword id=""MonocoMask_Balanced_Left"">Ураўнаважаная маска</>: павялічаная шкода.",
+Monoco_ContorsionnisteAngryBlast_Name,5a6d8fd789698d48,Парыў акрабата,
+Monoco_CreationFromTheVoid_Description_Long,85db0fc51a2a51a9,"Наносіць велізарную шкоду <keyword id=""Element_Void"">пустэчай</> выпадковым цэлям. 3 трапленні.
+Больш шкоды, калі ў адну цэль трапляе некалькі разоў.
+<keyword id=""MonocoMask_Caster_Left"">Чарадзейская маска</>: павялічаная шкода.",
+Monoco_CreationFromTheVoid_Description_Short,994ba0ca5127df2a,"Велізарная шкода <keyword id=""Element_Void"">пустэчай</> выпадковым цэлям. 3 трапленні.
+Больш шкоды, калі ў адну цэль трапляе некалькі разоў.
+<keyword id=""MonocoMask_Caster_Left"">Чарадзейская маска</>: павялічаная шкода.",
+Monoco_CreationFromTheVoid_Name,b954563efc9977df,Пустэча тварэння,
+Monoco_CrulerShield_Description_Long,ca6005eea06b0669,"Накладае на цэль 1-2 <keyword id=""Shield"">шчыты</>.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: дае мэце 2 <keyword id=""APShard"">АД</>.",
+Monoco_CrulerShield_Description_Short,3fedf7b2533878dd,"Накладае на цэль 1-3 <keyword id=""Shield"">шчыты</>.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: дае 2 <keyword id=""APShard"">АД</>.","?: у EN Long — 1-2 шчыты, Short — 1 to 3; лічбы пакінуў як у EN (RU таксама), трэба праверыць у гульні"
+Monoco_CrulerShield_Name,af9a1c6b5a9bfd78,Бар’ер крулера,
+Monoco_CultistBloodSword_Description_Long,ea08a114c68ecfbf,"Наносіць сярэднюю шкоду <keyword id=""Element_Dark"">цемрай</> усім ворагам. 3 трапленні.
+Ахвяруе 90% здароўя, каб павялічыць шкоду.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: павялічаная шкода.",
+Monoco_CultistBloodSword_Description_Short,0c8dd8b621488aaf,"Сярэдняя шкода <keyword id=""Element_Dark"">цемрай</> усім ворагам. 3 трапленні.
+Ахвяруе 90% здароўя, каб павялічыць шкоду.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: павялічаная шкода.",
+Monoco_CultistBloodSword_Name,7e1c3255224e5865,Кроў культысткі,
+Monoco_CultistFlyingSlashes_Description_Long,6ba7df1da4e93b55,"Наносіць сярэднюю шкоду <keyword id=""Element_Dark"">цемрай</> адной мэце. 3 трапленні.
+Чым менш здароўя ў Манако, тым больш шкоды.
+<keyword id=""MonocoMask_Agile_Left"">Спрытная маска</>: павялічаная шкода.",
+Monoco_CultistFlyingSlashes_Description_Short,4da63610304b6e78,"Сярэдняя шкода <keyword id=""Element_Dark"">цемрай</>. 3 трапленні.
+Чым менш здароўя ў Манако, тым больш шкоды.
+<keyword id=""MonocoMask_Agile_Left"">Спрытная маска</>: павялічаная шкода.",
+Monoco_CultistFlyingSlashes_Name,b73e4ab6bc2b9b87,Разрэзы культыста,
+Monoco_DanseuseWingDance_Description_Long,eeea294c6f3b6a31,"Наносіць вялікую шкоду <keyword id=""Element_Fire"">агнём</> адной мэце. 3 трапленні.
+Наносіць больш шкоды цэлям <keyword id=""StatusEffect_Burn"">у агні</>.
+<keyword id=""MonocoMask_Balanced_Left"">Ураўнаважаная маска</>: павялічаная шкода.",
+Monoco_DanseuseWingDance_Description_Short,7f20cd2d7b6522d2,"Вялікая шкода <keyword id=""Element_Fire"">агнём</>. 3 трапленні.
+Павялічаная шкода цэлям <keyword id=""StatusEffect_Burn"">у агні</>.
+<keyword id=""MonocoMask_Balanced_Left"">Ураўнаважаная маска</>: павялічаная шкода.",
+Monoco_DanseuseWingDance_Name,85de9fb88a3b096e,Вальс танцоркі,
+Monoco_DemineurThunderStrike_Description_Long,940bc8e9df22840f,"Наносіць невялікую шкоду <keyword id=""Element_Lightning"">маланкай</> адной мэце. 1 трапленне.
+Наносіць дадатковую <keyword id=""BreakDamage"">шкоду злому</>.
+<keyword id=""MonocoMask_Caster_Left"">Чарадзейская маска</>: павялічаная шкода злому.",
+Monoco_DemineurThunderStrike_Description_Short,b45473430f572568,"Невялікая шкода <keyword id=""Element_Lightning"">маланкай</>. 1 трапленне.
+Наносіць дадатковую <keyword id=""BreakDamage"">шкоду злому</>.
+<keyword id=""MonocoMask_Caster_Left"">Чарадзейская маска</>: павялічаная шкода злому.",
+Monoco_DemineurThunderStrike_Name,24a66bf3ab8661e4,Гром сапёра,
+Monoco_DuallistStormBlood_Description_Long,daaa18e603f76ab1,"Наносіць велізарную <keyword id=""Element_Physical"">фізічную</> шкоду адной мэце. 4 трапленні.
+Можа <keyword id=""Break"">зламаць</>.
+<keyword id=""MonocoMask_Almighty_Left"">Усемагутная маска</>: павялічаная шкода.",
+Monoco_DuallistStormBlood_Description_Short,7692e5c7e2ec72ad,"Наносіць велізарную <keyword id=""Element_Physical"">фізічную</> шкоду. 4 трапленні.
+Можа <keyword id=""Break"">зламаць</>.
+<keyword id=""MonocoMask_Almighty_Left"">Усемагутная маска</>: павялічаная шкода.",
+Monoco_DuallistStormBlood_Name,ec35e2ce048aa7e9,Бура дуаліста,
+Monoco_EchassierCombo_Description_Long,3b29745e520c5eaa,"Наносіць сярэднюю <keyword id=""Element_Physical"">фізічную</> шкоду адной мэце. 2 трапленні.
+Другое трапленне накладае на цэль <keyword id=""StatusEffect_Mark"">метку</>.
+<keyword id=""MonocoMask_Agile_Left"">Спрытная маска</>: павялічаная шкода.",
+Monoco_EchassierCombo_Description_Short,d805dd60fd2d0848,"Сярэдняя <keyword id=""Element_Physical"">фізічная</> шкода. 2 трапленні.
+Накладае <keyword id=""StatusEffect_Mark"">метку</>.
+<keyword id=""MonocoMask_Agile_Left"">Спрытная маска</>: павялічаная шкода.",
+Monoco_EchassierCombo_Name,846a6106b84c9ef1,Уколы хадульніка,
+Monoco_EvequeSpear_Description_Long,f9a08cb37e5b9b95,"Наносіць вялікую шкоду <keyword id=""Element_Earth"">зямлёй</> адной мэце і накладае <keyword id=""Buff_Powerless"">бяссілле</> на 3 хады. 1 трапленне.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: павялічаная шкода.",
+Monoco_EvequeSpear_Description_Short,62c1d34bd799cbbe,"Вялікая шкода <keyword id=""Element_Earth"">зямлёй</>, накладае <keyword id=""Buff_Powerless"">бяссілле</>. 1 трапленне.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: павялічаная шкода.",
+Monoco_EvequeSpear_Name,6c0d08dc354b4b9d,Дзіда біскупа,
+Monoco_GaultCombo_Description_Long,3e7745376b719a4d,"Наносіць невялікую <keyword id=""Element_Physical"">фізічную</> шкоду адной мэце. 4 трапленні.
+Накладае <keyword id=""StatusEffect_Mark"">метку</>.
+<keyword id=""MonocoMask_Balanced_Left"">Ураўнаважаная маска</>: павялічаная шкода.",
+Monoco_GaultCombo_Description_Short,e4e2fd6ce2eda389,"Невялікая <keyword id=""Element_Physical"">фізічная</> шкода. 4 трапленні.
+Накладае <keyword id=""StatusEffect_Mark"">метку</>.
+<keyword id=""MonocoMask_Balanced_Left"">Ураўнаважаная маска</>: павялічаная шкода.",
+Monoco_GaultCombo_Name,91629a858484b2dc,Шал гольта,
+Monoco_GlaiseEarthquake_Description_Long,c3672e9aff5e302d,"Наносіць сярэднюю шкоду <keyword id=""Element_Earth"">зямлёй</> усім ворагам. 3 трапленні.
+Накладае <keyword id=""Buff_Powerful"">моц</> на сябе.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: накладае <keyword id=""Buff_Powerful"">моц</> на ўсіх саюзнікаў.",
+Monoco_GlaiseEarthquake_Description_Short,1930aaf5eb2dcce9,"Сярэдняя шкода <keyword id=""Element_Earth"">зямлёй</> усім ворагам. 3 трапленні.
+Накладае <keyword id=""Buff_Powerful"">моц</> на сябе.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: накладае <keyword id=""Buff_Powerful"">моц</> на ўсіх саюзнікаў.",
+Monoco_GlaiseEarthquake_Name,52456806650c8121,Землятрусы глінніка,
+Monoco_GrosseTeteWrecking_Description_Long,d7da8cf77bf2107e,"Наносіць вялікую <keyword id=""Element_Physical"">фізічную</> шкоду адной мэце. 5 трапленняў.
+Накладае <keyword id=""Buff_Defenseless"">безабароннасць</> на 3 хады.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: павялічаная шкода.",
+Monoco_GrosseTeteWrecking_Description_Short,ea7b19eae8247656,"Вялікая <keyword id=""Element_Physical"">фізічная</> шкода. 5 трапленняў.
+Накладае <keyword id=""Buff_Defenseless"">безабароннасць</>.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: павялічаная шкода.",
+Monoco_GrosseTeteWrecking_Name,93ba4e7dc7c5b0d2,Лупцоўка галавача,
+Monoco_HexgaCombo_Description_Long,2383ae65a7894354,"Наносіць сярэднюю шкоду <keyword id=""Element_Earth"">зямлёй</> адной мэце. 2 трапленні.
+Накладае на цэль <keyword id=""Buff_Defenseless"">безабароннасць</> на 3 хады.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: <keyword id=""Buff_Defenseless"">безабароннасць</> доўжыцца 5 хадоў.",
+Monoco_HexgaCombo_Description_Short,6fadbd9b63cc491e,"Сярэдняя шкода <keyword id=""Element_Earth"">зямлёй</>. 2 трапленні.
+Накладае <keyword id=""Buff_Defenseless"">безабароннасць</>.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: <keyword id=""Buff_Defenseless"">безабароннасць</> доўжыцца 5 хадоў.",
+Monoco_HexgaCombo_Name,7ad6e9330ab191ac,Ціск шасціграна,
+Monoco_JarCombo_Description_Long,4a7de3ae5adb19e7,"Наносіць сярэднюю <keyword id=""Element_Physical"">фізічную</> шкоду ўсім ворагам. 4 трапленні.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: павялічаная шкода.",
+Monoco_JarCombo_Description_Short,2fbf017d154a48ef,"Сярэдняя <keyword id=""Element_Physical"">фізічная</> шкода ўсім ворагам. 4 трапленні.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: павялічаная шкода.",
+Monoco_JarCombo_Name,6850525b05d235c1,Ліхтарная бура збана,
+Monoco_LampmasterSwordOfLight_Description_Long,d313aa5cb4a685b9,"Наносіць вялікую шкоду <keyword id=""Element_Light"">святлом</> усім ворагам. 1 трапленне.
+Шкода расце з кожным ужываннем.
+<keyword id=""MonocoMask_Almighty_Left"">Усемагутная маска</>: павялічаная шкода.",
+Monoco_LampmasterSwordOfLight_Description_Short,8b64a98f131d4797,"Вялікая шкода <keyword id=""Element_Light"">святлом</> усім ворагам. 1 трапленне.
+Шкода расце з кожным ужываннем.
+<keyword id=""MonocoMask_Almighty_Left"">Усемагутная маска</>: павялічаная шкода.",
+Monoco_LampmasterSwordOfLight_Name,80201709a9033a87,Святло Ліхтарніка,
+Monoco_LancelierEstoc_Description_Long,1930f2fa440110a9,"Наносіць невялікую шкоду <keyword id=""Element_Ice"">лёдам</> адной мэце. 1 трапленне.
+<keyword id=""Buff_Slow"">Запавольвае</> цэль на 3 хады.
+<keyword id=""MonocoMask_Agile_Left"">Спрытная маска</>: павялічаная шкода.",
+Monoco_LancelierEstoc_Description_Short,0db00376f5bcbbce,"Невялікая шкода <keyword id=""Element_Ice"">лёдам</>. 1 трапленне.
+Накладае <keyword id=""Buff_Slow"">запаволенне</>.
+<keyword id=""MonocoMask_Agile_Left"">Спрытная маска</>: павялічаная шкода.",
+Monoco_LancelierEstoc_Name,c8f3a535c252924b,Пранізванне дзіданосца,
+Monoco_LusterCombo_Description_Long,4739b5067c9fce45,"Наносіць невялікую <keyword id=""Element_Physical"">фізічную</> шкоду адной мэце. 3 трапленні.
+Накладае <keyword id=""Buff_Rush"">паскарэнне</> на сябе на 3 хады.
+<keyword id=""MonocoMask_Agile_Left"">Спрытная маска</>: павялічаная шкода.",
+Monoco_LusterCombo_Description_Short,b0d9c576d800bc95,"Невялікая <keyword id=""Element_Physical"">фізічная</> шкода. 3 трапленні.
+Накладае <keyword id=""Buff_Rush"">паскарэнне</> на сябе.
+<keyword id=""MonocoMask_Agile_Left"">Спрытная маска</>: павялічаная шкода.",
+Monoco_LusterCombo_Name,67934f3e4593bd18,Нарэзка люстэра,
+Monoco_MightyStrike_Description_Long,b20c2e61eefc42d4,"Наносіць вялікую шкоду адной мэце. 2 трапленні.
+Выкарыстоўвае стыхію зброі.
+Наносіць двайную шкоду, калі цэль <keyword id=""StatusEffect_Stunned"">аглушаная</>.
+Надзявае <keyword id=""MonocoMask_Almighty"">Усемагутную маску</>.",
+Monoco_MightyStrike_Description_Short,cdc06eea5a6d231a,"Вялікая шкода ({DynamicElement}). 2 трапленні.
+Наносіць двайную шкоду, калі цэль <keyword id=""StatusEffect_Stunned"">аглушаная</>.
+Надзявае <keyword id=""MonocoMask_Almighty"">Усемагутную маску</>.",
+Monoco_MightyStrike_Name,83a864b11ba7e17d,Магутны ўдар,
+Monoco_MoissonneuseVendange_Description_Long,d9bd5220a17e0630,"Наносіць вялікую <keyword id=""Element_Physical"">фізічную</> шкоду адной мэце. 3 трапленні.
+Можа <keyword id=""Break"">зламаць</>.
+<keyword id=""MonocoMask_Balanced_Left"">Ураўнаважаная маска</>: павялічаная шкода.",
+Monoco_MoissonneuseVendange_Description_Short,d9bd5220a17e0630,"Наносіць вялікую <keyword id=""Element_Physical"">фізічную</> шкоду адной мэце. 3 трапленні.
+Можа <keyword id=""Break"">зламаць</>.
+<keyword id=""MonocoMask_Balanced_Left"">Ураўнаважаная маска</>: павялічаная шкода.",
+Monoco_MoissonneuseVendange_Name,f57a04f13d6000c1,Збор жняі,
+Monoco_ObscurCombo_Description_Long,92c7cced8b60fde4,"Наносіць вялікую шкоду <keyword id=""Element_Dark"">цемрай</> адной мэце. 5 трапленняў.
+Наносіць больш шкоды цэлям з <keyword id=""Buff_Powerless"">бяссіллем</>.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: павялічаная шкода.",
+Monoco_ObscurCombo_Description_Short,bd277713481c3a74,"Вялікая шкода <keyword id=""Element_Dark"">цемрай</>. 5 трапленняў.
+Наносіць больш шкоды цэлям з <keyword id=""Buff_Powerless"">бяссіллем</>.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: павялічаная шкода.",
+Monoco_ObscurCombo_Name,bb859a9bd1e8e4cd,Меч Ценю,
+Monoco_OrphelinPowerful_Description_Long,95b311522efe9812,"Накладае <keyword id=""Buff_Powerful"">моц</> на 1-3 саюзнікаў.
+<keyword id=""MonocoMask_Caster_Left"">Чарадзейская маска</>: таксама дае цэлям 3 <keyword id=""APShard"">АД</>.",
+Monoco_OrphelinPowerful_Description_Short,95b311522efe9812,"Накладае <keyword id=""Buff_Powerful"">моц</> на 1-3 саюзнікаў.
+<keyword id=""MonocoMask_Caster_Left"">Чарадзейская маска</>: таксама дае цэлям 3 <keyword id=""APShard"">АД</>.",
+Monoco_OrphelinPowerful_Name,0b973267a0b05b49,Воклічы сіраты,
+Monoco_PelerinFreshAir_Description_Long,ca8ee63724b94b31,"Накладае <keyword id=""Buff_Regen"">рэгенерацыю</> на ўсіх саюзнікаў.
+<keyword id=""MonocoMask_Caster_Left"">Чарадзейская маска</>: таксама <keyword id=""Heal"">лечыць</> на 40% здароўя.",
+Monoco_PelerinFreshAir_Description_Short,ca8ee63724b94b31,"Накладае <keyword id=""Buff_Regen"">рэгенерацыю</> на ўсіх саюзнікаў.
+<keyword id=""MonocoMask_Caster_Left"">Чарадзейская маска</>: таксама <keyword id=""Heal"">лечыць</> на 40% здароўя.",
+Monoco_PelerinFreshAir_Name,fd3fccee434510bf,Лячэнне пілігрыма,
+Monoco_PortierSmash_Description_Long,457e98d0d5c6f2dd,"Наносіць вялікую <keyword id=""Element_Physical"">фізічную</> шкоду ўсім ворагам. 1 трапленне.
+Можа <keyword id=""Break"">зламаць</>.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: павялічаная шкода.",
+Monoco_PortierSmash_Description_Short,457e98d0d5c6f2dd,"Наносіць вялікую <keyword id=""Element_Physical"">фізічную</> шкоду ўсім ворагам. 1 трапленне.
+Можа <keyword id=""Break"">зламаць</>.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: павялічаная шкода.",
+Monoco_PortierSmash_Name,daad6bd7fa668953,Грукат брамніка,
+Monoco_PotatobagBossFireShots_Description_Long,bce88865b5ef28f8,"Наносіць велізарную шкоду <keyword id=""Element_Fire"">агнём</> усім ворагам. 3 трапленні.
+Накладае 3 <keyword id=""StatusEffect_Burn"">апёкі</> за кожнае трапленне.
+<keyword id=""MonocoMask_Almighty_Left"">Усемагутная маска</>: павялічаная шкода.",
+Monoco_PotatobagBossFireShots_Description_Short,d25808aa67a9dfc8,"Велізарная шкода <keyword id=""Element_Fire"">агнём</> усім ворагам. 3 трапленні.
+Накладае 3 <keyword id=""StatusEffect_Burn"">апёкі</> за кожнае трапленне.
+<keyword id=""MonocoMask_Almighty_Left"">Усемагутная маска</>: павялічаная шкода.",
+Monoco_PotatobagBossFireShots_Name,f9f4e27360de2224,Агонь бульбамеха,
+Monoco_PotatobagMageThunderThrows_Description_Long,c0c703cd2cbe5ed2,"Наносіць сярэднюю шкоду <keyword id=""Element_Lightning"">маланкай</> выпадковым ворагам. 3 трапленні.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> даюць дадатковае трапленне.
+<keyword id=""MonocoMask_Caster_Left"">Чарадзейская маска</>: павялічаная шкода.",
+Monoco_PotatobagMageThunderThrows_Description_Short,5335f7c71993a01d,"Сярэдняя шкода <keyword id=""Element_Lightning"">маланкай</> выпадковым ворагам. 3 трапленні.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> даюць дадатковае трапленне.
+<keyword id=""MonocoMask_Caster_Left"">Чарадзейская маска</>: павялічаная шкода.",
+Monoco_PotatobagMageThunderThrows_Name,784c72572a905552,Выбух бульбамеха,
+Monoco_PotatobagRangerThunderEstoc_Description_Long,5b9f9485fef0bf6a,"Наносіць невялікую шкоду <keyword id=""Element_Lightning"">маланкай</> адной мэце. 1 трапленне.
+Наносіць больш шкоды, калі цэль <keyword id=""StatusEffect_Stunned"">аглушаная</>.
+<keyword id=""MonocoMask_Balanced_Left"">Ураўнаважаная маска</>: павялічаная шкода.",
+Monoco_PotatobagRangerThunderEstoc_Description_Short,09240facae78061b,"Невялікая шкода <keyword id=""Element_Lightning"">маланкай</>. 1 трапленне.
+Больш шкоды, калі цэль <keyword id=""StatusEffect_Stunned"">аглушаная</>.
+<keyword id=""MonocoMask_Balanced_Left"">Ураўнаважаная маска</>: павялічаная шкода.",
+Monoco_PotatobagRangerThunderEstoc_Name,5d48cb7736a69a13,Выпад бульбамеха,
+Monoco_PotatobagTankSlam_Description_Long,942e1f6f2e718f40,"Наносіць вялікую <keyword id=""Element_Physical"">фізічную</> шкоду ўсім ворагам. 1 трапленне.
+Павялічаная шкода <keyword id=""StatusEffect_Mark"">пазначаным</> цэлям.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: павялічаная шкода.",
+Monoco_PotatobagTankSlam_Description_Short,4e53cd7178420392,"Вялікая <keyword id=""Element_Physical"">фізічная</> шкода ўсім ворагам. 1 трапленне.
+<img id=""StatusEffect_Mark""/>: павялічаная шкода.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: павялічаная шкода.",
+Monoco_PotatobagTankSlam_Name,3e61cca52292d79a,Гупанне бульбамеха,
+Monoco_PotierBuff_Description_Long,10137e05e4cf651c,"Дае ўсім саюзнікам 1-3 <keyword id=""APShard"">АД</>.
+<keyword id=""MonocoMask_Caster_Left"">Чарадзейская маска</>: дае яшчэ 1 <keyword id=""APShard"">АД</>.",
+Monoco_PotierBuff_Description_Short,10137e05e4cf651c,"Дае ўсім саюзнікам 1-3 <keyword id=""APShard"">АД</>.
+<keyword id=""MonocoMask_Caster_Left"">Чарадзейская маска</>: дае яшчэ 1 <keyword id=""APShard"">АД</>.",
+Monoco_PotierBuff_Name,b4063eed1b716569,Энергія ганчара,
+Monoco_RamasseurBonk_Description_Long,35cbac247791f9da,"Наносіць невялікую шкоду <keyword id=""Element_Dark"">цемрай</> адной мэце. 1 трапленне.
+Можа <keyword id=""Break"">зламаць</>.
+<keyword id=""MonocoMask_Agile_Left"">Спрытная маска</>: запаўняе 20% шкалы злому цэлі.",
+Monoco_RamasseurBonk_Description_Short,156da71a34476cd8,"Невялікая шкода <keyword id=""Element_Dark"">цемрай</>.
+Можа <keyword id=""Break"">зламаць</>. 1 трапленне.
+<keyword id=""MonocoMask_Agile_Left"">Спрытная маска</>: запаўняе 20% шкалы злому цэлі.",
+Monoco_RamasseurBonk_Name,62114ee684745abb,Тумак збіральніка,
+Monoco_RocherHammering_Description_Long,114faa703ed5ea7e,"Наносіць сярэднюю <keyword id=""Element_Physical"">фізічную</> шкоду адной мэце. 4 трапленні.
+Можа <keyword id=""Break"">зламаць</>.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: павялічаная шкода.",
+Monoco_RocherHammering_Description_Short,114faa703ed5ea7e,"Наносіць сярэднюю <keyword id=""Element_Physical"">фізічную</> шкоду адной мэце. 4 трапленні.
+Можа <keyword id=""Break"">зламаць</>.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: павялічаная шкода.",
+Monoco_RocherHammering_Name,a5a7ee209fbc19b2,Малацьба глыбы,
+Monoco_Sanctuary_Description_Long,309e2d42952d0cf6,"Дае ўсім саюзнікам 2 <keyword id=""Shield"">шчыты</> і накладае на іх <keyword id=""Buff_Regen"">рэгенерацыю</> на 3 хады.",
+Monoco_Sanctuary_Description_Short,309e2d42952d0cf6,"Дае ўсім саюзнікам 2 <keyword id=""Shield"">шчыты</> і накладае на іх <keyword id=""Buff_Regen"">рэгенерацыю</> на 3 хады.",
+Monoco_Sanctuary_Name,275a77faac4972ad,Свяцілішча,
+Monoco_SaplingAbsorption_Description_Long,9c6383c3ab6f1372,"Наносіць вялікую шкоду <keyword id=""Element_Dark"">цемрай</>. 3 трапленні.
+<keyword id=""Heal"">Аднаўляе</> 5% здароўя за кожнае трапленне.
+<keyword id=""MonocoMask_Caster_Left"">Чарадзейская маска</>: павялічаная шкода і двайное <keyword id=""Heal"">лячэнне</>.",
+Monoco_SaplingAbsorption_Description_Short,d052ed2fc08b9384,"Вялікая шкода <keyword id=""Element_Dark"">цемрай</>. 3 трапленні.
+<keyword id=""Heal"">Аднаўляе</> 5% здароўя за кожнае трапленне.
+<keyword id=""MonocoMask_Caster_Left"">Чарадзейская маска</>: павялічаная шкода і двайное <keyword id=""Heal"">лячэнне</>.",
+Monoco_SaplingAbsorption_Name,99c8616b71fd782f,Паглынанне парастка,
+Monoco_StalactCombo_Description_Long,0641294899b0f6c7,"Наносіць сярэднюю шкоду <keyword id=""Element_Ice"">лёдам</> адной мэце. 4 трапленні.
+Вялікая <keyword id=""BreakDamage"">шкода злому</>.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: павялічаная шкода.",
+Monoco_StalactCombo_Description_Short,d32d249ee08e4e03,"Наносіць сярэднюю шкоду <keyword id=""Element_Ice"">лёдам</>. 4 трапленні.
+Вялікая <keyword id=""BreakDamage"">шкода злому</>.
+<keyword id=""MonocoMask_Heavy_Left"">Цяжкая маска</>: павялічаная шкода.",
+Monoco_StalactCombo_Name,d576342f202b6849,Удары сталакта,
+Monoco_TroubadourBuff_Description_Long,f6af4a71e98b4ae0,"Накладае выпадковае ўзмацненне на 1-3 саюзнікаў.
+<keyword id=""MonocoMask_Caster_Left"">Чарадзейская маска</>: накладае другое выпадковае ўзмацненне.",
+Monoco_TroubadourBuff_Description_Short,f6af4a71e98b4ae0,"Накладае выпадковае ўзмацненне на 1-3 саюзнікаў.
+<keyword id=""MonocoMask_Caster_Left"">Чарадзейская маска</>: накладае другое выпадковае ўзмацненне.",
+Monoco_TroubadourBuff_Name,10ec77408f4c5973,Труба трубадура,
+Sciel_AllSet_Description_Long,dba0c03289453035,"Накладае <keyword id=""Buff_Shell"">панцыр</>, <keyword id=""Buff_Powerful"">моц</> і <keyword id=""Buff_Rush"">паскарэнне</> на ўсіх саюзнікаў.",
+Sciel_AllSet_Description_Short,dba0c03289453035,"Накладае <keyword id=""Buff_Shell"">панцыр</>, <keyword id=""Buff_Powerful"">моц</> і <keyword id=""Buff_Rush"">паскарэнне</> на ўсіх саюзнікаў.",
+Sciel_AllSet_Name,31b025cf0dd847aa,Усё гатова,
+Sciel_BadOmen_Description_Long,6804d8e4a654842a,"Наносіць усім ворагам невялікую шкоду <keyword id=""Element_Dark"">цемрай</>. 2 трапленні.
+Накладае 2 <keyword id=""Foretell"">прадказанні</> за кожнае трапленне.",
+Sciel_BadOmen_Description_Short,d1a07a11285c7132,"Невялікая шкода <keyword id=""Element_Dark"">цемрай</> усім ворагам. 2 трапленні.
+Накладае 2 <keyword id=""Foretell"">прадказанні</> за кожнае трапленне.",
+Sciel_BadOmen_Name,d75eb06e7df43bf8,Ліхі знак,
+Sciel_CardWeaver_Description_Long,1d9c15bd355fe10a,"Наносіць адной мэце невялікую <keyword id=""Element_Physical"">фізічную</> шкоду. 1 трапленне.
+Распаўсюджвае <keyword id=""Foretell"">прадказанні</> цэлі на ўсіх ворагаў.
+Ходзіць яшчэ раз.",
+Sciel_CardWeaver_Description_Short,0d6cfce5077ba55f,"Невялікая <keyword id=""Element_Physical"">фізічная</> шкода.
+Распаўсюджвае <keyword id=""Foretell"">прадказанні</> цэлі на ўсіх ворагаў.
+Ходзіць яшчэ раз.",
+Sciel_CardWeaver_Name,8cd9df409aba9568,Ткачыха карт,
+Sciel_DarkAbsorption_Description_Long,97ff11813539df9c,"Наносіць адной мэце сярэднюю шкоду <keyword id=""Element_Dark"">цемрай</>. 1 трапленне.
+<keyword id=""Heal"">Лечыць</> усіх саюзнікаў на 30% здароўя.
+Паглынае <keyword id=""Foretell"">прадказанні</>, каб павялічыць <keyword id=""Heal"">лячэнне</> на 5% за кожнае <keyword id=""Foretell"">прадказанне</>",
+Sciel_DarkAbsorption_Description_Short,c78883e741ce34f9,"Сярэдняя шкода <keyword id=""Element_Dark"">цемрай</>. 1 трапленне.
+<keyword id=""Heal"">Лечыць</> усіх саюзнікаў на 30% здароўя.
+Паглынае <keyword id=""Foretell"">прадказанні</>, каб павялічыць <keyword id=""Heal"">лячэнне</> на 5% за кожнае <keyword id=""Foretell"">прадказанне</>",
+Sciel_DarkAbsorption_Name,ef9354c4c56382b4,Панурае жніво,
+Sciel_DarkCleansing_Description_Long,b9e87c13baf11de4,Здымае з саюзніка станы і распаўсюджвае яго ўзмацненні на ўсіх саюзнікаў.,
+Sciel_DarkCleansing_Description_Short,b9e87c13baf11de4,Здымае з саюзніка станы і распаўсюджвае яго ўзмацненні на ўсіх саюзнікаў.,
+Sciel_DarkCleansing_Name,6ba241d32b202828,Ачышчэнне цемрай,
+Sciel_DarkWave_Description_Long,e5e8860b322425b8,"Наносіць усім ворагам вялікую шкоду <keyword id=""Element_Dark"">цемрай</>. 3 трапленні.
+Паглынае ўсе <keyword id=""Foretell"">прадказанні</>, каб павялічыць шкоду.",
+Sciel_DarkWave_Description_Short,7b6912ab4f0f57a6,"Вялікая шкода <keyword id=""Element_Dark"">цемрай</> усім ворагам. 3 трапленні.
+Паглынае ўсе <keyword id=""Foretell"">прадказанні</>, каб павялічыць шкоду.",
+Sciel_DarkWave_Name,296848f924bc3c86,Цёмная хваля,
+Sciel_Doom_Description_Long,690d2a6870b92b10,"Наносіць адной мэце вельмі вялікую шкоду <keyword id=""Element_Dark"">цемрай</>. 3 трапленні.
+Накладае <keyword id=""Buff_Powerless"">бяссілле</>, <keyword id=""Buff_Defenseless"">безабароннасць</> і <keyword id=""Buff_Slow"">запаволенне</> на 3 ходы.
+Можа <keyword id=""Break"">зламаць</>",
+Sciel_Doom_Description_Short,3e281538d1160064,"Вельмі вялікая шкода <keyword id=""Element_Dark"">цемрай</>. 3 трапленні.
+Накладае <keyword id=""Buff_Powerless"">бяссілле</>, <keyword id=""Buff_Defenseless"">безабароннасць</> і <keyword id=""Buff_Slow"">запаволенне</>
+Можа <keyword id=""Break"">зламаць</>",
+Sciel_Doom_Name,00a8d2984a2a1839,Згуба,
+Sciel_EndSlice_Description_Long,5dfb7272d6f90baa,"Наносіць адной мэце велізарную <keyword id=""Element_Physical"">фізічную</> шкоду. 1 трапленне.
+Шкода расце за кожнае <keyword id=""Foretell"">прадказанне</>, паглынутае з пачатку бою.",
+Sciel_EndSlice_Description_Short,f1ff428a2125d26b,"Велізарная <keyword id=""Element_Physical"">фізічная</> шкода адной мэце. 1 трапленне.
+Шкода расце за кожнае <keyword id=""Foretell"">прадказанне</>, паглынутае з пачатку бою.",
+Sciel_EndSlice_Name,95e233bb26526b97,Апошні ўзмах,
+Sciel_FinalPath_Description_Long,ffc1352305bfb4d4,"Наносіць адной мэце велізарную шкоду <keyword id=""Element_Dark"">цемрай</> і накладае 10 <keyword id=""Foretell"">прадказанняў</>. 1 трапленне.
+Можа <keyword id=""Break"">зламаць</>",
+Sciel_FinalPath_Description_Short,b3dc5cb846be297c,"Велізарная шкода <keyword id=""Element_Dark"">цемрай</>, накладае 10 <keyword id=""Foretell"">прадказанняў</>. 1 трапленне.
+Можа <keyword id=""Break"">зламаць</>",
+Sciel_FinalPath_Name,36eed26a31dae98d,Апошні шлях,
+Sciel_FiringShadow_Description_Long,0eeacf36c346b1d8,"Наносіць усім ворагам невялікую шкоду <keyword id=""Element_Dark"">цемрай</>. 3 трапленні.
+Паглынае 1 <keyword id=""Foretell"">прадказанне</> за кожнае трапленне, каб павялічыць шкоду.",
+Sciel_FiringShadow_Description_Short,0cac38129ce4c931,"Невялікая шкода <keyword id=""Element_Dark"">цемрай</> усім ворагам. 3 трапленні.
+Паглынае 1 <keyword id=""Foretell"">прадказанне</> за кожнае трапленне, каб павялічыць шкоду.",
+Sciel_FiringShadow_Name,57606daf2f172fbd,Цень-стралок,
+Sciel_FocusedForetell_Description_Long,a78dd1db85ef741b,"Наносіць адной мэце сярэднюю <keyword id=""Element_Physical"">фізічную</> шкоду. 1 трапленне.
+Накладае 2 <keyword id=""Foretell"">прадказанні</>
+Накладае яшчэ 3 <keyword id=""Foretell"">прадказанні</>, калі на мэце 0 <keyword id=""Foretell"">прадказанняў</>",
+Sciel_FocusedForetell_Description_Short,6c4f0c05abb5d784,"Сярэдняя <keyword id=""Element_Physical"">фізічная</> шкода. 1 трапленне.
+Накладае 2 <keyword id=""Foretell"">прадказанні</>. Калі <keyword id=""Foretell"">прадказанняў</> няма, накладае 5.",
+Sciel_FocusedForetell_Name,759f525fb76b662c,Засяроджанае прадказанне,
+Sciel_FortuneSFury_Description_Long,440b1910f55c5042,Выбраны саюзнік наносіць падвойную шкоду на працягу 1 ходу.,
+Sciel_FortuneSFury_Description_Short,440b1910f55c5042,Выбраны саюзнік наносіць падвойную шкоду на працягу 1 ходу.,
+Sciel_FortuneSFury_Name,78879ec15cf09c9b,Шал фартуны,
+Sciel_GrimPrediction_Description_Long,35c32903fd18cb8e,"Наносіць адной мэце невялікую шкоду <keyword id=""Element_Dark"">цемрай</>. 1 трапленне.
+Паглынае ўсе <keyword id=""Foretell"">прадказанні</>, каб нанесці дадатковую шкоду.",
+Sciel_GrimPrediction_Description_Short,5b28afb0295a4277,"Невялікая шкода <keyword id=""Element_Dark"">цемрай</>. 1 трапленне.
+Паглынае <keyword id=""Foretell"">прадказанні</>, каб нанесці дадатковую шкоду.",
+Sciel_GrimPrediction_Name,72c99c98cf997c8d,Разрэз змроку,
+Sciel_Harvest_Description_Long,81e0cfc18c1a24e0,"Наносіць адной мэце сярэднюю шкоду. 1 трапленне.
+Выкарыстоўвае стыхію зброі.
+<keyword id=""Heal"">Лечыць</> сябе на 40% здароўя.
+Паглынае ўсе <keyword id=""Foretell"">прадказанні</>, каб павялічыць <keyword id=""Heal"">лячэнне</> на 5% за кожнае <keyword id=""Foretell"">прадказанне</>",
+Sciel_Harvest_Description_Short,20d2633698a73ffc,"Сярэдняя шкода ({DynamicElement}). 1 трапленне.
+<keyword id=""Heal"">Лечыць</> сябе на 40% здароўя.
+Паглынае ўсе <keyword id=""Foretell"">прадказанні</>, каб павялічыць <keyword id=""Heal"">лячэнне</> на 5% за кожнае <keyword id=""Foretell"">прадказанне</>",?: {DynamicElement} — «Шкода ({DynamicElement})» па рашэнні каардынатара; што падстаўляе гульня — праверыць у гульні (тое ж ва ўсіх Short з {DynamicElement})
+Sciel_Harvest_Name,c91ab8b61d373c0c,Жніво,
+Sciel_Intervention_Description_Long,6a829e4fc3371a53,"Выбраны саюзнік адразу ходзіць і атрымлівае 4 <keyword id=""APShard"">АД</>",
+Sciel_Intervention_Description_Short,6a829e4fc3371a53,"Выбраны саюзнік адразу ходзіць і атрымлівае 4 <keyword id=""APShard"">АД</>",
+Sciel_Intervention_Name,0fae05716cbe1775,Умяшанне,
+Sciel_OurSacrifice_Description_Long,22dab3831ad518b6,"Наносіць усім ворагам велізарную шкоду <keyword id=""Element_Dark"">цемрай</>. 1 трапленне.
+Убірае здароўе саюзнікаў і <keyword id=""Foretell"">прадказанні</> ворагаў, каб павялічыць шкоду.",
+Sciel_OurSacrifice_Description_Short,80af114ea028cf74,"Велізарная шкода <keyword id=""Element_Dark"">цемрай</> усім ворагам. 1 трапленне.
+Убірае здароўе саюзнікаў і <keyword id=""Foretell"">прадказанні</> ворагаў, каб павялічыць шкоду.",
+Sciel_OurSacrifice_Name,f5148ab858ffbbe4,Наша ахвяра,
+Sciel_PlentifulHarvest_Description_Long,2cac7f5337d10ba7,"Наносіць адной мэце сярэднюю <keyword id=""Element_Physical"">фізічную</> шкоду. 2 трапленні.
+Паглынае ўсе <keyword id=""Foretell"">прадказанні</> на мэце і дае саюзніку 1 <keyword id=""APShard"">АД</> за кожнае паглынутае <keyword id=""Foretell"">прадказанне</>.",
+Sciel_PlentifulHarvest_Description_Short,b12bd697a8b80fda,"Сярэдняя <keyword id=""Element_Physical"">фізічная</> шкода. 2 трапленні.
+Паглынае ўсе <keyword id=""Foretell"">прадказанні</>, каб даць <keyword id=""APShard"">АД</> саюзнікам.",
+Sciel_PlentifulHarvest_Name,44a2ef360aaa0f05,Багатае жніво,
+Sciel_Postponed_Description_Long,a469bd89c6537c5c,"Наносіць адной мэце сярэднюю шкоду. 2 трапленні.
+Выкарыстоўвае стыхію зброі.
+Паглынае <keyword id=""Foretell"">прадказанні</>, каб павялічыць шкоду і адсунуць ход цэлі.",
+Sciel_Postponed_Description_Short,bb56f055133f3901,"Сярэдняя шкода ({DynamicElement}). 2 трапленні.
+Паглынае <keyword id=""Foretell"">прадказанні</>, каб павялічыць шкоду і адсунуць ход цэлі.",
+Sciel_Postponed_Name,46c668b6e1bc28ae,Затрымны разрэз,
+Sciel_RiggedDistribution_Description_Long,fadf81abadac3453,"Накладае на ўсіх астатніх ворагаў столькі <keyword id=""Foretell"">прадказанняў</>, колькі іх на мэце.
+Пры поспеху можа накласці яшчэ да 2 <keyword id=""Foretell"">прадказанняў</>.",
+Sciel_RiggedDistribution_Description_Short,fadf81abadac3453,"Накладае на ўсіх астатніх ворагаў столькі <keyword id=""Foretell"">прадказанняў</>, колькі іх на мэце.
+Пры поспеху можа накласці яшчэ да 2 <keyword id=""Foretell"">прадказанняў</>.",
+Sciel_RiggedDistribution_Name,57a851cd923d24cd,Шулерская раздача,
+Sciel_SealedFate_Description_Long,2bca0b6f0c6fb184,"Наносіць адной мэце вялікую шкоду. 5-7 трапленняў.
+Выкарыстоўвае стыхію зброі.
+Кожнае трапленне можа паглынуць 1 <keyword id=""Foretell"">прадказанне</> і нанесці на 200% больш шкоды.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> не здымаюць <keyword id=""Foretell"">прадказанне</>, але шкода ўсё роўна павялічваецца.",
+Sciel_SealedFate_Description_Short,d8adf8483cb82050,"Вялікая шкода ({DynamicElement}). 5-7 трапленняў.
+Паглынае <keyword id=""Foretell"">прадказанне</>, каб нанесці на 200% больш шкоды.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> не здымаюць <keyword id=""Foretell"">прадказанне</>",
+Sciel_SealedFate_Name,5518dbbb9bd29dc8,Наканаваны лёс,
+Sciel_SearingBond_Description_Long,5a23843d51adc57a,"Наносіць адной мэце сярэднюю шкоду <keyword id=""Element_Dark"">цемрай</>. 1 трапленне.
+Накладае 5 <keyword id=""Foretell"">прадказанняў</>
+Таксама наносіць шкоду і накладае <keyword id=""Foretell"">прадказанні</> на кожнага іншага ворага <keyword id=""StatusEffect_Burn"">ў агні</>.",
+Sciel_SearingBond_Description_Short,3297680529ea8f62,"Сярэдняя шкода <keyword id=""Element_Dark"">цемрай</>. 1 трапленне.
+Наносіць шкоду і накладае 5 <keyword id=""Foretell"">прадказанняў</> на цэль і ўсіх ворагаў <keyword id=""StatusEffect_Burn"">у агні</>.",
+Sciel_SearingBond_Name,309239c57ece36d7,Пякучая повязь,
+Sciel_ShadowBringer_Description_Long,fc12a7dc72790053,"Наносіць вялікую шкоду <keyword id=""Element_Dark"">цемрай</> выпадковым ворагам, па адной мэце за раз. 10 трапленняў.
+Накладае 1 <keyword id=""Foretell"">прадказанне</> за кожнае трапленне.",
+Sciel_ShadowBringer_Description_Short,b287c0c80e029d76,"Вялікая шкода <keyword id=""Element_Dark"">цемрай</> выпадковым ворагам, па адной мэце за раз. 10 трапленняў.
+Накладае 1 <keyword id=""Foretell"">прадказанне</> за кожнае трапленне.",
+Sciel_ShadowBringer_Name,a2bff4cad2b646b8,Пасланніца ценяў,
+Sciel_ShadowDrop_Description_Long,945783274dc8442e,"Наносіць адной мэце вялікую шкоду <keyword id=""Element_Dark"">цемрай</>. 1 трапленне.
+Паглынае ўсе <keyword id=""Foretell"">прадказанні</>, каб нанесці дадатковую шкоду.
+Можа <keyword id=""Break"">зламаць</>",
+Sciel_ShadowDrop_Description_Short,5fe391cc7bd9f51f,"Вялікая шкода <keyword id=""Element_Dark"">цемрай</>. 1 трапленне.
+Паглынае ўсе <keyword id=""Foretell"">прадказанні</>, каб нанесці дадатковую шкоду.
+Можа <keyword id=""Break"">зламаць</>",
+Sciel_ShadowDrop_Name,3ff23e270e5a2a91,Прывідны клінок,
+Sciel_ShadowTargeting_Description_Long,bb9d748bc0f1b66f,"Наносіць адной мэце сярэднюю шкоду <keyword id=""Element_Dark"">цемрай</>. 2 трапленні.
+Накладае на цэль <keyword id=""StatusEffect_Mark"">метку</>.
+Накладае 3 <keyword id=""Foretell"">прадказанні</>",
+Sciel_ShadowTargeting_Description_Short,ad3750fcb9aeb480,"Сярэдняя шкода <keyword id=""Element_Dark"">цемрай</>. 2 трапленні.
+Накладае 3 <keyword id=""Foretell"">прадказанні</> і <keyword id=""StatusEffect_Mark"">метку</>",
+Sciel_ShadowTargeting_Name,be8158f273b4ae0f,Карта-метка,
+Sciel_SharedBlessings_Description_Long,17fecdf02caef5e8,Распаўсюджвае ўзмацненні цэлі на ўсіх саюзнікаў.,
+Sciel_SharedBlessings_Description_Short,17fecdf02caef5e8,Распаўсюджвае ўзмацненні цэлі на ўсіх саюзнікаў.,
+Sciel_SharedBlessings_Name,7ce3e3d3f3cf4ed3,Агульнае блаславенне,
+Sciel_SpectralSweep_Description_Long,67c4edd701c92c5c,"Наносіць адной мэце сярэднюю шкоду. Ад 2 да 6 трапленняў. 
+Выкарыстоўвае стыхію зброі.
+Накладае 1 <keyword id=""Foretell"">прадказанне</> за кожнае трапленне.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> накладаюць дадатковае <keyword id=""Foretell"">прадказанне</>",
+Sciel_SpectralSweep_Description_Short,9479ba1014983a53,"Сярэдняя шкода ({DynamicElement}). Ад 2 да 6 трапленняў. 
+Накладае 1 <keyword id=""Foretell"">прадказанне</> за кожнае трапленне.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> накладаюць дадатковае <keyword id=""Foretell"">прадказанне</>",
+Sciel_SpectralSweep_Name,95dd9196838011c5,Узмах здані,
+Sciel_SpeedUp_Description_Long,ad1b2db7bfa50ab6,"Накладае <keyword id=""Buff_Rush"">паскарэнне</> на 1-3 саюзнікаў, павялічваючы іх хуткасць на 3 ходы.",
+Sciel_SpeedUp_Description_Short,c10752d95ff015b5,"Накладае <keyword id=""Buff_Rush"">паскарэнне</> на 1-3 саюзнікаў, павялічваючы іх хуткасць.",
+Sciel_SpeedUp_Name,34ebcd9fcba8b656,Паскарэнне,
+Sciel_TwilightDance_Description_Long,7d507339294655cc,"Наносіць адной мэце велізарную шкоду <keyword id=""Element_Dark"">цемрай</>. 4 трапленні.
+Падчас <keyword id=""Foretell_Twilight"">змроку</> падаўжае <keyword id=""Foretell_Twilight"">змрок</> на 1 ход.
+Паглынае ўсе <keyword id=""Foretell"">прадказанні</>, каб нанесці дадатковую шкоду.",
+Sciel_TwilightDance_Description_Short,2569b54f4d236fa8,"Велізарная шкода <keyword id=""Element_Dark"">цемрай</>. 4 трапленні.
+Падчас <keyword id=""Foretell_Twilight"">змроку</> падаўжае <keyword id=""Foretell_Twilight"">змрок</> на 1 ход
+Паглынае ўсе <keyword id=""Foretell"">прадказанні</>, каб нанесці дадатковую шкоду.",
+Sciel_TwilightDance_Name,b8eb61ae99c94342,Танец змроку,
+Verso_AngelsEyes_Description_Long,665cf87440fc7225,"Наносіць велізарную <keyword id=""Element_Physical"">фізічную</> шкоду. 8 трапленняў.
+Дае 1 дадатковае ачко <keyword id=""Perfection"">дасканаласці</> за кожнае трапленне.
+Накладае на Версо арэол, які ажыўляе яго пасля смерці.",
+Verso_AngelsEyes_Description_Short,5d643c7738bea28a,"Велізарная <keyword id=""Element_Physical"">фізічная</> шкода. 8 трапленняў.
+Дае 1 дадатковае ачко <keyword id=""Perfection"">дасканаласці</> за кожнае трапленне.
+Накладае на Версо арэол, які ажыўляе яго пасля смерці.",
+Verso_AngelsEyes_Name,53d90f1c00a86b55,Вочы анёла,
+Verso_AscendingAssault_Description_Long,c5dc9f955f98b91a,"Наносіць адной мэце невялікую шкоду. 1 трапленне.
+Выкарыстоўвае стыхію зброі.
+Шкода расце з кожным ужываннем.
+<img id=""Rank_S""/>: каштуе 2 <keyword id=""APShard"">АД</>",
+Verso_AscendingAssault_Description_Short,fc3a900f230aba2c,"Невялікая шкода ({DynamicElement}). 1 трапленне.
+Шкода расце з кожным ужываннем.
+<img id=""Rank_S""/>: каштуе 2 <keyword id=""APShard"">АД</>",
+Verso_AscendingAssault_Name,9ec8d0ea983bad09,Узыходны націск,
+Verso_AssaultZero_Name,0bac9a24f769c27d,Нулявы націск,
+Verso_BerserkSlash_Description_Long,f83aee50131b0279,"Наносіць адной мэце сярэднюю <keyword id=""Element_Physical"">фізічную</> шкоду. 3 трапленні.
+Шкода расце з кожнай адзінкай здароўя, якой не стае Версо.
+<img id=""Rank_C""/>: павялічаная шкода.",
+Verso_BerserkSlash_Description_Short,02934fe119e5019d,"Сярэдняя <keyword id=""Element_Physical"">фізічная</> шкода. 3 трапленні.
+Чым менш у Версо здароўя, тым большая шкода.
+<img id=""Rank_C""/>: павялічаная шкода.",
+Verso_BerserkSlash_Name,6cfe5e802fc0cbac,Разрэз берсерка,
+Verso_Blitz_Description_Long,121e3a5ad13c186a,"Наносіць адной мэце невялікую <keyword id=""Element_Physical"">фізічную</> шкоду. 1 трапленне.
+Ходзіць яшчэ раз. Забівае ворагаў (акрамя босаў), у якіх менш за 10% здароўя.
+<img id=""Rank_B""/>: павялічаная шкода.",
+Verso_Blitz_Description_Short,617fb66b413a21a7,"Невялікая <keyword id=""Element_Physical"">фізічная</> шкода. 1 трапленне.
+Ходзіць яшчэ раз. Забівае ворагаў (акрамя босаў), у якіх менш за 10% здароўя.
+<img id=""Rank_B""/>: павялічаная шкода.",
+Verso_Blitz_Name,ca6744f733d57827,Бліц,
+Verso_Burden_Description_Long,20405558b9416d08,"Здымае ўсе станы з усіх саюзнікаў і накладае іх на Версо.
+Павышае ранг на 1.",
+Verso_Burden_Description_Short,20405558b9416d08,"Здымае ўсе станы з усіх саюзнікаў і накладае іх на Версо.
+Павышае ранг на 1.",
+Verso_Burden_Name,9aed52e18f279337,Цяжар,
+Verso_Combo1_Description_Long,3252472d7225efa9,"Наносіць адной мэце невялікую шкоду. 5 трапленняў.
+Выкарыстоўвае стыхію зброі.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> даюць 1 дадатковае ачко <keyword id=""Perfection"">дасканаласці</>
+<img id=""Rank_B""/>: павялічаная шкода.",
+Verso_Combo1_Description_Short,7c6b2ce4022f3f1a,"Невялікая шкода ({DynamicElement}). 5 трапленняў.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> даюць 1 дадатковае ачко <keyword id=""Perfection"">дасканаласці</>
+<img id=""Rank_B""/>: павялічаная шкода.",
+Verso_Combo1_Gustave_Description_Long,356ff3b09eb4c765,"Наносіць адной мэце невялікую шкоду. 5 трапленняў.
+Выкарыстоўвае стыхію зброі.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> даюць 1 дадатковы <keyword id=""Gustave_Charges"">зарад</>",
+Verso_Combo1_Gustave_Description_Short,32bcc216a4a7622b,"Невялікая шкода ({DynamicElement}). 5 трапленняў.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> даюць 1 дадатковы <keyword id=""Gustave_Charges"">зарад</>",
+Verso_Combo1_Gustave_Name,4ba743ecfb5d475e,Націск Люм’ера,
+Verso_Combo1_Name,4ba743ecfb5d475e,Націск Люм’ера,
+Verso_DefiantStrike_Description_Long,eb96bf000a93cbb0,"Наносіць адной мэце вялікую <keyword id=""Element_Physical"">фізічную</> шкоду і накладае <keyword id=""StatusEffect_Mark"">метку</>. 2 трапленні.
+Каштуе 30% бягучага здароўя.
+<img id=""Rank_B""/>: павялічаная шкода.",
+Verso_DefiantStrike_Description_Short,afb5d3f0bd73f01d,"Вялікая <keyword id=""Element_Physical"">фізічная</> шкода. 2 трапленні. Накладае <keyword id=""StatusEffect_Mark"">метку</>
+Каштуе 30% здароўя.
+<img id=""Rank_B""/>: павялічаная шкода.",
+Verso_DefiantStrike_Name,e0ba266fe79667b5,Зухвалы ўдар,
+Verso_EndBringer_Description_Long,18dd7d4fa9a98ab3,"Наносіць адной мэце велізарную <keyword id=""Element_Physical"">фізічную</> шкоду. 6 трапленняў.
+Павялічаная шкода, калі цэль <keyword id=""StatusEffect_Stunned"">аглушаная</>
+<img id=""Rank_A""/>: можа зноў накласці <keyword id=""StatusEffect_Stunned"">аглушэнне</>",
+Verso_EndBringer_Description_Short,ed9795e8a0d3f1b4,"Велізарная <keyword id=""Element_Physical"">фізічная</> шкода. 6 трапленняў.
+Павялічаная шкода, калі цэль <keyword id=""StatusEffect_Stunned"">аглушаная</>
+<img id=""Rank_A""/>: можа зноў накласці <keyword id=""StatusEffect_Stunned"">аглушэнне</>",
+Verso_EndBringer_Name,6d6c94240d2de881,Вястун канца,
+Verso_Followup_Description_Long,0479e96db738b064,"Наносіць адной мэце сярэднюю шкоду <keyword id=""Element_Light"">святлом</>. 1 трапленне.
+Шкода расце за кожны стрэл з вольнага прыцэлу ў гэтым ходзе, да 10 разоў.
+<img id=""Rank_S""/>: каштуе 2 <keyword id=""APShard"">АД</>",
+Verso_Followup_Description_Short,67a087850844f246,"Сярэдняя шкода <keyword id=""Element_Light"">святлом</>, расце за кожны стрэл з вольнага прыцэлу ў гэтым ходзе. 1 трапленне.
+<img id=""Rank_S""/>: каштуе 2 <keyword id=""APShard"">АД</>",
+Verso_Followup_Name,03e36e23e4517b21,Наўздагон,
+Verso_FromFire_Description_Long,d065c097e2c9239a,"Наносіць адной мэце сярэднюю шкоду. 3 трапленні.
+Выкарыстоўвае стыхію зброі.
+<keyword id=""Heal"">Лечыць</> сябе на 20% здароўя, калі цэль <keyword id=""StatusEffect_Burn"">у агні</>
+<img id=""Rank_B""/>: павялічаная шкода.",
+Verso_FromFire_Description_Short,f2d5d1c376b99852,"Сярэдняя шкода ({DynamicElement}). 3 трапленні.
+<keyword id=""Heal"">Лечыць</> сябе на 20%, калі цэль <keyword id=""StatusEffect_Burn"">у агні</>
+<img id=""Rank_B""/>: павялічаная шкода.",
+Verso_FromFire_Gustave_Description_Long,10fa68588c69a70b,"Наносіць адной мэце сярэднюю шкоду. 3 трапленні.
+Выкарыстоўвае стыхію зброі.
+<keyword id=""Heal"">Лечыць</> сябе на 20%, калі цэль <keyword id=""StatusEffect_Burn"">у агні</>",
+Verso_FromFire_Gustave_Description_Short,53f83cbd282c1632,"Сярэдняя шкода ({DynamicElement}). 3 трапленні.
+<keyword id=""Heal"">Лечыць</> сябе на 20% здароўя, калі цэль <keyword id=""StatusEffect_Burn"">у агні</>",
+Verso_FromFire_Gustave_Name,244bb7036b83a1c5,З агню,
+Verso_FromFire_Name,244bb7036b83a1c5,З агню,
+Verso_Leadership_Description_Long,72389e4547ed4384,"Зніжае бягучы ранг.
+Дае 2-4 <keyword id=""APShard"">АД</> іншым саюзнікам.
+<img id=""Rank_C""/>: яшчэ +1 <keyword id=""APShard"">АД</> іншым саюзнікам.",
+Verso_Leadership_Description_Short,ce2af18dda0f7d3f,"Зніжае бягучы ранг і дае 2-4 <keyword id=""APShard"">АД</> іншым саюзнікам.
+<img id=""Rank_C""/>: +1 <keyword id=""APShard"">АД</> дадаткова",
+Verso_Leadership_Name,ec75f79040af1755,Лідарства,
+Verso_LightHolder_Description_Long,ba782642e864e59d,"Сярэдняя шкода <keyword id=""Element_Light"">святлом</> адной мэце. 5 трапленняў.
+Па завяршэнні павышае ранг на 1.
+<img id=""Rank_A""/>: +2 <keyword id=""APShard"">АД</>",
+Verso_LightHolder_Description_Short,8f8912daeb236393,"Сярэдняя шкода <keyword id=""Element_Light"">святлом</>. Павышае ранг на 1. 5 трапленняў.
+<img id=""Rank_A""/>: +2 <keyword id=""APShard"">АД</>",
+Verso_LightHolder_Name,868fc2ef0d7a0a8f,Святланосец,
+Verso_MarkingShot_Description_Long,aa17243bf0c01897,"Наносіць адной мэце невялікую шкоду. 1 трапленне.
+Выкарыстоўвае стыхію зброі.
+Накладае <keyword id=""StatusEffect_Mark"">метку</>
+<img id=""Rank_C""/>: павялічаная шкода.",
+Verso_MarkingShot_Description_Short,fd1907297edd5508,"Невялікая шкода ({DynamicElement}), накладае <keyword id=""StatusEffect_Mark"">метку</>. 1 трапленне.
+<img id=""Rank_C""/>: павялічаная шкода.",
+Verso_MarkingShot_Gustave_Description_Long,d34ce47e650e82a1,"Наносіць адной мэце невялікую шкоду <keyword id=""Element_Lightning"">маланкай</>. 1 трапленне.
+Накладае <keyword id=""StatusEffect_Mark"">метку</>",
+Verso_MarkingShot_Gustave_Description_Short,6125577dee986620,"Невялікая шкода <keyword id=""Element_Lightning"">маланкай</>, накладае <keyword id=""StatusEffect_Mark"">метку</>. 1 трапленне.",
+Verso_MarkingShot_Gustave_Name,739c9498b7015245,Стрэл-метка,
+Verso_MarkingShot_Name,739c9498b7015245,Стрэл-метка,
+Verso_Overcharge_Description_Long,db2cfe6acc70902e,"Павышае ранг да <img id=""Rank_A""/> і цалкам аднаўляе <keyword id=""APShard"">АД</>, але здароўе Версо падае да 1.",
+Verso_Overcharge_Description_Short,db2cfe6acc70902e,"Павышае ранг да <img id=""Rank_A""/> і цалкам аднаўляе <keyword id=""APShard"">АД</>, але здароўе Версо падае да 1.",
+Verso_Overcharge_Name,3b782428828dd6d1,Перагрузка,
+Verso_ParadigmShift_Description_Long,6b27ba98799026ff,"Наносіць адной мэце невялікую <keyword id=""Element_Physical"">фізічную</> шкоду і вяртае 1-3 <keyword id=""APShard"">АД</>. 3 трапленні.
+<img id=""Rank_C""/>: +1 <keyword id=""APShard"">АД</>",
+Verso_ParadigmShift_Description_Short,a1e59d3f22acbcea,"Невялікая <keyword id=""Element_Physical"">фізічная</> шкода, вяртае 1-3 <keyword id=""APShard"">АД</>. 3 трапленні.
+<img id=""Rank_C""/>: +1 <keyword id=""APShard"">АД</>",
+Verso_ParadigmShift_Name,c7edad00f88dbd49,Змена парадыгмы,
+Verso_PerfectBreak_Description_Long,91df78959cd95016,"Наносіць адной мэце вельмі вялікую шкоду <keyword id=""Element_Light"">святлом</>. 1 трапленне.
+Можа <keyword id=""Break"">зламаць</>
+Ранг <img id=""Rank_S""/> пры <keyword id=""Break"">зломе</>
+<img id=""Rank_B""/>: каштуе 5 <keyword id=""APShard"">АД</>",
+Verso_PerfectBreak_Description_Short,dc0c0d5be90aa104,"Вельмі вялікая шкода <keyword id=""Element_Light"">святлом</>. 1 трапленне.
+Можа <keyword id=""Break"">зламаць</>
+Ранг <img id=""Rank_S""/> пры <keyword id=""Break"">зломе</>
+<img id=""Rank_B""/>: каштуе 5 <keyword id=""APShard"">АД</>",
+Verso_PerfectBreak_Gustave_Description_Long,23bba029c5bb9e95,"Наносіць усім ворагам вялікую шкоду <keyword id=""Element_Lightning"">маланкай</>. 1 трапленне.
+Можа <keyword id=""Break"">зламаць</>
+Калі трапленне <keyword id=""Break"">зламае</> цэль, звышзарад цалкам <keyword id=""Gustave_Charges"">зараджаецца</>",
+Verso_PerfectBreak_Gustave_Description_Short,654e41509a6f85a2,"Вялікая шкода <keyword id=""Element_Lightning"">маланкай</> усім ворагам. 1 трапленне.
+Можа <keyword id=""Break"">зламаць</>
+Калі трапленне <keyword id=""Break"">зламае</> цэль, звышзарад цалкам <keyword id=""Gustave_Charges"">зараджаецца</>",
+Verso_PerfectBreak_Gustave_Name,e25ac0db27e81435,Ушчэнт,
+Verso_PerfectBreak_Name,586197d51b626b80,Дасканалы злом,
+Verso_PerfectRecovery_Description_Long,4459de19888ba762,"<keyword id=""Heal"">Аднаўляе</> 50% здароўя і здымае станы.
+Дае 0-2 ачкі <keyword id=""Perfection"">дасканаласці</>
+<img id=""Rank_C""/>: лячэнне павялічваецца да 100% здароўя.",
+Verso_PerfectRecovery_Description_Short,4459de19888ba762,"<keyword id=""Heal"">Аднаўляе</> 50% здароўя і здымае станы.
+Дае 0-2 ачкі <keyword id=""Perfection"">дасканаласці</>
+<img id=""Rank_C""/>: лячэнне павялічваецца да 100% здароўя.",
+Verso_PerfectRecovery_Gustave_Description_Long,6125c5b0954b961a,"<keyword id=""Heal"">Аднаўляе</> 50% здароўя і здымае станы.
+Дае 0-2 <keyword id=""Gustave_Charges"">зарады</>",
+Verso_PerfectRecovery_Gustave_Description_Short,6125c5b0954b961a,"<keyword id=""Heal"">Аднаўляе</> 50% здароўя і здымае станы.
+Дае 0-2 <keyword id=""Gustave_Charges"">зарады</>",
+Verso_PerfectRecovery_Gustave_Name,48f6a8d5688b0cf5,Аднаўленне,
+Verso_PerfectRecovery_Name,7e32bdd066757b42,Дасканалае аднаўленне,
+Verso_PhantomStars_Description_Long,e61eb660893f850c,"Наносіць усім ворагам велізарную шкоду <keyword id=""Element_Light"">святлом</>. 5 трапленняў.
+Можа <keyword id=""Break"">зламаць</>
+<img id=""Rank_S""/>: каштуе 5 <keyword id=""APShard"">АД</>",
+Verso_PhantomStars_Description_Short,19d1ca524f4b1363,"Велізарная шкода <keyword id=""Element_Light"">святлом</> усім ворагам. 5 трапленняў.
+Можа <keyword id=""Break"">зламаць</>
+<img id=""Rank_S""/>: каштуе 5 <keyword id=""APShard"">АД</>",
+Verso_PhantomStars_Name,b5580e30b6bce63a,Прывідныя зоркі,
+Verso_Powerful_Description_Long,b4f2d55e517093ac,"Накладае <keyword id=""Buff_Powerful"">моц</> на 1-3 саюзнікаў, павялічваючы іх шкоду на 3 ходы.
+Дае 0-2 ачкі <keyword id=""Perfection"">дасканаласці</>
+<img id=""Rank_A""/>: працягласць павялічваецца да 5 хадоў.",
+Verso_Powerful_Description_Short,1da67c47606959a7,"Накладае <keyword id=""Buff_Powerful"">моц</> на 1-3 саюзнікаў. (3 ходы)
+Дае 0-2 ачкі <keyword id=""Perfection"">дасканаласці</>
+<img id=""Rank_A""/>: павялічаная працягласць. (5 хадоў).",
+Verso_Powerful_Gustave_Description_Long,2f21f5c088d1fc62,"Накладае <keyword id=""Buff_Powerful"">моц</> на 1-3 саюзнікаў, павялічваючы іх шкоду на 3 ходы.
+Дае ад 0 да 2 <keyword id=""Gustave_Charges"">зарадаў</>",
+Verso_Powerful_Gustave_Description_Short,2fb8536c250fe8f2,"Накладае <keyword id=""Buff_Powerful"">моц</> на 1-3 саюзнікаў. (3 ходы)
+Дае ад 0 да 2 <keyword id=""Gustave_Charges"">зарадаў</>",
+Verso_Powerful_Gustave_Name,ef338400bdd199a7,Моц,
+Verso_Powerful_Name,ef338400bdd199a7,Моц,
+Verso_Purification_Description_Long,b67fc243be3dcba4,"Наносіць адной мэце сярэднюю шкоду <keyword id=""Element_Light"">святлом</>. 2 трапленні.
+Здымае з сябе станы.
+<img id=""Rank_B""/>: павялічаная шкода.",
+Verso_Purification_Description_Short,f690c8b84dfe9cdb,"Сярэдняя шкода <keyword id=""Element_Light"">святлом</>. 2 трапленні.
+Здымае з сябе станы.
+<img id=""Rank_B""/>: павялічаная шкода.",
+Verso_Purification_Name,3b1327f218699fcc,Ачышчэнне,
+Verso_QuickStrike_Description_Long,01c5c2b9da575266,"Наносіць адной мэце невялікую <keyword id=""Element_Physical"">фізічную</> шкоду. 1 трапленне.
+<img id=""Rank_D""/>: дае больш <keyword id=""Perfection"">дасканаласці</>",
+Verso_QuickStrike_Description_Short,4877430e5df3d106,"Невялікая <keyword id=""Element_Physical"">фізічная</> шкода. 1 трапленне.
+<img id=""Rank_D""/>: дае больш <keyword id=""Perfection"">дасканаласці</>",
+Verso_QuickStrike_Name,9b1d88d8cacb3011,Хуткі ўдар,
+Verso_RadiantSlash_Description_Long,90640d4cbb2b3ef1,"Наносіць усім ворагам невялікую шкоду <keyword id=""Element_Light"">святлом</>. 1 трапленне.
+Можа <keyword id=""Break"">зламаць</>
+<img id=""Rank_C""/>: павялічаная шкода.",
+Verso_RadiantSlash_Description_Short,41c8666345abb189,"Невялікая шкода <keyword id=""Element_Light"">святлом</> усім ворагам. 1 трапленне.
+Можа <keyword id=""Break"">зламаць</>
+<img id=""Rank_C""/>: павялічаная шкода.",
+Verso_RadiantSlash_Name,96be10bd174e370f,Зіхатлівы разрэз,
+Verso_Sabotage_Description_Long,45e601250d4d8969,"Наносіць усім ворагам сярэднюю <keyword id=""Element_Physical"">фізічную</> шкоду. 1 трапленне.
+Накладае <keyword id=""StatusEffect_Mark"">метку</>",
+Verso_Sabotage_Description_Short,82ada9d26c7c5900,"Сярэдняя <keyword id=""Element_Physical"">фізічная</> шкода ўсім ворагам. 1 трапленне.
+Накладае <keyword id=""StatusEffect_Mark"">метку</>",
+Verso_Sabotage_Name,ec4ca2df92b603ac,Сабатаж,
+Verso_SpeedBurst_Description_Long,5b113863b5dddde3,"Наносіць адной мэце вялікую шкоду <keyword id=""Element_Light"">святлом</>. 5 трапленняў.
+Шкода расце з розніцай у хуткасці паміж Версо і цэллю.
+<img id=""Rank_C""/>: павялічаная шкода",
+Verso_SpeedBurst_Description_Short,6b7f84a7119ca54e,"Вялікая шкода <keyword id=""Element_Light"">святлом</>, расце з розніцай у хуткасці. 5 трапленняў.
+<img id=""Rank_C""/>: павялічаная шкода.",
+Verso_SpeedBurst_Name,d9dd7367269b9e82,Хуткасны рывок,
+Verso_SteeledStrike_Description_Long,9a7e812bc7f613a4,"Праз 1 ход наносіць адной мэце велізарную <keyword id=""Element_Physical"">фізічную</> шкоду. 13 трапленняў.
+Перапыняецца, калі Версо атрымае хоць якую шкоду.
+<img id=""Rank_S""/>: павялічаная шкода.",
+Verso_SteeledStrike_Description_Short,125276a336d227b7,"Праз 1 ход — велізарная <keyword id=""Element_Physical"">фізічная</> шкода. 13 трапленняў.
+Перапыняецца, калі Версо атрымае хоць якую шкоду.
+<img id=""Rank_S""/>: павялічаная шкода.",
+Verso_SteeledStrike_Name,d2b8b6a0abe0e5db,Загартаваны ўдар,
+Verso_Striker_Description_Long,49312cedf375872a,"Наносіць адной мэце вялікую <keyword id=""Element_Physical"">фізічную</> шкоду. 1 трапленне.
+Можа <keyword id=""Break"">зламаць</>",
+Verso_Striker_Description_Short,c3d1e13a47bd8ccc,"Вялікая <keyword id=""Element_Physical"">фізічная</> шкода. 1 трапленне.
+Можа <keyword id=""Break"">зламаць</>",
+Verso_Striker_Name,d29a06495a12b792,Нападнік,
+Verso_StrikeStorm_Description_Long,5b51b8269fbc878a,"Наносіць адной мэце вельмі вялікую шкоду. 5 трапленняў.
+Выкарыстоўвае стыхію зброі.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> даюць 2 дадатковыя ачкі <keyword id=""Perfection"">дасканаласці</>
+<img id=""Rank_C""/>: павялічаная шкода.",
+Verso_StrikeStorm_Description_Short,1d9985e7f9a47e2a,"Вельмі вялікая шкода ({DynamicElement}). 5 трапленняў.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> даюць 2 дадатковыя ачкі <keyword id=""Perfection"">дасканаласці</>
+<img id=""Rank_C""/>: павялічаная шкода.",
+Verso_StrikeStorm_Gustave_Description_Long,066456a260760c9c,"Наносіць адной мэце вельмі вялікую шкоду. 6 трапленняў.
+Выкарыстоўвае стыхію зброі.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> даюць 2 дадатковыя <keyword id=""Gustave_Charges"">зарады</>",
+Verso_StrikeStorm_Gustave_Description_Short,e436d5921bef2a06,"Вельмі вялікая шкода ({DynamicElement}). 6 трапленняў.
+<keyword id=""CriticalHit"">Крытычныя ўдары</> даюць 2 дадатковыя <keyword id=""Gustave_Charges"">зарады</>",
+Verso_StrikeStorm_Gustave_Name,0796e0eef8f0f445,Бура ўдараў,
+Verso_StrikeStorm_Name,0796e0eef8f0f445,Бура ўдараў,
+Verso_UnleashCharge_Description_Long,60238b9a271aeaf2,"Наносіць адной мэце вялікую шкоду <keyword id=""Element_Lightning"">маланкай</> у залежнасці ад колькасці <keyword id=""Gustave_Charges"">зарадаў</>. 1 трапленне.
+Можа <keyword id=""Break"">зламаць</>
+Скідае <keyword id=""Gustave_Charges"">зарады</>",
+Verso_UnleashCharge_Description_Short,6457db4c91e7454f,"Вялікая шкода <keyword id=""Element_Lightning"">маланкай</> у залежнасці ад колькасці <keyword id=""Gustave_Charges"">зарадаў</>. 1 трапленне.
+Можа <keyword id=""Break"">зламаць</>",
+Verso_UnleashCharge_Name,4482985c50f6c74d,Звышзарад,

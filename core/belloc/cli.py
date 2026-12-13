@@ -36,6 +36,7 @@
   catalog-key           новы ключ подпісу каталога (local/keys/, раз)
   catalog-sign [ФАЙЛ]   падпісаць каталог нанова (пасля праўкі рукамі)
   catalog-launcher ZIP [--changes ТЭКСТ]  новы лаўнчар (launcher/build.py) у каталог
+  catalog-covers [--refresh]  вокладкі гульняў каталога са Steam (--refresh — і ўжо запоўненыя)
 """
 from __future__ import annotations
 
@@ -133,6 +134,9 @@ def main(argv=None):
     p.add_argument("zip", help="belloc-launcher_<версія>.zip з launcher/build.py")
     p.add_argument("--changes", default="", help="што новага ў лаўнчары (кароткі радок)")
     p.add_argument("--catalog", help="файл каталога (па змаўчанні catalog/catalog.json)")
+    p = sub.add_parser("catalog-covers", help="вокладкі гульняў каталога са Steam")
+    p.add_argument("--refresh", action="store_true", help="абнавіць і ўжо запоўненыя")
+    p.add_argument("--catalog", help="файл каталога (па змаўчанні catalog/catalog.json)")
 
     with_loc("sync", "абнавіць CSV")
     with_loc("stats", "прагрэс")
@@ -210,6 +214,10 @@ def main(argv=None):
     if args.cmd == "catalog-launcher":
         from . import catalog
         catalog.publish_launcher(args.zip, args.changes, args.catalog)
+        return 0
+    if args.cmd == "catalog-covers":
+        from . import catalog
+        catalog.fill_covers(args.catalog, args.refresh)
         return 0
 
     loc = config.load(args.loc)

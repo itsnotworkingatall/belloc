@@ -5,7 +5,8 @@
 навучыць інструменты новаму рухавіку.
 
 > **Пераклады — нейрапераклад**: іх робіць моўная мадэль, чалавекам яны цалкам
-> не вычытаныя. Калі заўважылі абдрукоўку ці дзіўную фразу — адкрыйце issue або PR.
+> не вычытаныя. Калі заўважылі абдрукоўку ці дзіўную фразу, ці ёсць пытанне пра пераклад —
+> пішыце ў Telegram-канал [aliakhnovich](https://t.me/aliakhnovich). Хто хоча выправіць сам — PR.
 
 **Мадэль для перакладу — толькі топавая** (зараз — Claude Opus 5.5). Слабейшыя
 мадэлі часцей калькуюць рускія звароты, блытаюць род і ты/вы, губляюць тэгі і
@@ -21,11 +22,15 @@
 
 | гульня | пераклад |
 |---|---|
-| Silver Pines | **[1.1](https://github.com/stopthatnoise/belloc/releases/tag/silver-pines-v1.1)** |
+| Silver Pines | **[1.2](https://github.com/stopthatnoise/belloc/releases/tag/silver-pines-v1.2)** |
 | Pony Island | **[1.0](https://github.com/stopthatnoise/belloc/releases/tag/pony-island-v1.0)** |
-| 007 First Light | **[1.1](https://github.com/stopthatnoise/belloc/releases/tag/007-first-light-v1.1)** |
+| 007 First Light | **[1.2](https://github.com/stopthatnoise/belloc/releases/tag/007-first-light-v1.2)** |
 | Indiana Jones and the Great Circle | **[0.9.1](https://github.com/stopthatnoise/belloc/releases/tag/indiana-jones-great-circle-v0.9.1)** — праверка ў гульні працягваецца |
 | Probably Stolen | **[0.9](https://github.com/stopthatnoise/belloc/releases/tag/probably-stolen-v0.9)** — праверка ў гульні працягваецца |
+| BATTLETECH | **[0.9.1](https://github.com/stopthatnoise/belloc/releases/tag/battletech-v0.9.1)** — пераклаў DeepSeek 4.1 (не топавая мадэль), у гульні правераны выбарачна; лаўнчар з 0.5.1 |
+| Clair Obscur: Expedition 33 | **[0.9](https://github.com/stopthatnoise/belloc/releases/tag/expedition-33-v0.9)** — праверка ў гульні працягваецца; лаўнчар з 0.5.1 |
+| Control Resonant | **[0.9](https://github.com/stopthatnoise/belloc/releases/tag/control-resonant-v0.9)** — тэкставы пераклад; праверка ў гульні працягваецца; лаўнчар з 0.6 |
+| Frostpunk | **[0.9.1](https://github.com/stopthatnoise/belloc/releases/tag/frostpunk-v0.9.1)** — праверка ў гульні працягваецца; лаўнчар з 0.5.2 |
 
 Усе выпускі — у [Releases](https://github.com/stopthatnoise/belloc/releases). Windows можа
 папярэдзіць пра невядомага выдаўца (exe не падпісаны): «Падрабязней» → «Усё роўна
@@ -222,7 +227,7 @@ docs/new-game.md». Потым:
 | [hunspell-be](https://github.com/375gnu/hunspell-be) | праект 375gnu | арфаграфія (`spell`, `names`) |
 | [GrammarDB](https://github.com/Belarus/GrammarDB) — граматычная база беларускай мовы | праект Belarus/GrammarDB | ~2 млн словаформ: каб лінтэр ведаў усе формы слоў |
 | [«Антыкалька»](https://antykalka.org/) — Новы расейска-беларускі слоўнік | Алег Мінкін | адпаведнікі без калек, устойлівыя выразы (`antykalka`, `idioms`) |
-| [«Дапаможнік для перакладчыкаў фэнтэзі»](https://www.patreon.com/by_reservation) | МТГ «RэЗервацыЯ» | тэрміны фэнтэзі і D&D (`fantasy`, `fantasy-report`); CC BY-SA 4.0 |
+| [«Дапаможнік для перакладчыкаў фэнтэзі»](https://docs.google.com/document/d/1UXVF6uktrqd1EcK4CvzN9iXP7y7oxuxtvQg0EbRbygg/) | МТГ «RэЗервацыЯ» ([падтрымаць](https://www.patreon.com/c/by_reservation)) | тэрміны фэнтэзі і D&D (`fantasy`, `fantasy-report`); CC BY-SA 4.0 |
 | [hunspell ru_RU](https://github.com/LibreOffice/dictionaries) | праект LibreOffice | рускі слоўнік — каб лавіць русізмы (`ruwords`) |
 | [spylls](https://github.com/zverok/spylls) | Victor Shepelev | hunspell на Python — праверка арфаграфіі на Windows |
 | [Беларуская Вікіпедыя](https://be.wikipedia.org/) | удзельнікі Вікіпедыі | як завуцца рэальныя назвы па-беларуску (`wiki`); CC BY-SA 4.0 |

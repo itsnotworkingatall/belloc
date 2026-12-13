@@ -27,7 +27,7 @@ GAMES = sorted(os.path.basename(os.path.dirname(p))
 HASH = re.compile(r"[0-9a-f]{16}")
 LOCAL_PATH = re.compile(r"\b[A-Za-z]:[\\/]+(?:Users|SteamLibrary|GamePass|Program Files|bel-localization|belloc)"
                         r"|/home/[a-z]|/Users/[A-Za-z]")
-RELEASE = ("title", "version", "exe", "file", "language_name", "menu", "contents", "how")
+RELEASE = ("title", "version", "exe", "file", "contents", "how")    # + language_name або replaces
 
 
 class GamesTest(unittest.TestCase):
@@ -60,6 +60,7 @@ class GamesTest(unittest.TestCase):
                 rel = loc.raw.get("release")
                 if rel:
                     self.assertEqual([k for k in RELEASE if not rel.get(k)], [])
+                    self.assertTrue(rel.get("language_name") or rel.get("replaces"))
 
     def test_translation_csv(self):
         for gid in GAMES:

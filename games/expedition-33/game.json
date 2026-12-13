@@ -1,0 +1,39 @@
+{
+ "name": "Clair Obscur: Expedition 33",
+ "engine": "unreal-locres",
+ "steam_appid": 1903340,
+ "source_lang": "en",
+ "hint_lang": "ru",
+ "extra_hints": [
+  "uk"
+ ],
+ "credits": "Нейрапераклад: мадэль Claude (Anthropic). Кіраўнік праекта: Віталь Аляхновіч.",
+ "lint_args": [
+  "--tag-re",
+  "<[^>]*>|\\{[^}]*\\}"
+ ],
+ "unreal": {
+  "pak": "Sandfall/Content/Paks/pakchunk0-Windows.pak",
+  "locres": "Sandfall/Content/Localization/Game/{lang}/Game.locres",
+  "langs": {
+   "en": "en-US",
+   "ru": "ru",
+   "uk": "uk"
+  },
+  "target": "ru",
+  "mod": "Sandfall/Content/Paks/~mods/Belarusian_P.pak"
+ },
+ "release": {
+  "title": "Беларускі пераклад Clair Obscur: Expedition 33",
+  "version": "0.9",
+  "changes": "Першы выпуск: увесь тэкст гульні — 14 066 радкоў. Агучка застаецца англійскай.",
+  "exe": "Expedition33_Steam.exe",
+  "file": "Expedition33_BE",
+  "language_name": "Русский",
+  "replaces": "Русский",
+  "menu": "Options → Language",
+  "contents": "Перакладзены ўвесь тэкст гульні: дыялогі, кат-сцэны, дзённікі, навыкі, прадметы,\nінтэрфейс (усяго радкоў: {strings}). Агучка застаецца англійскай.",
+  "how": "Ён кладзе адзін\nфайл — Sandfall/Content/Paks/~mods/Belarusian_P.pak: у ім тэкст рускай\nмовы заменены беларускім. Файлы гульні не мяняюцца; выдаленне проста\nпрыбірае гэты файл.",
+  "readme": "release/readme.txt"
+ }
+}

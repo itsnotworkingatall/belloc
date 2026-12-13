@@ -22,7 +22,7 @@
 
 Перакладзены [b]увесь інтэрфейс і ўсе субтытры[/b] — 36 911 радкоў. Агучка застаецца англійскай.
 
-[quote][b]Гэта нейрапераклад[/b] (мадэль Claude, Anthropic): чалавек яго цалкам не вычытваў, памылкі магчымыя — пішыце ў каментарах. Кіраўнік праекта — Віталь Аляхновіч.[/quote]
+[quote][b]Гэта нейрапераклад[/b] (мадэль Claude, Anthropic): чалавек яго цалкам не вычытваў, памылкі магчымыя — пішыце ў Telegram-канал [url=https://t.me/aliakhnovich]aliakhnovich[/url]. Кіраўнік праекта — Віталь Аляхновіч.[/quote]
 
 [h3]Спампаваць[/h3]
 [url=https://github.com/stopthatnoise/007-first-light-bel-translation/releases/latest]github.com/stopthatnoise/007-first-light-bel-translation[/url] — файл [b]007FirstLight_BE_1.0.zip[/b] (SHA-256 3b47e4f5aecd45749fa30a8a4ee918ddb1b61deed530fb9fddb017c75cff60b6).

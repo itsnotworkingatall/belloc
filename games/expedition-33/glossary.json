@@ -1,0 +1,4185 @@
+{
+  "_about": "Гласарый Clair Obscur: Expedition 33. bel — наш варыянт, ru/uk — афіцыйныя пераклады (толькі падказка), gender: м/ж. Французскія імёны — паводле правілаў беларускага правапісу (аканне ў ненаціскных складах, націск у французскіх імёнах — на апошнім складзе: Monoco → Манако, Sophie → Сафі), апостраф ’ (Люм’ер). Назва гульні «Clair Obscur: Expedition 33» застаецца лацінкай. Аснова — рашэнні каардынатара 2026-10-21 да хвалі 1; астатняе папаўняецца з work/*.terms.md.",
+  "_typography": "Апостраф ва ўсіх словах — ’ (U+2019), як у англійскім тэксце гульні: Люм’ер, Эск’е, П’ер. Шрыфты гульні маюць І і Ў ў « » ’ — … (праверана ў гульні 2026-10-21).",
+  "characters": {
+    "Gustave": {
+      "bel": "Гюстаў",
+      "gender": "м",
+      "ru": "Гюстав",
+      "note": "Гюстава, Гюставу; клічны — Гюстаў"
+    },
+    "Maelle": {
+      "bel": "Маэль",
+      "gender": "ж",
+      "ru": "Маэль",
+      "note": "Маэлі, Маэллю; падлетак, 16 гадоў"
+    },
+    "Lune": {
+      "bel": "Люнэ",
+      "gender": "ж",
+      "ru": "Люнэ",
+      "note": "не скланяецца"
+    },
+    "Sciel": {
+      "bel": "Сіэль",
+      "gender": "ж",
+      "ru": "Сиэль",
+      "note": "Сіэлі, Сіэллю"
+    },
+    "Verso": {
+      "bel": "Версо",
+      "gender": "м",
+      "ru": "Версо",
+      "note": "не скланяецца"
+    },
+    "Monoco": {
+      "bel": "Манако",
+      "gender": "м",
+      "ru": "Моноко",
+      "note": "жэстраль; не скланяецца"
+    },
+    "Esquie": {
+      "bel": "Эск’е",
+      "gender": "м",
+      "ru": "Эскье",
+      "note": "не скланяецца"
+    },
+    "Noco": {
+      "bel": "Нако",
+      "gender": "м",
+      "ru": "Ноко",
+      "note": "не скланяецца"
+    },
+    "Sophie": {
+      "bel": "Сафі",
+      "gender": "ж",
+      "ru": "Софи"
+    },
+    "Emma": {
+      "bel": "Эма",
+      "gender": "ж",
+      "ru": "Эмма"
+    },
+    "Alicia": {
+      "bel": "Алісія",
+      "gender": "ж",
+      "ru": "Алисия"
+    },
+    "Clea": {
+      "bel": "Клеа",
+      "gender": "ж",
+      "ru": "Клеа",
+      "note": "не скланяецца"
+    },
+    "Renoir": {
+      "bel": "Рэнуар",
+      "gender": "м",
+      "ru": "Ренуар",
+      "note": "Mirror Renoir — Люстраны Рэнуар"
+    },
+    "Mirror Renoir": {
+      "bel": "Люстраны Рэнуар",
+      "gender": "м"
+    },
+    "François": {
+      "bel": "Франсуа",
+      "gender": "м",
+      "ru": "Франсуа"
+    },
+    "The Paintress": {
+      "bel": "Мастачка",
+      "gender": "ж",
+      "ru": "Художница",
+      "note": "тытул — з вялікай літары; Paintress без артыкля — таксама «Мастачка»"
+    },
+    "The Curator": {
+      "bel": "Куратар",
+      "gender": "м",
+      "ru": "Куратор"
+    },
+    "Dessendre": {
+      "bel": "Дэсандр",
+      "ru": "Дессандр",
+      "note": "сям’я Дэсандраў; Dessendre Canvas — Палатно Дэсандраў"
+    },
+    "Alan": {
+      "bel": "Алан",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Alexandre": {
+      "bel": "Аляксандр",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "бел. форма франц. імя (Аляксандр Дзюма)"
+    },
+    "Aline": {
+      "bel": "Алін",
+      "gender": "ж",
+      "key": "ST_Characters_Name",
+      "note": "франц. -ine → -ін без -а (як Катрын, Эдыт); не скланяецца"
+    },
+    "Caroline": {
+      "bel": "Каралін",
+      "gender": "ж",
+      "key": "ST_Characters_Name",
+      "note": "аканне + -ін; не скланяецца"
+    },
+    "Catherine": {
+      "bel": "Катрын",
+      "gender": "ж",
+      "key": "ST_Characters_Name",
+      "note": "як Катрын Дзёнёў"
+    },
+    "Crowd": {
+      "bel": "Натоўп",
+      "key": "ST_Characters_Name"
+    },
+    "Faceless Boy": {
+      "bel": "Безаблічны хлопчык",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Train Boy": {
+      "bel": "Хлопчык з цягнікамі",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Young Boy": {
+      "bel": "Хлопчык",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Fading Man": {
+      "bel": "Паўзніклы мужчына",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "напалову знік пры гамажы (як UK)"
+    },
+    "Fading Woman": {
+      "bel": "Паўзніклая жанчына",
+      "gender": "ж",
+      "key": "ST_Characters_Name",
+      "note": "гл. Fading Man"
+    },
+    "Romanifo": {
+      "bel": "Раманіфо",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Sastro": {
+      "bel": "Састро",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Gestral Doctor": {
+      "bel": "Жэстраль-лекар",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "прафесія праз дэфіс"
+    },
+    "Half-baked Gestral": {
+      "bel": "Недапечаны жэстраль",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "Drafted-жэстралі з Накідаў; гульня слоў «недапечаны»"
+    },
+    "Half-baked Lifeguard": {
+      "bel": "Недапечаны ратавальнік",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Gestral Elder": {
+      "bel": "Старэйшына жэстраляў",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "у родным склоне, а не «жэстраль-…»"
+    },
+    "Jujubree": {
+      "bel": "Жужубры",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Gestral Arena Fan": {
+      "bel": "Жэстраль-заўзятар",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Alexsoundro": {
+      "bel": "Алексундро",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Gestral Gambler": {
+      "bel": "Азартны жэстраль",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Golgra": {
+      "bel": "Гальгра",
+      "gender": "ж",
+      "key": "ST_Characters_Name",
+      "note": "правадырка жэстраляў, «Шэф»; ж. р. (gestral, 2026-10-21)"
+    },
+    "Gestral Kids": {
+      "bel": "Малыя жэстралі",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Purumi": {
+      "bel": "Пурумі",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Matthieu the Colossus": {
+      "bel": "Мацьё Калос",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "Мацьё (ти → ці) + калос"
+    },
+    "Bertrand Big Hands": {
+      "bel": "Бертран Вялікарукі",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "мянушкі-прыметнікі (як вялікавокі)"
+    },
+    "Dominique Giant Feet": {
+      "bel": "Дамінік Вяліканогі",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "гл. Bertrand Big Hands"
+    },
+    "Julien Tiny Head": {
+      "bel": "Жульен Малагаловы",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "гл. Bertrand Big Hands"
+    },
+    "Bagara": {
+      "bel": "Багара",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Olivierso": {
+      "bel": "Алів’ерсо",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м); ’ пасля губнога перад е"
+    },
+    "Berrami": {
+      "bel": "Берамі",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Gestral Kid": {
+      "bel": "Малы жэстраль",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Limonsol": {
+      "bel": "Лімансоль",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м); аканне лімон- → ліман- (як ліманад); гульня слоў бачная"
+    },
+    "Lost Gestral": {
+      "bel": "Заблукалы жэстраль",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "Lost — заблукалы; дасягненне Lost Gestrals — Заблукалыя жэстралі"
+    },
+    "Gestral Merchant": {
+      "bel": "Жэстраль-гандляр",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Anthonypo": {
+      "bel": "Антаніпо",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Lucaroparfé": {
+      "bel": "Люкарапарфэ",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м); аканне ro → ра; -фэ на канцы"
+    },
+    "Appla": {
+      "bel": "Апла",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Colaro": {
+      "bel": "Каларо",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Carrabi": {
+      "bel": "Карабі",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Strabami": {
+      "bel": "Страбамі",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Pecha": {
+      "bel": "Пеша",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м); як RU (франц. pêche)"
+    },
+    "Blakora": {
+      "bel": "Блакара",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Papasso": {
+      "bel": "Папасо",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Rederi": {
+      "bel": "Рэдэры",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Sodasso": {
+      "bel": "Садасо",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Pearo": {
+      "bel": "Пеаро",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Carnovi": {
+      "bel": "Карнаві",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Blabary": {
+      "bel": "Блабары",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Geranjo": {
+      "bel": "Жэранжо",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Granasori": {
+      "bel": "Гранасары",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Jumeliba": {
+      "bel": "Жумеліба",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Rubiju": {
+      "bel": "Рубіжу",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Citrelo": {
+      "bel": "Сітрэло",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Julappla": {
+      "bel": "Жулапла",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Razzaju": {
+      "bel": "Разажу",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Verogo": {
+      "bel": "Вераго",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Najabla": {
+      "bel": "Нажабла",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м); j → ж, як у Jujubree, Geranjo"
+    },
+    "Monsieur Frappe": {
+      "bel": "Месье Фрап",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "frapper — біць; -e не чытаецца"
+    },
+    "Lorieniso": {
+      "bel": "Ларыенісо",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Ono-Puncho": {
+      "bel": "Вано-Панчо",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "«One Punch»; Вано- як у RU/UK; «Ono Puncho» без дэфіса — тое ж"
+    },
+    "Ono Puncho": {
+      "bel": "Вано-Панчо",
+      "key": "ST_Characters_Name"
+    },
+    "Gestral Pot": {
+      "bel": "Жэстральскі гаршчок",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Shady Gestral": {
+      "bel": "Падазроны жэстраль",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Alicenisa": {
+      "bel": "Алісеніса",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй ж)"
+    },
+    "Victorifo": {
+      "bel": "Віктарыфо",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Strong-looking Gestral": {
+      "bel": "Кражысты жэстраль",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "кражысты — дужы з выгляду"
+    },
+    "Tall Gestral": {
+      "bel": "Высокі жэстраль",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Very Very Cool Gestral": {
+      "bel": "Вельмі-вельмі круты жэстраль",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Alexcyclo": {
+      "bel": "Алексікло",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Gestral Warrior": {
+      "bel": "Жэстраль-ваяр",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Gestral Worker": {
+      "bel": "Жэстраль-рабочы",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Gestral Announcer": {
+      "bel": "Жэстраль-вядучы",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Amazed Grandis": {
+      "bel": "Здзіўлены грандыс",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Arguing Grandis": {
+      "bel": "Спрэчлівы грандыс",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Grandis Cleaner": {
+      "bel": "Грандыс-прыбіральшчык",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "прафесія праз дэфіс"
+    },
+    "Grandis Engineer": {
+      "bel": "Грандыс-інжынер",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Grandis Fashionist": {
+      "bel": "Грандыс-моднік",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Grandis Fighter": {
+      "bel": "Грандыс-баец",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Grateful Grandis": {
+      "bel": "Удзячны грандыс",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Grumpy Grandis": {
+      "bel": "Буркатлівы грандыс",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Grandis Guard": {
+      "bel": "Грандыс-вартавы",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Grandis Historian": {
+      "bel": "Грандыс-гісторык",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Mishkabob": {
+      "bel": "Мішкабоб",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Old Grandis": {
+      "bel": "Стары грандыс",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Grandis Scout": {
+      "bel": "Грандыс-разведчык",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Grandis Sculptor": {
+      "bel": "Грандыс-скульптар",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Shy Grandis": {
+      "bel": "Сарамлівы грандыс",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Troublesome Grandis": {
+      "bel": "Свавольны грандыс",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Wary Grandis": {
+      "bel": "Асцярожны грандыс",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Worried Grandis": {
+      "bel": "Устрывожаны грандыс",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Young Grandis": {
+      "bel": "Малады грандыс",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Guillaume": {
+      "bel": "Гіём",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "як Гіём Апалінэр"
+    },
+    "Jérôme": {
+      "bel": "Жэром",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "ж цвёрды"
+    },
+    "Julie": {
+      "bel": "Жулі",
+      "gender": "ж",
+      "key": "ST_Characters_Name",
+      "note": "ж цвёрды"
+    },
+    "Karatom": {
+      "bel": "Каратом",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Lucien": {
+      "bel": "Люсьен",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Adrien": {
+      "bel": "Адрыен",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Albert": {
+      "bel": "Альбер",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Antoine": {
+      "bel": "Антуан",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Colette": {
+      "bel": "Калет",
+      "gender": "ж",
+      "key": "ST_Characters_Name",
+      "note": "як Калет (пісьменніца)"
+    },
+    "Bastien": {
+      "bel": "Басцьен",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "tien → цьен"
+    },
+    "Benoit": {
+      "bel": "Бенуа",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Cyril": {
+      "bel": "Сірыль",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Eloise": {
+      "bel": "Элаіза",
+      "gender": "ж",
+      "key": "ST_Characters_Name",
+      "note": "Héloïse → Элаіза, аканне"
+    },
+    "Estelle": {
+      "bel": "Эстэль",
+      "gender": "ж",
+      "key": "ST_Characters_Name"
+    },
+    "Eugène": {
+      "bel": "Эжэн",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Florian": {
+      "bel": "Фларыян",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "аканне"
+    },
+    "Amandine": {
+      "bel": "Амандзін",
+      "gender": "ж",
+      "key": "ST_Characters_Name",
+      "note": "ди → дзі"
+    },
+    "Henri": {
+      "bel": "Анры",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Jean": {
+      "bel": "Жан",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Jules": {
+      "bel": "Жуль",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "ж цвёрды (Жуль Верн)"
+    },
+    "Life Enjoyer": {
+      "bel": "Жыццялюб",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы; ?: род невядомы (RU «особа»); калі жанчына — Жыццялюбка"
+    },
+    "Lucas": {
+      "bel": "Люка",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Lucie": {
+      "bel": "Люсі",
+      "gender": "ж",
+      "key": "ST_Characters_Name"
+    },
+    "Marc": {
+      "bel": "Марк",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Marie": {
+      "bel": "Мары",
+      "gender": "ж",
+      "key": "ST_Characters_Name"
+    },
+    "Mathilde": {
+      "bel": "Мацільда",
+      "gender": "ж",
+      "key": "ST_Characters_Name",
+      "note": "ти → ці"
+    },
+    "Maxime": {
+      "bel": "Максім",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Noah": {
+      "bel": "Ноа",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "выключэнне з акання (Янік Ноа)"
+    },
+    "Ophélie": {
+      "bel": "Афелі",
+      "gender": "ж",
+      "key": "ST_Characters_Name"
+    },
+    "Tom": {
+      "bel": "Том",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Raphaël": {
+      "bel": "Рафаэль",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Richard": {
+      "bel": "Рышар",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Seba": {
+      "bel": "Себа",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Tiffanie": {
+      "bel": "Ціфані",
+      "gender": "ж",
+      "key": "ST_Characters_Name",
+      "note": "ти → ці"
+    },
+    "Trash-can Man": {
+      "bel": "Тып са сметніцы",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "сметніца — trash can"
+    },
+    "Jean, Eugène, and Noah": {
+      "bel": "Жан, Эжэн і Ноа",
+      "key": "ST_Characters_Name"
+    },
+    "Ulysse": {
+      "bel": "Уліс",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Victor": {
+      "bel": "Віктор",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "франц. націск на апошнім: Віктор (Віктор Гюго)"
+    },
+    "Man from Lumière": {
+      "bel": "Мужчына з Люм’ера",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Woman from Lumière": {
+      "bel": "Жанчына з Люм’ера",
+      "gender": "ж",
+      "key": "ST_Characters_Name"
+    },
+    "Margot": {
+      "bel": "Марго",
+      "gender": "ж",
+      "key": "ST_Characters_Name"
+    },
+    "Mask Keeper": {
+      "bel": "Захавальнік масак",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Michel": {
+      "bel": "Мішэль",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Blanc": {
+      "bel": "Блан",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы; Blanc / Blanche / Noire — транслітарацыя (імёны; белае і чорнае)"
+    },
+    "Chevalière": {
+      "bel": "Рыцарка",
+      "gender": "ж",
+      "key": "ST_Characters_Name",
+      "note": "пераклад, як і ў ворагаў"
+    },
+    "Danseuse Apprentice": {
+      "bel": "Танцорка-вучаніца",
+      "gender": "ж",
+      "key": "ST_Characters_Name"
+    },
+    "Danseuse Teacher": {
+      "bel": "Танцорка-настаўніца",
+      "gender": "ж",
+      "key": "ST_Characters_Name"
+    },
+    "Lady of Sap": {
+      "bel": "Пані Жывіцы",
+      "gender": "ж",
+      "key": "ST_Characters_Name",
+      "note": "sap — жывіца"
+    },
+    "Oscar's Mask": {
+      "bel": "Маска Оскара",
+      "key": "ST_Characters_Name"
+    },
+    "Spirit": {
+      "bel": "Дух",
+      "key": "ST_Characters_Name"
+    },
+    "Nicholas": {
+      "bel": "Нікаля",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "як Нікаля Сарказі (аканне); Nicholas і Nicolas — адно"
+    },
+    "Nicolas": {
+      "bel": "Нікаля",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "гл. Nicholas"
+    },
+    "Nils": {
+      "bel": "Нільс",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "White-haired Man": {
+      "bel": "Сівы мужчына",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Unknown Man": {
+      "bel": "Незнаёмы мужчына",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Osquio": {
+      "bel": "Аск’ё",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м); па ўзоры Эск’е, з аканнем"
+    },
+    "Peron": {
+      "bel": "Перон",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Robert": {
+      "bel": "Рабер",
+      "gender": "м",
+      "key": "ST_Characters_Name",
+      "note": "аканне, -t не чытаецца"
+    },
+    "Simon": {
+      "bel": "Сімон",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Sunniso": {
+      "bel": "Санісо",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Tina": {
+      "bel": "Ціна",
+      "gender": "ж",
+      "key": "ST_Characters_Name",
+      "note": "ти → ці"
+    },
+    "Tristan": {
+      "bel": "Трыстан",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Tropa": {
+      "bel": "Трапа",
+      "key": "ST_Characters_Name",
+      "note": "род невядомы (хутчэй м)"
+    },
+    "Unknown Woman": {
+      "bel": "Незнаёмая жанчына",
+      "gender": "ж",
+      "key": "ST_Characters_Name"
+    },
+    "Stranger": {
+      "bel": "Незнаёмец",
+      "gender": "м",
+      "key": "ST_Characters_Name"
+    },
+    "Masked Woman": {
+      "bel": "Жанчына ў масцы",
+      "gender": "ж",
+      "key": "ST_Characters_Name"
+    },
+    "Zoe": {
+      "bel": "Зоэ",
+      "gender": "ж",
+      "key": "ST_Characters_Name",
+      "note": "?: выключэнне з акання, як Ноа; строга — Заэ"
+    },
+    "Florrie": {
+      "bel": "Флоры",
+      "key": "ST_MainQuest SeaCliff",
+      "note": "род невядомы (хутчэй ж); камень Эск’е; англ. імя, націск на першым"
+    },
+    "Beau": {
+      "bel": "Бо",
+      "gender": "м",
+      "key": "ST_BK_Lumiere 01_YoloBros_Eugene"
+    },
+    "Nina": {
+      "bel": "Ніна",
+      "gender": "ж",
+      "key": "ST_BK_Lumiere 01_SadFamily_Robert"
+    }
+  },
+  "peoples": {
+    "Gestral": {
+      "bel": "жэстраль",
+      "gender": "м",
+      "ru": "жестраль",
+      "note": "мн. жэстралі, жэстраляў; прым. жэстральскі"
+    },
+    "Nevron": {
+      "bel": "неўрон",
+      "gender": "м",
+      "ru": "неврон",
+      "note": "мн. неўроны; з малой літары, як у RU"
+    },
+    "Grandis": {
+      "bel": "грандыс",
+      "gender": "м",
+      "ru": "грандис",
+      "note": "мн. грандысы"
+    },
+    "Expeditioner": {
+      "bel": "экспедыцыянер",
+      "gender": "м",
+      "ru": "участник Экспедиции",
+      "note": "ж. экспедыцыянерка; мн. экспедыцыянеры"
+    },
+    "Lumièran": {
+      "bel": "люм’ерац",
+      "ru": "люмьерец",
+      "note": "мн. люм’ерцы; ж. люм’ерка"
+    },
+    "Writers": {
+      "bel": "Пісьменнікі",
+      "ru": "Писатели"
+    },
+    "Painters": {
+      "bel": "Мастакі",
+      "ru": "Художники",
+      "note": "у сэнсе роду Дэсандраў-Мастакоў"
+    }
+  },
+  "places": {
+    "Lumière": {
+      "bel": "Люм’ер",
+      "ru": "Люмьер",
+      "note": "м.: у Люм’еры, з Люм’ера; прым. люм’ерскі"
+    },
+    "Old Lumière": {
+      "bel": "Стары Люм’ер",
+      "ru": "Старый Люмьер"
+    },
+    "The Continent": {
+      "bel": "Кантынент",
+      "ru": "Континент",
+      "note": "з вялікай літары, калі гэта назва"
+    },
+    "The Monolith": {
+      "bel": "Маналіт",
+      "ru": "Монолит"
+    },
+    "The Manor": {
+      "bel": "Сядзіба",
+      "ru": "Особняк",
+      "note": "Flying Manor — Лятучая Сядзіба"
+    },
+    "The Canvas": {
+      "bel": "Палатно",
+      "ru": "Холст"
+    },
+    "Gestral Village": {
+      "bel": "Вёска жэстраляў",
+      "ru": "Селение жестралей"
+    },
+    "Esquie's Nest": {
+      "bel": "Гняздо Эск’е",
+      "ru": "Гнездо Эскье"
+    },
+    "Monoco's Station": {
+      "bel": "Станцыя Манако",
+      "ru": "Станция Моноко"
+    },
+    "Verso's Drafts": {
+      "bel": "Накіды Версо",
+      "ru": "Наброски Версо",
+      "note": "Renoir's Drafts — Накіды Рэнуара"
+    },
+    "Flying Waters": {
+      "bel": "Лятучыя Воды",
+      "ru": "Парящие воды"
+    },
+    "Spring Meadows": {
+      "bel": "Веснавыя Лугі",
+      "ru": "Весенняя левада"
+    },
+    "Ancient Sanctuary": {
+      "bel": "Старажытнае Свяцілішча",
+      "ru": "Древнее святилище"
+    },
+    "Forgotten Battlefield": {
+      "bel": "Забытае Поле Бітвы",
+      "ru": "Забытое поле боя"
+    },
+    "Stone Wave Cliffs": {
+      "bel": "Скалы Каменнай Хвалі",
+      "ru": "Утесы Каменной Волны"
+    },
+    "Dark Shores": {
+      "bel": "Цёмныя Берагі",
+      "key": "ST_LevelData"
+    },
+    "Frozen Hearts": {
+      "bel": "Замёрзлыя Сэрцы",
+      "key": "ST_LevelData",
+      "note": "месца — «замёрзлыя», не баявы стан «замарожаны» (лінтэр сігналіць)"
+    },
+    "Main Menu": {
+      "bel": "Галоўнае меню",
+      "key": "ST_LevelData"
+    },
+    "Blades' Graveyard": {
+      "bel": "Могілкі Клінкоў",
+      "key": "ST_LevelData"
+    },
+    "Twilight Quarry": {
+      "bel": "Кар’ер Змроку",
+      "key": "ST_LevelData",
+      "note": "Twilight — Змрок (гласарый)"
+    },
+    "Boat Graveyard": {
+      "bel": "Могілкі Лодак",
+      "key": "ST_LevelData"
+    },
+    "Lost Woods": {
+      "bel": "Згубленая Пушча",
+      "key": "ST_LevelData",
+      "note": "Woods → Пушча"
+    },
+    "Ancient Gestral City": {
+      "bel": "Старажытны Горад жэстраляў",
+      "key": "ST_LevelData"
+    },
+    "The Meadows": {
+      "bel": "Лугі",
+      "key": "ST_LevelData"
+    },
+    "White Tree": {
+      "bel": "Белае Дрэва",
+      "key": "ST_LevelData"
+    },
+    "Inside The Monolith": {
+      "bel": "Унутры Маналіта",
+      "key": "ST_LevelData",
+      "note": "Маналіт → Маналіта"
+    },
+    "Monolith Peak": {
+      "bel": "Вяршыня Маналіта",
+      "key": "ST_LevelData"
+    },
+    "Falling Leaves": {
+      "bel": "Лістапад",
+      "key": "ST_LevelData",
+      "note": "лістапад — і з’ява, і назва"
+    },
+    "The Reacher": {
+      "bel": "Узвышша",
+      "key": "ST_LevelData",
+      "note": "як RU Высь"
+    },
+    "Crimson Forest": {
+      "bel": "Барвовы Лес",
+      "key": "ST_LevelData",
+      "note": "crimson — барвовы"
+    },
+    "Endless Tower": {
+      "bel": "Бясконцая Вежа",
+      "key": "ST_LevelData"
+    },
+    "Painting Workshop": {
+      "bel": "Мастацкая Майстэрня",
+      "key": "ST_LevelData"
+    },
+    "The Fountain": {
+      "bel": "Фантан",
+      "key": "ST_LevelData"
+    },
+    "Abbest Cave": {
+      "bel": "Пячора Абеста",
+      "key": "ST_LevelData"
+    },
+    "Crushing Cavern": {
+      "bel": "Гнятлівая Пячора",
+      "key": "ST_LevelData",
+      "note": "гнясці — ціснуць; ?: варыянт «Пячора-Пастка»"
+    },
+    "Floating Cemetery": {
+      "bel": "Лятучыя Могілкі",
+      "key": "ST_LevelData",
+      "note": "Floating → Лятучы (як Лятучыя Воды)"
+    },
+    "The Chosen Path": {
+      "bel": "Абраны Шлях",
+      "key": "ST_LevelData"
+    },
+    "Sunless Cliffs": {
+      "bel": "Бяссонечныя Скалы",
+      "key": "ST_LevelData",
+      "note": "бяссонечны"
+    },
+    "Coastal Cave": {
+      "bel": "Прыбярэжная Пячора",
+      "key": "ST_LevelData"
+    },
+    "Dark Gestral Arena": {
+      "bel": "Цёмная Арэна жэстраляў",
+      "key": "ST_LevelData"
+    },
+    "Esoteric Ruins": {
+      "bel": "Таямнічыя Руіны",
+      "key": "ST_LevelData"
+    },
+    "Root of All Evil": {
+      "bel": "Корань Усяго Зла",
+      "key": "ST_LevelData",
+      "note": "«корань зла»"
+    },
+    "Sky Island": {
+      "bel": "Нябесны Востраў",
+      "key": "ST_LevelData"
+    },
+    "Flying Casino": {
+      "bel": "Лятучае Казіно",
+      "key": "ST_LevelData"
+    },
+    "Gestral Beach": {
+      "bel": "Пляж жэстраляў",
+      "key": "ST_LevelData"
+    },
+    "Hidden Gestral Arena": {
+      "bel": "Схаваная Арэна жэстраляў",
+      "key": "ST_LevelData"
+    },
+    "The Small Bourgeon": {
+      "bel": "Маленькі Пупыш",
+      "key": "ST_LevelData"
+    },
+    "The Crows": {
+      "bel": "Вароны",
+      "key": "ST_LevelData"
+    },
+    "Red Woods": {
+      "bel": "Чырвоная Пушча",
+      "key": "ST_LevelData",
+      "note": "гл. Lost Woods"
+    },
+    "Sacred River": {
+      "bel": "Свяшчэнная Рака",
+      "key": "ST_LevelData"
+    },
+    "The Abyss": {
+      "bel": "Бездань",
+      "key": "ST_LevelData"
+    },
+    "Sinister Cave": {
+      "bel": "Злавесная Пячора",
+      "key": "ST_LevelData"
+    },
+    "Sirène's Dress": {
+      "bel": "Сукенка Сірэны",
+      "key": "ST_LevelData"
+    },
+    "Stone Quarry": {
+      "bel": "Каменяломня",
+      "key": "ST_LevelData"
+    },
+    "Stone Wave Cliffs Cave": {
+      "bel": "Пячора Скал Каменнай Хвалі",
+      "key": "ST_LevelData"
+    },
+    "The Carousel": {
+      "bel": "Карусель",
+      "key": "ST_LevelData"
+    },
+    "Isle of the Eyes": {
+      "bel": "Востраў Вачэй",
+      "key": "ST_LevelData"
+    },
+    "White Sands": {
+      "bel": "Белыя Пяскі",
+      "key": "ST_LevelData"
+    },
+    "The Barrier": {
+      "bel": "Бар’ер",
+      "key": "ST_LevelData"
+    },
+    "Endless Night Sanctuary": {
+      "bel": "Свяцілішча Бясконцай Ночы",
+      "key": "ST_LevelData"
+    },
+    "Yellow Harvest": {
+      "bel": "Жоўтае Жніво",
+      "key": "ST_LevelData",
+      "note": "жніво"
+    },
+    "Giant Bell Alley": {
+      "bel": "Завулак Вялікага Звона",
+      "key": "ST_LevelData"
+    },
+    "Gestral Totem": {
+      "bel": "Тотэм жэстраляў",
+      "key": "ST_LevelData",
+      "note": "бел. татэм"
+    },
+    "Entrance": {
+      "bel": "Уваход",
+      "key": "ST_LevelData",
+      "note": "Уваход ва ўсіх падлакацыях"
+    },
+    "Sanctuary Maze": {
+      "bel": "Лабірынт Свяцілішча",
+      "key": "ST_LevelData"
+    },
+    "Golden Tree": {
+      "bel": "Залатое Дрэва",
+      "key": "ST_LevelData"
+    },
+    "Campfire": {
+      "bel": "Вогнішча",
+      "key": "ST_LevelData",
+      "note": "вогнішча"
+    },
+    "Manor Plaza": {
+      "bel": "Плошча Сядзібы",
+      "key": "ST_LevelData"
+    },
+    "Bloodied Beach": {
+      "bel": "Закрываўлены Пляж",
+      "key": "ST_LevelData"
+    },
+    "François' Cave": {
+      "bel": "Пячора Франсуа",
+      "key": "ST_LevelData"
+    },
+    "Vanguard Point": {
+      "bel": "Перадавы Пост",
+      "key": "ST_LevelData"
+    },
+    "Ancient Bridge": {
+      "bel": "Старажытны Мост",
+      "key": "ST_LevelData"
+    },
+    "Main Gate": {
+      "bel": "Галоўная Брама",
+      "key": "ST_LevelData"
+    },
+    "Fort Ruins": {
+      "bel": "Руіны Форта",
+      "key": "ST_LevelData"
+    },
+    "Battlefield": {
+      "bel": "Поле Бітвы",
+      "key": "ST_LevelData"
+    },
+    "Iced Heart": {
+      "bel": "Абледзянелае Сэрца",
+      "key": "ST_LevelData"
+    },
+    "Icebound Terminal": {
+      "bel": "Абледзянелы Тэрмінал",
+      "key": "ST_LevelData"
+    },
+    "Glacial Falls": {
+      "bel": "Ледзяны Вадаспад",
+      "key": "ST_LevelData"
+    },
+    "Icebound Train Station": {
+      "bel": "Абледзянелы Вакзал",
+      "key": "ST_LevelData"
+    },
+    "Gestral Arena": {
+      "bel": "Арэна жэстраляў",
+      "key": "ST_LevelData"
+    },
+    "Coral Cave": {
+      "bel": "Каралавая Пячора",
+      "key": "ST_LevelData"
+    },
+    "Flower Field": {
+      "bel": "Кветкавае Поле",
+      "key": "ST_LevelData"
+    },
+    "Noco's Hut": {
+      "bel": "Хаціна Нако",
+      "key": "ST_LevelData"
+    },
+    "Lumièran Streets": {
+      "bel": "Вуліцы Люм’ера",
+      "key": "ST_LevelData"
+    },
+    "Central Plaza": {
+      "bel": "Цэнтральная Плошча",
+      "key": "ST_LevelData"
+    },
+    "Shattered Alley": {
+      "bel": "Разбураны Завулак",
+      "key": "ST_LevelData"
+    },
+    "Crooked Tower Walkway": {
+      "bel": "Масткі Крывой Вежы",
+      "key": "ST_LevelData"
+    },
+    "Harbour": {
+      "bel": "Гавань",
+      "key": "ST_LevelData"
+    },
+    "Floating Buildings": {
+      "bel": "Лятучыя Будынкі",
+      "key": "ST_LevelData"
+    },
+    "Lumière's Gardens": {
+      "bel": "Сады Люм’ера",
+      "key": "ST_LevelData"
+    },
+    "Opera House": {
+      "bel": "Оперны Тэатр",
+      "key": "ST_LevelData",
+      "note": "оперны тэатр"
+    },
+    "The End": {
+      "bel": "Канец",
+      "key": "ST_LevelData"
+    },
+    "Entry Hall": {
+      "bel": "Хол",
+      "key": "ST_LevelData"
+    },
+    "Frozen Heart Entrance": {
+      "bel": "Уваход у Замёрзлыя Сэрцы",
+      "key": "ST_LevelData"
+    },
+    "Ice Corridor": {
+      "bel": "Ледзяны Калідор",
+      "key": "ST_LevelData"
+    },
+    "Old Lumière Entrance": {
+      "bel": "Уваход у Стары Люм’ер",
+      "key": "ST_LevelData"
+    },
+    "Tainted Sanctuary": {
+      "bel": "Апаганенае Свяцілішча",
+      "key": "ST_LevelData",
+      "note": "tainted → апаганены (усе Tainted …)"
+    },
+    "Tower Peak": {
+      "bel": "Вяршыня Вежы",
+      "key": "ST_LevelData"
+    },
+    "Tainted Waters": {
+      "bel": "Апаганеныя Воды",
+      "key": "ST_LevelData"
+    },
+    "Tainted Battlefield": {
+      "bel": "Апаганенае Поле Бітвы",
+      "key": "ST_LevelData"
+    },
+    "Tainted Hearts": {
+      "bel": "Апаганеныя Сэрцы",
+      "key": "ST_LevelData"
+    },
+    "Tainted Lumière": {
+      "bel": "Апаганены Люм’ер",
+      "key": "ST_LevelData"
+    },
+    "Tainted Meadows": {
+      "bel": "Апаганеныя Лугі",
+      "key": "ST_LevelData"
+    },
+    "Tainted Cliffs": {
+      "bel": "Апаганеныя Скалы",
+      "key": "ST_LevelData"
+    },
+    "Train Station Ruins": {
+      "bel": "Руіны Вакзала",
+      "key": "ST_LevelData"
+    },
+    "Middle Street": {
+      "bel": "Сярэдняя Вуліца",
+      "key": "ST_LevelData"
+    },
+    "Right Street": {
+      "bel": "Правая Вуліца",
+      "key": "ST_LevelData"
+    },
+    "Left Street": {
+      "bel": "Левая Вуліца",
+      "key": "ST_LevelData"
+    },
+    "Manor Gardens": {
+      "bel": "Сады Сядзібы",
+      "key": "ST_LevelData"
+    },
+    "Resinveil Grove": {
+      "bel": "Смаляны Гай",
+      "key": "ST_LevelData",
+      "note": "resin — смала"
+    },
+    "Foggy Area": {
+      "bel": "Туманная Мясціна",
+      "key": "ST_LevelData"
+    },
+    "Ladder Area": {
+      "bel": "Мясціна з Драбінамі",
+      "key": "ST_LevelData",
+      "note": "ladder — драбіна"
+    },
+    "Mountain": {
+      "bel": "Гара",
+      "key": "ST_LevelData"
+    },
+    "Peak": {
+      "bel": "Вяршыня",
+      "key": "ST_LevelData"
+    },
+    "Crimson Perch": {
+      "bel": "Барвовая Вышыня",
+      "key": "ST_LevelData",
+      "note": "perch — высокае месца"
+    },
+    "The Three Blades": {
+      "bel": "Тры Клінкі",
+      "key": "ST_LevelData"
+    },
+    "Basalt Waves": {
+      "bel": "Базальтавыя Хвалі",
+      "key": "ST_LevelData"
+    },
+    "Tide Caverns": {
+      "bel": "Пячоры Прыліву",
+      "key": "ST_LevelData"
+    },
+    "Flooded Buildings": {
+      "bel": "Затопленыя Будынкі",
+      "key": "ST_LevelData"
+    },
+    "Paintress Shrine": {
+      "bel": "Свяцілішча Мастачкі",
+      "key": "ST_LevelData",
+      "note": "як RU"
+    },
+    "Old Farm": {
+      "bel": "Старая Ферма",
+      "key": "ST_LevelData"
+    },
+    "Broken Conception": {
+      "bel": "Зламаная Задума",
+      "key": "ST_LevelData",
+      "note": "зламаная задума (мадэль Ліхтарніка)"
+    },
+    "Shattered Canvas": {
+      "bel": "Разбітае Палатно",
+      "key": "ST_LevelData"
+    },
+    "Candy Land": {
+      "bel": "Цукеркавы Край",
+      "key": "ST_LevelData"
+    },
+    "Exit": {
+      "bel": "Выхад",
+      "key": "ST_LevelData"
+    },
+    "Gestral Baths": {
+      "bel": "Купальні жэстраляў",
+      "key": "ST_LevelData"
+    },
+    "Licornapieds Station": {
+      "bel": "Станцыя Аднарогаходаў",
+      "key": "ST_LevelData"
+    },
+    "Open Playground": {
+      "bel": "Адкрытая Гульнявая Пляцоўка",
+      "key": "ST_LevelData"
+    },
+    "Reverie Path": {
+      "bel": "Шлях Мрояў",
+      "key": "ST_LevelData",
+      "note": "мроя — reverie"
+    },
+    "Dancing Classes": {
+      "bel": "Танцавальны Клас",
+      "key": "ST_LevelData"
+    },
+    "Sewing Atelier": {
+      "bel": "Швейнае Атэлье",
+      "key": "ST_LevelData"
+    },
+    "Crumbling Path": {
+      "bel": "Хісткая Сцежка",
+      "key": "ST_LevelData"
+    },
+    "Dancing Arena": {
+      "bel": "Танцавальная Арэна",
+      "key": "ST_LevelData"
+    },
+    "Chroma Portal": {
+      "bel": "Партал Хромы",
+      "key": "ST_LevelData"
+    },
+    "Forge": {
+      "bel": "Кузня",
+      "key": "ST_LevelData"
+    },
+    "Lumière's Wrecks": {
+      "bel": "Абломкі Люм’ера",
+      "key": "ST_LevelData"
+    },
+    "Main Field": {
+      "bel": "Галоўнае Поле",
+      "key": "ST_LevelData"
+    },
+    "Destroyed Home": {
+      "bel": "Разбураны Дом",
+      "key": "ST_LevelData"
+    },
+    "The Indigo Tree": {
+      "bel": "Індыгавае Дрэва",
+      "key": "ST_LevelData"
+    },
+    "Grand Meadow": {
+      "bel": "Вялікі Луг",
+      "key": "ST_LevelData"
+    },
+    "Meadows Corridor": {
+      "bel": "Праход праз Лугі",
+      "key": "ST_LevelData"
+    },
+    "Abandoned Expeditioner Camp": {
+      "bel": "Закінуты Лагер Экспедыцыянераў",
+      "key": "ST_LevelData"
+    },
+    "Indigo Tree Branches": {
+      "bel": "Галіны Індыгавага Дрэва",
+      "key": "ST_LevelData"
+    },
+    "Warrior's Route": {
+      "bel": "Шлях Ваяра",
+      "key": "ST_LevelData"
+    },
+    "Night Totem": {
+      "bel": "Начны Тотэм",
+      "key": "ST_LevelData"
+    },
+    "Anger Vale": {
+      "bel": "Даліна Гневу",
+      "key": "ST_LevelData"
+    },
+    "Joy Vale": {
+      "bel": "Даліна Радасці",
+      "key": "ST_LevelData"
+    },
+    "Plazza": {
+      "bel": "Плошча",
+      "key": "ST_LevelData"
+    },
+    "Sadness Vale": {
+      "bel": "Даліна Смутку",
+      "key": "ST_LevelData"
+    },
+    "Yellow Spire Wrecks": {
+      "bel": "Абломкі Жоўтага Шпіля",
+      "key": "ST_LevelData"
+    },
+    "Harvester’s Hollow": {
+      "bel": "Лагчына Жняца",
+      "key": "ST_LevelData",
+      "note": "лагчына; Harvester — не Moissonneuse"
+    },
+    "Visages (лакацыя)": {
+      "bel": "Востраў Шматаблічнага",
+      "key": "ST_LevelData LEVEL_Visages",
+      "note": "як RU"
+    }
+  },
+  "terms": {
+    "Gommage": {
+      "bel": "гамаж",
+      "ru": "Гоммаж",
+      "note": "м.: гамажу, перад гамажам; як падзея ў назвах — з вялікай (Апошні Гамаж)"
+    },
+    "Expedition": {
+      "bel": "Экспедыцыя",
+      "ru": "Экспедиция",
+      "note": "з вялікай, калі гэта Экспедыцыя N; Expedition 33 — Экспедыцыя 33"
+    },
+    "Chroma": {
+      "bel": "хрома",
+      "ru": "хрома",
+      "note": "ж.: хромы, хромай"
+    },
+    "Lumina": {
+      "bel": "люміна",
+      "ru": "люмина",
+      "note": "ж.; Colour of Lumina — Колер люміны"
+    },
+    "Pictos": {
+      "bel": "пікто",
+      "ru": "пиктосы",
+      "note": "ніякі род, не скланяецца: адно пікто, некалькі пікто"
+    },
+    "Paint": {
+      "bel": "фарба",
+      "note": "Paint Cage — Фарбавая клетка, Paint Break — Разбіванне фарбы"
+    },
+    "Tint": {
+      "bel": "фарба",
+      "ru": "тоник",
+      "note": "Healing Tint — Гаючая фарба, Energy Tint — Фарба энергіі, Revive Tint — Ажыўляльная фарба"
+    },
+    "Chroma Elixir": {
+      "bel": "Эліксір хромы",
+      "ru": "Эликсир хромы"
+    },
+    "Chroma Catalyst": {
+      "bel": "Каталізатар хромы",
+      "ru": "Катализатор хромы"
+    },
+    "Recoat": {
+      "bel": "Рэтуш",
+      "ru": "Ретушь",
+      "note": "ж."
+    },
+    "Expedition Flag": {
+      "bel": "Сцяг Экспедыцыі",
+      "ru": "Флаг Экспедиции"
+    },
+    "Camp": {
+      "bel": "лагер",
+      "ru": "лагерь"
+    },
+    "Journal": {
+      "bel": "дзённік",
+      "ru": "журнал",
+      "note": "і пункт меню, і дзённікі экспедыцый"
+    },
+    "Axon": {
+      "bel": "аксон",
+      "ru": "аксон"
+    },
+    "Drafts": {
+      "bel": "Накіды",
+      "ru": "Наброски"
+    },
+    "Sakapatate": {
+      "bel": "Бульбамех",
+      "ru": "Бульбомех",
+      "note": "фр. sac à patates — мех бульбы"
+    },
+    "Lampmaster": {
+      "bel": "Ліхтарнік",
+      "ru": "Лампмастер"
+    },
+    "Mime": {
+      "bel": "мім",
+      "ru": "мим"
+    },
+    "Skill": {
+      "bel": "навык",
+      "ru": "навык",
+      "note": "Skill Tree — Дрэва навыкаў"
+    },
+    "AP": {
+      "bel": "АД",
+      "ru": "ОД",
+      "note": "ачкі дзеяння"
+    },
+    "Attributes": {
+      "bel": "параметры",
+      "note": "Vitality — Жывучасць, Might — Сіла, Agility — Спрыт, Defense — Абарона, Luck — Удача, Speed — Хуткасць"
+    }
+  },
+  "_combat": "Тэрміны баявой сістэмы (секцыя combat) — у тэксце часта ў <keyword id=\"…\">…</>: id не чапаць, тэкст унутры — па гэтай табліцы, у патрэбнай форме.",
+  "combat": {
+    "Break": {
+      "bel": "злом",
+      "ru": "Слом",
+      "note": "назоўнік — злом (Break damage — шкода злому); дзеяслоў — зламаць; Broken — зламаны; Break! — Злом!",
+      "alt": [
+        "зламаць",
+        "зламаны",
+        "ламае"
+      ]
+    },
+    "Foretell": {
+      "bel": "прадказанне",
+      "ru": "Предвестье",
+      "note": "Foretell_Sun/Moon: Sun Charge — Сонечны зарад, Moon Charge — Месяцовы зарад; Twilight — Змрок"
+    },
+    "Stain": {
+      "bel": "пляма",
+      "ru": "пигмент",
+      "note": "родны склон стыхіі: Ice Stain — пляма лёду, Light Stain — пляма святла; Consumes Stains — паглынае плямы"
+    },
+    "Free Aim": {
+      "bel": "Вольны прыцэл",
+      "ru": "Прицельный выстрел",
+      "note": "назва ў UI — з вялікай; у тэксце — з малой: стрэл з вольнага прыцэлу"
+    },
+    "Gradient": {
+      "bel": "градыент",
+      "ru": "Градиент",
+      "note": "Gradient Attack — градыентная атака; Gradient Charges — градыентныя зарады"
+    },
+    "Overcharge": {
+      "bel": "звышзарад",
+      "ru": "Разряд",
+      "note": "Gustave_Charges: Charges — зарады, Charged — зараджаны"
+    },
+    "Parry": {
+      "bel": "парыраванне",
+      "ru": "Парирование"
+    },
+    "Dodge": {
+      "bel": "ухіленне",
+      "ru": "Уклонение"
+    },
+    "Counterattack": {
+      "bel": "контратака",
+      "ru": "контратака"
+    },
+    "Jump": {
+      "bel": "скачок",
+      "ru": "Прыжок"
+    },
+    "Shield": {
+      "bel": "шчыт",
+      "ru": "Щит"
+    },
+    "Critical Hits": {
+      "bel": "крытычныя ўдары",
+      "ru": "Крит.",
+      "note": "Critical — крытычны"
+    },
+    "Heal": {
+      "bel": "лячэнне",
+      "note": "Heals — лечыць, Recovers — аднаўляе",
+      "alt": [
+        "лечыць",
+        "вылечвае",
+        "аднаўляе"
+      ]
+    },
+    "Consume": {
+      "bel": "паглынаць",
+      "note": "Consumes — паглынае"
+    },
+    "Stance": {
+      "bel": "стойка",
+      "ru": "позиция",
+      "note": "Offensive Stance — Атакавальная стойка, Defensive Stance — Абарончая стойка, Virtuose Stance — Віртуозная стойка, Stanceless — Без стойкі",
+      "alt": [
+        "стойцы",
+        "стойкі"
+      ]
+    },
+    "Perfection": {
+      "bel": "дасканаласць",
+      "ru": "Совершенство"
+    },
+    "Masks": {
+      "bel": "маскі",
+      "note": "Monoco: Heavy Mask — Цяжкая маска, Caster Mask — Чарадзейская маска, Balanced Mask — Ураўнаважаная маска, Agile Mask — Спрытная маска, Almighty Mask — Усемагутная маска"
+    },
+    "Burn": {
+      "bel": "апёк",
+      "ru": "Ожог",
+      "note": "Burning — апечаны / у агні па кантэксце; Burns — падпальвае"
+    },
+    "Mark": {
+      "bel": "метка",
+      "ru": "Метка",
+      "note": "Marked — пазначаны"
+    },
+    "Stunned": {
+      "bel": "аглушаны",
+      "note": "Stun — аглушэнне",
+      "alt": [
+        "аглушэнне",
+        "аглушэння",
+        "аглушэнні"
+      ]
+    },
+    "Frozen": {
+      "bel": "замарожаны",
+      "note": "Freeze — замарозка",
+      "alt": [
+        "замарозка",
+        "замарозкі",
+        "замарозцы"
+      ]
+    },
+    "Rush": {
+      "bel": "паскарэнне",
+      "ru": "Ускорение"
+    },
+    "Slow": {
+      "bel": "запаволенне",
+      "note": "Slows — запавольвае"
+    },
+    "Shell": {
+      "bel": "панцыр",
+      "ru": "Броня"
+    },
+    "Powerful": {
+      "bel": "моц",
+      "ru": "Мощь"
+    },
+    "Powerless": {
+      "bel": "бяссілле"
+    },
+    "Defenceless": {
+      "bel": "безабароннасць",
+      "ru": "Беззащитность"
+    },
+    "Regen": {
+      "bel": "рэгенерацыя"
+    },
+    "Elements": {
+      "bel": "стыхіі",
+      "note": "Physical — фізічная, Fire — агонь, Ice — лёд, Lightning — маланка, Earth — зямля, Light — святло, Dark — цемра, Void — пустэча"
+    },
+    "Blight": {
+      "bel": "гніль",
+      "note": "зніжае макс. здароўе; RU порча, UK змора"
+    },
+    "Bound": {
+      "bel": "путы",
+      "note": "не можа ўхіляцца"
+    },
+    "Charm": {
+      "bel": "чары",
+      "note": "Anti-Charm — Антычары"
+    },
+    "Cursed": {
+      "bel": "праклён"
+    },
+    "Dizzy": {
+      "bel": "галавакружэнне"
+    },
+    "Exhaust": {
+      "bel": "знясіленне",
+      "note": "Exhausting Power — Сіла знясілення"
+    },
+    "Freeze": {
+      "bel": "замарозка",
+      "note": "(гласарый: Freeze — замарозка)"
+    },
+    "Invulnerable": {
+      "bel": "непаражальнасць"
+    },
+    "Inverted": {
+      "bel": "інверсія"
+    },
+    "Rage": {
+      "bel": "лютасць"
+    },
+    "Silence": {
+      "bel": "немата"
+    },
+    "Berserk": {
+      "bel": "берсерк"
+    },
+    "Barbapapa": {
+      "bel": "цукровая вата",
+      "note": "фр. barbe à papa"
+    },
+    "Broken!": {
+      "bel": "Зламаны!",
+      "note": "BUFF_StunEnemy (гласарый: Broken — зламаны)"
+    },
+    "Bestial Wheel": {
+      "bel": "Звярынае кола",
+      "note": "механіка Манако"
+    },
+    "Sun / Moon / Twilight": {
+      "bel": "Сонца / Месяц / Змрок",
+      "note": "механіка Сіэлі"
+    }
+  },
+  "enemies": {
+    "Ultimate Sakapatate": {
+      "bel": "Вялікі бульбамех",
+      "key": "ST_Enemies_Name",
+      "note": "як RU — Вялікі"
+    },
+    "Catapult Sakapatate": {
+      "bel": "Бульбамех-катапульта",
+      "key": "ST_Enemies_Name"
+    },
+    "Ranger Sakapatate": {
+      "bel": "Бульбамех-стралок",
+      "key": "ST_Enemies_Name",
+      "note": "далёкі бой — стралок"
+    },
+    "Robust Sakapatate": {
+      "bel": "Дужы бульбамех",
+      "key": "ST_Enemies_Name"
+    },
+    "Clea Unleashed": {
+      "bel": "Нястрымная Клеа",
+      "key": "ST_Enemies_Name"
+    },
+    "Painted Love": {
+      "bel": "Намаляванае каханне",
+      "key": "ST_Enemies_Name"
+    },
+    "Lampmaster Unleashed": {
+      "bel": "Нястрымны Ліхтарнік",
+      "key": "ST_Enemies_Name"
+    },
+    "Duollistes": {
+      "bel": "Дуэлянты",
+      "key": "ST_Enemies_Name",
+      "note": "гл. Dualliste"
+    },
+    "Duolliste": {
+      "bel": "Дуэлянт",
+      "key": "ST_Enemies_Name",
+      "note": "гл. Dualliste"
+    },
+    "Dualliste": {
+      "bel": "Дуаліст",
+      "key": "ST_Enemies_Name",
+      "note": "dual + duelliste; Duolliste(s) → Дуэлянт(ы), каб пры аканні не зліліся"
+    },
+    "Bénisseur": {
+      "bel": "Блаславіцель",
+      "key": "ST_Enemies_Name",
+      "note": "той, хто блаславіць"
+    },
+    "Sleeping Bénisseur": {
+      "bel": "Сонны блаславіцель",
+      "key": "ST_Enemies_Name"
+    },
+    "Chalier": {
+      "bel": "Шалье",
+      "key": "ST_Enemies_Name"
+    },
+    "The Weaponless Chalier": {
+      "bel": "Бяззбройны шалье",
+      "key": "ST_Enemies_Name"
+    },
+    "Ramasseur": {
+      "bel": "Збіральнік",
+      "key": "ST_Enemies_Name",
+      "note": "ramasser — збіраць"
+    },
+    "Troubadour": {
+      "bel": "Трубадур",
+      "key": "ST_Enemies_Name"
+    },
+    "Bourgeon": {
+      "bel": "Пупыш",
+      "key": "ST_Enemies_Name",
+      "note": "bourgeon — пупышка; м. р. для істоты"
+    },
+    "Grown Bourgeon": {
+      "bel": "Дарослы пупыш",
+      "key": "ST_Enemies_Name",
+      "note": "гл. Bourgeon"
+    },
+    "Bruler": {
+      "bel": "Брулер",
+      "key": "ST_Enemies_Name",
+      "note": "brûler / Cruler — пара, гукапіс"
+    },
+    "Cruler": {
+      "bel": "Крулер",
+      "key": "ST_Enemies_Name",
+      "note": "гл. Bruler"
+    },
+    "Démineur": {
+      "bel": "Сапёр",
+      "key": "ST_Enemies_Name",
+      "note": "дэмінёр = сапёр"
+    },
+    "Goblu": {
+      "bel": "Габлю",
+      "key": "ST_Enemies_Name",
+      "note": "аканне"
+    },
+    "Luster": {
+      "bel": "Люстэр",
+      "key": "ST_Enemies_Name",
+      "note": "ст+е → стэ"
+    },
+    "Aberration": {
+      "bel": "Аберацыя",
+      "key": "ST_Enemies_Name"
+    },
+    "Création": {
+      "bel": "Тварэнне",
+      "key": "ST_Enemies_Name"
+    },
+    "Lumière Citizen": {
+      "bel": "Жыхар Люм’ера",
+      "key": "ST_Enemies_Name"
+    },
+    "Punching Ball": {
+      "bel": "Груша",
+      "key": "ST_Enemies_Name",
+      "note": "баксёрская груша"
+    },
+    "Fusoka": {
+      "bel": "Фусака",
+      "key": "ST_Enemies_Name",
+      "note": "гандляр"
+    },
+    "Kasumi": {
+      "bel": "Касумі",
+      "key": "ST_Enemies_Name",
+      "note": "гандляр"
+    },
+    "Eesda": {
+      "bel": "Ісда",
+      "key": "ST_Enemies_Name"
+    },
+    "Delsitra": {
+      "bel": "Дэльсітра",
+      "key": "ST_Enemies_Name"
+    },
+    "Rasablas": {
+      "bel": "Расаблас",
+      "key": "ST_Enemies_Name"
+    },
+    "Cribappa": {
+      "bel": "Крыбапа",
+      "key": "ST_Enemies_Name"
+    },
+    "Melosh": {
+      "bel": "Мелош",
+      "key": "ST_Enemies_Name"
+    },
+    "Mistra": {
+      "bel": "Містра",
+      "key": "ST_Enemies_Name"
+    },
+    "Mandelgo": {
+      "bel": "Мандэльго",
+      "key": "ST_Enemies_Name"
+    },
+    "Ramodo": {
+      "bel": "Рамадо",
+      "key": "ST_Enemies_Name"
+    },
+    "Casmer": {
+      "bel": "Касмер",
+      "key": "ST_Enemies_Name"
+    },
+    "Grour": {
+      "bel": "Граур",
+      "key": "ST_Enemies_Name"
+    },
+    "Persik": {
+      "bel": "Персік",
+      "key": "ST_Enemies_Name",
+      "note": "бел. «персік» — гульня слоў захоўваецца"
+    },
+    "Eragol": {
+      "bel": "Эрагол",
+      "key": "ST_Enemies_Name"
+    },
+    "Jerijeri": {
+      "bel": "Жэрыжэры",
+      "key": "ST_Enemies_Name"
+    },
+    "Klaudiso": {
+      "bel": "Клаўдзісо",
+      "key": "ST_Enemies_Name"
+    },
+    "Blooraga": {
+      "bel": "Блурага",
+      "key": "ST_Enemies_Name"
+    },
+    "Pinabby": {
+      "bel": "Пінабі",
+      "key": "ST_Enemies_Name"
+    },
+    "Visages": {
+      "bel": "Шматаблічны",
+      "key": "ST_Enemies_Name",
+      "note": "як RU Многоликий; лакацыя — Востраў Шматаблічнага"
+    },
+    "Boucheclier": {
+      "bel": "Шчытарот",
+      "key": "ST_Enemies_Name",
+      "note": "bouche + bouclier = рот + шчыт (як RU)"
+    },
+    "Seething Boucheclier": {
+      "bel": "Раз’юшаны шчытарот",
+      "key": "ST_Enemies_Name"
+    },
+    "Chapelier": {
+      "bel": "Капялюшнік",
+      "key": "ST_Enemies_Name",
+      "note": "капялюшнік — шапачны майстар"
+    },
+    "Sorrowful Chapelier": {
+      "bel": "Журботны капялюшнік",
+      "key": "ST_Enemies_Name"
+    },
+    "Contorsionniste": {
+      "bel": "Акрабат",
+      "key": "ST_Enemies_Name",
+      "note": "як RU"
+    },
+    "Grosse Tête": {
+      "bel": "Галавач",
+      "key": "ST_Enemies_Name",
+      "note": "вялікая галава"
+    },
+    "Mask of Anger": {
+      "bel": "Маска гневу",
+      "key": "ST_Enemies_Name"
+    },
+    "Mask of Joy": {
+      "bel": "Маска радасці",
+      "key": "ST_Enemies_Name"
+    },
+    "Mask of Sadness": {
+      "bel": "Маска смутку",
+      "key": "ST_Enemies_Name"
+    },
+    "Moissonneuse": {
+      "bel": "Жняя",
+      "key": "ST_Enemies_Name",
+      "note": "жняя, ж. р."
+    },
+    "Jovial Moissonneuse": {
+      "bel": "Вясёлая жняя",
+      "key": "ST_Enemies_Name"
+    },
+    "Clair Clone": {
+      "bel": "Клон Святла",
+      "key": "ST_Enemies_Name",
+      "note": "Клон Святла / Клон Ценю"
+    },
+    "Obscure Clone": {
+      "bel": "Клон Ценю",
+      "key": "ST_Enemies_Name",
+      "note": "гл. Clair Clone"
+    },
+    "Clair": {
+      "bel": "Святло",
+      "key": "ST_Enemies_Name",
+      "note": "Clair / Obscur — Святло / Цень"
+    },
+    "Clair Obscur": {
+      "bel": "Святлацень",
+      "key": "ST_Enemies_Name",
+      "note": "святлацень (chiaroscuro), м. р."
+    },
+    "Obscur": {
+      "bel": "Цень",
+      "key": "ST_Enemies_Name",
+      "note": "гл. Clair"
+    },
+    "Braseleur": {
+      "bel": "Меднік",
+      "key": "ST_Enemies_Name",
+      "note": "як RU"
+    },
+    "Danseuse": {
+      "bel": "Танцорка",
+      "key": "ST_Enemies_Name",
+      "note": "танцорка"
+    },
+    "Danseuse Clone": {
+      "bel": "Клон танцоркі",
+      "key": "ST_Enemies_Name"
+    },
+    "Gargant": {
+      "bel": "Гаргант",
+      "key": "ST_Enemies_Name",
+      "note": "транслітарацыя"
+    },
+    "Pèlerin": {
+      "bel": "Пілігрым",
+      "key": "ST_Enemies_Name",
+      "note": "пілігрым"
+    },
+    "Stalact": {
+      "bel": "Сталакт",
+      "key": "ST_Enemies_Name"
+    },
+    "Wall": {
+      "bel": "Сцяна",
+      "key": "ST_Enemies_Name"
+    },
+    "Noire": {
+      "bel": "Нуар",
+      "key": "ST_Enemies_Name"
+    },
+    "Dancing Petals": {
+      "bel": "Танец пялёсткаў",
+      "key": "ST_Enemies_Name",
+      "note": "без дзеепрыметніка на -ючы"
+    },
+    "Pétank": {
+      "bel": "Петанк",
+      "key": "ST_Enemies_Name"
+    },
+    "Portier": {
+      "bel": "Брамнік",
+      "key": "ST_Enemies_Name",
+      "note": "брамнік — вартаўнік брамы/дзвярэй"
+    },
+    "Hexga": {
+      "bel": "Шасцігран",
+      "key": "ST_Enemies_Name",
+      "note": "як RU Шестигран"
+    },
+    "Jar": {
+      "bel": "Збан",
+      "key": "ST_Enemies_Name",
+      "note": "збан"
+    },
+    "Blanche": {
+      "bel": "Бланш",
+      "key": "ST_Enemies_Name"
+    },
+    "Échassier": {
+      "bel": "Хадульнік",
+      "key": "ST_Enemies_Name",
+      "note": "échasses — хадулі"
+    },
+    "Orphelin": {
+      "bel": "Сірата",
+      "key": "ST_Enemies_Name",
+      "note": "сірата (прыметнік — м. р.)"
+    },
+    "Veilleur": {
+      "bel": "Вартаўнік",
+      "key": "ST_Enemies_Name",
+      "note": "начны вартаўнік"
+    },
+    "Reaper Cultist": {
+      "bel": "Культыст-жнец",
+      "key": "ST_Enemies_Name"
+    },
+    "Greatsword Cultist": {
+      "bel": "Культыстка з мячом",
+      "key": "ST_Enemies_Name",
+      "note": "ж. р. (як RU); без «двухручны» дзеля даўжыні"
+    },
+    "Mage Cultist": {
+      "bel": "Культыст-маг",
+      "key": "ST_Enemies_Name"
+    },
+    "Rocher": {
+      "bel": "Глыба",
+      "key": "ST_Enemies_Name",
+      "note": "rocher — скала, глыба"
+    },
+    "Sirène": {
+      "bel": "Сірэна",
+      "key": "ST_Enemies_Name"
+    },
+    "Ballet": {
+      "bel": "Балерына",
+      "key": "ST_Enemies_Name",
+      "note": "як UK — балерына"
+    },
+    "Dark Ballet": {
+      "bel": "Цёмная балерына",
+      "key": "ST_Enemies_Name"
+    },
+    "Chorale": {
+      "bel": "Харал",
+      "key": "ST_Enemies_Name",
+      "note": "харал"
+    },
+    "Glissando": {
+      "bel": "Глісанда",
+      "key": "ST_Enemies_Name",
+      "note": "глісанда, н. р., не скланяецца"
+    },
+    "Tisseur": {
+      "bel": "Ткач",
+      "key": "ST_Enemies_Name",
+      "note": "ткач"
+    },
+    "Simon, the Divergent Star": {
+      "bel": "Сімон, Дывергентная Зорка",
+      "key": "ST_Enemies_Name",
+      "note": "?: як UK; варыянт «Сімон, Зорка-адступніца»"
+    },
+    "Giant Sapling": {
+      "bel": "Парастак-волат",
+      "key": "ST_Enemies_Name"
+    },
+    "Sapling": {
+      "bel": "Парастак",
+      "key": "ST_Enemies_Name",
+      "note": "парастак"
+    },
+    "Abbest": {
+      "bel": "Абест",
+      "key": "ST_Enemies_Name",
+      "note": "транслітарацыя"
+    },
+    "Évêque": {
+      "bel": "Біскуп",
+      "key": "ST_Enemies_Name",
+      "note": "біскуп"
+    },
+    "Earthbound Évêque": {
+      "bel": "Зямны біскуп",
+      "key": "ST_Enemies_Name",
+      "note": "стыхійныя варыянты: Зямны / Полымны / Марозны / Грымотны"
+    },
+    "Flame Évêque": {
+      "bel": "Полымны біскуп",
+      "key": "ST_Enemies_Name"
+    },
+    "Frost Évêque": {
+      "bel": "Марозны біскуп",
+      "key": "ST_Enemies_Name"
+    },
+    "Thunder Évêque": {
+      "bel": "Грымотны біскуп",
+      "key": "ST_Enemies_Name"
+    },
+    "Lancelier": {
+      "bel": "Дзіданосец",
+      "key": "ST_Enemies_Name",
+      "note": "lance — дзіда"
+    },
+    "Volester": {
+      "bel": "Лятун",
+      "key": "ST_Enemies_Name",
+      "note": "vol — палёт"
+    },
+    "Barbasucette": {
+      "bel": "Ласун",
+      "key": "ST_Enemies_Name",
+      "note": "barbe à papa + sucette — салодкае → ласун"
+    },
+    "Franctale": {
+      "bel": "Франктал",
+      "key": "ST_Enemies_Name"
+    },
+    "Licornapieds": {
+      "bel": "Аднарогаход",
+      "key": "ST_Enemies_Name",
+      "note": "«аднарог на нагах», як усюдыход"
+    },
+    "Licorne": {
+      "bel": "Аднарог",
+      "key": "ST_Enemies_Name",
+      "note": "аднарог"
+    },
+    "Machinapieds": {
+      "bel": "Машынаход",
+      "key": "ST_Enemies_Name",
+      "note": "гл. Licornapieds"
+    },
+    "Sprong": {
+      "bel": "Спронг",
+      "key": "ST_Enemies_Name"
+    },
+    "Serpenphare": {
+      "bel": "Серпенфар",
+      "key": "ST_Enemies_Name"
+    },
+    "Scavenger": {
+      "bel": "Сцярвятнік",
+      "key": "ST_Enemies_Name",
+      "note": "сцярвятнік"
+    },
+    "Ceramic Chevalière": {
+      "bel": "Керамічная рыцарка",
+      "key": "ST_Enemies_Name"
+    },
+    "Steel Chevalière": {
+      "bel": "Сталёвая рыцарка",
+      "key": "ST_Enemies_Name"
+    },
+    "Gold Chevalière": {
+      "bel": "Залатая рыцарка",
+      "key": "ST_Enemies_Name"
+    },
+    "Gault": {
+      "bel": "Гольт",
+      "key": "ST_Enemies_Name"
+    },
+    "Glaise": {
+      "bel": "Гліннік",
+      "key": "ST_Enemies_Name",
+      "note": "glaise — гліна"
+    },
+    "Potier": {
+      "bel": "Ганчар",
+      "key": "ST_Enemies_Name",
+      "note": "ганчар"
+    },
+    "Chromatic …": {
+      "bel": "Храматычны/-ая/-ае …",
+      "key": "ST_Enemies_Name",
+      "note": "прыметнік па родзе: Храматычная аберацыя, Храматычнае тварэнне"
+    }
+  },
+  "misc": {
+    "Half-baked": {
+      "bel": "недапечаны",
+      "key": "ST_Characters_Name GESTRAL_Drafted*",
+      "note": "Drafted-жэстралі з Накідаў"
+    },
+    "Survivor": {
+      "bel": "Ацалелы",
+      "key": "ST_Achievement Level99"
+    },
+    "Trailbreaker": {
+      "bel": "Першапраходзец",
+      "key": "ST_Achievement Level66"
+    },
+    "Connoisseur": {
+      "bel": "Знаўца",
+      "key": "ST_Achievement AllSongs"
+    },
+    "Tint Upgrade / Tint Mastery": {
+      "bel": "Паляпшэнне фарбаў / Майстэрства фарбаў",
+      "key": "ST_Achievement",
+      "note": "Tint — фарба (гласарый)"
+    },
+    "Weapon Upgrade / Weapon Mastery": {
+      "bel": "Паляпшэнне зброі / Майстэрства зброі",
+      "key": "ST_Achievement"
+    },
+    "Noir et Blanc, Carreau Parfait, À On": {
+      "bel": "лацінкай",
+      "key": "ST_Achievement",
+      "note": "франц. у EN; ?: À On — гульня слоў, магчыма, варта перакласці"
+    },
+    "Stage N, Trial M": {
+      "bel": "Этап N, выпрабаванне M",
+      "key": "ST_BattleTowerStages"
+    },
+    "Fuck the Paintress!": {
+      "bel": "На хрэн Мастачку!",
+      "key": "ST_BK_Lumiere",
+      "note": "лаянка — не змякчаць"
+    }
+  },
+  "weapons": {
+    "-am": {
+      "bel": "Gustave",
+      "note": "прыклады: Abysseram — Безданерам, Sakaram — Бульбарам, Lanceram — Лансерам"
+    },
+    "-im / -ым": {
+      "bel": "Lune",
+      "note": "прыклады: Angerim — Гневім, Painerim — Болерым, Snowim — Снегім, Potierim — Ганчарым"
+    },
+    "-um": {
+      "bel": "Maelle",
+      "note": "прыклады: Coldum — Холадум, Jarum — Збанум, Facesum — Тварум, Licorum — Аднарогум"
+    },
+    "-on": {
+      "bel": "Sciel",
+      "note": "прыклады: Blizzon — Мяцелон, Sadon — Сумон, Charnon — Магілон, Tisseron — Ткачон"
+    },
+    "-so": {
+      "bel": "Verso",
+      "note": "прыклады: Glaceso — Ледэсо, Dreameso — Мроесо, Confuso — Блытасо, Sucreso — Цукрэсо"
+    },
+    "-aro": {
+      "bel": "Monoco",
+      "note": "прыклады: Joyaro — Радаро, Brumaro — Імгларо, Cannaro — Трысцяро"
+    },
+    "арыгінал": {
+      "bel": "bel",
+      "note": "прыклады: дзе"
+    },
+    "Barrier Breaker": {
+      "bel": "Разбуральнік бар’ера",
+      "note": "прыклады: ITEM_Chainebum"
+    },
+    "Algueron": {
+      "bel": "Тванярон",
+      "note": "прыклады: зброя"
+    },
+    "Bourgelon": {
+      "bel": "Бутаньён",
+      "note": "прыклады: зброя"
+    },
+    "Braselim": {
+      "bel": "Меднім",
+      "note": "прыклады: зброя"
+    },
+    "Boucharo": {
+      "bel": "Ротаро",
+      "note": "прыклады: зброя"
+    },
+    "Moisson / Contorso": {
+      "bel": "Жнівон / Акрабасо",
+      "note": "прыклады: ITEM_Contorson / ITEM_Moissoso"
+    },
+    "Scaverim": {
+      "bel": "Падлерым",
+      "note": "прыклады: зброя"
+    },
+    "Bonbim, Sucetton, Licorum": {
+      "bel": "Цукерым, Ледзянцон, Аднарогум",
+      "note": "прыклады: зброя Visages (VD_*)"
+    },
+    "Volesterum": {
+      "bel": "Валестэрум",
+      "note": "прыклады: зброя"
+    }
+  },
+  "items": {
+    "Small … / Strong … Tint": {
+      "bel": "Малая … / Моцная … фарба",
+      "key": "расходнікі",
+      "note": "Малая фарба энергіі, Моцная гаючая фарба, Малая ажыўляльная фарба"
+    },
+    "Great / Better Healing Tint": {
+      "bel": "Вялікая / Лепшая гаючая фарба",
+      "key": "пікто"
+    },
+    "… Shard": {
+      "bel": "Аскепак …",
+      "key": "Elixir Shard — Аскепак эліксіру, Healing Tint Shard — Аскепак гаючай фарбы"
+    },
+    "Colour of Skill": {
+      "bel": "Колер навыку",
+      "note": "па аналогіі з Колер люміны"
+    },
+    "Shape of Energy / Health / Life": {
+      "bel": "Форма энергіі / здароўя / жыцця",
+      "key": "матэрыялы паляпшэння"
+    },
+    "Polished / Resplendent / Grandiose / Perfect Chroma Catalyst": {
+      "bel": "Шліфаваны / Бліскучы / Велічны / Дасканалы каталізатар хромы"
+    },
+    "Chroma (валюта)": {
+      "bel": "Хрома",
+      "key": "ITEM_Chroma"
+    },
+    "Festival Token": {
+      "bel": "Святочны жэтон"
+    },
+    "Journal - X": {
+      "bel": "Дзённік — X",
+      "key": "дзённікі",
+      "note": "працяжнік з U+00A0; Expedition N — Экспедыцыя N"
+    },
+    "Fracture": {
+      "bel": "Разлом",
+      "key": "Fracture Survivor — Ацалелы ў Разломе",
+      "note": "падзея; ?: род аўтара"
+    },
+    "Colour / Shape / Light of the Beast": {
+      "bel": "Колер / Форма / Святло звера",
+      "key": "квэст Клеа"
+    },
+    "Chromatic Ink": {
+      "bel": "Храматычнае чарніла",
+      "key": "квэст"
+    },
+    "Weird Pictos": {
+      "bel": "Дзіўнае пікто",
+      "key": "квэст",
+      "note": "пікто — н. р., не скланяецца"
+    },
+    "Music records": {
+      "bel": "французскія назвы — лацінкай, англійскія — пераклад",
+      "key": "MusicRecord_*",
+      "note": "STYLE: французскае лацінкай"
+    }
+  },
+  "outfits": {
+    "Bun / Double Bun / Messy Bun": {
+      "bel": "Гулька / Дзве гулькі / Неахайная гулька",
+      "note": "гулька — валасы, закручаныя ў вузел"
+    },
+    "… White": {
+      "bel": "Сівы/сівая … ; Expedition White — Экспедыцыйная сівізна, Rebellious White — Бунтарская сівізна",
+      "note": "белыя (сівыя) варыянты прычосак"
+    },
+    "Bald": {
+      "bel": "Голеная галава",
+      "note": "нейтральна да роду"
+    },
+    "Pure": {
+      "bel": "Чысціня",
+      "note": "нейтральна да роду"
+    },
+    "Civilian": {
+      "bel": "Цывільнае"
+    },
+    "Artist": {
+      "bel": "Багема",
+      "note": "«Мастачка» занятае (Paintress)"
+    },
+    "Gestral (прычоска)": {
+      "bel": "Жэстраль",
+      "note": "для ўсіх герояў аднолькава"
+    },
+    "Painted Me": {
+      "bel": "Намаляваная я"
+    }
+  },
+  "pictos": {
+    "Augmented …": {
+      "bel": "Узмоцнены/-ая …",
+      "note": "што робіць: Узмоцненая атака, Узмоцнены прыцэл"
+    },
+    "Energising …": {
+      "bel": "Энергетычны/-ая …",
+      "note": "што робіць: дае АД"
+    },
+    "Energetic Healer": {
+      "bel": "Энергічны лекар",
+      "note": "што робіць: адрозненне ад Energising"
+    },
+    "Empowering …": {
+      "bel": "Узмацняльны/-ая …",
+      "note": "што робіць: дае Моц"
+    },
+    "Powerful … (Shots, Heal, Mark, Shield, Revive)": {
+      "bel": "Моцны/-ая …",
+      "note": "што робіць: дае Моц"
+    },
+    "Powered Attack": {
+      "bel": "Магутная атака"
+    },
+    "Protecting …": {
+      "bel": "Ахоўны/-ая …",
+      "note": "што робіць: дае Панцыр"
+    },
+    "Shielding …": {
+      "bel": "Шчытавы/-ая …",
+      "note": "што робіць: дае Шчыт"
+    },
+    "Accelerating …": {
+      "bel": "Паскаральны/-ая …",
+      "note": "што робіць: дае Паскарэнне"
+    },
+    "Charging …": {
+      "bel": "Зараджальны/-ая …",
+      "note": "што робіць: градыентныя зарады"
+    },
+    "Gradient …": {
+      "bel": "Градыентны/-ая …"
+    },
+    "Breaking … / Breaker": {
+      "bel": "Ламальны/-ая … / Ламальнік",
+      "note": "што робіць: шкода злому"
+    },
+    "Burning …": {
+      "bel": "Пякучы/-ая …",
+      "note": "што робіць: апёк"
+    },
+    "Marking …": {
+      "bel": "Пазначальны/-ая …",
+      "note": "што робіць: метка"
+    },
+    "Exposing …": {
+      "bel": "Агаляльны/-ая …",
+      "note": "што робіць: безабароннасць"
+    },
+    "Enfeebling …": {
+      "bel": "Аслабляльны/-ая …",
+      "note": "што робіць: бяссілле"
+    },
+    "Slowing …": {
+      "bel": "Запавольны/-ая …",
+      "note": "што робіць: запаволенне"
+    },
+    "Healing …": {
+      "bel": "Гаючы/-ая …"
+    },
+    "Greater …": {
+      "bel": "Звыш… (Звышмоц, Звышпанцыр, Звышпаскарэнне)",
+      "note": "што робіць: і назвы станаў"
+    },
+    "Longer …": {
+      "bel": "Працяглы/-ая …"
+    },
+    "Auto … / Anti-…": {
+      "bel": "Аўта… / Анты…"
+    },
+    "SOS …": {
+      "bel": "Выратавальны/-ая …"
+    },
+    "Last Stand … / At Death's Door": {
+      "bel": "… апошні рубеж / На парозе смерці"
+    },
+    "… Affinity": {
+      "bel": "Схільнасць да …"
+    },
+    "… Specialist / Energy Master": {
+      "bel": "Майстар …"
+    },
+    "… Helper": {
+      "bel": "Дапамога …"
+    },
+    "… Healer": {
+      "bel": "… лекар"
+    },
+    "… On …": {
+      "bel": "X ад Y",
+      "note": "што робіць: Моц ад панцыра"
+    },
+    "Heal / Recovery / Revive": {
+      "bel": "лячэнне / аднаўленне / ажыўленне"
+    },
+    "Weakness (стыхійная)": {
+      "bel": "уразлівасць",
+      "note": "што робіць: Critical Weakness — Крытычная ўразлівасць"
+    },
+    "In Medias Res": {
+      "bel": "In Medias Res",
+      "note": "што робіць: лацінкай"
+    }
+  },
+  "ui": {
+    "Item / Items": {
+      "bel": "прадмет / Прадметы",
+      "key": "меню бою, фільтры, крама",
+      "note": "як ru; Tints (фільтр расходнікаў) — Фарбы"
+    },
+    "Inventory": {
+      "bel": "Інвентар",
+      "key": "меню, навучанне",
+      "note": "кароткае і зразумелае, «рэчы» занадта шырокае"
+    },
+    "Consumables": {
+      "bel": "Расходныя рэчы",
+      "key": "загаловак навучання"
+    },
+    "Equip / Equipped": {
+      "bel": "экіпіраваць / экіпіраваны",
+      "key": "пікто, люміны, зброя",
+      "note": "адно слова для ўсяго рыштунку"
+    },
+    "Party / Team": {
+      "bel": "атрад / каманда",
+      "key": "Add to Party — Дадаць у атрад; Back to Team — Да каманды; Reserve team — рэзервовы атрад"
+    },
+    "Slot": {
+      "bel": "ячэйка",
+      "key": "Empty Slot — Пустая ячэйка, Skill Slot — ячэйка навыку"
+    },
+    "Damage": {
+      "bel": "шкода",
+      "key": "Damage Dealt — Нанесеная шкода, Damage Received — Атрыманая шкода",
+      "note": "як у гласарыі (Break damage — шкода злому) і ў t_items"
+    },
+    "Battle": {
+      "bel": "бой (бітва — у літаратурным тэксце)",
+      "key": "Retry battle? — Паўтарыць бой?, «у баі»"
+    },
+    "Cast (a skill)": {
+      "bel": "ужыць",
+      "key": "Can't cast {skill} — Нельга ўжыць «{skill}»",
+      "note": "назва навыку ў «ёлачках»"
+    },
+    "Flee / Flight": {
+      "bel": "уцячы / уцёкі"
+    },
+    "Quest": {
+      "bel": "заданне",
+      "key": "Quest Items — Прадметы заданняў"
+    },
+    "Objective": {
+      "bel": "мэта",
+      "key": "Next objective — Наступная мэта"
+    },
+    "Merchant": {
+      "bel": "гандляр"
+    },
+    "Rest Point": {
+      "bel": "Месца адпачынку",
+      "key": "сцяг Экспедыцыі"
+    },
+    "Fast Travel": {
+      "bel": "Хуткае перамяшчэнне"
+    },
+    "Expedition Status": {
+      "bel": "Стан Экспедыцыі",
+      "key": "экран-аверлэй"
+    },
+    "Expedition Menu / Path": {
+      "bel": "Меню / Шлях Экспедыцыі"
+    },
+    "New Game+": {
+      "bel": "Новая гульня+",
+      "key": "у сказе — у «ёлачках»: Пачаць «Новую гульню+»"
+    },
+    "XP": {
+      "bel": "Досвед",
+      "key": "ST_CORE_XP"
+    },
+    "Action Points": {
+      "bel": "Ачкі дзеяння",
+      "key": "стат; скарочана — АД (гласарый)"
+    },
+    "Health": {
+      "bel": "здароўе",
+      "key": "HP-абрэвіятуры не ўводзіў (як t_items)"
+    },
+    "Attack Power / Critical Rate": {
+      "bel": "Сіла атакі / Шанец крытычнага ўдару",
+      "key": "статы"
+    },
+    "Power": {
+      "bel": "Сіла",
+      "key": "ST_GM_POWER",
+      "note": "?: супадае з Might — Сіла, як у ru"
+    },
+    "Buff / Debuff": {
+      "bel": "узмацненне / аслабленне",
+      "key": "фільтры, Buffs and Debuffs — Узмацненні і аслабленні"
+    },
+    "Status Effect": {
+      "bel": "стан",
+      "key": "Status Effects — Станы",
+      "note": "як uk; «эфект стану» даўжэйшае"
+    },
+    "Elemental Affinities": {
+      "bel": "Стыхійныя схільнасці",
+      "key": "навучанне",
+      "note": "Absorbed — Паглынанне, Nullified — Імунітэт, Resistant — Устойлівасць, Weakness! — Уразлівасць!, Weak! — Слабае месца!"
+    },
+    "Damage types": {
+      "bel": "Фізічная, Агонь, Лёд, Маланка, Зямля, Святло, Цемра, Пустэча",
+      "key": "ST_BattleTooltips",
+      "note": "па гласарыі"
+    },
+    "Perfect!": {
+      "bel": "Ідэальна!",
+      "key": "QTE / ухіленне"
+    },
+    "Victory / Failed": {
+      "bel": "Перамога / Параза",
+      "key": "экран канца бою"
+    },
+    "QTE / Quick Time Events": {
+      "bel": "QTE / хуткія падзеі (QTE)",
+      "note": "абрэвіятура лацінкай"
+    },
+    "Timeline": {
+      "bel": "Чарга хадоў",
+      "key": "навучанне"
+    },
+    "Battle Wheel / Skill Wheel": {
+      "bel": "Баявое кола / Кола навыкаў"
+    },
+    "Skill Tree / Skill Card": {
+      "bel": "Дрэва навыкаў / Картка навыку"
+    },
+    "Nevron Skills": {
+      "bel": "Неўронавыя навыкі",
+      "key": "Monoco's Nevron Skills — Неўронавыя навыкі Манако"
+    },
+    "Stains (Lune)": {
+      "bel": "плямы",
+      "key": "Generating / Consuming Stains — Стварэнне / Паглынанне плям",
+      "note": "гласарый"
+    },
+    "Stances (Maelle)": {
+      "bel": "стойкі",
+      "key": "Offensive Stance — Атакавальная стойка",
+      "note": "гласарый"
+    },
+    "Gradient Counter": {
+      "bel": "Градыентная контратака",
+      "note": "Counter — контратака (гласарый Counterattack)"
+    },
+    "Jump Counter": {
+      "bel": "Контратака ў скачку"
+    },
+    "Expedition Counter": {
+      "bel": "Контратака Экспедыцыі"
+    },
+    "Paint Break": {
+      "bel": "Разбіванне фарбы",
+      "key": "CARD_BoulderBreak",
+      "note": "?: у гласарыі «гл. ніжэй», артыкула няма — трэба вырашыць"
+    },
+    "Paint Cage": {
+      "bel": "Фарбавая клетка",
+      "note": "гласарый"
+    },
+    "Rank (Verso)": {
+      "bel": "ранг",
+      "key": "Rank D / S — пры ранзе D / S"
+    },
+    "Wardrobe / Outfit / Haircut": {
+      "bel": "Гардэроб / Строй / Прычоска"
+    },
+    "Customisation": {
+      "bel": "Знешні выгляд",
+      "key": "фільтр інвентару"
+    },
+    "Lumina Set": {
+      "bel": "набор люмін"
+    },
+    "Point(s)": {
+      "bel": "ачко, ачкі, ачкоў",
+      "key": "plural(one=ачко, few=ачкі, many=ачкоў, other=ачка)",
+      "note": "ICU-плюрал культуры ru"
+    },
+    "Flasks": {
+      "bel": "флягі",
+      "key": "Rest, Upgrade Expedition resources"
+    },
+    "We Continue": {
+      "bel": "Мы ідзём далей",
+      "key": "ST_IA_WE_CONTINUE",
+      "note": "дэвіз; звесці з сюжэтам"
+    },
+    "button (у {ButtonString})": {
+      "bel": "кнопку",
+      "key": "ST_IA_BIND_BUTTON_*",
+      "note": "вінавальны склон пасля «Націсніце»"
+    },
+    "Narrative: A Life to Love / A Life to Paint": {
+      "bel": "Жыць, каб кахаць / Жыць, каб маляваць",
+      "key": "ST_CORE_NARRATIVE_*",
+      "note": "фінальныя выбары"
+    },
+    "Monolith Year 49": {
+      "bel": "49-ы год Маналіта"
+    }
+  },
+  "skills": {
+    "Crippling Tsunami": {
+      "bel": "Скоўвальнае цунамі",
+      "note": "герой: Lune"
+    },
+    "Crustal Crush": {
+      "bel": "Раскол кары",
+      "note": "герой: Lune"
+    },
+    "Cure": {
+      "bel": "Ацаленне",
+      "note": "герой: Lune; Heal — лячэнне (гласарый)"
+    },
+    "Earth Rising": {
+      "bel": "Уздым зямлі",
+      "note": "герой: Lune"
+    },
+    "Rockslide": {
+      "bel": "Абвал",
+      "note": "герой: Lune"
+    },
+    "Electrify": {
+      "bel": "Электрызацыя",
+      "note": "герой: Lune"
+    },
+    "Elemental Genesis": {
+      "bel": "Нараджэнне стыхій",
+      "note": "герой: Lune"
+    },
+    "Elemental Trick": {
+      "bel": "Стыхійны фокус",
+      "note": "герой: Lune"
+    },
+    "Fire Rage": {
+      "bel": "Лютасць агню",
+      "note": "герой: Lune"
+    },
+    "Healing Light": {
+      "bel": "Гаючае святло",
+      "note": "герой: Lune"
+    },
+    "Hell": {
+      "bel": "Пекла",
+      "note": "герой: Lune"
+    },
+    "Ice Lance": {
+      "bel": "Ледзяная дзіда",
+      "note": "герой: Lune"
+    },
+    "Immolation": {
+      "bel": "Спапяленне",
+      "note": "герой: Lune"
+    },
+    "Lightning Dance": {
+      "bel": "Танец маланак",
+      "note": "герой: Lune"
+    },
+    "Mayhem": {
+      "bel": "Хаос",
+      "note": "герой: Lune"
+    },
+    "Rebirth": {
+      "bel": "Адраджэнне",
+      "note": "герой: Lune"
+    },
+    "Revitalization": {
+      "bel": "Акрыянне",
+      "note": "герой: Lune; акрыяць — ачуняць, набрацца сіл"
+    },
+    "Sky Break": {
+      "bel": "Раскол нябёс",
+      "note": "герой: Lune"
+    },
+    "Storm Caller": {
+      "bel": "Покліч буры",
+      "note": "герой: Lune"
+    },
+    "Terraquake": {
+      "bel": "Землятрус",
+      "note": "герой: Lune"
+    },
+    "Thermal Transfer": {
+      "bel": "Цеплаабмен",
+      "note": "герой: Lune"
+    },
+    "Thunderfall": {
+      "bel": "Громапад",
+      "note": "герой: Lune"
+    },
+    "Tree of Life": {
+      "bel": "Дрэва жыцця",
+      "note": "герой: Lune"
+    },
+    "Tremor": {
+      "bel": "Штуршок",
+      "note": "герой: Lune"
+    },
+    "Typhoon": {
+      "bel": "Тайфун",
+      "note": "герой: Lune"
+    },
+    "Wildfire": {
+      "bel": "Лясны пажар",
+      "note": "герой: Lune"
+    },
+    "Breaking Rules": {
+      "bel": "Парушэнне правілаў",
+      "note": "герой: Maelle"
+    },
+    "Burning Canvas": {
+      "bel": "Палатно ў агні",
+      "note": "герой: Maelle"
+    },
+    "Degagement": {
+      "bel": "Дэгажэ",
+      "note": "герой: Maelle; ?: фр. фехтавальны тэрмін, транслітарацыя; ru «Высвобождение»"
+    },
+    "Égide": {
+      "bel": "Эгіда",
+      "note": "герой: Maelle"
+    },
+    "Fencer's Flurry": {
+      "bel": "Фехтавальны шквал",
+      "note": "герой: Maelle"
+    },
+    "Swift Stride": {
+      "bel": "Хуткі крок",
+      "note": "герой: Maelle"
+    },
+    "Fleuret Fury": {
+      "bel": "Шал рапіры",
+      "note": "герой: Maelle; fleuret — рапіра"
+    },
+    "Guard Down / Guard Up": {
+      "bel": "Без аховы / Пад аховай",
+      "note": "герой: Maelle; пара"
+    },
+    "Gustave's Homage": {
+      "bel": "Даніна Гюставу",
+      "note": "герой: Maelle"
+    },
+    "Combustion": {
+      "bel": "Узгаранне",
+      "note": "герой: Maelle"
+    },
+    "Last Chance": {
+      "bel": "Апошні шанец",
+      "note": "герой: Maelle"
+    },
+    "Mezzo Forte": {
+      "bel": "Мецо-фортэ",
+      "note": "герой: Maelle"
+    },
+    "Momentum Strike": {
+      "bel": "Імпульсны ўдар",
+      "note": "герой: Maelle"
+    },
+    "Offensive Switch": {
+      "bel": "Пераход у атаку",
+      "note": "герой: Maelle; і загаловак навучання"
+    },
+    "Payback": {
+      "bel": "Расплата",
+      "note": "герой: Maelle"
+    },
+    "Percée": {
+      "bel": "Прарыў",
+      "note": "герой: Maelle"
+    },
+    "Phantom Strike": {
+      "bel": "Прывідны ўдар",
+      "note": "герой: Maelle"
+    },
+    "Phoenix Flame": {
+      "bel": "Полымя фенікса",
+      "note": "герой: Maelle"
+    },
+    "Pyrolyse": {
+      "bel": "Піроліз",
+      "note": "герой: Maelle"
+    },
+    "Rain of Fire": {
+      "bel": "Вогненны дождж",
+      "note": "герой: Maelle"
+    },
+    "Revenge": {
+      "bel": "Помста",
+      "note": "герой: Maelle"
+    },
+    "Spark": {
+      "bel": "Іскра",
+      "note": "герой: Maelle"
+    },
+    "Stendhal": {
+      "bel": "Стэндаль",
+      "note": "герой: Maelle"
+    },
+    "Sword Ballet": {
+      "bel": "Балет клінка",
+      "note": "герой: Maelle"
+    },
+    "Virtuose Strike": {
+      "bel": "Віртуозны ўдар",
+      "note": "герой: Maelle"
+    },
+    "We Are Me": {
+      "bel": "Мы — гэта я",
+      "note": "герой: Maelle"
+    },
+    "All Set": {
+      "bel": "Усё гатова",
+      "note": "герой: Sciel"
+    },
+    "Bad Omen": {
+      "bel": "Ліхі знак",
+      "note": "герой: Sciel"
+    },
+    "Card Weaver": {
+      "bel": "Ткачыха карт",
+      "note": "герой: Sciel"
+    },
+    "Grim Harvest": {
+      "bel": "Панурае жніво",
+      "note": "герой: Sciel; «змрочны» не браў, каб не блытаць са Змрокам"
+    },
+    "Dark Cleansing": {
+      "bel": "Ачышчэнне цемрай",
+      "note": "герой: Sciel"
+    },
+    "Dark Wave": {
+      "bel": "Цёмная хваля",
+      "note": "герой: Sciel"
+    },
+    "Doom": {
+      "bel": "Згуба",
+      "note": "герой: Sciel"
+    },
+    "End Slice": {
+      "bel": "Апошні ўзмах",
+      "note": "герой: Sciel"
+    },
+    "Final Path": {
+      "bel": "Апошні шлях",
+      "note": "герой: Sciel"
+    },
+    "Firing Shadow": {
+      "bel": "Цень-стралок",
+      "note": "герой: Sciel"
+    },
+    "Focused Foretell": {
+      "bel": "Засяроджанае прадказанне",
+      "note": "герой: Sciel"
+    },
+    "Fortune's Fury": {
+      "bel": "Шал фартуны",
+      "note": "герой: Sciel"
+    },
+    "Twilight Slash": {
+      "bel": "Разрэз змроку",
+      "note": "герой: Sciel"
+    },
+    "Harvest": {
+      "bel": "Жніво",
+      "note": "герой: Sciel"
+    },
+    "Intervention": {
+      "bel": "Умяшанне",
+      "note": "герой: Sciel"
+    },
+    "Our Sacrifice": {
+      "bel": "Наша ахвяра",
+      "note": "герой: Sciel"
+    },
+    "Plentiful Harvest": {
+      "bel": "Багатае жніво",
+      "note": "герой: Sciel"
+    },
+    "Delaying Slash": {
+      "bel": "Затрымны разрэз",
+      "note": "герой: Sciel"
+    },
+    "Rigged Distribution": {
+      "bel": "Шулерская раздача",
+      "note": "герой: Sciel"
+    },
+    "Sealed Fate": {
+      "bel": "Наканаваны лёс",
+      "note": "герой: Sciel"
+    },
+    "Searing Bond": {
+      "bel": "Пякучая повязь",
+      "note": "герой: Sciel"
+    },
+    "Shadow Bringer": {
+      "bel": "Пасланніца ценяў",
+      "note": "герой: Sciel"
+    },
+    "Phantom Blade": {
+      "bel": "Прывідны клінок",
+      "note": "герой: Sciel"
+    },
+    "Marking Card": {
+      "bel": "Карта-метка",
+      "note": "герой: Sciel"
+    },
+    "Shared Blessing": {
+      "bel": "Агульнае блаславенне",
+      "note": "герой: Sciel"
+    },
+    "Spectral Sweep": {
+      "bel": "Узмах здані",
+      "note": "герой: Sciel"
+    },
+    "Twilight Dance": {
+      "bel": "Танец змроку",
+      "note": "герой: Sciel"
+    },
+    "Angel's Eyes": {
+      "bel": "Вочы анёла",
+      "note": "герой: Verso"
+    },
+    "Ascending Assault": {
+      "bel": "Узыходны націск",
+      "note": "герой: Verso"
+    },
+    "Assault Zero": {
+      "bel": "Нулявы націск",
+      "note": "герой: Verso"
+    },
+    "Berserk Slash": {
+      "bel": "Разрэз берсерка",
+      "note": "герой: Verso"
+    },
+    "Blitz": {
+      "bel": "Бліц",
+      "note": "герой: Verso"
+    },
+    "Burden": {
+      "bel": "Цяжар",
+      "note": "герой: Verso"
+    },
+    "Lumière Assault": {
+      "bel": "Націск Люм’ера",
+      "note": "герой: Verso / Gustave"
+    },
+    "Defiant Strike": {
+      "bel": "Зухвалы ўдар",
+      "note": "герой: Verso"
+    },
+    "End Bringer": {
+      "bel": "Вястун канца",
+      "note": "герой: Verso"
+    },
+    "Follow Up": {
+      "bel": "Наўздагон",
+      "note": "герой: Verso"
+    },
+    "From Fire": {
+      "bel": "З агню",
+      "note": "герой: Verso / Gustave"
+    },
+    "Leadership": {
+      "bel": "Лідарства",
+      "note": "герой: Verso"
+    },
+    "Light Holder": {
+      "bel": "Святланосец",
+      "note": "герой: Verso"
+    },
+    "Marking Shot": {
+      "bel": "Стрэл-метка",
+      "note": "герой: Verso / Gustave"
+    },
+    "Overload": {
+      "bel": "Перагрузка",
+      "note": "герой: Verso"
+    },
+    "Paradigm Shift": {
+      "bel": "Змена парадыгмы",
+      "note": "герой: Verso"
+    },
+    "Shatter": {
+      "bel": "Ушчэнт",
+      "note": "герой: Gustave (Verso_PerfectBreak_Gustave)"
+    },
+    "Perfect Break": {
+      "bel": "Дасканалы злом",
+      "note": "герой: Verso"
+    },
+    "Recovery / Perfect Recovery": {
+      "bel": "Аднаўленне / Дасканалае аднаўленне",
+      "note": "герой: Gustave / Verso"
+    },
+    "Phantom Stars": {
+      "bel": "Прывідныя зоркі",
+      "note": "герой: Verso"
+    },
+    "Purification": {
+      "bel": "Ачышчэнне",
+      "note": "герой: Verso"
+    },
+    "Quick Strike": {
+      "bel": "Хуткі ўдар",
+      "note": "герой: Verso"
+    },
+    "Radiant Slash": {
+      "bel": "Зіхатлівы разрэз",
+      "note": "герой: Verso"
+    },
+    "Sabotage": {
+      "bel": "Сабатаж",
+      "note": "герой: Verso"
+    },
+    "Speed Burst": {
+      "bel": "Хуткасны рывок",
+      "note": "герой: Verso"
+    },
+    "Steeled Strike": {
+      "bel": "Загартаваны ўдар",
+      "note": "герой: Verso"
+    },
+    "Striker": {
+      "bel": "Нападнік",
+      "note": "герой: Verso"
+    },
+    "Strike Storm": {
+      "bel": "Бура ўдараў",
+      "note": "герой: Verso / Gustave"
+    }
+  },
+  "_places": "Назвы лакацый: кожнае значнае слова з вялікай (Лятучыя Воды, Забытае Поле Бітвы); агульны назоўнік у родным склоне — з малой (Вёска жэстраляў, Арэна жэстраляў). Рашэнне 2026-10-21 пасля хвалі 1.",
+  "_verbs": "Апісанні: Applies — накладае (не «накладвае»); consume AP — траціць АД, астатняе — паглынае; Absorbs — убірае; ранг — пры рангу S (не «ранзе»). Рашэнні 2026-10-21, хваля 2.",
+  "descriptions": {
+    "low / medium / high / very high / extreme damage": {
+      "bel": "невялікая / сярэдняя / вялікая / вельмі вялікая / велізарная шкода",
+      "key": "усе навыкі",
+      "note": "шкала моцы; «велізарная» для extreme, каб не блытаць з very high"
+    },
+    "Physical damage": {
+      "bel": "<keyword>фізічная</>` шкода",
+      "key": "Element_Physical",
+      "note": "прыметнік, як у UI-спісе тыпаў шкоды"
+    },
+    "Fire / Ice / Lightning / Earth / Light / Dark / Void damage": {
+      "bel": "шкода `<keyword>агнём / лёдам / маланкай / зямлёй / святлом / цемрай / пустэчай</>",
+      "key": "Element_*",
+      "note": "творны склон назоўніка, як у STYLE («шкоду агнём») і ST_Buffs (Burn: «шкоду агнём»); прыметнікі (маланкавы, пустэчны) ненатуральныя"
+    },
+    "weak to Fire damage": {
+      "bel": "уразлівы да `<keyword>агню</>",
+      "key": "Maelle_Degagement",
+      "note": "Weakness — уразлівасць (гласарый pictos)"
+    },
+    "{DynamicElement} damage": {
+      "bel": "шкода ({DynamicElement})",
+      "key": "Short навыкаў са стыхіяй зброі",
+      "note": "невядома, у якім склоне падставіцца назва стыхіі — дужкі не залежаць ад склону"
+    },
+    "Uses weapon's element": {
+      "bel": "Выкарыстоўвае стыхію зброі",
+      "key": "Long тых жа навыкаў"
+    },
+    "single target / all enemies / random targets": {
+      "bel": "адной мэце / усім ворагам / выпадковым цэлям",
+      "note": "STYLE: цэль, ворагі"
+    },
+    "N hit(s)": {
+      "bel": "1 трапленне, 2–4 трапленні, 5+ трапленняў",
+      "note": "hit — трапленне (STYLE)"
+    },
+    "Applies N Burn (per hit)": {
+      "bel": "Накладвае N `<keyword>апёк/апёкі/апёкаў</>` (за кожнае трапленне)",
+      "note": "лічэбнік + форма па ліку"
+    },
+    "Increased damage (радок маскі/стойкі)": {
+      "bel": "<keyword>… маска</>`: павялічаная шкода.",
+      "key": "Манако",
+      "note": "пасля двукроп’я — малая літара"
+    },
+    "Increased damage to Marked targets": {
+      "bel": "Павялічаная шкода `<keyword>пазначаным</>` цэлям",
+      "note": "Marked — пазначаны"
+    },
+    "Burning (target)": {
+      "bel": "цэль `<keyword>ў агні</>",
+      "note": "гласарый: Burning — у агні"
+    },
+    "Can Break / Breaks it": {
+      "bel": "Можа `<keyword>зламаць</>` / `<keyword>ламае</>` яе",
+      "note": "гласарый: дзеяслоў — зламаць (лінтэр glossary тут дае ілжывае «чакаецца злом»)"
+    },
+    "Break Bar": {
+      "bel": "шкала злому",
+      "key": "Monoco_BreakPoint, Monoco_RamasseurBonk",
+      "note": "па аналогіі з «шкода злому»"
+    },
+    "Switches to … Stance": {
+      "bel": "Пераходзіць у `<keyword>… стойку</>",
+      "key": "Маэль"
+    },
+    "Goes to / Change to Almighty Mask": {
+      "bel": "Надзявае `<keyword>Усемагутную маску</>",
+      "key": "Манако",
+      "note": "маску надзяваюць; «пераход на маску» — калька"
+    },
+    "Plays / play a second turn": {
+      "bel": "Ходзіць яшчэ раз"
+    },
+    "Costs N AP": {
+      "bel": "каштуе N `<keyword>АД</>"
+    },
+    "Reduced AP cost": {
+      "bel": "Кошт у `<keyword>АД</>` змяншаецца",
+      "key": "Maelle_Payback"
+    },
+    "Interrupted if failed": {
+      "bel": "Перарываецца пры памылцы",
+      "key": "Monoco_ChalierRelentlessSword",
+      "note": "памылка ў QTE"
+    },
+    "Heals / Recovers / Heal": {
+      "bel": "<keyword>Лечыць / Аднаўляе / лячэнне</>",
+      "note": "гласарый Heal"
+    },
+    "Protects allies by taking damage in their place": {
+      "bel": "бярэ на сябе шкоду, прызначаную саюзнікам",
+      "key": "Maelle_Egide"
+    },
+    "Gradient Charge": {
+      "bel": "градыентны зарад",
+      "key": "Maelle_PhantomStrike",
+      "note": "гласарый Gradient"
+    },
+    "random buff": {
+      "bel": "выпадковае ўзмацненне",
+      "key": "Monoco_TroubadourBuff",
+      "note": "Buff — узмацненне (ui)"
+    },
+    "single target": {
+      "bel": "адной мэце",
+      "key": "«Наносіць адной мэце вялікую шкоду агнём»",
+      "note": "у Short, дзе ў EN «single target» няма, не дадаваў"
+    },
+    "Consumes X for increased damage / Consumes X: Increased damage": {
+      "bel": "Паглынае X, каб павялічыць шкоду / Паглынае X: павялічаная шкода",
+      "key": "Люнэ, Сіэль",
+      "note": "пасля двукроп’я — з малой; greatly → «значна»"
+    },
+    "Absorbs (allies' Health)": {
+      "bel": "убірае",
+      "key": "Sciel_OurSacrifice",
+      "note": "каб адрозніць ад Consume — паглынаць"
+    },
+    "Light Stain": {
+      "bel": "пляма святла",
+      "key": "Lune_Electrify",
+      "note": "гласарый дае толькі «ледзяная пляма»; «светлая пляма» неадназначна"
+    },
+    "N Foretell": {
+      "bel": "1 прадказанне / 2 прадказанні / 5 прадказанняў",
+      "key": "Сіэль",
+      "note": "лічэбнік + назоўнік; Propagates Foretell — «распаўсюджвае прадказанні»"
+    },
+    "N Perfection": {
+      "bel": "1 ачко / 2 ачкі / 0-2 ачкі <keyword>дасканаласці</>",
+      "key": "Версо",
+      "note": "«1 дасканаласць» не гучыць па-беларуску; ачко — як у ui «Point(s)»"
+    },
+    "Gustave Charges": {
+      "bel": "зарад / зарады / зарадаў; Charged — «зараджаецца»",
+      "key": "варыянты Гюстава",
+      "note": "гласарый Overcharge: Charges — зарады"
+    },
+    "Rank (gains / reduces / increases to)": {
+      "bel": "павышае ранг на 1 / зніжае бягучы ранг / павышае ранг да <img/>",
+      "key": "Версо",
+      "note": "Rank <img S/> on Break — «Ранг <img/> пры зломе»"
+    },
+    "Aureole": {
+      "bel": "арэол",
+      "key": "Verso_AngelsEyes",
+      "note": "стан без асобнай назвы ў табліцах; RU «Ореол»; з малой, без keyword (у EN таксама без keyword)"
+    },
+    "Free Aim shot": {
+      "bel": "стрэл з Вольнага прыцэлу",
+      "key": "Verso_Followup",
+      "note": "гласарый: Free Aim — Вольны прыцэл (з вялікай, як назва рэжыму)"
+    },
+    "Status Effects / buffs": {
+      "bel": "станы / узмацненні",
+      "key": "Cure, DarkCleansing, SharedBlessings",
+      "note": "гласарый ui"
+    },
+    "Cleanses / dispels": {
+      "bel": "здымае (станы)",
+      "note": "адно слова для абодвух"
+    },
+    "Duration / Duration increased from 3 to 5 turns": {
+      "bel": "Працягласць / працягласць павялічваецца з 3 да 5 хадоў",
+      "key": "Люнэ"
+    },
+    "Kills non-boss enemies": {
+      "bel": "забівае ворагаў (акрамя босаў)",
+      "key": "Verso_Blitz",
+      "note": "бос, мн. босы"
+    },
+    "Stuns self if interrupted": {
+      "bel": "Калі навык перапынены, Люнэ становіцца аглушанай.",
+      "key": "Lune_FireRage",
+      "note": "Люнэ — ж. р."
+    },
+    "on Base Attack / on Counterattack / on Parry": {
+      "bel": "пры базавай атацы / пры контратацы / пры парыраванні",
+      "key": "усюды",
+      "note": "«on X» → «пры X» (STYLE: «+1 АД пры контратацы»)"
+    },
+    "on Breaking a target / on Break": {
+      "bel": "пры зломе цэлі / пры зломе"
+    },
+    "on killing an enemy": {
+      "bel": "пры забойстве ворага"
+    },
+    "on battle start / on turn start": {
+      "bel": "у пачатку бою / у пачатку ходу"
+    },
+    "Start battle in/with/on …": {
+      "bel": "Пачынае бой у … / з … / з рангам …"
+    },
+    "Once per turn. / Once per battle. / (Once)": {
+      "bel": "Раз за ход. / Раз за бой. / (Адзін раз)"
+    },
+    "this turn / on the same turn": {
+      "bel": "на гэтым ходзе / на тым жа ходзе"
+    },
+    "+N AP on X / Gain N AP / Give N AP": {
+      "bel": "+N АД пры X / Атрымлівае N АД / Дае N АД"
+    },
+    "Skills cost 1 less AP": {
+      "bel": "Навыкі каштуюць на 1 АД менш",
+      "key": "Fire/Ice/… Skills — навыкі агню / лёду / маланкі / зямлі; Healing / Support Skills — навыкі лячэння / падтрымкі"
+    },
+    "consume N AP": {
+      "bel": "траціць N АД; per AP consumed — за кожнае патрачанае АД",
+      "key": "DefensiveMode, More4Ap…",
+      "note": "для АД «паглынаць» ненатуральна; для апёкаў, прадказанняў, плям, шчытоў, зарадаў — паглынаць (гласарый)"
+    },
+    "N% increased damage": {
+      "bel": "+N% шкоды",
+      "note": "як UniqueMechanics («+50% нанесенай шкоды»)"
+    },
+    "N% increased X damage": {
+      "bel": "+N% шкоды X: базавай атакі, контратакі, вольнага прыцэлу, злому; Burn damage — шкоды ад апёку"
+    },
+    "N% increased damage on/against Y": {
+      "bel": "+N% шкоды па Y (па мэтах у агні, па аглушаных мэтах)"
+    },
+    "N% increased Critical Chance / 100% Critical Chance": {
+      "bel": "+N% да шанцу крытычнага ўдару / 100% шанец крытычнага ўдару",
+      "note": "ui: Шанец крытычнага ўдару"
+    },
+    "Deal / Take N% more/less damage": {
+      "bel": "Наносіць / Атрымлівае на N% больш/менш шкоды"
+    },
+    "X deals N% more damage": {
+      "bel": "X наносіць на N% больш шкоды"
+    },
+    "damage taken / dealt is doubled": {
+      "bel": "атрыманая / нанесеная шкода падвойваецца"
+    },
+    "Reduce damage taken by N%": {
+      "bel": "Зніжае атрыманую шкоду на N%"
+    },
+    "N% chance to X": {
+      "bel": "N% шанец X (…пры стрэле з вольнага прыцэлу)"
+    },
+    "Can stack up to N times / Resets on …": {
+      "bel": "Назапашваецца да N разоў / Скідаецца пры …",
+      "note": "STYLE"
+    },
+    "Recover N% Health / Self-Heal": {
+      "bel": "Аднаўляе N% здароўя / Аднаўляе сабе"
+    },
+    "can't be Healed": {
+      "bel": "лячэнне не дзейнічае",
+      "key": "Confident…",
+      "note": "без роду персанажа"
+    },
+    "Immune to X": {
+      "bel": "Імунітэт да X",
+      "key": "Anti-…"
+    },
+    "Apply X (дэбаф)": {
+      "bel": "Накладае X",
+      "key": "Burn, Mark, Foretell, Slow, Defenceless, Powerless"
+    },
+    "Apply / Gain X (баф на сябе)": {
+      "bel": "Атрымлівае X",
+      "key": "Powerful, Rush, Shell, Regen, Shield"
+    },
+    "also applies X (баф іншаму)": {
+      "bel": "таксама дае (яму) X",
+      "key": "Healing an ally also applies Rush — Лячэнне саюзніка таксама дае яму паскарэнне"
+    },
+    "on applying X": {
+      "bel": "пры накладанні X (і бафы, і дэбафы)",
+      "note": "накладанне — гласарый"
+    },
+    "Play again / Replay instantly / Play first / Always play twice in a row": {
+      "bel": "Ходзіць яшчэ раз / Адразу ходзіць яшчэ раз / Ходзіць першым / Заўсёды ходзіць двойчы запар",
+      "note": "каардынатар; BUFF_Rage"
+    },
+    "On death": {
+      "bel": "Пры смерці"
+    },
+    "when falling below N% Health": {
+      "bel": "калі здароўе падае ніжэй за N%",
+      "key": "SOS…"
+    },
+    "if fighting alone": {
+      "bel": "калі змагаецца без саюзнікаў",
+      "key": "Last Stand…",
+      "note": "«адзін» — мужчынскі род"
+    },
+    "while Powerful / while Cursed / while Inverted / if Exhausted": {
+      "bel": "пад дзеяннем моцы / пад праклёнам / пад інверсіяй / пры знясіленні"
+    },
+    "Burning / Marked / Stunned / Slowed / Defenceless / Powerless enemy": {
+      "bel": "вораг у агні / пазначаны вораг / аглушаны / запаволены / безабаронны / вораг з бяссіллем",
+      "note": "каардынатар; «бяссільны» неадназначна"
+    },
+    "hit (dealt) / hit taken": {
+      "bel": "трапленне / атрыманы ўдар",
+      "key": "Critical hit — крытычны ўдар",
+      "note": "STYLE: hit — трапленне"
+    },
+    "Each successive Skill hit": {
+      "bel": "Кожнае наступнае трапленне навыкам",
+      "key": "Frenzy"
+    },
+    "Weak Point / Weak Spot": {
+      "bel": "слабае месца (трапленне ў слабае месца)",
+      "note": "ui: Weak! — Слабае месца!"
+    },
+    "Weakness / elemental weakness": {
+      "bel": "уразлівасць / стыхійная ўразлівасць (трапленне па ўразлівасці)",
+      "note": "гласарый pictos"
+    },
+    "Free Aim shot(s)": {
+      "bel": "стрэл(ы) з вольнага прыцэлу",
+      "note": "ST_Tutorial_Cards CARD_FreeAimShot (з малой; s_skills2 піша «Вольнага прыцэлу» з вялікай — звесці)"
+    },
+    "Parry / Dodge window": {
+      "bel": "акно парыравання / ўхілення; increased/reduced — на N% даўжэйшае / карацейшае"
+    },
+    "Perfect Dodge": {
+      "bel": "ідэальнае ўхіленне",
+      "note": "ui: Perfect! — Ідэальна!"
+    },
+    "Casting / Using a Skill": {
+      "bel": "Ужыванне навыку",
+      "note": "ui: Cast — ужыць"
+    },
+    "using an item / Using a Tint": {
+      "bel": "выкарыстанне прадмета / ужыванне фарбы"
+    },
+    "Sun / Moon charge": {
+      "bel": "сонечны / месяцовы зарад",
+      "key": "Сіэль",
+      "note": "UniqueMechanics"
+    },
+    "Sun / Moon Skills": {
+      "bel": "сонечныя / месяцовыя навыкі"
+    },
+    "During Sun / Moon / Twilight": {
+      "bel": "падчас Сонца / Месяца / змроку",
+      "note": "Сонца і Месяц — з вялікай, каб не чытаць як «месяц» (30 дзён); змрок — з малой, як UniqueMechanics"
+    },
+    "On Twilight Start / entering Twilight": {
+      "bel": "у пачатку змроку / пры ўваходзе ў змрок"
+    },
+    "Perfection (ачкі)": {
+      "bel": "ачко / ачкі / ачкоў дасканаласці",
+      "key": "Версо",
+      "note": "як s_skills2"
+    },
+    "Rank S / on Rank D": {
+      "bel": "ранг S / пры рангу D",
+      "note": "месны склон — «рангу» (GrammarDB; «ранзе» няма). У ST_BattleTooltips (t_ui) стаіць «пры ранзе D/S» — выправіць там"
+    },
+    "Upgraded Skill": {
+      "bel": "палепшаны навык",
+      "key": "маскі Манако",
+      "note": "RU «улучшенный»; «узмоцнены» заняты (Augmented). ?: звесці з s_skills1"
+    },
+    "Almighty / Heavy / … Mask": {
+      "bel": "Усемагутная / Цяжкая … маска; «ва Ўсемагутнай масцы», «навыкі Ўсемагутнай маскі»",
+      "note": "гласарый; ?: s_skills1 піша «Усемагутную» з У пасля галоснай — вырашыць адно"
+    },
+    "Switch to Almighty Mask": {
+      "bel": "надзявае Ўсемагутную маску",
+      "note": "як s_skills1"
+    },
+    "Bestial Wheel moves / spins": {
+      "bel": "Звярынае кола зрушваецца / круціцца",
+      "note": "UniqueMechanics («зрушваюць стрэлку кола»)"
+    },
+    "Stanceless": {
+      "bel": "без стойкі («калі персанаж без стойкі»)"
+    },
+    "Stance switch": {
+      "bel": "змена стойкі; switching to X Stance — пераход у X стойку"
+    },
+    "Stain: Fire / Ice / Lightning / Earth / Light / Dark": {
+      "bel": "пляма агню / лёду / маланкі / зямлі / святла / цемры",
+      "key": "Люнэ",
+      "note": "як s_skills2 («пляма святла»); ?: гласарый дае «ледзяная пляма» — прапаную перапісаць на родны склон для ўсіх стыхій"
+    },
+    "generate (Stains, charges)": {
+      "bel": "ствараць",
+      "note": "UniqueMechanics («Навыкі ствараюць плямы»)"
+    },
+    "Gradient Charge; +N% of a Gradient Charge": {
+      "bel": "градыентны зарад; +N% градыентнага зараду",
+      "note": "гласарый"
+    },
+    "Gradient generation": {
+      "bel": "назапашванне градыенту"
+    },
+    "Shield points": {
+      "bel": "шчыты",
+      "key": "ShieldingDeath, PowerfulShield",
+      "note": "у гульні гэта адно і тое ж"
+    },
+    "Barbapapa stacks": {
+      "bel": "накладанні цукровай ваты",
+      "key": "Feint",
+      "note": "BUFF_Barbapapa"
+    },
+    "Flee": {
+      "bel": "уцякаць",
+      "key": "ProRetreat",
+      "note": "ui"
+    },
+    "ethereal Sword": {
+      "bel": "прывідны меч",
+      "key": "DoubleHit"
+    },
+    "combo (у апісанні дзеяння)": {
+      "bel": "серыя ўдараў: «{name} наносіць серыю ўдараў.», «доўгую / хуткую / бязлітасную серыю ўдараў»",
+      "key": "~120 радкоў",
+      "note": "«комба/камба» ў сказе гучыць няўклюдна і ўжо разыходзіцца ў назвах (гл. ніжэй)"
+    },
+    "N-hit combo": {
+      "bel": "серыя з N удараў",
+      "key": "Bourgeon, Hexga, Sprong, Échassier"
+    },
+    "Fire / Ice / Light / Dark … combo, strikes": {
+      "bel": "серыя ўдараў агнём / лёдам / святлом / цемрай; удары святлом",
+      "key": "Citizen, Aberration",
+      "note": "творны склон, як «шкода агнём» у STYLE"
+    },
+    "performs X / uses X (навык)": {
+      "bel": "ужывае «X»",
+      "key": "Maelle, Alicia, Sciel, Chroma-клоны",
+      "note": "STYLE: ужыць навык, назва ў «ёлачках»"
+    },
+    "applies <стан> to …": {
+      "bel": "накладвае <стан> на …: інверсію, знясіленне, немату, моц, бяссілле, лютасць, паскарэнне, гніль, путы, галавакружэнне, цукровую вату",
+      "note": "назвы станаў — па секцыі combat"
+    },
+    "gains <стан>": {
+      "bel": "атрымлівае моц / панцыр / лютасць / паскарэнне / шчыты"
+    },
+    "Enraged / is Enraged": {
+      "bel": "у лютасці; Enrages allies — уводзіць саюзнікаў у лютасць",
+      "note": "Rage — лютасць (гласарый)"
+    },
+    "summons": {
+      "bel": "выклікае; calls (for help) — кліча"
+    },
+    "casts a spell": {
+      "bel": "вымаўляе закляцце; casts a spell at {Target} — накіроўвае закляцце на мэту: {Target}",
+      "note": "«чары/чаруе» не браў — Charm = чары"
+    },
+    "{name} … {Target}": {
+      "bel": "«… цэль: {Target}»",
+      "key": "Abbest, Évêque, Bourgeon, Goblu",
+      "note": "імя ў назоўным склоне — як UK «ціль: {name}»"
+    },
+    "{name}'s X is broken/damaged": {
+      "bel": "«{name}: X пашкоджана» або дзеяслоў з {name} («{name} губляе катапульту»)",
+      "key": "Sakapatate, Hexga, Glissando",
+      "note": "род {name} невядомы, родны склон падставіць нельга"
+    },
+    "is angry / furious / stronger": {
+      "bel": "злуецца / у шале / мацнее",
+      "note": "дзеясловы і прыназоўнікавыя звароты, каб не ўзгадняць род з {name}"
+    },
+    "Weak Point": {
+      "bel": "слабае месца",
+      "key": "Lancelier, Sakapatate",
+      "note": "як s_passives"
+    },
+    "lamp (Lampmaster, Veilleur)": {
+      "bel": "ліхтар; Lamp Trial — Выпрабаванне ліхтароў; Sword Lamp — меч-ліхтар",
+      "key": "Lampmaster",
+      "note": "пад пару Ліхтарніку"
+    },
+    "Mirror (Visages)": {
+      "bel": "Люстра",
+      "key": "Visages",
+      "note": "з вялікай, як у EN"
+    },
+    "bubbles (Bénisseur)": {
+      "bel": "бурбалкі"
+    },
+    "Stormblood / Ultimate Stormblood": {
+      "bel": "Крывавая бура / Вялікая крывавая бура",
+      "key": "Dualliste, Duollistes",
+      "note": "Ultimate — Вялікі (як Ultimate Sakapatate)"
+    },
+    "Chroma Mayhem / Thunderfall / Fencing / Fury / Combo / Slash / Blitz": {
+      "bel": "Хаос хромы / Громапад хромы / Фехтаванне хромы / Шал хромы / Шквал хромы / Разрэз хромы / Бліц хромы",
+      "key": "ST_CZ_Chroma* (хрома-клоны герояў)",
+      "note": "узор «Эліксір хромы»; назвы навыкаў Люнэ (Хаос, Громапад), Fury — Шал (Fleuret Fury)"
+    },
+    "Counter Strike": {
+      "bel": "Контрудар",
+      "key": "ChromaMaelle"
+    },
+    "Cursed Song / Tricky Shot / Trumpet Concerto": {
+      "bel": "Праклятая песня / Хітры стрэл / Канцэрт для трубы",
+      "key": "Troubadour"
+    },
+    "Gradient Fall": {
+      "bel": "Градыентнае падзенне",
+      "key": "Danseuse"
+    },
+    "Extermination Boom": {
+      "bel": "Знішчальны бабах",
+      "key": "Sprong",
+      "note": "гульнявы тон арыгінала"
+    },
+    "Bouquet Final": {
+      "bel": "Фінальны букет",
+      "key": "Glissando"
+    },
+    "Final Act / Grand Ballet": {
+      "bel": "Фінальны акт / Вялікі балет",
+      "key": "Sirène"
+    },
+    "Doubt / Confidence / Peace / Anxiety / Determination Mask": {
+      "bel": "Маска сумнення / упэўненасці / спакою / трывогі / рашучасці",
+      "key": "Visages",
+      "note": "як Маска гневу/радасці/смутку"
+    },
+    "Masks of emotions": {
+      "bel": "Маскі эмоцый",
+      "key": "Mask Keeper"
+    },
+    "The Hauler": {
+      "bel": "Возчык",
+      "key": "L_Boss_Curator_Hauler",
+      "note": "?: няма ў гласарыі; UK Візничий, RU Возчик"
+    },
+    "Reacher (без артыкля)": {
+      "bel": "Узвышша",
+      "key": "L_Boss_Curator_Reacher",
+      "note": "?: тут, мабыць, істота-аксон; узята з places (The Reacher)"
+    },
+    "The Dark Creature": {
+      "bel": "Цёмная пачвара",
+      "key": "MirrorRenoir (Bernast)"
+    },
+    "The Painter (фестываль, Сафі)": {
+      "bel": "Мастак",
+      "key": "LU_Act1_Sophie"
+    },
+    "widow Ballet": {
+      "bel": "Балерына-ўдава",
+      "key": "Sirène"
+    },
+    "Sword of Lumière": {
+      "bel": "Меч Люм’ера",
+      "key": "Simon"
+    },
+    "Health Bar": {
+      "bel": "шкала здароўя",
+      "key": "BreakBar, MonocoSkillLearning",
+      "note": "па ўзоры «шкала злому»"
+    },
+    "Overcharge meter; Gradient Gauge": {
+      "bel": "шкала звышзараду; градыентная шкала",
+      "key": "Gustave*, GradientAttack",
+      "note": "той жа «шкала»"
+    },
+    "Starting Skills": {
+      "bel": "стартавыя навыкі",
+      "key": "*SecondTurn, Lune/Maelle/Sciel/Monoco, SkillTree_2"
+    },
+    "Paint Spikes": {
+      "bel": "фарбавыя шыпы",
+      "key": "BoulderBreak (загаловак — «Разбіванне фарбы»)",
+      "note": "uk «фарбові шпичаки»; па ўзоры «Фарбавая клетка»"
+    },
+    "Jump flare (keyword JumpFlare)": {
+      "bel": "успышка скачка",
+      "key": "JumpExplanation",
+      "note": "flare — успышка/сігнал; ru «подсветка прыжка»"
+    },
+    "Ice Stain / Light Stain; Elemental Stains": {
+      "bel": "пляма лёду / пляма святла; стыхійныя плямы",
+      "key": "Lune*",
+      "note": "Ice — па гласарыі; «светлавая пляма» няўклюдна. Спіс тыпаў — у родным: «плям: лёду, агню, маланкі, зямлі і святла»"
+    },
+    "Stance names у тэксце": {
+      "bel": "Атакавальная / Абарончая / Віртуозная стойка — з вялікай",
+      "key": "Maelle*",
+      "note": "як у keyword у ST_MainCharacters_Skills"
+    },
+    "Attribute Scaling; weapon scales with X": {
+      "bel": "залежнасць ад параметраў; «зброя залежыць ад спрыту»",
+      "key": "Curator, Weapons, LOADING FLYINGWATERS_3/4"
+    },
+    "stats (Pictos)": {
+      "bel": "характарыстыкі",
+      "key": "Pictos, LOADING SPRINGMEADOWS_6",
+      "note": "«параметры» заняты пад Attributes"
+    },
+    "Equipment": {
+      "bel": "рыштунак",
+      "key": "CharacterOverview, PictosMenu",
+      "note": "Equip — экіпіраваць (гласарый)"
+    },
+    "Activate / Deactivate Lumina": {
+      "bel": "актываваць / дэактываваць",
+      "key": "LuminaMenu*",
+      "note": "як у ST_UI_GameMenu"
+    },
+    "Gestral Merchants": {
+      "bel": "жэстралі-гандляры",
+      "key": "Merchants, GESTRALVILLAGE_1",
+      "note": "Gestral Merchant — Жэстраль-гандляр"
+    },
+    "Grapple / Rope": {
+      "bel": "крук / вяроўка",
+      "key": "Hints",
+      "note": "Grapple — як у ST_UI_InputActions"
+    },
+    "Ворагі ў навучанні (Portier, Volester, Lancelier, Pèlerin)": {
+      "bel": "брамнік, лятун, дзіданосец, пілігрым — з малой",
+      "key": "FlyingEnemies, FreeAimShot, Monoco*",
+      "note": "як агульныя назоўнікі, па ўзоры навыкаў Манако; Брамнік — з вялікай толькі ў пачатку сказа"
+    },
+    "Назва навыку пасля «Ужывіце»": {
+      "bel": "«Ужывіце навык <b>Звышзарад</b>» або склонавая форма ў <b>…</b>",
+      "key": "Tutorial_Cards",
+      "note": "назвы ўжо выдзелены тлустым — «ёлачкі» не дадаваў; дзе склон ламае назву — апазіцыя «навык X»"
+    },
+    "to camp": {
+      "bel": "стаць лагерам",
+      "key": "Camping",
+      "note": "ідыёма"
+    },
+    "A haircut / An outfit for X": {
+      "bel": "Прычоска / Строй для X (Гюстава, Маэлі, Сіэлі…)",
+      "key": "ST_Items Face*/Skin*",
+      "note": "гласарый ui: Haircut — Прычоска, Outfit — Строй"
+    },
+    "This foot allows Monoco to use a new skill": {
+      "bel": "Гэтая нага дазваляе Манако ўжываць новы навык",
+      "key": "ST_Items *Foot",
+      "note": "cast/use a skill — ужыць (STYLE)"
+    },
+    "Can be consumed / used at Camp to…": {
+      "bel": "Можна ўжыць / выкарыстаць у лагеры, каб…",
+      "key": "расходнікі, каталізатары",
+      "note": "для расходнікаў «ужыць», не «паглынуць» (паглынаць — баявая механіка); тое ж у дасягненні «Ужыць ачко люміны» (лінтэр glossary: ілжывае «чакаецца паглынаць»)"
+    },
+    "music record": {
+      "bel": "музычная пласцінка",
+      "key": "ST_Items, ST_Achievement",
+      "note": "record — пласцінка, «паставіць у лагеры»"
+    },
+    "A journal from a previous expedition / civilian / someone anonymous": {
+      "bel": "Дзённік адной з папярэдніх экспедыцый / звычайнага жыхара / невядомага аўтара",
+      "key": "ST_Items Journal_*"
+    },
+    "Find your way through X": {
+      "bel": "Прайсці X",
+      "key": "ST_Achievement",
+      "note": "апісанні дасягненняў — інфінітыў ва ўсіх (ru мяшае інфінітыў і загадны лад)"
+    },
+    "With Gustave/Lune…, …": {
+      "bel": "Гуляючы за Гюстава / Люнэ…, …",
+      "key": "ST_Achievement"
+    },
+    "relationship level 7 with X": {
+      "bel": "7-ы ўзровень адносін з X (з Маэллю, з Сіэллю)",
+      "key": "ST_Achievement",
+      "note": "як ST_GM_RELATIONSHIP_UP «Узровень адносін»"
+    },
+    "Upgraded Skill (Манако)": {
+      "bel": "палепшаны навык",
+      "key": "ST_Achievement",
+      "note": "як у ST_PassiveEffects (Masks)"
+    },
+    "Story / Expeditioner / Expert": {
+      "bel": "Сюжэт / Экспедыцыянер / Эксперт",
+      "key": "складанасць",
+      "note": "Expeditioner — як у гласарыі (peoples), ru «Экспедиция» не бяром"
+    },
+    "Colourblind Mode": {
+      "bel": "Рэжым для дальтонікаў",
+      "key": "даступнасць"
+    },
+    "Automatic Mantle": {
+      "bel": "Аўтаматычнае ўзбіранне",
+      "key": "даступнасць",
+      "note": "?: «ўзбіранне» няма ў слоўніку лінтэра, слова рэгулярнае"
+    },
+    "Quick Time Events (QTE)": {
+      "bel": "хуткія падзеі (QTE)",
+      "key": "AutoQTE",
+      "note": "гласарый ui"
+    },
+    "stick (кантролера)": {
+      "bel": "джойсцік",
+      "key": "налады кантролера",
+      "note": "ёсць у слоўніку; «стык» — іншае"
+    },
+    "Enable / Disable / On / Off (выбар)": {
+      "bel": "Уключана / Адключана",
+      "key": "Generic_Choice_Boolean_*",
+      "note": "поўнымі словамі, як у апісаннях інверсіі «(адключана) / (уключана)»"
+    },
+    "Hold / Toggle": {
+      "bel": "Утрымліваць / Пераключаць"
+    },
+    "Low / Medium / High / Epic / Cinematic / Custom (якасць)": {
+      "bel": "Нізкая / Сярэдняя / Высокая / Эпічная / Кінематаграфічная / Свая",
+      "key": "Generic_Choice_Quality_*",
+      "note": "ж. р. — «якасць»; Size: Малы / Сярэдні / Вялікі"
+    },
+    "rendering / render": {
+      "bel": "візуалізацыя / маляваць",
+      "key": "графіка"
+    },
+    "resolution": {
+      "bel": "раздзяляльнасць",
+      "key": "графіка"
+    },
+    "image": {
+      "bel": "відарыс",
+      "key": "графіка",
+      "note": "«карцінка» — толькі ў гутарковым «чысцейшая карцінка»"
+    },
+    "Audio Language": {
+      "bel": "Мова агучвання",
+      "note": "«агучка» няма ў слоўніку"
+    },
+    "Performance / Quality (рэжымы)": {
+      "bel": "Прадукцыйнасць / Якасць"
+    },
+    "(World) у гуку": {
+      "bel": "(свет)",
+      "key": "Music/Voice/SFX (World)",
+      "note": "ru разгортвае ў «исследование и видеоролики» — задоўга"
+    },
+    "DLSS, FSR, TSR, HDR, VSync, FPS, AMD Anti-Lag 2, Intel Xe Low Latency, NVIDIA Reflex Low Latency, Boost": {
+      "bel": "лацінкай, як у EN",
+      "key": "графіка",
+      "note": "тэхнічныя назвы; Boost — назва рэжыму NVIDIA"
+    },
+    "Photo Mode": {
+      "bel": "Фотарэжым",
+      "key": "ST_UI_PhotoMode"
+    },
+    "CRT (фільтр)": {
+      "bel": "Кінескоп",
+      "key": "фотарэжым",
+      "note": "ЭПТ мала хто ведае; эфект старога тэлевізара"
+    },
+    "Phi Grid": {
+      "bel": "Залатое сячэнне",
+      "key": "фотарэжым",
+      "note": "як ru"
+    },
+    "Tint (фотарэжым)": {
+      "bel": "Адценне",
+      "key": "ST_PM_MENU_TINT",
+      "note": "не «фарба» з гласарыя — тут колеравы зрух (лінтэр glossary: ілжывае)"
+    },
+    "K (кельвіны)": {
+      "bel": "K",
+      "key": "фотарэжым",
+      "note": "міжнародны знак, лацінкай"
+    }
+  },
+  "_story": "Секцыя story (дэвізы, рэплікі і фразы з дыялогаў з абгрунтаваннямі пачак) — лакальны слой гласарыя, local/expedition-33/glossary.local.json: у ёй цытаты тэксту гульні (AGENTS.md); лінтэр і `glossary` бачаць яго разам з гэтым файлам."
+}

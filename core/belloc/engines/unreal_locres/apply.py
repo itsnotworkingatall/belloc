@@ -55,7 +55,8 @@ def payload(loc: Loc) -> dict:
 
 
 def check_path(payload: dict) -> str:
-    return next(iter(targets(payload["unreal"]).values()))
+    """Папка першага пака: усталёўшчык і лаўнчар правяраюць isdir, а пак — файл."""
+    return os.path.dirname(next(iter(targets(payload["unreal"]).values())))
 
 
 def mod_path(game_dir: str, s: dict) -> str:

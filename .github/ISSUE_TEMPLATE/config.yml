@@ -1,0 +1,9 @@
+# Памылкі ў перакладзе і пытанні гульцоў — у Telegram, issues — для кода і інструментаў
+blank_issues_enabled: true
+contact_links:
+  - name: Памылка ў перакладзе ці пытанне пра пераклад
+    url: https://t.me/aliakhnovich
+    about: Абдрукоўкі, дзіўныя фразы, англійскія радкі, як паставіць — пішыце ў Telegram-канал aliakhnovich.
+  - name: Уразлівасць
+    url: https://github.com/stopthatnoise/belloc/security/advisories/new
+    about: Прыватна, не ў публічным issue (гл. SECURITY.md).

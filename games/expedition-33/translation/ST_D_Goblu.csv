@@ -1,0 +1,14 @@
+key,src_hash,bel,note
+ST_D_Goblu_Demineur_End_01,6d94f6bd923da822,У-у-у-о-о-о-ох—,EN канчаецца «-» — перададзена «—»
+ST_D_Goblu_Demineur_End_02,9f613ae71f5deb3f,(Усё дзівасней і дзівасней…),
+ST_D_Goblu_Demineur_End_03,d80f3bafa7385672,[віскоча],
+ST_D_Goblu_Demineur_End_04,21990e5fa10cd815,"(Merde, мы яму замінаем?)",
+ST_D_Goblu_Demineur_End_05,3f98bb34884b9b34,(Гэта можа дрэнна скончыцца…),
+ST_D_Goblu_Demineur_End_06,636371802bb4d03f,(Ён мёртвы.),
+ST_D_Goblu_Demineur_Intro_01,3aa2df3107d678f6,(Што робіць гэты неўрон?),
+ST_D_Goblu_Demineur_Intro_02,a9b46f8fe6f5ba8f,Пакінем яго.,
+ST_D_Goblu_Demineur_Intro_03,99a5dc4506d5a7dc,(Ён не выглядае небяспечным.),
+ST_D_Goblu_Demineur_Intro_04,ef8600fb019173de,(Ён учапіўся ў металёвы ланцуг. Хіба ён звычайна не носіць з сабой міну?),
+ST_D_Goblu_Demineur_Intro_05,575f841f431c7653,"(А што, калі… даць яму міну?)",
+ST_D_Goblu_Demineur_Objective_01,cd044af444272366,"Эй, трымай. [Аддаць: {questItem}]",
+ST_D_Goblu_Demineur_Objective_02,305a6925230350ad,(Выдатна…),

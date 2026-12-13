@@ -1,0 +1,13 @@
+key,src_hash,bel,note
+7387f94e9057b779,66fe06194bba8600,Ужо працуюць: {CitizensCount} чал.,
+d8a33f70f120dcee,d63d3c444579bfe1,Вярнуліся да працы: {ReturningCount} з {CitizensCount} чал.,
+cd2f853255d39b72,6479a66a903e2cf5,Вярнуліся да працы: {CitizensCount} чал.,
+cc73dd9b8730fd7d,edbb8cca98da1aa8,Нельга прызначыць работнікаў,
+d4a0085e5b875ad5,67d7422707d69605,Пасялена ў будынак «{BuildingName}»: {CitizensCount} чал.,
+72cac3fac1c1fcb6,a97fe8464ef1abdc,{ExpeditionName} — у дарозе. Мэта: {TargetName},
+25d2abe461a6a99a,16f6815b87fd9e60,Накіравана ў будынак «{BuildingName}»: {CitizensCount} чал.,
+86fbe3bdf6ed1dd0,b5770eabe4efbd46,Прызначана на будоўлю: {CitizensCount} чал.,
+efdece101b88d2f9,cac2fc56e18bbd0a,Прызначана на працу ў будынак «{BuildingName}»: {CitizensCount} чал.,
+a862b2c4e30a049a,e63d32369568efaf,|#color=ffff00|У крытычным стане і не могуць вярнуцца да працы: {CitizensCount} чал.|#defaultcolor|,
+22fb9cc7f2d3f1b3,0496d3c91cf9f814,Нікога не ўдалося прызначыць. Усе занятыя.,
+e424725953aa936e,7536fc5bc6fea632,Не ўдалося прызначыць на працу ніводнага жыхара.,

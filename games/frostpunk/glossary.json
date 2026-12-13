@@ -1,0 +1,1987 @@
+{
+ "_about": "Гласарый Frostpunk. bel — наш варыянт; ru і pl — афіцыйныя руская і польская (падказкі; польская — мова распрацоўшчыка); gender: м/ж/н/мн — для ўзгаднення. Рашэнні 2026-12-04 (чарнавік да вычыткі першай хвалі): назвы будынкаў, законаў і рэсурсаў перакладаюцца па-беларуску, а не калькуюцца з рускай; рэальныя назвы (Лондан, Манчэстэр) — па беларускай Вікіпедыі; вымышленыя гарады з англійскіх слоў — перакладаюцца, калі гэта горад-сімвал (Новы Лондан, Горад Тэслы), транслітаруюцца, калі гэта імя (Вінтэрхоўм). Тэрміны першай хвалі перанесены сюды 2026-12-04 (ru/pl у іх — пустыя); схемы назваў тэхналогій — у STYLE.md.",
+ "terms": {
+  "Captain": {
+   "bel": "капітан",
+   "gender": "м",
+   "ru": "капитан",
+   "pl": "kapitan",
+   "note": "зварот — клічны склон: капітане"
+  },
+  "Generator": {
+   "bel": "Генератар",
+   "gender": "м",
+   "ru": "Генератор",
+   "pl": "Generator"
+  },
+  "Heat": {
+   "bel": "цяпло",
+   "gender": "н",
+   "ru": "тепло, отопление",
+   "pl": "ciepło"
+  },
+  "Heat zone": {
+   "bel": "зона цяпла",
+   "ru": "тепловая зона",
+   "pl": "strefa ciepła"
+  },
+  "Hope": {
+   "bel": "Надзея",
+   "gender": "ж",
+   "ru": "Надежда",
+   "pl": "Nadzieja"
+  },
+  "Discontent": {
+   "bel": "Незадаволенасць",
+   "gender": "ж",
+   "ru": "Недовольство",
+   "pl": "Niezadowolenie"
+  },
+  "Book of Laws": {
+   "bel": "Кніга законаў",
+   "ru": "Книга Законов",
+   "pl": "Księga Praw"
+  },
+  "Law": {
+   "bel": "закон",
+   "gender": "м",
+   "ru": "закон",
+   "pl": "prawo"
+  },
+  "Purpose": {
+   "bel": "Мэта",
+   "gender": "ж",
+   "ru": "Цель",
+   "pl": "Idea",
+   "note": "шлях законаў: Вера або Парадак"
+  },
+  "Faith": {
+   "bel": "Вера",
+   "gender": "ж",
+   "ru": "Вера",
+   "pl": "Wiara"
+  },
+  "Order": {
+   "bel": "Парадак",
+   "gender": "м",
+   "ru": "Порядок",
+   "pl": "Porządek"
+  },
+  "New Faith": {
+   "bel": "Новая вера",
+   "ru": "Новая вера",
+   "pl": "Nowa Wiara"
+  },
+  "New Order": {
+   "bel": "Новы парадак",
+   "ru": "Новый порядок",
+   "pl": "Nowy Porządek"
+  },
+  "Adaptation": {
+   "bel": "Адаптацыя",
+   "ru": "Адаптация",
+   "pl": "Adaptacja",
+   "note": "раздзел Кнігі законаў"
+  },
+  "Labour": {
+   "bel": "Праца",
+   "ru": "Труд",
+   "pl": "Sprawy pracy",
+   "note": "раздзел Кнігі законаў"
+  },
+  "Administration": {
+   "bel": "Кіраванне",
+   "ru": "Быт",
+   "pl": "Administracja",
+   "note": "раздзел Кнігі законаў"
+  },
+  "Steam Core": {
+   "bel": "паравое ядро",
+   "gender": "н",
+   "ru": "паровое ядро",
+   "pl": "rdzeń parowy"
+  },
+  "Automaton": {
+   "bel": "аўтаматон",
+   "gender": "м",
+   "ru": "автоматон",
+   "pl": "automaton"
+  },
+  "Overdrive": {
+   "bel": "фарсаж",
+   "gender": "м",
+   "ru": "форсаж",
+   "pl": "przeciążenie"
+  },
+  "Shift": {
+   "bel": "змена",
+   "gender": "ж",
+   "ru": "смена",
+   "pl": "zmiana"
+  },
+  "Expedition": {
+   "bel": "экспедыцыя",
+   "gender": "ж",
+   "ru": "экспедиция",
+   "pl": "ekspedycja"
+  },
+  "Settlement": {
+   "bel": "паселішча",
+   "gender": "н",
+   "ru": "поселение",
+   "pl": "osada"
+  },
+  "Outpost": {
+   "bel": "аванпост",
+   "gender": "м",
+   "ru": "аванпост",
+   "pl": "obóz terenowy"
+  },
+  "Research": {
+   "bel": "даследаванні",
+   "gender": "мн",
+   "ru": "исследования",
+   "pl": "badania"
+  },
+  "Technology": {
+   "bel": "тэхналогія",
+   "gender": "ж",
+   "ru": "технология",
+   "pl": "technologia"
+  },
+  "Sickness": {
+   "bel": "хвароба",
+   "gender": "ж",
+   "ru": "болезнь",
+   "pl": "choroba"
+  },
+  "Gravely ill": {
+   "bel": "цяжкахворыя",
+   "ru": "тяжелобольные",
+   "pl": "ciężko chorzy"
+  },
+  "Frostbite": {
+   "bel": "адмаражэнне",
+   "gender": "н",
+   "ru": "обморожение",
+   "pl": "odmrożenie"
+  },
+  "Hunger": {
+   "bel": "голад",
+   "gender": "м",
+   "ru": "голод",
+   "pl": "głód"
+  },
+  "Protest": {
+   "bel": "пратэст",
+   "gender": "м",
+   "ru": "протест",
+   "pl": "protest"
+  },
+  "Storm": {
+   "bel": "бура",
+   "gender": "ж",
+   "ru": "буря",
+   "pl": "burza"
+  },
+  "Efficiency": {
+   "bel": "эфектыўнасць",
+   "gender": "ж",
+   "ru": "эффективность",
+   "pl": "wydajność"
+  },
+  "Workplace": {
+   "bel": "месца працы",
+   "ru": "место работы",
+   "pl": "miejsce pracy"
+  },
+  "Sir": {
+   "bel": "сэр",
+   "gender": "м",
+   "ru": "сэр",
+   "pl": "kapitanie",
+   "note": "зварот да Капітана ў рашэннях і паведамленнях (≈500 радкоў); з малой літары ўнутры сказа"
+  },
+  "Overlay": {
+   "bel": "слой",
+   "gender": "м",
+   "note": "слой тэмпературы / неспакою; не «карта»"
+  },
+  "Generator stress": {
+   "bel": "нагрузка на Генератар",
+   "gender": "ж",
+   "note": "не «ціск»: pressure = ціск"
+  },
+  "Malfunction": {
+   "bel": "няспраўнасць",
+   "gender": "ж"
+  },
+  "White Frost": {
+   "bel": "Белы Мароз",
+   "gender": "м",
+   "note": "уласная назва з'явы"
+  },
+  "Blizzard": {
+   "bel": "завея",
+   "gender": "ж",
+   "note": "Storm = бура — іншая з'ява"
+  },
+  "Toxic gases": {
+   "bel": "атрутныя газы",
+   "gender": "мн"
+  },
+  "Relics": {
+   "bel": "рэліквіі",
+   "gender": "мн"
+  },
+  "Provisions": {
+   "bel": "харчы",
+   "gender": "мн"
+  },
+  "Overtime": {
+   "bel": "звышурочна",
+   "note": "кнопка"
+  },
+  "Emergency Laws": {
+   "bel": "Надзвычайныя законы",
+   "gender": "мн"
+  },
+  "Devotion": {
+   "bel": "адданасць",
+   "gender": "ж"
+  },
+  "Obedience": {
+   "bel": "паслухмянасць",
+   "gender": "ж"
+  },
+  "Martial Law": {
+   "bel": "ваеннае становішча",
+   "gender": "н"
+  },
+  "Allegiance": {
+   "bel": "вернасць",
+   "gender": "ж"
+  },
+  "Favour": {
+   "bel": "прыхільнасць",
+   "gender": "ж"
+  },
+  "Strike risk": {
+   "bel": "рызыка забастоўкі",
+   "gender": "ж"
+  },
+  "Safety": {
+   "bel": "бяспека",
+   "gender": "ж",
+   "note": "Builders"
+  },
+  "Custom Scenario": {
+   "bel": "Свой сцэнарый",
+   "gender": "м"
+  },
+  "Landing Site": {
+   "bel": "месца высадкі",
+   "gender": "н"
+  },
+  "Construction Team": {
+   "bel": "будаўнічая брыгада",
+   "gender": "ж",
+   "note": "патч 1.6"
+  },
+  "Safe Route": {
+   "bel": "бяспечны шлях",
+   "gender": "м",
+   "note": "патч 1.6"
+  },
+  "Outpost team": {
+   "bel": "каманда аванпоста",
+   "gender": "ж",
+   "note": "мн. каманды аванпостаў"
+  },
+  "IEC": {
+   "bel": "Кампанія",
+   "gender": "ж",
+   "note": "Imperial Exploration Company; абрэвіятуры не ўводзім. Company з вялікай у en — «Кампанія», the company з малой — «кампанія»"
+  },
+  "Tier": {
+   "bel": "узровень",
+   "gender": "м"
+  },
+  "Imperial Exploration Company": {
+   "bel": "Імперская даследчая кампанія",
+   "gender": "ж",
+   "note": "скарочана — Кампанія (IEC)"
+  },
+  "Lynching": {
+   "bel": "самасуд",
+   "gender": "м"
+  },
+  "Random hazards": {
+   "bel": "выпадковыя небяспекі",
+   "gender": "мн"
+  },
+  "Builders' Brew": {
+   "bel": "Моцны чай",
+   "gender": "м",
+   "note": "не «чыфір»"
+  },
+  "Administration clerks": {
+   "bel": "служачыя адміністрацыі",
+   "gender": "мн",
+   "note": "На краі; Administration як раздзел законаў — Кіраванне"
+  },
+  "Great Frost": {
+   "bel": "Вялікі Мароз",
+   "gender": "м",
+   "note": "як White Frost = Белы Мароз"
+  },
+  "Christmas": {
+   "bel": "Каляды",
+   "gender": "мн",
+   "note": "Р. скл. Каляд"
+  },
+  "Dark Years": {
+   "bel": "Цёмныя гады",
+   "gender": "мн",
+   "note": "назва эпохі, з вялікай"
+  },
+  "Captain's Log": {
+   "bel": "Журнал капітана",
+   "gender": "м"
+  },
+  "Relief Expedition": {
+   "bel": "экспедыцыя дапамогі",
+   "gender": "ж"
+  },
+  "Dreadnought": {
+   "bel": "Дрэдноўт",
+   "gender": "м",
+   "note": "наш карабель — з вялікай; дрэдноўт як тып — з малой"
+  },
+  "Snow rover": {
+   "bel": "снегаход",
+   "gender": "м",
+   "note": "Reconquest"
+  },
+  "Snowcat": {
+   "bel": "гусенічны снегаход",
+   "gender": "м",
+   "note": "каб не зліваўся са snow rover"
+  },
+  "Royal Society": {
+   "bel": "Каралеўскае таварыства",
+   "gender": "н",
+   "note": "be-wiki"
+  },
+  "Boer War": {
+   "bel": "англа-бурская вайна",
+   "gender": "ж",
+   "note": "be-wiki"
+  },
+  "New Poor Law": {
+   "bel": "Новы закон аб бедных",
+   "gender": "м",
+   "note": "workhouses = працоўныя дамы"
+  },
+  "Public enemy": {
+   "bel": "вораг грамадства",
+   "gender": "м",
+   "note": "не «вораг народа»"
+  },
+  "Hulk": {
+   "bel": "кадаўб",
+   "gender": "м",
+   "note": "корпус карабля: «Іржавы кадаўб», «Кадаўбы ў лёдзе»"
+  },
+  "Crawler": {
+   "bel": "гусенічны цягач",
+   "gender": "м",
+   "note": "snow crawler; не snowcat"
+  },
+  "Supply Train": {
+   "bel": "санны абоз",
+   "gender": "м"
+  },
+  "Ice boat": {
+   "bel": "буер",
+   "gender": "м"
+  },
+  "Cairn": {
+   "bel": "каменная піраміда",
+   "gender": "ж"
+  },
+  "Great Winter": {
+   "bel": "Вялікая зіма",
+   "gender": "ж",
+   "note": "з вялікай, калі ў en з вялікай"
+  },
+  "Generator Day": {
+   "bel": "Дзень Генератара",
+   "gender": "м",
+   "note": "Builders"
+  },
+  "Head overseer": {
+   "bel": "старшы наглядчык",
+   "gender": "м",
+   "note": "Builders"
+  },
+  "Fugitives": {
+   "bel": "збеглыя",
+   "gender": "мн",
+   "note": "не «уцекачы»: Refugees = уцекачы"
+  },
+  "Habeas corpus": {
+   "bel": "хабеас корпус",
+   "gender": "м"
+  },
+  "Relations": {
+   "bel": "Адносіны",
+   "gender": "мн",
+   "note": "статыстыка паселішча; Allegiance = вернасць"
+  },
+  "Helping Hands": {
+   "bel": "Рабочыя рукі",
+   "gender": "мн",
+   "note": "паляпшэнне паселішча, I–V"
+  },
+  "Storm Shelter": {
+   "bel": "Сховішча ад буры",
+   "gender": "н"
+  },
+  "Research Outpost": {
+   "bel": "Даследчы пост",
+   "gender": "м",
+   "note": "не «аванпост»"
+  },
+  "Edict": {
+   "bel": "указ",
+   "gender": "м",
+   "note": "«Указ аб аварыйнай змене»; закон, уведзены Новым Лонданам — «Новы Лондан уводзіць закон «X»»"
+  },
+  "Punitive expedition": {
+   "bel": "карная экспедыцыя",
+   "gender": "ж"
+  },
+  "Emergency Aid": {
+   "bel": "Тэрміновая дапамога",
+   "gender": "ж",
+   "note": "паляпшэнне паселішча, у сказе — у «ёлачках»"
+  },
+  "Ex-cons": {
+   "bel": "былыя катаржнікі",
+   "gender": "мн",
+   "note": "не «зняволеныя» (клас)"
+  },
+  "Highborn": {
+   "bel": "знаць",
+   "gender": "ж",
+   "note": "Refugees"
+  },
+  "Prospectors": {
+   "bel": "старацелі",
+   "gender": "мн"
+  },
+  "Quartermaster": {
+   "bel": "інтэндант",
+   "gender": "м"
+  },
+  "Stowaways": {
+   "bel": "безбілетнікі",
+   "gender": "мн"
+  },
+  "Thugs": {
+   "bel": "галаварэзы",
+   "gender": "мн"
+  },
+  "Registry": {
+   "bel": "рэестр",
+   "gender": "м"
+  },
+  "Enemy of the Faith": {
+   "bel": "вораг Веры",
+   "gender": "м",
+   "note": "Вера — з вялікай, як шлях; Enemies of the people (Тэрор) — ворагі народа"
+  },
+  "Department of Truth": {
+   "bel": "Дэпартамент праўды",
+   "gender": "м"
+  },
+  "Poorhouse": {
+   "bel": "багадзельня",
+   "gender": "ж",
+   "note": "workhouse = працоўны дом"
+  },
+  "Press gangs": {
+   "bel": "гвалтоўная вярбоўка",
+   "gender": "ж"
+  }
+ },
+ "_temperature": "Узроўні цяпла ў будынках і на вуліцы",
+ "temperature": {
+  "Comfortable": {
+   "bel": "Камфортна",
+   "ru": "Комфортно",
+   "pl": "Przyjemnie"
+  },
+  "Chilly": {
+   "bel": "Халаднавата",
+   "ru": "Прохладно",
+   "pl": "Chłodno"
+  },
+  "Cold": {
+   "bel": "Холадна",
+   "ru": "Холодно",
+   "pl": "Zimno"
+  },
+  "Very Cold": {
+   "bel": "Вельмі холадна",
+   "alt": [
+    "Вельмі хол."
+   ],
+   "ru": "Очень холодно",
+   "pl": "Bardzo zimno"
+  },
+  "Freezing": {
+   "bel": "Мароз",
+   "ru": "Мороз",
+   "pl": "Lodowato"
+  }
+ },
+ "people": {
+  "Citizens": {
+   "bel": "жыхары",
+   "gender": "мн",
+   "ru": "жители",
+   "pl": "mieszkańcy"
+  },
+  "Workers": {
+   "bel": "рабочыя",
+   "gender": "мн",
+   "ru": "рабочие",
+   "pl": "robotnicy"
+  },
+  "Engineers": {
+   "bel": "інжынеры",
+   "gender": "мн",
+   "ru": "инженеры",
+   "pl": "inżynierowie"
+  },
+  "Children": {
+   "bel": "дзеці",
+   "gender": "мн",
+   "ru": "дети",
+   "pl": "dzieci"
+  },
+  "Convicts": {
+   "bel": "зняволеныя",
+   "gender": "мн",
+   "ru": "заключенные",
+   "pl": "więźniowie"
+  },
+  "Scouts": {
+   "bel": "разведчыкі",
+   "gender": "мн",
+   "ru": "разведчики",
+   "pl": "zwiadowcy"
+  },
+  "Hunters": {
+   "bel": "паляўнічыя",
+   "gender": "мн",
+   "ru": "охотники",
+   "pl": "myśliwi"
+  },
+  "Builders": {
+   "bel": "будаўнікі",
+   "gender": "мн",
+   "ru": "строители",
+   "pl": "budowniczowie"
+  },
+  "Foragers": {
+   "bel": "нарыхтоўшчыкі",
+   "gender": "мн",
+   "ru": "заготовщики",
+   "pl": "poszukiwacze"
+  },
+  "Patients": {
+   "bel": "пацыенты",
+   "gender": "мн",
+   "ru": "пациенты",
+   "pl": "pacjenci"
+  },
+  "Amputees": {
+   "bel": "калекі",
+   "gender": "мн",
+   "ru": "калеки",
+   "pl": "osoby po amputacji"
+  },
+  "Survivors": {
+   "bel": "выжылыя",
+   "gender": "мн",
+   "ru": "выжившие",
+   "pl": "ocalali"
+  },
+  "Refugees": {
+   "bel": "уцекачы",
+   "gender": "мн",
+   "ru": "беженцы",
+   "pl": "uchodźcy"
+  },
+  "Londoners": {
+   "bel": "лонданцы",
+   "gender": "мн",
+   "ru": "лондонцы",
+   "pl": "Londyńczycy",
+   "note": "назва групы ў сцэнарыі — з малой літары, як жыхары горада"
+  },
+  "Faith Keepers": {
+   "bel": "Ахоўнікі веры",
+   "gender": "мн",
+   "ru": "Хранители веры",
+   "pl": "Strażnicy Wiary"
+  },
+  "Guards": {
+   "bel": "вартавыя",
+   "gender": "мн",
+   "ru": "стражи",
+   "pl": "strażnicy"
+  },
+  "Overseers": {
+   "bel": "наглядчыкі",
+   "gender": "мн",
+   "ru": "наблюдатели",
+   "pl": "nadzorcy"
+  },
+  "Foreman": {
+   "bel": "брыгадзір",
+   "gender": "м",
+   "ru": "бригадир",
+   "pl": "brygadzista"
+  },
+  "Wardens": {
+   "bel": "вартавыя",
+   "gender": "мн",
+   "note": "як Guards"
+  },
+  "Prisoners": {
+   "bel": "вязні",
+   "gender": "мн",
+   "note": "у турме; Convicts = зняволеныя"
+  },
+  "Troublemakers": {
+   "bel": "падбухторшчыкі",
+   "gender": "мн"
+  },
+  "Wrongdoers": {
+   "bel": "парушальнікі",
+   "gender": "мн"
+  },
+  "Company Guard": {
+   "bel": "вартавыя кампаніі",
+   "gender": "мн",
+   "note": "Builders"
+  },
+  "Desmond": {
+   "bel": "Дэзманд",
+   "gender": "ж",
+   "note": "уцекачка, маці Клэр"
+  },
+  "Claire": {
+   "bel": "Клэр",
+   "gender": "ж"
+  },
+  "Euphemia MacLachlan": {
+   "bel": "Юфімія Маклахлан",
+   "gender": "ж"
+  },
+  "Lord Craven": {
+   "bel": "лорд Крэйвен",
+   "gender": "м"
+  },
+  "Nansen": {
+   "bel": "Нансен",
+   "gender": "м",
+   "note": "be-wiki"
+  },
+  "Dickens": {
+   "bel": "Дзікенс",
+   "gender": "м",
+   "note": "be-wiki"
+  },
+  "Effie MacLachlan": {
+   "bel": "Эфі Маклахлан",
+   "gender": "ж",
+   "note": "= Euphemia MacLachlan; інжынерка"
+  },
+  "Ebenezer Craven": {
+   "bel": "Эбенезер Крэйвен",
+   "gender": "м"
+  },
+  "Jeremy Bentham": {
+   "bel": "Джэрэмі Бентам",
+   "gender": "м",
+   "note": "be-wiki"
+  },
+  "Winston Sheffield": {
+   "bel": "Уінстан Шэфілд",
+   "gender": "м"
+  },
+  "Her Majesty's Prospector Corps": {
+   "bel": "Корпус старацеляў Яе Вялікасці",
+   "gender": "м"
+  },
+  "Teeth Gang": {
+   "bel": "Зубастая банда",
+   "gender": "ж"
+  }
+ },
+ "resources": {
+  "Coal": {
+   "bel": "вугаль",
+   "gender": "м",
+   "ru": "уголь",
+   "pl": "węgiel"
+  },
+  "Wood": {
+   "bel": "драўніна",
+   "gender": "ж",
+   "ru": "древесина",
+   "pl": "drewno"
+  },
+  "Steel": {
+   "bel": "сталь",
+   "gender": "ж",
+   "ru": "сталь",
+   "pl": "stal"
+  },
+  "Raw Food": {
+   "bel": "сырыя прадукты",
+   "gender": "мн",
+   "ru": "сырая еда",
+   "pl": "surowa żywność"
+  },
+  "Food Rations": {
+   "bel": "харчовыя пайкі",
+   "gender": "мн",
+   "ru": "пищевые пайки",
+   "pl": "racje żywnościowe"
+  },
+  "Steam Cores": {
+   "bel": "паравыя ядры",
+   "gender": "мн",
+   "ru": "паровые ядра",
+   "pl": "rdzenie parowe"
+  },
+  "Prostheses": {
+   "bel": "пратэзы",
+   "gender": "мн",
+   "ru": "протезы",
+   "pl": "protezy"
+  },
+  "Coal deposit": {
+   "bel": "радовішча вугалю",
+   "ru": "месторождение угля",
+   "pl": "złoże węgla"
+  },
+  "Coal pile": {
+   "bel": "куча вугалю",
+   "ru": "куча угля",
+   "pl": "stos węgla"
+  },
+  "Frozen trees": {
+   "bel": "замерзлыя дрэвы",
+   "ru": "замерзшие деревья",
+   "pl": "zamarznięte drzewa"
+  },
+  "Wood crates": {
+   "bel": "скрыні з драўнінай",
+   "ru": "ящики древесины",
+   "pl": "skrzynie z drewnem"
+  },
+  "Steel wreckage": {
+   "bel": "сталёвы лом",
+   "ru": "стальные обломки",
+   "pl": "sterta stali"
+  },
+  "Iron Ore Deposit": {
+   "bel": "радовішча жалезнай руды",
+   "ru": "залежи железной руды",
+   "pl": "złoże rudy żelaza"
+  },
+  "Steam Exchangers": {
+   "bel": "паравыя цеплаабменнікі",
+   "gender": "мн",
+   "note": "Builders"
+  },
+  "Steel Composites": {
+   "bel": "сталёвыя кампазіты",
+   "gender": "мн",
+   "note": "Builders"
+  },
+  "Structural Profiles": {
+   "bel": "канструкцыйныя профілі",
+   "gender": "мн",
+   "note": "Builders"
+  },
+  "Steam Pumps": {
+   "bel": "паравыя помпы",
+   "gender": "мн"
+  },
+  "Materials": {
+   "bel": "матэрыялы",
+   "gender": "мн",
+   "note": "стары рэсурс маяка, TLA"
+  }
+ },
+ "buildings": {
+  "The Generator": {
+   "bel": "Генератар",
+   "gender": "м",
+   "ru": "Генератор",
+   "pl": "Generator"
+  },
+  "Tent": {
+   "bel": "Намёт",
+   "gender": "м",
+   "ru": "Палатка",
+   "pl": "Namiot"
+  },
+  "Bunkhouse": {
+   "bel": "Барак",
+   "gender": "м",
+   "ru": "Барак",
+   "pl": "Barak"
+  },
+  "House": {
+   "bel": "Дом",
+   "gender": "м",
+   "ru": "Дом",
+   "pl": "Dom"
+  },
+  "Cookhouse": {
+   "bel": "Кухня",
+   "gender": "ж",
+   "ru": "Кухня",
+   "pl": "Kuchnia"
+  },
+  "Gathering Post": {
+   "bel": "Пункт збору",
+   "gender": "м",
+   "ru": "Пост добычи",
+   "pl": "Barak zbieraczy"
+  },
+  "Hunters' Hut": {
+   "bel": "Хаціна паляўнічых",
+   "gender": "ж",
+   "ru": "Охотничья хижина",
+   "pl": "Chata myśliwych"
+  },
+  "Hunters' Hangar": {
+   "bel": "Ангар паляўнічых",
+   "gender": "м",
+   "ru": "Охотничий ангар",
+   "pl": "Hangar myśliwych"
+  },
+  "Sawmill": {
+   "bel": "Лесапільня",
+   "gender": "ж",
+   "ru": "Лесопилка",
+   "pl": "Tartak"
+  },
+  "Steam Sawmill": {
+   "bel": "Паравая лесапільня",
+   "gender": "ж",
+   "ru": "Паровая лесопилка",
+   "pl": "Tartak parowy"
+  },
+  "Coal Mine": {
+   "bel": "Вугальная шахта",
+   "gender": "ж",
+   "ru": "Угольная шахта",
+   "pl": "Kopalnia węgla"
+  },
+  "Steam Coal Mine": {
+   "bel": "Паравая вугальная шахта",
+   "gender": "ж",
+   "ru": "Паровая угольная шахта",
+   "pl": "Parowa kopalnia węgla"
+  },
+  "Advanced Coal Mine": {
+   "bel": "Удасканаленая вугальная шахта",
+   "gender": "ж",
+   "ru": "Улучшенная угольная шахта",
+   "pl": "Udoskonalona kopalnia węgla"
+  },
+  "Coal Thumper": {
+   "bel": "Вугальны молат",
+   "gender": "м",
+   "ru": "Угледобытчик",
+   "pl": "Młot węglowy"
+  },
+  "Steam Coal Thumper": {
+   "bel": "Паравы вугальны молат",
+   "gender": "м",
+   "ru": "Паровой угледобытчик",
+   "pl": "Parowy młot węglowy"
+  },
+  "Charcoal Kiln": {
+   "bel": "Вугальная печ",
+   "gender": "ж",
+   "ru": "Угольная печь",
+   "pl": "Retorta"
+  },
+  "Steelworks": {
+   "bel": "Сталеліцейны завод",
+   "gender": "м",
+   "ru": "Сталелитейный завод",
+   "pl": "Huta"
+  },
+  "Steam Steelworks": {
+   "bel": "Паравы сталеліцейны завод",
+   "gender": "м",
+   "ru": "Паровой сталелитейный завод",
+   "pl": "Huta parowa"
+  },
+  "Advanced Steelworks": {
+   "bel": "Удасканалены сталеліцейны завод",
+   "gender": "м",
+   "ru": "Улучшенный сталелитейный завод",
+   "pl": "Udoskonalona huta"
+  },
+  "Wall Drill": {
+   "bel": "Сценавы бур",
+   "gender": "м",
+   "ru": "Стенной бур",
+   "pl": "Maszyna drążąca"
+  },
+  "Steam Wall Drill": {
+   "bel": "Паравы сценавы бур",
+   "gender": "м",
+   "ru": "Паровой стенной бур",
+   "pl": "Parowa maszyna drążąca"
+  },
+  "Advanced Wall Drill": {
+   "bel": "Удасканалены сценавы бур",
+   "gender": "м",
+   "ru": "Улучшенный стенной бур",
+   "pl": "Udoskonalona maszyna drążąca"
+  },
+  "Hothouse": {
+   "bel": "Цяпліца",
+   "gender": "ж",
+   "ru": "Теплица",
+   "pl": "Cieplarnia"
+  },
+  "Industrial Hothouse": {
+   "bel": "Прамысловая цяпліца",
+   "gender": "ж",
+   "ru": "Промышленная теплица",
+   "pl": "Cieplarnia przemysłowa"
+  },
+  "Workshop": {
+   "bel": "Майстэрня",
+   "gender": "ж",
+   "ru": "Мастерская",
+   "pl": "Warsztat"
+  },
+  "Factory": {
+   "bel": "Фабрыка",
+   "gender": "ж",
+   "ru": "Фабрика",
+   "pl": "Fabryka"
+  },
+  "Medical Post": {
+   "bel": "Медпункт",
+   "gender": "м",
+   "ru": "Санитарный пункт",
+   "pl": "Lecznica"
+  },
+  "Infirmary": {
+   "bel": "Шпіталь",
+   "gender": "м",
+   "ru": "Лазарет",
+   "pl": "Szpital"
+  },
+  "Care House": {
+   "bel": "Дом апекі",
+   "gender": "м",
+   "ru": "Дом опеки",
+   "pl": "Dom opieki"
+  },
+  "House of Healing": {
+   "bel": "Дом ацалення",
+   "gender": "м",
+   "ru": "Дом исцеления",
+   "pl": "Dom uzdrowień"
+  },
+  "Cemetery": {
+   "bel": "Могілкі",
+   "gender": "мн",
+   "ru": "Кладбище",
+   "pl": "Cmentarz"
+  },
+  "Snow Pit": {
+   "bel": "Снежная яма",
+   "gender": "ж",
+   "ru": "Снежная яма",
+   "pl": "Dół na ciała"
+  },
+  "Child Shelter": {
+   "bel": "Дзіцячы прытулак",
+   "gender": "м",
+   "ru": "Детское убежище",
+   "pl": "Świetlica"
+  },
+  "Public House": {
+   "bel": "Карчма",
+   "gender": "ж",
+   "ru": "Паб",
+   "pl": "Pub"
+  },
+  "Fighting Arena": {
+   "bel": "Арэна баёў",
+   "gender": "ж",
+   "ru": "Бойцовская арена",
+   "pl": "Arena walk"
+  },
+  "House of Pleasure": {
+   "bel": "Дом уцех",
+   "gender": "м",
+   "ru": "Дом удовольствий",
+   "pl": "Dom uciech"
+  },
+  "Bath House": {
+   "bel": "Лазня",
+   "gender": "ж",
+   "ru": "Баня",
+   "pl": "Łaźnia"
+  },
+  "Dispensary": {
+   "bel": "Амбулаторыя",
+   "gender": "ж",
+   "ru": "Амбулатория",
+   "pl": "Ambulatorium"
+  },
+  "Morgue": {
+   "bel": "Морг",
+   "gender": "м",
+   "ru": "Морг",
+   "pl": "Kostnica"
+  },
+  "Heater": {
+   "bel": "Абагравальнік",
+   "gender": "м",
+   "ru": "Обогреватель",
+   "pl": "Grzejnik"
+  },
+  "Steam Hub": {
+   "bel": "Паравы вузел",
+   "gender": "м",
+   "ru": "Паровой центр",
+   "pl": "Węzeł grzewczy"
+  },
+  "Coal Hub": {
+   "bel": "Вугальная станцыя",
+   "gender": "ж",
+   "ru": "Угольная станция",
+   "pl": "Piec węglowy"
+  },
+  "Resource Depot": {
+   "bel": "Склад рэсурсаў",
+   "gender": "м",
+   "ru": "Склад ресурсов",
+   "pl": "Skład zasobów"
+  },
+  "Stockpiles": {
+   "bel": "Склады",
+   "gender": "мн",
+   "ru": "Склады",
+   "pl": "Magazyn"
+  },
+  "Beacon": {
+   "bel": "Маяк",
+   "gender": "м",
+   "ru": "Маяк",
+   "pl": "Balon obserwacyjny"
+  },
+  "Outpost Depot": {
+   "bel": "База аванпостаў",
+   "gender": "ж",
+   "ru": "Аванпост-центр",
+   "pl": "Baza terenowa"
+  },
+  "Weather Shelter": {
+   "bel": "Сховішча ад непагадзі",
+   "gender": "н",
+   "ru": "Убежище от непогоды",
+   "pl": "Schronienie"
+  },
+  "Watchtower": {
+   "bel": "Вартавая вежа",
+   "gender": "ж",
+   "ru": "Дозорная башня",
+   "pl": "Strażnica"
+  },
+  "Guard Station": {
+   "bel": "Вартоўня",
+   "gender": "ж",
+   "ru": "Сторожевой пост",
+   "pl": "Posterunek"
+  },
+  "Prison": {
+   "bel": "Турма",
+   "gender": "ж",
+   "ru": "Тюрьма",
+   "pl": "Więzienie"
+  },
+  "Propaganda Centre": {
+   "bel": "Цэнтр прапаганды",
+   "gender": "м",
+   "ru": "Центр пропаганды",
+   "pl": "Centrum propagandowe"
+  },
+  "House of Prayer": {
+   "bel": "Дом малітвы",
+   "gender": "м",
+   "ru": "Дом молитвы",
+   "pl": "Dom modlitwy"
+  },
+  "The Temple": {
+   "bel": "Храм",
+   "gender": "м",
+   "ru": "Храм",
+   "pl": "Świątynia"
+  },
+  "Chapel": {
+   "bel": "Капліца",
+   "gender": "ж",
+   "ru": "Молельный дом",
+   "pl": "Kaplica"
+  },
+  "Shrines": {
+   "bel": "Свяцілішчы",
+   "gender": "мн",
+   "ru": "Святилища",
+   "pl": "Kapliczki"
+  },
+  "Execution Platform": {
+   "bel": "Эшафот",
+   "gender": "м",
+   "ru": "Эшафот",
+   "pl": "Platforma egzekucyjna"
+  },
+  "Execution Place": {
+   "bel": "Месца пакарання",
+   "gender": "н",
+   "ru": "Место казни",
+   "pl": "Szafot",
+   "note": "будынак «Апошняй восені» (Builders), асобны ад Execution Platform"
+  },
+  "Agitator": {
+   "bel": "Агітатар",
+   "gender": "м",
+   "ru": "Агитатор",
+   "pl": "Tuba motywacyjna"
+  },
+  "Labour Union": {
+   "bel": "Прафсаюз",
+   "gender": "м",
+   "ru": "Профсоюз",
+   "pl": "Związek zawodowy"
+  },
+  "People's Militia": {
+   "bel": "Народнае апалчэнне",
+   "gender": "н",
+   "ru": "Народное ополчение",
+   "pl": "Milicja ludowa"
+  },
+  "Council Square": {
+   "bel": "Плошча Рады",
+   "gender": "ж",
+   "ru": "Площадь Совета",
+   "pl": "Plac rady"
+  },
+  "Factory Inspectorate": {
+   "bel": "Фабрычная інспекцыя",
+   "gender": "ж",
+   "ru": "Фабричная инспекция",
+   "pl": "Inspektorat fabryk"
+  },
+  "Penal Colony": {
+   "bel": "Катаржная калонія",
+   "gender": "ж",
+   "ru": "Каторжная колония",
+   "pl": "Kolonia karna"
+  },
+  "Panopticon": {
+   "bel": "Паноптыкон",
+   "gender": "м",
+   "ru": "Тюрьма-паноптикум",
+   "pl": "Panoptikon",
+   "note": "турма Бентама — be-wiki «Паноптыкон»; «паноптыкум» — збор дзівосаў"
+  },
+  "Repair Station": {
+   "bel": "Рамонтная станцыя",
+   "gender": "ж",
+   "ru": "Ремонтная станция",
+   "pl": "Stacja naprawcza"
+  },
+  "Foragers' Quarters": {
+   "bel": "Кватэра нарыхтоўшчыкаў",
+   "gender": "ж",
+   "ru": "База заготовок",
+   "pl": "Kwatera poszukiwaczy"
+  },
+  "Docks": {
+   "bel": "Прыстань",
+   "gender": "ж",
+   "ru": "Пристань",
+   "pl": "Port"
+  },
+  "Brazier": {
+   "bel": "жароўня",
+   "gender": "ж",
+   "note": "не «печ»: Charcoal Kiln = вугальная печ"
+  },
+  "Ventilation Plant": {
+   "bel": "вентыляцыйная ўстаноўка",
+   "gender": "ж"
+  },
+  "Trading Depot": {
+   "bel": "гандлёвая база",
+   "gender": "ж",
+   "note": "як Outpost Depot"
+  },
+  "Transport Depot": {
+   "bel": "транспартнае дэпо",
+   "gender": "н"
+  },
+  "Telegraph Station": {
+   "bel": "тэлеграфная станцыя",
+   "gender": "ж"
+  },
+  "Overseers' Station": {
+   "bel": "пост наглядчыкаў",
+   "gender": "м",
+   "note": "Builders"
+  },
+  "Generator Construction Site": {
+   "bel": "будоўля Генератара",
+   "gender": "ж",
+   "note": "Builders"
+  },
+  "Machine Shop": {
+   "bel": "Механічны цэх",
+   "gender": "м",
+   "note": "Builders"
+  },
+  "Foundry": {
+   "bel": "Ліцейня",
+   "gender": "ж",
+   "note": "Builders"
+  },
+  "Profiles Manufacture": {
+   "bel": "Цэх профіляў",
+   "gender": "м",
+   "note": "Builders"
+  },
+  "Fishing Harbour": {
+   "bel": "Рыбацкая гавань",
+   "gender": "ж",
+   "note": "Docks = Прыстань"
+  },
+  "Reloading Station": {
+   "bel": "Перагрузачная станцыя",
+   "gender": "ж"
+  },
+  "Riser System": {
+   "bel": "Сістэма стаякоў",
+   "gender": "ж",
+   "note": "Генератар Builders"
+  },
+  "Heat Vents": {
+   "bel": "Цеплаадводы",
+   "gender": "мн",
+   "note": "Генератар Builders"
+  },
+  "Overdrive System": {
+   "bel": "Сістэма фарсажу",
+   "gender": "ж"
+  },
+  "Protective Structure": {
+   "bel": "Ахоўная канструкцыя",
+   "gender": "ж"
+  },
+  "Wooden Supports": {
+   "bel": "Драўляныя падпоры",
+   "gender": "мн",
+   "note": "Reconquest"
+  },
+  "Field Kitchen": {
+   "bel": "Палявая кухня",
+   "gender": "ж"
+  },
+  "Broken Elevator": {
+   "bel": "Зламаны пад'ёмнік",
+   "gender": "м"
+  },
+  "Dry Ice Spikes": {
+   "bel": "Ледзяшы з сухога лёду",
+   "gender": "мн"
+  },
+  "Abandoned Settlement": {
+   "bel": "Пакінутае паселішча",
+   "gender": "н"
+  },
+  "Shipwreck Camp": {
+   "bel": "лагер каля разбітага карабля",
+   "gender": "м",
+   "note": "апісальна"
+  },
+  "Basic Docks": {
+   "bel": "Простая прыстань",
+   "gender": "ж"
+  },
+  "Guarded Outpost Depot": {
+   "bel": "Вартавая база аванпостаў",
+   "gender": "ж"
+  },
+  "Shipwreck": {
+   "bel": "Разбіты карабель",
+   "gender": "м"
+  },
+  "Abandoned Colony": {
+   "bel": "Пакінутая калонія",
+   "gender": "ж"
+  }
+ },
+ "_laws": "Законы Кнігі законаў; тыя, што супадаюць з назвай будынка, — у buildings",
+ "laws": {
+  "Child Labour – Safe Jobs": {
+   "bel": "Дзіцячая праца – бяспечныя работы",
+   "ru": "Детский труд – безопасные работы",
+   "pl": "Praca dzieci w bezpiecznych warunkach"
+  },
+  "Child Labour – All Jobs": {
+   "bel": "Дзіцячая праца – любыя работы",
+   "ru": "Детский труд – любые работы",
+   "pl": "Praca dzieci w ciężkich warunkach"
+  },
+  "Engineer Apprentices": {
+   "bel": "Вучні інжынераў",
+   "ru": "Инженеры-ученики",
+   "pl": "Pomocnicy naukowi"
+  },
+  "Medic Apprentices": {
+   "bel": "Вучні медыкаў",
+   "ru": "Медики-ученики",
+   "pl": "Pomocnicy medyczni"
+  },
+  "Extended Shift": {
+   "bel": "Падоўжаная змена",
+   "ru": "Увеличенная смена",
+   "pl": "Dłuższe zmiany"
+  },
+  "Emergency Shift": {
+   "bel": "Аварыйная змена",
+   "ru": "Чрезвычайная смена",
+   "pl": "Zmiana awaryjna"
+  },
+  "Sustain Life": {
+   "bel": "Падтрымка жыцця",
+   "ru": "Поддержание жизни",
+   "pl": "Podtrzymywanie życia"
+  },
+  "Radical Treatment": {
+   "bel": "Радыкальнае лячэнне",
+   "ru": "Радикальное лечение",
+   "pl": "Radykalna terapia"
+  },
+  "Overcrowding": {
+   "bel": "Перапоўненыя палаты",
+   "ru": "Уплотнение",
+   "pl": "Przepełnione sale"
+  },
+  "Extra Rations for the Ill": {
+   "bel": "Дадатковыя пайкі хворым",
+   "ru": "Двойные пайки для больных",
+   "pl": "Dodatkowe racje dla chorych"
+  },
+  "Soup": {
+   "bel": "Суп",
+   "ru": "Суп",
+   "pl": "Zupa"
+  },
+  "Food Additives": {
+   "bel": "Харчовыя дабаўкі",
+   "ru": "Пищевые добавки",
+   "pl": "Trociny"
+  },
+  "Alternative Food Source": {
+   "bel": "Альтэрнатыўная ежа",
+   "ru": "Альтернативные источники еды",
+   "pl": "Alternatywne źródło pożywienia"
+  },
+  "Cemetery": {
+   "bel": "гл. Cemetery",
+   "ru": "Кладбище",
+   "pl": "Cmentarz"
+  },
+  "Corpse Disposal": {
+   "bel": "Пазбаўленне ад трупаў",
+   "ru": "Избавление от трупов",
+   "pl": "Pozbywanie się zwłok"
+  },
+  "Organ Transplants": {
+   "bel": "Перасадка органаў",
+   "ru": "Трансплантация органов",
+   "pl": "Przeszczepy narządów"
+  },
+  "Prosthetics": {
+   "bel": "Пратэзаванне",
+   "ru": "Протезы",
+   "pl": "Protetyka"
+  },
+  "Moonshine": {
+   "bel": "Самагон",
+   "ru": "Самогон",
+   "pl": "Bimber"
+  },
+  "Cocaine Pills": {
+   "bel": "Какаінавыя пігулкі",
+   "ru": "Кокаиновые таблетки",
+   "pl": "Tabletki z kokainą"
+  },
+  "Triage": {
+   "bel": "Сартаванне хворых",
+   "ru": "Сортировка больных",
+   "pl": "Segregacja pacjentów"
+  },
+  "Duelling Law": {
+   "bel": "Закон аб дуэлях",
+   "ru": "Закон о дуэлях",
+   "pl": "Prawo do pojedynków"
+  },
+  "Bare-Knuckle Bouts": {
+   "bel": "Кулачныя баі",
+   "ru": "Кулачные бои",
+   "pl": "Walki na gołe pięści"
+  },
+  "Gruel": {
+   "bel": "Баланда",
+   "ru": "Баланда",
+   "pl": "Tanie posiłki"
+  },
+  "Hearty Meals": {
+   "bel": "Сытныя абеды",
+   "ru": "Улучшенные пайки",
+   "pl": "Solidne posiłki"
+  },
+  "Ceremonial Funerals": {
+   "bel": "Урачыстыя пахаванні",
+   "ru": "Похоронные церемонии",
+   "pl": "Uroczystości pogrzebowe"
+  },
+  "Evening Prayers": {
+   "bel": "Вячэрнія малітвы",
+   "ru": "Вечерние молитвы",
+   "pl": "Wieczorne modły"
+  },
+  "Faith Keepers": {
+   "bel": "гл. Faith Keepers",
+   "ru": "Хранители веры",
+   "pl": "Strażnicy Wiary"
+  },
+  "Field Kitchens": {
+   "bel": "Палявыя кухні",
+   "ru": "Полевые кухни",
+   "pl": "Kuchnie polowe"
+  },
+  "Righteous Denunciation": {
+   "bel": "Праведны данос",
+   "ru": "Заслуженное осуждение",
+   "pl": "Szlachetny donos"
+  },
+  "Public Penance": {
+   "bel": "Публічнае пакаянне",
+   "ru": "Публичное покаяние",
+   "pl": "Publiczna pokuta"
+  },
+  "Protector of the Truth": {
+   "bel": "Абаронца ісціны",
+   "ru": "Защитник истины",
+   "pl": "Obrońca Prawdy"
+  },
+  "Neighbourhood Watch": {
+   "bel": "Суседская варта",
+   "ru": "Дружина",
+   "pl": "Straż sąsiedzka"
+  },
+  "Morning Gathering": {
+   "bel": "Ранішні збор",
+   "ru": "Утренний сбор",
+   "pl": "Poranny apel"
+  },
+  "Patrol": {
+   "bel": "Патруль",
+   "ru": "Патруль",
+   "pl": "Patrol"
+  },
+  "Forceful Persuasion": {
+   "bel": "Пераконванне сілай",
+   "ru": "Убеждение принуждением",
+   "pl": "Brutalne przesłuchania"
+  },
+  "Pledge of Loyalty": {
+   "bel": "Прысяга вернасці",
+   "ru": "Клятва верности",
+   "pl": "Przyrzeczenie lojalności"
+  },
+  "Two Shifts": {
+   "bel": "Дзве змены",
+   "ru": "Работа в две смены",
+   "pl": "System dwuzmianowy"
+  },
+  "Short Shift": {
+   "bel": "Кароткая змена",
+   "ru": "Короткая смена",
+   "pl": "Krótsze zmiany"
+  },
+  "Safety Procedures": {
+   "bel": "Тэхніка бяспекі",
+   "ru": "Техника безопасности",
+   "pl": "Procedury bezpieczeństwa"
+  },
+  "Collective Bargaining": {
+   "bel": "Калектыўныя перамовы",
+   "ru": "Сделка с коллективом",
+   "pl": "Zbiorowe negocjacje"
+  },
+  "Workers Council": {
+   "bel": "Рада рабочых",
+   "ru": "Совет рабочих",
+   "pl": "Rada robotnicza"
+  },
+  "Official Doctrine": {
+   "bel": "Афіцыйная дактрына",
+   "ru": "Официальная доктрина",
+   "pl": "Oficjalna doktryna"
+  },
+  "Selfless Sacrifice": {
+   "bel": "Самаахвярная праца",
+   "ru": "Самоотверженный труд",
+   "pl": "Pełne poświęcenie"
+  },
+  "Abolition of Privileges": {
+   "bel": "Скасаванне прывілеяў",
+   "ru": "Снятие привилегий",
+   "pl": "Zniesienie przywilejów"
+  },
+  "Show of Force": {
+   "bel": "Дэманстрацыя сілы",
+   "ru": "Демонстрация силы",
+   "pl": "Demonstracja siły"
+  },
+  "Social Parasites": {
+   "bel": "Дармаеды",
+   "ru": "Тунеядцы",
+   "pl": "Pasożyty społeczne"
+  },
+  "Class Segregation": {
+   "bel": "Класавая сегрэгацыя",
+   "ru": "Классовая сегрегация",
+   "pl": "Segregacja klasowa"
+  },
+  "Strike Busting": {
+   "bel": "Падаўленне забастовак",
+   "ru": "Подавление забастовок",
+   "pl": "Tłumienie strajków"
+  },
+  "Roundups": {
+   "bel": "Аблавы",
+   "ru": "Облавы",
+   "pl": "Obławy"
+  },
+  "Internal Promotion": {
+   "bel": "Павышэнне са сваіх",
+   "ru": "Внутреннее повышение",
+   "pl": "Wewnętrzny awans"
+  },
+  "TERROR": {
+   "bel": "ТЭРОР",
+   "ru": "ТЕРРОР",
+   "pl": "TERROR"
+  },
+  "SERVITUDE": {
+   "bel": "ПРЫГОН",
+   "ru": "ПОРАБОЩЕНИЕ",
+   "pl": "NIEWOLA"
+  }
+ },
+ "places": {
+  "Frostland": {
+   "bel": "Марозныя землі",
+   "gender": "мн",
+   "ru": "Морозные земли",
+   "pl": "Frostland"
+  },
+  "London": {
+   "bel": "Лондан",
+   "gender": "м",
+   "ru": "Лондон",
+   "pl": "Londyn"
+  },
+  "New London": {
+   "bel": "Новы Лондан",
+   "gender": "м",
+   "ru": "Нью-Лондон",
+   "pl": "Nowy Londyn"
+  },
+  "Winterhome": {
+   "bel": "Вінтэрхоўм",
+   "gender": "м",
+   "ru": "Винтерхоум",
+   "pl": "Winterhome"
+  },
+  "Tesla City": {
+   "bel": "Горад Тэслы",
+   "gender": "м",
+   "ru": "Теслаград",
+   "pl": "Miasto Tesli"
+  },
+  "New Manchester": {
+   "bel": "Новы Манчэстэр",
+   "gender": "м",
+   "ru": "Нью-Манчестер",
+   "pl": "Nowy Manchester"
+  },
+  "Seedling Ark": {
+   "bel": "Каўчэг саджанцаў",
+   "gender": "м",
+   "ru": "Ковчег Флоры",
+   "pl": "Arka sadzonek"
+  },
+  "Flats": {
+   "bel": "Раўніны",
+   "gender": "мн",
+   "note": "карта Бясконцага рэжыму"
+  },
+  "Canyon": {
+   "bel": "Каньён",
+   "gender": "м",
+   "note": "карта Бясконцага рэжыму"
+  },
+  "Crater": {
+   "bel": "Кратэр",
+   "gender": "м",
+   "note": "карта Бясконцага рэжыму"
+  },
+  "Frozen Grove": {
+   "bel": "Замерзлы гай",
+   "gender": "м",
+   "note": "карта Бясконцага рэжыму"
+  },
+  "Snowdrifts": {
+   "bel": "Гурбы",
+   "gender": "мн",
+   "note": "карта Бясконцага рэжыму"
+  },
+  "Hanging Rock": {
+   "bel": "Навіслая скала",
+   "gender": "ж",
+   "note": "карта Бясконцага рэжыму"
+  },
+  "Crags": {
+   "bel": "Скалы",
+   "gender": "мн",
+   "note": "карта Бясконцага рэжыму"
+  },
+  "Site 120": {
+   "bel": "Пляцоўка 120",
+   "gender": "ж",
+   "note": "і іншыя Site N Builders: Пляцоўка 113, 107, 41"
+  },
+  "Trail Bend": {
+   "bel": "Паварот сцежкі",
+   "gender": "м"
+  },
+  "White Pass": {
+   "bel": "Белы перавал",
+   "gender": "м",
+   "note": "Pass = перавал"
+  },
+  "Black Spire": {
+   "bel": "Чорны шпіль",
+   "gender": "м"
+  },
+  "South Pass": {
+   "bel": "Паўднёвы перавал",
+   "gender": "м"
+  },
+  "Misty Valley": {
+   "bel": "Туманная даліна",
+   "gender": "ж"
+  },
+  "Snow Burrows": {
+   "bel": "Снежныя норы",
+   "gender": "мн"
+  },
+  "Ice Crevasse": {
+   "bel": "Ледзяная расколіна",
+   "gender": "ж"
+  },
+  "Deep Hollow": {
+   "bel": "Глыбокая лагчына",
+   "gender": "ж"
+  },
+  "Rock Ridge": {
+   "bel": "Каменны грэбень",
+   "gender": "м",
+   "note": "у адным радку en — Rock Bridge"
+  },
+  "Iron Bank": {
+   "bel": "Жалезны банк",
+   "gender": "м"
+  },
+  "Nansen's Storm Watch": {
+   "bel": "Штармавы дазор Нансена",
+   "gender": "м"
+  },
+  "Exile Colony": {
+   "bel": "Калонія выгнанцаў",
+   "gender": "ж",
+   "note": "Victims Colony = Калонія ахвяр"
+  },
+  "Liverpool": {
+   "bel": "Ліверпул",
+   "gender": "м",
+   "note": "be-wiki; New Liverpool = Новы Ліверпул"
+  },
+  "Weather Station": {
+   "bel": "Метэаралагічная станцыя",
+   "gender": "ж",
+   "note": "месца на карце"
+  },
+  "Bridge to Winterhome": {
+   "bel": "Мост да Вінтэрхоўма",
+   "gender": "м"
+  },
+  "Crève-neige": {
+   "bel": "Crève-neige",
+   "gender": "м",
+   "note": "лацінкай, лакаматыў"
+  },
+  "Windblown Forest": {
+   "bel": "Ветралом",
+   "gender": "м"
+  },
+  "Parkhurst": {
+   "bel": "Паркхерст",
+   "gender": "м",
+   "note": "турма; be-артыкула няма"
+  },
+  "St Giles": {
+   "bel": "Сэнт-Джайлс",
+   "gender": "м"
+  },
+  "Hephaestus": {
+   "bel": "Гефест",
+   "gender": "м",
+   "note": "амерыканскі дрэдноўт, без USS; у тэксце — у «ёлачках»"
+  },
+  "Prometheus": {
+   "bel": "Праметэй",
+   "gender": "м",
+   "note": "амерыканскі дрэдноўт, без USS; у тэксце — у «ёлачках»"
+  },
+  "Royal Meteorological Society": {
+   "bel": "Каралеўскае метэаралагічнае таварыства",
+   "gender": "н",
+   "note": "Вікіданыя"
+  },
+  "The Last City on Earth": {
+   "bel": "Апошні горад на Зямлі",
+   "gender": "м"
+  },
+  "Freshwater Springs": {
+   "bel": "Прэсныя крыніцы",
+   "gender": "мн"
+  },
+  "The Last Camp": {
+   "bel": "Апошні лагер",
+   "gender": "м"
+  },
+  "Safe Route Camp": {
+   "bel": "лагер на бяспечным шляху",
+   "gender": "м"
+  },
+  "Whitechapel": {
+   "bel": "Уайтчэпел",
+   "gender": "м",
+   "note": "be-артыкула няма"
+  }
+ },
+ "scenarios": {
+  "A New Home": {
+   "bel": "Новы дом",
+   "ru": "Новый дом",
+   "pl": "Nowy dom"
+  },
+  "The Arks": {
+   "bel": "Каўчэгі",
+   "ru": "Ковчеги",
+   "pl": "Arki"
+  },
+  "Refugees": {
+   "bel": "Уцекачы",
+   "ru": "Беженцы",
+   "pl": "Uchodźcy"
+  },
+  "The Fall of Winterhome": {
+   "bel": "Падзенне Вінтэрхоўма",
+   "ru": "Падение Винтерхоума",
+   "pl": "Upadek Winterhome"
+  },
+  "The Last Autumn": {
+   "bel": "Апошняя восень",
+   "ru": "Последняя осень",
+   "pl": "Ostatnia jesień"
+  },
+  "On The Edge": {
+   "bel": "На краі",
+   "ru": "На краю",
+   "pl": "Na krawędzi"
+  },
+  "The Rifts": {
+   "bel": "Разломы",
+   "ru": "Ущелья",
+   "pl": "Szczeliny"
+  },
+  "The Builders": {
+   "bel": "Будаўнікі",
+   "ru": "Строители",
+   "pl": "Budowniczowie"
+  },
+  "Endless Mode": {
+   "bel": "Бясконцы рэжым",
+   "ru": "Бесконечный режим",
+   "pl": "Tryb „Nieskończoność”"
+  },
+  "Endurance": {
+   "bel": "Вытрываласць",
+   "ru": "Выносливость",
+   "pl": "Wytrwałość"
+  },
+  "Serenity": {
+   "bel": "Спакой",
+   "ru": "Спокойствие",
+   "pl": "Spokój"
+  }
+ },
+ "technologies": {
+  "Supercharge": {
+   "bel": "Узмацненне",
+   "gender": "н",
+   "note": "не «наддув»"
+  },
+  "Emergency Repair": {
+   "bel": "Аварыйны рамонт",
+   "gender": "м"
+  },
+  "Difference Engine": {
+   "bel": "Рознасная машына",
+   "gender": "ж"
+  },
+  "Drafting Machines": {
+   "bel": "Кульманы",
+   "gender": "мн"
+  },
+  "Mechanical Calculators": {
+   "bel": "Арыфмометры",
+   "gender": "мн"
+  },
+  "Generator Safety Bypass": {
+   "bel": "Перапускны клапан Генератара",
+   "gender": "м"
+  },
+  "Overdrive Couplings": {
+   "bel": "Муфты фарсажу",
+   "gender": "мн"
+  },
+  "Engineer Automatons": {
+   "bel": "Аўтаматоны-інжынеры",
+   "gender": "мн",
+   "note": "як Аўтаматоны-разведчыкі"
+  },
+  "Medical Automatons": {
+   "bel": "Аўтаматоны-медыкі",
+   "gender": "мн"
+  }
+ },
+ "abilities": {
+  "Sermon": {
+   "bel": "Казанне",
+   "gender": "н"
+  },
+  "Ceremonial Service": {
+   "bel": "Урачыстая служба",
+   "gender": "ж"
+  },
+  "Evening Service": {
+   "bel": "Вячэрняя служба",
+   "gender": "ж"
+  },
+  "Nighttime Procession": {
+   "bel": "Начная працэсія",
+   "gender": "ж"
+  },
+  "Public Execution": {
+   "bel": "Публічнае пакаранне",
+   "gender": "н"
+  },
+  "Propaganda Bulletin": {
+   "bel": "Прапагандысцкі бюлетэнь",
+   "gender": "м"
+  },
+  "Roundup": {
+   "bel": "Аблава",
+   "gender": "ж"
+  },
+  "Captain's Words": {
+   "bel": "Слова Капітана",
+   "gender": "н"
+  },
+  "Rushed Construction": {
+   "bel": "Паскоранае будаўніцтва",
+   "gender": "н"
+  },
+  "Overheating": {
+   "bel": "Перагрэў",
+   "gender": "м"
+  },
+  "Overseers' inspection": {
+   "bel": "Інспекцыя наглядчыкаў",
+   "gender": "ж"
+  },
+  "Forced Labour": {
+   "bel": "Прымусовая праца",
+   "gender": "ж"
+  },
+  "Motivational speech": {
+   "bel": "Натхняльная прамова",
+   "gender": "ж",
+   "note": "не «матывацыйная»"
+  },
+  "Food for Workers": {
+   "bel": "Ежа для рабочых",
+   "gender": "ж"
+  },
+  "Extra rations": {
+   "bel": "Дадатковыя пайкі",
+   "gender": "мн"
+  },
+  "Supply Request": {
+   "bel": "Запыт на пастаўкі",
+   "gender": "м"
+  }
+ }
+}

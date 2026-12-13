@@ -1,0 +1,45 @@
+key,src_hash,bel,note
+UNIQUEMECHANIC_Gustave_Description,76a70c3bb3d42511,"Наносьце больш шкоды <text color=""#FFC739FF"">звышзарадам</>. Зараджайце руку Гюстава, наносячы шкоду, ухіляючыся і парыруючы.",
+UNIQUEMECHANIC_Gustave_Title,4482985c50f6c74d,Звышзарад,
+UNIQUEMECHANIC_Lune_Description,1873a51b4390b467,"Навыкі ствараюць плямы.
+Некаторыя навыкі могуць паглынаць плямы, каб стаць мацнейшымі.",
+UNIQUEMECHANIC_Lune_Title,3a9f2474cd3d72d7,Плямы,
+UNIQUEMECHANIC_Maelle_Defensive_Description,e78d54898ce73ac2,"-50% атрыманай шкоды. 
++1 АД за паспяховае парыраванне або ўхіленне.",
+UNIQUEMECHANIC_Maelle_Defensive_Title,892ad8f258bcb335,Абарончая,"стойкі Маэлі — ж. р. (стойка), па гласарыі combat/Stance"
+UNIQUEMECHANIC_Maelle_Offensive_Description,af60ce785ca7e349,"+50% нанесенай шкоды.
++50% атрыманай шкоды.",
+UNIQUEMECHANIC_Maelle_Offensive_Title,6076629b56d9c3f0,Атакавальная,
+UNIQUEMECHANIC_Maelle_Stanceless_Title,75348b7795fe7b23,Без стойкі,
+UNIQUEMECHANIC_Maelle_Virtuose_Description,4d5757561afc1833,+200% нанесенай шкоды.,
+UNIQUEMECHANIC_Maelle_Virtuose_Title,7a40965f61931d48,Віртуозная,
+UNIQUEMECHANIC_Monoco_Agile_Title,5b544f4841528d18,Спрытная,"назвы масак Манако — ж. р. (маска), па гласарыі combat/Masks"
+UNIQUEMECHANIC_Monoco_Almighty_Title,51a0574b2bce38e2,Усемагутная,
+UNIQUEMECHANIC_Monoco_Balanced_Title,5386ea5db81c8579,Ураўнаважаная,
+UNIQUEMECHANIC_Monoco_Caster_Title,98a8dd364f08034b,Чарадзейская,
+UNIQUEMECHANIC_Monoco_Description,582f58de8c40d418,"Навыкі зрушваюць стрэлку кола.
+Адпаведныя навыкі дзейнічаюць мацней.",
+UNIQUEMECHANIC_Monoco_Heavy_Title,caaba84670559b5b,Цяжкая,
+UNIQUEMECHANIC_Monoco_Title,6a9a8443960fa891,Звярынае кола,
+UNIQUEMECHANIC_Sciel_Damage_Description,b1422fa62118f303,шкоды.,
+UNIQUEMECHANIC_Sciel_Description,3e0d0d63a6aa99ab,"Навыкі ствараюць сонечныя і месяцовыя зарады.
+Спалучайце сонечныя і месяцовыя зарады, каб увайсці ў змрок.",
+UNIQUEMECHANIC_Sciel_ForetellCap_Description,aba7ee69a5a8690c,x2 макс. прадказанняў.,
+UNIQUEMECHANIC_Sciel_ForetellMultiplier_Description,b1cf44fd7d3a484a,x2 накладзеных прадказанняў.,
+UNIQUEMECHANIC_Sciel_Moon,5fc165254f4f817b,Месяц,
+UNIQUEMECHANIC_Sciel_Moon Charges,4fdc90ee88f3f782,Месяц x{Count},
+UNIQUEMECHANIC_Sciel_MoonAPPerForetell,a9369c8026ad689c,+1 АД за кожнае накладзенае прадказанне.,
+UNIQUEMECHANIC_Sciel_NoCharge,c49710df9b5c7ffd,Няма зараду.,
+UNIQUEMECHANIC_Sciel_Sun,db18f17fe5320076,Сонца,
+UNIQUEMECHANIC_Sciel_SunAPPerForetell,502d03337bd5a6a6,+1 АД за кожнае паглынутае прадказанне.,
+UNIQUEMECHANIC_Sciel_SunCharges,e7171e9e71fb682b,Сонца x{Count},
+UNIQUEMECHANIC_Sciel_Title,e1ae62a2fcb03734,Прадказанне,
+UNIQUEMECHANIC_Sciel_Twilight,6ca52258a43795ab,Змрок,
+UNIQUEMECHANIC_Sciel_Twilight_Charges,65d0d5e230d1c838,x{Count},
+UNIQUEMECHANIC_Sciel_Twilight_Charges_Bonuses,cb736a1419d4562c,"+{TotalBonus}% шкоды
+x2 накладзеных прадказанняў
+x2 макс. прадказанняў",
+UNIQUEMECHANIC_Sciel_Twilight_LastTurn,8adc24672f3fc5ff,Апошні ход.,
+UNIQUEMECHANIC_Sciel_Twilight_Turns,7b458b2d144dd31c,Засталося хадоў: {Count}.,
+UNIQUEMECHANIC_Verso_Description,46cd10e87596be8e,"Павышайце ранг дасканаласці, атакуючы і не трапляючы пад удары. Вышэйшыя рангі ўзмацняюць вас і адкрываюць новыя эфекты навыкаў.",
+UNIQUEMECHANIC_Verso_Tilte,81b1bf6e9f52881c,Дасканаласць,

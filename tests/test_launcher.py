@@ -118,6 +118,12 @@ class Fixture(unittest.TestCase):
 
 
 class LauncherTest(Fixture):
+    def test_probe_without_row_data(self):
+        """Запіс каталога не нясе тэксту і даных па радках — толькі тое, што трэба да спампоўкі."""
+        probe = self.entry()["probe"]
+        self.assertFalse(set(catalog.PROBE_DROP) & set(probe))
+        self.assertIn("paradox", probe)
+
     def test_package_is_stable(self):
         p = release.release_payload(self.loc, paradox)
         again = os.path.join(self.tmp, "again.zip")

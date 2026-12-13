@@ -1,0 +1,71 @@
+{
+ "name": "Frostpunk",
+ "engine": "liquid",
+ "_about": "Liquid Engine (11 bit studios). Беларуская — асобная мова ў меню (на месцы схаванай Portuguese), руская і астатнія не мяняюцца. Падказкі — руская і польская (мова распрацоўшчыка). Ацэнка — RESEARCH.md.",
+ "steam_appid": 323190,
+ "source_lang": "en",
+ "hint_lang": "ru",
+ "extra_hints": [
+  "pl"
+ ],
+ "credits": "Нейрапераклад: мадэль Claude (Anthropic). Кіраўнік праекта: Віталь Аляхновіч.",
+ "release": {
+  "title": "Беларускі пераклад Frostpunk",
+  "version": "0.9.1",
+  "changes": "Праўкі па здымках з гульні: казанне, «дн.», кнопка «Спыніць», карацейшыя назвы тэхналогій, формы дзеясловаў.",
+  "exe": "Frostpunk.exe",
+  "file": "Frostpunk_BE",
+  "language_name": "Беларуская",
+  "menu": "Settings → General → Language (Налады → Агульныя → Мова)",
+  "contents": "Перакладзены ўвесь тэкст гульні і DLC: сцэнарыі, законы і падзеі, будынкі,\nрэплікі жыхароў, інтэрфейс, меню, субтытры (усяго радкоў: {strings}).\nПа-англійску застаюцца спіс аўтараў у тытрах і надпісы, намаляваныя на тэкстурах.\nУ гульні пераклад правераны выбарачна — пішыце, калі нешта не так.",
+  "how": "Ён дапісвае беларускую табліцу ў канец\nlocalizations.dat і налады мовы ў канец common.dat, а ў шрыфты гульні\n(у common.dat) дамалёўвае літару Ў. Арыгінальныя кавалкі common.dat\nзахоўваюцца побач у common.dat.parts; выдаленне вяртае ўсё як было.\nБеларуская займае месца схаванай у меню мовы гульні, руская і\nастатнія мовы не мяняюцца."
+ },
+ "lint_args": [
+  "--tag-re",
+  "\\|(?:#[^|\\n]*|[A-Za-z_][A-Za-z0-9_]*)\\||<[A-Z/]+>"
+ ],
+ "liquid": {
+  "pack": "localizations",
+  "common": "common",
+  "langs": {
+   "en": "english",
+   "ru": "russian",
+   "pl": "polish"
+  },
+  "_slot": "схаваная мова гульні: ёсць у коде і архіве, але не ў спісе меню; правілы шрыфтоў — як у рускай",
+  "slot": {
+   "lang": "Portuguese",
+   "native": "Беларуская",
+   "name_key": "UI/Menu/Settings/LanguageNames/Portuguese",
+   "fonts_like": "Russian"
+  },
+  "_letters": "літар І і Ў ў у шрыфтах гульні няма, а дадаць гліф у шрыфт нельга (гульня вісне на загрузцы); таму ў табліцы нашай мовы яны замяняюцца на тыя, што ў шрыфтах ёсць: лацінскія I i (выглядаюць так жа) і Ŭ ŭ (U+016C, U+016D), на месца якіх у шрыфтах малюецца Ў ў; апостраф ’ — на ASCII ', бо ’ няма ў шрыфце baron (вузкія загалоўкі вялікімі літарамі: «НАДВОР’Е» ішло з шырокім прабелам)",
+  "letters": {
+   "І": "I",
+   "і": "i",
+   "Ў": "Ŭ",
+   "ў": "ŭ",
+   "’": "'"
+  },
+  "_glyphs": "у шрыфтах fonts на месца літары-ключа малюецца аснова з дужкай ад другой літары (Ŭ ← У + дужка ад Й); малюнак займае ў атласе месца літар spare, якіх няма ні ў адной мове гульні",
+  "fonts": [
+   "fonts/_system.ttf.binfont",
+   "fonts/baron.otf.binfont",
+   "fonts/opensans-regular.ttf.binfont",
+   "fonts/playfair.ttf.binfont",
+   "fonts/playfairbold.ttf.binfont",
+   "fonts/playfairregular.ttf.binfont",
+   "fonts/robotoslab-regular.ttf.binfont",
+   "fonts/robotoslab-bold.ttf.binfont",
+   "fonts/notosanscjksc-medium.otf.binfont"
+  ],
+  "glyphs": {
+   "ŭ": "уй",
+   "Ŭ": "УЙ"
+  },
+  "spare": "þÞðÐŴŵŶŷĦħŊŋŦŧĸĿŀŉĲĳĈĉĜĝĤĥĴĵŜŝ",
+  "_skip": "службовыя радкі, якіх гулец не бачыць (пазнака ў любым месцы радка, любымі літарамі): у арыгінале і ў рускай яны аднолькавыя",
+  "skip": "(?i)\\[(?:NOT USED|TO BE REMOVED|DO NOT TRANSLATE)\\]|^\\[(?:NOT USED|TO BE REMOVED|DO NOT TRANSLATE)",
+  "skip_keys": "^(?:TEST_|DEMO/)"
+ }
+}

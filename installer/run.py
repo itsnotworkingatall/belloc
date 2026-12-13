@@ -79,11 +79,12 @@ def main(argv=None, payload_path: str | None = None, catalog_src: str = catalog.
     auto = args.yes
 
     print(f"{rel['title']}, версія {rel['version']} ад {catalog.show_date(rel['date'])}")
-    print(f"{rel['credits']}\n")
+    print(rel["credits"])
+    print(f"Памылкі і пытанні пра пераклад — у Telegram: {catalog.FEEDBACK}\n")
     remind(payload, catalog_src)
 
     game, buildid = (args.game, None) if args.game else steam.find_game(payload["steam_appid"])
-    while not game or not os.path.isdir(os.path.join(game, engine.check_path(payload))):
+    while not game or not os.path.exists(os.path.join(game, engine.check_path(payload))):
         if auto:
             raise SystemExit("Гульня не знойдзена. Пакажыце каталог: --game \"…\"")
         game = input(f"Не знайшоў {payload['game']} у Steam. Устаўце шлях да каталога гульні\n"

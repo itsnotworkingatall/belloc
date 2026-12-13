@@ -1,0 +1,59 @@
+key,src_hash,bel,note
+ST_MP_ALREADY_EQUIPPED,607902588fe66122,"Прадмет «{Item}» ужо выкарыстоўвае {Character}.
+Перадаць яго персанажу {NewCharacter}?",
+ST_MP_ALREADY_EQUIPPED_TITLE,0b7b1ca986adf52e,Прадмет ужо экіпіраваны.,
+ST_MP_DELETE_SAVE,d3cf27f79b81d01b,Выдаленыя захаванні нельга аднавіць. Вы ўпэўненыя?,
+ST_MP_DELETE_SAVE_TITLE,634db281a4de6829,Выдаліць захаванне?,
+ST_MP_EXCLUDED_CHARACTER,9777726cb0e41763,{Character} больш не з вамі. Пакуль вы не можаце экіпіраваць пікто «{Item}».,
+ST_MP_EXCLUDED_CHARACTER_TITLE,29156652529f3301,{Character} не з вамі.,
+ST_MP_LOAD_GAME_TITLE,42d1600f5497fecd,Загрузіць гульню?,
+ST_MP_LUMINA_SETS_DELETE,5dd25b7d56b79d0f,"Вы збіраецеся выдаліць гэты набор люмін.
+Працягнуць?",
+ST_MP_LUMINA_SETS_DELETE_TITLE,6c72f4a6f6502338,Выдаліць набор?,
+ST_MP_LUMINA_SETS_UPDATE,9bf9cbbd7a16ae61,"Вы збіраецеся замяніць гэты набор люмін цяперашнімі прызначанымі люмінамі.
+Працягнуць?",
+ST_MP_LUMINA_SETS_UPDATE_TITLE,01886c329745960d,Абнавіць набор?,
+ST_MP_NGPLUS_FIRST,b7978c0bcdda7532,"Вы збіраецеся пачаць «Новую гульню+».
+
+У гэтым рэжыме ворагі і бітвы будуць значна цяжэйшыя. Таксама можна будзе адкрыць асаблівыя ўзнагароды і трафеі.
+
+Развіццё персанажаў і інвентар захаваюцца, а ўсё астатняе будзе страчана. Прагрэс пабочных заданняў, прадметы заданняў і ўзроўні адносін будуць скінутыя.
+
+Працягнуць?",
+ST_MP_NGPLUS_SECOND,a804110351a77f89,"Гэта незваротна. Ваша захаванне будзе сцёрта, каб пачаць новую гульню.
+
+Вы ўпэўненыя, што хочаце працягнуць?",
+ST_MP_NGPLUS_TITLE,ead923afb95e314c,Новая гульня+,
+ST_MP_OVERWRITE_SAVE_TITLE,be742e13afe723d5,Перазапісаць?,
+ST_MP_PROMPT_CANCEL,19766ed6ccb2f4a3,Скасаваць,
+ST_MP_PROMPT_CONFIRM,eebdd24a77d9ad32,Пацвердзіць,
+ST_MP_PROMPT_CONTINUE,31fbef162594de01,Працягнуць,
+ST_MP_PROMPT_NGPLUS,90444d5276d05e62,Пачаць «Новую гульню+»,
+ST_MP_PROMPT_NO,1ea442a134b2a184,Не,
+ST_MP_PROMPT_RESERVE,f7a5c8ba7c22c5de,Выслаць рэзервовы атрад?,
+ST_MP_PROMPT_SWAP,6ec282d40a8a71fe,Памяняць,
+ST_MP_PROMPT_YES,85a39ab345d672ff,Так,
+ST_MP_RETURN_TO_DESKTOP,2a3ee6bfde6b4b48,Выйсці на працоўны стол?,
+ST_MP_RETURN_TO_TITLE,d8ac7441156529bf,Вярнуцца ў галоўнае меню?,
+ST_MP_SAVE_GAME_TITLE,bb9972d9b9011858,Захаваць гульню ў новую ячэйку?,
+ST_MP_SETTINGS_APPLY,c2878300e6733b6d,Ужыць налады?,
+ST_MP_SETTINGS_INPUT_CONFLICT,eede458affd4d10b,Канфлікт прызначэння клавіш,
+ST_MP_SETTINGS_INPUT_CONFLICT_DESC,ce33fd5089c643e5,"Вы спрабуеце прызначыць дзеянню «{CurrentSelectedBinding}» клавішу, якая ўжо прызначаная іншым дзеянням.
+Перапрызначыць яе? Іншыя прызначэнні будуць ачышчаныя.",
+ST_MP_SETTINGS_INPUT_DEVICE_INVALID,bb7b258e82ec46ec,Няправільная прылада ўводу,
+ST_MP_SETTINGS_INPUT_DEVICE_INVALID_CONTROLLER_DESC,8017d730ad3f3ac5,"Каб змяніць гэтыя прызначэнні, скарыстайцеся кантролерам.",
+ST_MP_SETTINGS_INPUT_DEVICE_INVALID_KBM_DESC,7bc541680e2ed54b,"Каб змяніць гэтыя прызначэнні, скарыстайцеся мышшу і клавіятурай.",
+ST_MP_SETTINGS_INPUT_DEVICE_INVALID_REVERT,accb94393ff687e4,Вашы змены будуць адмененыя.,
+ST_MP_SETTINGS_INPUT_INVALID_DESC,d5945ec621854d53,"Адно з прызначэнняў няправільнае. Перш чым ужыць змены, пераканайцеся, што ўсе прызначэнні правільныя.",
+ST_MP_SETTINGS_INPUT_INVALID_TITLE,8aa9f536b6462c6c,Няправільнае прызначэнне,
+ST_MP_SETTINGS_RESET,d1f574c825ba078f,Скінуць налады да прадвызначаных?,
+ST_MP_SETTINGS_REVERT,135f639f2231a212,Вярнуць налады?,
+ST_MP_SETTINGS_UNSAVED,64b61c06968c3b31,Налады не захаваныя,
+ST_MP_SETTINGS_UNSAVED_DESC,1def05acdfec005c,"Вы выходзіце, не захаваўшы налады. Захаваць іх?",
+ST_MP_START_GAME,952cf6ec3bcf473d,Пачаць гульню?,
+ST_MP_TELEPORT_TO_SAFE_LOCATION,dc2e88edd052a925,Тэлепартавацца ў бяспечнае месца?,
+ST_MP_TELEPORT_TO_SAFE_LOCATION_DESCRIPTION,6dcb2bab0eb8a665,"Зараз вы тэлепартуецеся ў бяспечнае месца. 
+Яно можа быць далёка ад таго, дзе вы цяпер.
+Карыстайцеся гэтай магчымасцю, толькі калі вы затрымаліся ці сутыкнуліся з праблемай. 
+
+Тэлепартавацца ў бяспечнае месца?",

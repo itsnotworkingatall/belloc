@@ -15,7 +15,8 @@
                                         install/target.py) або, з out, у іншую папку
   restore(game_dir, payload)          — вярнуць арыгіналы
   installed(game_dir, payload) -> bool
-  check_path(payload) -> str          — шлях унутры каталога гульні, па якім яна пазнаецца
+  check_path(payload) -> str          — шлях (папка або файл) унутры каталога гульні, па
+                                        якім яна пазнаецца
 
 apply — адзін код для `belloc patch`, усталёўшчыка exe і лаўнчара: вынік у іх
 аднолькавы байт у байт. Payload — JSON: толькі наш тэкст і апісанне гульні, ні

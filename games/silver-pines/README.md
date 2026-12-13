@@ -10,11 +10,11 @@
 
 ## Спампаваць
 
-Апошняя версія перакладу — **[1.1](https://github.com/stopthatnoise/belloc/releases/tag/silver-pines-v1.1)**, што змянілася — [CHANGELOG.md](CHANGELOG.md).
+Апошняя версія перакладу — **[1.2](https://github.com/stopthatnoise/belloc/releases/tag/silver-pines-v1.2)**, што змянілася — [CHANGELOG.md](CHANGELOG.md).
 
 - **[Лаўнчар belloc](https://github.com/stopthatnoise/belloc/releases/latest)** — сам знойдзе гульню, паставіць пераклад і будзе
   яго абнаўляць.
-- Або ўсталёўшчык толькі для гэтай гульні: з рэліза спампуйце `SilverPines_BE_1.1.zip`,
+- Або ўсталёўшчык толькі для гэтай гульні: з рэліза спампуйце `SilverPines_BE_1.2.zip`,
   запусціце exe і выберыце «Усталяваць». Пасля абнаўлення гульні ў Steam пераклад
   знікае — запусціце ўсталёўшчык (або лаўнчар) яшчэ раз.
 
@@ -31,7 +31,7 @@ python -X utf8 -m belloc sync silver-pines      # і stats / lint / glossary / f
 |---|---|
 | exe | `Carpenter.exe` (унутраная назва праекта — Carpenter) |
 | рухавік | Unity **6000.3.15f1**, **IL2CPP** (`GameAssembly.dll`) |
-| Steam buildid | 25964535 (на 2026-10-19; бягучы — `local/silver-pines/source/meta.json`) |
+| Steam buildid | 26489514 (на 2026-12-04; бягучы — `local/silver-pines/source/meta.json`) |
 | лакалізацыя | штатны пакет **Unity Localization** у Addressables 2.9.1 |
 | лог | `%USERPROFILE%/AppData/LocalLow/Wych Elm/Silver Pines/Player.log` |
 | рухавік у belloc | `unity-localization` (`core/belloc/engines/unity_localization/`) |
@@ -65,8 +65,8 @@ python -X utf8 -m belloc sync silver-pines      # і stats / lint / glossary / f
 
 ## Аб'ём
 
-3469 радкоў (3462 непустыя), ~25,8 тыс. англійскіх слоў, 142 тыс. сімвалаў: Dialogue
-1188, Items 722, Examinable 326, Levels 222, SystemMenu 185, Lore 160, UIGame 149,
+3470 радкоў (3463 непустыя), ~25,8 тыс. англійскіх слоў, 142 тыс. сімвалаў: Dialogue
+1187, Items 722, Examinable 327, Levels 222, SystemMenu 186, Lore 160, UIGame 149,
 Television 87, астатняе — дробныя табліцы. Рускі пераклад поўны, апроч 24 службовых
 пропускаў (`Misc_NullItem_*` і пад.).
 

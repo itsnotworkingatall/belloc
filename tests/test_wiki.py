@@ -184,6 +184,55 @@ class WikiTest(unittest.TestCase):
         self.assertEqual(set(e), {"en:Red Shirts", "wd:Q903"})
         self.assertEqual(e["en:Red Shirts"]["note"], "наша")
 
+    def test_parallel_runs_keep_both(self):
+        """Два `wiki` адначасова (паралельныя агенты): пакуль адзін чакае Вікіпедыю, другі
+        запісвае сваё — у слоўніку застаюцца абодва запісы і псеўданім."""
+        self.run_("Q903")                                             # слоўнік ужо ёсць
+        inner = fake_api([])
+        state = {"done": False}
+
+        def api(src, params):
+            if not state["done"] and params.get("titles") == "Redshirts":
+                state["done"] = True                                  # «другі агент» пасярэдзіне запыту
+                wiki.run(["Lake Nowhere"], path=self.path, api=inner)
+            return self.api(src, params)
+
+        buf = io.StringIO()
+        with redirect_stdout(buf):
+            wiki.run(["Redshirts"], path=self.path, api=api)
+        data = wiki.load(self.path)
+        self.assertEqual(set(data["entries"]), {"wd:Q903", "en:Red Shirts", "en:Lake Nowhere"})
+        self.assertEqual(data["aliases"], {"en:redshirts": "en:Red Shirts"})
+        self.assertFalse(os.path.exists(self.path + ".lock"))
+
+    def test_stale_lock(self):
+        os.makedirs(os.path.dirname(self.path))
+        lock = self.path + ".lock"
+        open(lock, "w").close()
+        old = os.path.getmtime(lock) - wiki.LOCK_STALE - 10
+        os.utime(lock, (old, old))                                    # ад перапыненага працэсу
+        self.run_("Red Shirts")
+        self.assertIn("en:Red Shirts", wiki.load(self.path)["entries"])
+        self.assertFalse(os.path.exists(lock))
+
+    def test_replace_retry(self):
+        """Windows: слоўнік, які іншы `wiki` якраз чытае, не замяняецца — save() паўтарае."""
+        real, calls = os.replace, []
+
+        def busy(src, dst):
+            calls.append(dst)
+            if len(calls) < 3:
+                raise PermissionError(13, "файл заняты", dst)
+            real(src, dst)
+
+        wiki.os.replace = busy
+        try:
+            self.run_("Red Shirts")
+        finally:
+            wiki.os.replace = real
+        self.assertEqual(len(calls), 3)
+        self.assertIn("en:Red Shirts", wiki.load(self.path)["entries"])
+
     def test_bad_lang(self):
         with self.assertRaises(SystemExit):
             self.run_("x", src='en"}')

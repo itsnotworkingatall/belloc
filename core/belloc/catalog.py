@@ -14,10 +14,12 @@
        "contents": "Перакладзены ўвесь тэкст… (1232 радкі)",     — што перакладзена (release.contents)
        "steam_buildid": "25928685",                          — пад якую версію гульні
        "exe": "PonyIsland.exe", "language_name": "Беларуская", "replaces": "Русский",   — null: асобная мова
+       "credits": "Нейрапераклад: мадэль …. Кіраўнік праекта: …",   — подпіс з game.json
        "page": "https://…/releases/tag/pony-island-v1.0",
+       "cover": "https://shared.akamai.steamstatic.com/…/header.jpg?t=…",   — вокладка (Steam header)
        "package": {"url": "…/pony-island-1.0.zip", "sha256": "…", "size": 123},
-       "probe": {…}}}}                                       — payload без strings:
-                                                               хопіць, каб спытаць engine.installed()
+       "probe": {…}}}}                                       — payload без PROBE_DROP:
+                                                               хопіць для check_path, installed і restore
 
 Пакет перакладу — <game_id>-<версія>.zip: payload.json (наш тэкст па ключах і
 апісанне рэліза) і assets/ — тое ж, што ўсярэдзіне exe. Кода ў ім няма: рухавікі —
@@ -30,6 +32,9 @@
   (key_path(), па-за git);
 - сетка — толькі https на хасты HOSTS (і пасля перанакіраванняў), памеры абмежаваныя;
   спасылкі, якія адкрывае сістэма (page), — тое ж (safe_url), steam — толькі лік;
+- вокладка (cover) — толькі https на *.steamstatic.com (cover_url), толькі JPEG/PNG да
+  MAX_COVER байтаў; яе бярэ publish з Steam appdetails, лаўнчар — калі вокладкі няма ў
+  лакальным кэшы Steam (гульні на камп'ютары няма), і трымае ў cover_dir();
 - пакет — па sha256 з каталога да распакоўкі, у zip — толькі payload.json і assets/,
   id гульні — толькі [a-z0-9._-] (ідзе ў шляхі), шляхі payload — толькі ўнутры папкі
   гульні (install/paths.py).
@@ -38,6 +43,7 @@
     python -m belloc catalog-key                       → новы ключ подпісу (раз)
     python -m belloc catalog-sign [ФАЙЛ]               → падпісаць каталог нанова (пасля праўкі рукамі)
     python -m belloc catalog-launcher ZIP [--changes …] → новы лаўнчар у каталог (launcher)
+    python -m belloc catalog-covers                    → дапоўніць вокладкі ўсіх гульняў каталога
 
 Лаўнчар, старэйшы за `launcher.version`, паказвае «ёсць новы лаўнчар» са спасылкай на
 `page`. Лаўнчар 0.2 і старэйшыя поле не чытаюць — запаўняць яго можна смела.
@@ -64,6 +70,7 @@ from .install import paths
 
 CATALOG_URL = "https://raw.githubusercontent.com/stopthatnoise/belloc/main/catalog/catalog.json"
 RELEASES = "https://github.com/stopthatnoise/belloc/releases"
+FEEDBACK = "https://t.me/aliakhnovich"   # памылкі і пытанні гульцоў — Telegram-канал, не issues на GitHub
 CATALOG_FILE = os.path.join(ROOT, "catalog", "catalog.json")       # копія ў рэпазіторыі
 PUBLIC_KEY = "1d33b5d384a5588a3d497f6f9724ee3f587d6990b261128db38b1424e647d5ac"                                        # Ed25519, сыры ключ у hex
 SIG = ".sig"                                                        # catalog.json + SIG — подпіс
@@ -72,11 +79,17 @@ HOSTS = {"github.com", "objects.githubusercontent.com", "release-assets.githubus
 SCHEMA = 1
 MAX_CATALOG = 8 << 20               # catalog.json, байтаў
 MAX_SIG = 1024
+MAX_COVER = 2 << 20                 # вокладка, байтаў (header.jpg Steam — дзясяткі КБ)
+COVER_DOMAIN = ".steamstatic.com"   # CDN крамы Steam: shared.akamai.…, shared.cloudflare.… і г. д.
+APPDETAILS = "https://store.steampowered.com/api/appdetails?appids={}&filters=basic"
 MAX_PACKAGE = 256 << 20             # пакет: спампаваны zip і ўсё, што ў ім, разам
 MAX_FILES = 10000                   # файлаў у пакеце
 VERSION_RE = re.compile(r"[0-9]+(\.[0-9]+){0,3}")
 SHA_RE = re.compile(r"[0-9a-f]{64}")
 LAUNCHER_ZIP = re.compile(r"belloc-launcher_([0-9.]+)\.zip")
+# не ў probe: тэкст, апісанне рэліза і даныя па радках (хэшы і мовы арыгінала) — іх чытае
+# толькі apply, а ён бярэ поўны payload з пакета; probe спампоўваецца пры кожным запуску лаўнчара
+PROBE_DROP = ("strings", "release", "src_hash", "src_lang")
 
 
 # ---------------------------------------------------------------- версіі
@@ -153,9 +166,8 @@ def sign_file(catalog_path: str, key: str | None = None):
 
 # ---------------------------------------------------------------- кліент
 
-def safe_url(u) -> str | None:
-    """Спасылка, якую можна адкрыць або спампаваць: https на хост з HOSTS, без
-    карыстальніка, партоў і прабелаў; інакш None (file://, \\\\server, ms-…: — ніколі)."""
+def _https(u) -> urllib.parse.SplitResult | None:
+    """https без карыстальніка, партоў і прабелаў; інакш None (file://, \\\\server, ms-…: — ніколі)."""
     if not isinstance(u, str) or any(c.isspace() or ord(c) < 32 or c == "\\" for c in u):
         return None
     try:
@@ -163,32 +175,50 @@ def safe_url(u) -> str | None:
         port = p.port
     except ValueError:
         return None
-    if p.scheme != "https" or p.hostname not in HOSTS or p.username or p.password or port not in (None, 443):
+    if p.scheme != "https" or not p.hostname or p.username or p.password or port not in (None, 443):
+        return None
+    return p
+
+
+def safe_url(u) -> str | None:
+    """Спасылка, якую можна адкрыць або спампаваць: https на хост з HOSTS; інакш None."""
+    p = _https(u)
+    return u if p and p.hostname in HOSTS else None
+
+
+def cover_url(u) -> str | None:
+    """Вокладка: https на CDN крамы Steam (*.steamstatic.com), файл .jpg/.png; інакш None."""
+    p = _https(u)
+    if not p or not p.hostname.endswith(COVER_DOMAIN) or not p.path.lower().endswith((".jpg", ".jpeg", ".png")):
         return None
     return u
 
 
-class _HttpsOnly(urllib.request.HTTPRedirectHandler):
-    """Перанакіраванні — толькі па safe_url (GitHub Releases вядзе на свой CDN)."""
-    def redirect_request(self, req, fp, code, msg, headers, newurl):
-        if not safe_url(newurl):
-            raise urllib.error.URLError(f"перанакіраванне не туды: {newurl}")
-        return super().redirect_request(req, fp, code, msg, headers, newurl)
+def _redirects(check):
+    class HttpsOnly(urllib.request.HTTPRedirectHandler):
+        """Перанакіраванні — толькі туды, куды можна і першы запыт (GitHub Releases вядзе на свой CDN)."""
+        def redirect_request(self, req, fp, code, msg, headers, newurl):
+            if not check(newurl):
+                raise urllib.error.URLError(f"перанакіраванне не туды: {newurl}")
+            return super().redirect_request(req, fp, code, msg, headers, newurl)
+    return urllib.request.build_opener(HttpsOnly)
 
 
-_opener = urllib.request.build_opener(_HttpsOnly)
+_opener = _redirects(safe_url)
+_cover_opener = _redirects(cover_url)
 
 
-def _get(src: str, timeout: float, limit: int) -> bytes:
-    """Змесціва па https або лакальнага файла (тэсты, свой каталог); больш за limit — памылка."""
-    if "://" not in src:
+def _get(src: str, timeout: float, limit: int, cover: bool = False) -> bytes:
+    """Змесціва па https або лакальнага файла (тэсты, свой каталог); больш за limit — памылка.
+    cover — вокладка: толькі па cover_url (і пасля перанакіраванняў)."""
+    if "://" not in src and not cover:
         with open(src, "rb") as f:
             data = f.read(limit + 1)
-    elif not safe_url(src):
-        raise ValueError(f"толькі https на {', '.join(sorted(HOSTS))}: {src}")
+    elif not (cover_url if cover else safe_url)(src):
+        raise ValueError(f"нельга спампаваць: {src}")
     else:
         req = urllib.request.Request(src, headers={"User-Agent": "belloc"})
-        with _opener.open(req, timeout=timeout) as r:
+        with (_cover_opener if cover else _opener).open(req, timeout=timeout) as r:
             data = r.read(limit + 1)
     if len(data) > limit:
         raise ValueError(f"больш за {limit} байтаў: {src}")
@@ -207,6 +237,7 @@ def _entry_ok(e, local: bool) -> bool:
     if not (safe_url(url) or (local and isinstance(url, str) and "://" not in url)):
         return False
     e["page"] = safe_url(e.get("page"))
+    e["cover"] = cover_url(e.get("cover"))
     return True
 
 
@@ -321,17 +352,35 @@ def build_package(p: dict, dst: str):
             z.writestr(zipfile.ZipInfo(name, (1980, 1, 1, 0, 0, 0)), data, zipfile.ZIP_DEFLATED)
 
 
-def entry(loc: Loc, p: dict, pkg_path: str, url: str) -> dict:
+def steam_header(appid, timeout: float = 10) -> str | None:
+    """Адрас вокладкі гульні (header_image) з Steam appdetails або None."""
+    if type(appid) is not int or appid <= 0:
+        return None
+    try:
+        data = json.loads(_get(APPDETAILS.format(appid), timeout, MAX_CATALOG))
+        return cover_url(data[str(appid)]["data"]["header_image"])
+    except Exception:
+        return None
+
+
+def probe_of(p: dict) -> dict:
+    """Payload для запісу каталога: тое, што патрэбна check_path, installed і restore."""
+    return {k: v for k, v in p.items() if k not in PROBE_DROP}
+
+
+def entry(loc: Loc, p: dict, pkg_path: str, url: str, cover: str | None = None) -> dict:
     rel = loc.section("release")
-    probe = {k: v for k, v in payload_mod.dump(p).items() if k not in ("strings", "release")}
+    probe = probe_of(payload_mod.dump(p))
     stores = {"steam": loc.steam_appid} if loc.steam_appid else {}
     return {"name": loc.name, "stores": stores, "engine": loc.engine, "payload_schema": p["schema"],
             "version": rel["version"], "date": p["release"]["date"], "changes": rel.get("changes", ""),
             "contents": " ".join(rel.get("contents", "").format(
                 strings=sum(len(v) for v in p["strings"].values())).split()),
             "steam_buildid": p.get("steam_buildid"), "exe": rel["exe"],
-            "language_name": rel["language_name"], "replaces": rel.get("replaces"),
+            "language_name": p["release"]["language_name"], "replaces": rel.get("replaces"),
+            "credits": loc.raw.get("credits") or rel.get("credits"),
             "page": rel.get("url") or f"{RELEASES}/tag/{loc.id}-v{rel['version']}",
+            "cover": cover,
             "package": {"url": url, "sha256": sha256(pkg_path), "size": os.path.getsize(pkg_path)},
             "probe": probe}
 
@@ -376,12 +425,16 @@ def publish(loc: Loc, catalog_path: str | None = None) -> tuple[str, dict]:
     name = f"{loc.id}-{version}.zip"
     pkg = os.path.join(out_dir, name)
     build_package(p, pkg)
-    e = entry(loc, p, pkg, f"{RELEASES}/download/{loc.id}-v{version}/{name}")
     catalog_path = catalog_path or CATALOG_FILE
     cat = {"schema": SCHEMA, "launcher": None, "games": {}}
     if os.path.exists(catalog_path):
         with open(catalog_path, encoding="utf-8") as f:
             cat = json.load(f)
+    # вокладка — свежая са Steam; не адказаў — застаецца ранейшая
+    cover = steam_header(loc.steam_appid) or (cat["games"].get(loc.id) or {}).get("cover")
+    if not cover and loc.steam_appid:
+        print("вокладка: Steam не адказаў — у каталогу яе не будзе (python -m belloc catalog-covers)")
+    e = entry(loc, p, pkg, f"{RELEASES}/download/{loc.id}-v{version}/{name}", cover)
     cat["games"][loc.id] = e
     cat["games"] = dict(sorted(cat["games"].items()))
     signed = _write_signed(cat, catalog_path)
@@ -405,6 +458,27 @@ def _write_signed(cat: dict, catalog_path: str) -> str:
         sign_file(catalog_path)
         return "падпісаны"
     return f"НЕ падпісаны (няма ключа {key_path()}) — лаўнчар яго не прыме"
+
+
+def fill_covers(catalog_path: str | None = None, refresh: bool = False) -> list[str]:
+    """Вокладкі са Steam для гульняў каталога (refresh — і для тых, у каго ўжо ёсць);
+    каталог перапісваецца і падпісваецца, калі нешта змянілася. Вяртае id змененых."""
+    catalog_path = catalog_path or CATALOG_FILE
+    with open(catalog_path, encoding="utf-8") as f:
+        cat = json.load(f)
+    changed = []
+    for gid, e in cat["games"].items():
+        if e.get("cover") and not refresh:
+            continue
+        url = steam_header(e.get("stores", {}).get("steam"))
+        if url and url != e.get("cover"):
+            e["cover"] = url
+            changed.append(gid)
+        elif not url and not e.get("cover"):
+            print(f"вокладка: {gid} — Steam не адказаў")
+    if changed:
+        print(f"каталог: {catalog_path} — вокладкі: {', '.join(changed)}, {_write_signed(cat, catalog_path)}")
+    return changed
 
 
 def publish_launcher(zip_path: str, changes: str = "", catalog_path: str | None = None) -> dict:
@@ -432,6 +506,55 @@ def publish_launcher(zip_path: str, changes: str = "", catalog_path: str | None 
 def cache_dir() -> str:
     base = os.environ.get("LOCALAPPDATA") or os.path.expanduser("~/.cache")
     return os.path.join(base, "belloc", "packages")
+
+
+def cover_dir() -> str:
+    return os.path.join(os.path.dirname(cache_dir()), "covers")
+
+
+def _cover_name(game_id: str, url: str) -> str:
+    """Імя файла вокладкі: id гульні + хэш адраса — новая вокладка ў каталогу дае новы файл."""
+    ext = ".png" if urllib.parse.urlsplit(url).path.lower().endswith(".png") else ".jpg"
+    return f"{paths.game_id(game_id)}-{hashlib.sha256(url.encode()).hexdigest()[:16]}{ext}"
+
+
+def cached_cover(game_id: str, url, folder: str | None = None) -> str | None:
+    """Ужо спампаваная вокладка гульні або None (без сеткі)."""
+    if not cover_url(url):
+        return None
+    path = os.path.join(folder or cover_dir(), _cover_name(game_id, url))
+    return path if os.path.isfile(path) else None
+
+
+def fetch_cover(game_id: str, url, folder: str | None = None, timeout: float = 10) -> str | None:
+    """Вокладка гульні з каталога ў folder (cover_dir): ужо ёсць — без сеткі; толькі JPEG/PNG
+    да MAX_COVER; старыя вокладкі гэтай гульні выдаляюцца. Не атрымалася — None."""
+    if not cover_url(url):
+        return None
+    folder = folder or cover_dir()
+    have = cached_cover(game_id, url, folder)
+    if have:
+        return have
+    try:
+        data = _get(url, timeout, MAX_COVER, cover=True)
+    except Exception:
+        return None
+    if not (data.startswith(b"\xff\xd8\xff") or data.startswith(b"\x89PNG\r\n\x1a\n")):
+        return None
+    name = _cover_name(game_id, url)
+    os.makedirs(folder, exist_ok=True)
+    dst = os.path.join(folder, name)
+    with open(dst + ".part", "wb") as f:
+        f.write(data)
+    os.replace(dst + ".part", dst)
+    mine = re.compile(re.escape(paths.game_id(game_id)) + r"-[0-9a-f]{16}\.(jpg|png)")
+    for old in os.listdir(folder):
+        if old != name and mine.fullmatch(old):
+            try:
+                os.remove(os.path.join(folder, old))
+            except OSError:
+                pass
+    return dst
 
 
 def unpack_dir(game_id: str) -> str:

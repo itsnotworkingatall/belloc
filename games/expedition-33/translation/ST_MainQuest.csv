@@ -1,0 +1,17 @@
+key,src_hash,bel,note
+ST_MainQuest_Objective_AncientSanctuary,2e953bc1ef7edf83,"Знайсці Вёску жэстраляў пасярэдзіне Старажытнага Свяцілішча, каб даведацца, як пераплыць мора.",
+ST_MainQuest_Objective_Axon1,3cbcdacaf2d7f95d,"Перамагчы двух аксонаў, кожнага на яго востраве, каб выкаваць зброю, здольную прабіць Бар’ер Маналіта.",
+ST_MainQuest_Objective_Axon2,5b7ad0eef7667e6f,"Перамагчы другога аксона на яго востраве, каб выкаваць зброю, здольную прабіць Бар’ер Маналіта.",
+ST_MainQuest_Objective_DefeatThePaintress,020465aca38379fb,Знайсці Сэрца Мастачкі на вяршыні Маналіта.,
+ST_MainQuest_Objective_EnterTheMonolith,1980ded4d03b0dce,Сустрэцца з Мастачкай у Маналіце.,
+ST_MainQuest_Objective_EsquieNest,0e298312053138a4,Знайсці легендарнага Эск’е ў Гняздзе Эск’е і ўгаварыць яго далучыцца. Ён павінен дапамагчы пераплыць мора.,
+ST_MainQuest_Objective_ForgottenBattlefield,8280f28aca50f277,"Прайсці праз Забытае Поле Бітвы, каб працягнуць шлях да Маналіта.",
+ST_MainQuest_Objective_GestralVillage,80c17e4c8d400414,"Спытаць у Гальгры, правадыркі жэстраляў, як пераплыць мора.",
+ST_MainQuest_Objective_GoBackToLumiereAndDefeatRenoir,1530973bd8d6a6b3,Вярнуцца ў Люм’ер і перамагчы Рэнуара.,
+ST_MainQuest_Objective_Goblu,c4d98f274ee214db,Знайсці Маэль і адшукаць шлях праз Лятучыя Воды.,
+ST_MainQuest_Objective_LumiereBeginning,b5fc5b6f49a3bacd,Падрыхтавацца да Экспедыцыі.,
+ST_MainQuest_Objective_MonocoStation,66be0c5c729724b6,"Угаварыць далучыцца Манако, найлепшага сябра Версо, — ён на сваёй станцыі ў гарах.",
+ST_MainQuest_Objective_OldLumiere,7f40aeff04ea458c,Знайсці і знішчыць Сэрца Мастачкі ў цэнтры Старога Люм’ера.,
+ST_MainQuest_Objective_ReturnToLumiereAfterMonolith,b4935894c8ce16bd,…,
+ST_MainQuest_Objective_SeaCliff,72aaf2fd9d6cb4b6,"Перайсці Скалы Каменнай Хвалі і знайсці Флоры — улюбёны каменьчык Эск’е, з якім ён можа плаваць.","Florrie — Флоры (новае імя, камень Эск’е)"
+ST_MainQuest_Objective_SpringMeadows,32928b1a2e9d071e,"Пашукаць тых, хто выжыў, ля Індыгавага Дрэва на Веснавых Лугах.",

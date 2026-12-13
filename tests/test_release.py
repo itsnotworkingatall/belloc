@@ -73,6 +73,14 @@ class ReleaseTest(unittest.TestCase):
         self.assertIn("Запусціце Demo_BE_1.0.exe", text)
         self.assertNotIn("{", text)
 
+    def test_readme_separate_language(self):
+        p = release.release_payload(self.loc, paradox)
+        p["release"]["replaces"] = None          # асобная мова: нічога не замяняе
+        text = release.readme(self.loc, p, "Demo_BE_1.0.exe")
+        self.assertNotIn("замест мовы", text)
+        self.assertNotIn("None", text)
+        self.assertIn("ВЫДАЛЕННЕ", text)
+
     def test_installer(self):
         p = release.release_payload(self.loc, paradox)
         path = os.path.join(self.tmp, "payload.json")

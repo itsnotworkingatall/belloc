@@ -1,14 +1,14 @@
 {
  "schema": 1,
  "launcher": {
-  "version": "0.3",
-  "date": "2026-11-11",
-  "changes": "Probably Stolen (абнуленне CRC каталога); напамін пра новы лаўнчар",
-  "page": "https://github.com/stopthatnoise/belloc/releases/tag/launcher-v0.3",
+  "version": "0.6.1",
+  "date": "2026-12-12",
+  "changes": "выпраўлена аўтаабнаўленне: лаўнчар 0.6 не праходзіў самаправерку, пакуль спампоўваліся вокладкі; вокладкі ўсіх гульняў каталога і падтрымка Control Resonant — як у 0.6",
+  "page": "https://github.com/stopthatnoise/belloc/releases/tag/launcher-v0.6.1",
   "package": {
-   "url": "https://github.com/stopthatnoise/belloc/releases/download/launcher-v0.3/belloc-launcher_0.3.zip",
-   "sha256": "27c04148167cf5ca402355e4ebe5fbe72c015da3d0eaaea21854bf93ad02e77a",
-   "size": 100907765
+   "url": "https://github.com/stopthatnoise/belloc/releases/download/launcher-v0.6.1/belloc-launcher_0.6.1.zip",
+   "sha256": "78a2552ccba879e7394314f6f491d54e9936d247dbbd7f873f93f94d74ccfc7d",
+   "size": 108564569
   }
  },
  "games": {
@@ -19,19 +19,20 @@
    },
    "engine": "glacier",
    "payload_schema": 1,
-   "version": "1.1",
-   "date": "2026-11-02",
-   "changes": "Выпраўлены выбар Бонда ў прыёмнай М: «Хто такі М?».",
-   "contents": "Перакладзены інтэрфейс і ўсе субтытры (36911 радкоў). Агучка і юрыдычныя тэксты застаюцца англійскімі.",
-   "steam_buildid": null,
+   "version": "1.2",
+   "date": "2026-12-04",
+   "changes": "Пераклад пад абнаўленне гульні 1.3.2: новы касцюм «Апоўначная разведка», пазалочаны ПП, выпрабаванне на 7 секунд у паветры.",
+   "contents": "Перакладзены інтэрфейс і ўсе субтытры (36915 радкоў). Агучка і юрыдычныя тэксты застаюцца англійскімі.",
+   "steam_buildid": "26430236",
    "exe": "007FirstLight.exe",
    "language_name": "Беларуская",
    "replaces": "Русский",
-   "page": "https://github.com/stopthatnoise/belloc/releases/tag/007-first-light-v1.1",
+   "credits": "Нейрапераклад: мадэль Claude (Anthropic). Кіраўнік праекта: Віталь Аляхновіч.",
+   "page": "https://github.com/stopthatnoise/belloc/releases/tag/007-first-light-v1.2",
    "package": {
-    "url": "https://github.com/stopthatnoise/belloc/releases/download/007-first-light-v1.1/007-first-light-1.1.zip",
-    "sha256": "a134fd90842d496cbfe20ee5166daa8c1a15c645f80467e11febf77bbd9205b1",
-    "size": 991975
+    "url": "https://github.com/stopthatnoise/belloc/releases/download/007-first-light-v1.2/007-first-light-1.2.zip",
+    "sha256": "d1797e3afa54c862ea77a9021f3d4681b3ce70203f20a322b28c1531425736b6",
+    "size": 992143
    },
    "probe": {
     "schema": 1,
@@ -39,8 +40,8 @@
     "game_id": "007-first-light",
     "game": "007 First Light",
     "steam_appid": 3768760,
-    "steam_buildid": null,
-    "version": "1.1",
+    "steam_buildid": "26430236",
+    "version": "1.2",
     "from_original": "(?s)\\A(?:\\[\\]|.{1000,})\\Z",
     "glacier": {
      "runtime": "Runtime",
@@ -51,7 +52,598 @@
      }
     },
     "source_lang": "en"
+   },
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg?t=1796919836"
+  },
+  "battletech": {
+   "name": "BATTLETECH",
+   "stores": {
+    "steam": 637090
+   },
+   "engine": "battletech-csv",
+   "payload_schema": 1,
+   "version": "0.9.1",
+   "date": "2026-12-10",
+   "changes": "Праўкі па гульні: «юніт» для баявых адзінак, «эвакуацыя», «сэнсарны захоп», баяздольнасць пілота, род і склон у рэпліках.",
+   "contents": "Перакладзена ўсё, што ёсць у моўнай табліцы гульні: кампанія і дыялогі, апісанні мехаў, пілотаў і зброі, падзеі, інтэрфейс, меню (усяго радкоў: 21468), а таксама субтытры відэа. Надпісы, намаляваныя на тэкстурах, і лаўнчар гульні (BattleTechLauncher.exe) застаюцца англійскімі.",
+   "steam_buildid": null,
+   "exe": "BattleTech.exe",
+   "language_name": "руская",
+   "replaces": "руская",
+   "credits": "Нейрапераклад: мадэль DeepSeek 4.1. Кіраўнік праекта: Антон Макарэвіч",
+   "page": "https://github.com/stopthatnoise/belloc/releases/tag/battletech-v0.9.1",
+   "package": {
+    "url": "https://github.com/stopthatnoise/belloc/releases/download/battletech-v0.9.1/battletech-0.9.1.zip",
+    "sha256": "6e8b57bb836ddb91519e1df74b8a4fb6d099d2f0fabe5969497f3445623c2a4f",
+    "size": 2136726
+   },
+   "probe": {
+    "schema": 1,
+    "engine": "battletech-csv",
+    "game_id": "battletech",
+    "game": "BATTLETECH",
+    "steam_appid": 637090,
+    "steam_buildid": null,
+    "version": "0.9.1",
+    "battletech_csv": {
+     "_about": "Палі рухавіка (дакументацыя — у docstring core/belloc/engines/battletech_csv/__init__.py). Шляхі — адносна папкі гульні. Маніфест правіць не трэба: для CSV у ім ёсць запіс strings_ru-RU без хэша і бандла. extract/apply: CSV, субтытры і TMP 1.x шрыфты (І і Ў ў, FontLocTable).",
+     "data_dir": "BattleTech_Data",
+     "csv_dir": "BattleTech_Data/StreamingAssets/data/localization",
+     "manifest": "BattleTech_Data/StreamingAssets/data/VersionManifest.csv",
+     "locale": "ru-RU",
+     "target": "ru",
+     "other_langs": [
+      "de",
+      "fr"
+     ],
+     "subtitles": "BattleTech_Data/StreamingAssets/Video/Subtitles",
+     "subtitle_table": "subtitles.csv",
+     "subtitle_lang": "Russian",
+     "font_assets": [
+      "resources.assets",
+      "sharedassets0.assets"
+     ],
+     "font_resS": {
+      "resources.assets": "resources.assets.resS",
+      "sharedassets0.assets": "sharedassets0.assets.resS"
+     }
+    },
+    "source_lang": "en",
+    "fontmap": {
+     "table": "RussianFontLocTable",
+     "culture": "ru-RU",
+     "pairs": [
+      [
+       "UnitedSansExt-Black SDF",
+       "Kairos Sans W1G SDF RU"
+      ],
+      [
+       "UnitedSansExt-Bold SDF",
+       "Kairos Sans W1G ExtraBold SDF RU"
+      ],
+      [
+       "UnitedSansExt-Light SDF",
+       "Kairos Sans W1G Ext SDF RU"
+      ],
+      [
+       "UnitedSansExt-Medium SDF",
+       "Kairos Sans W1G Ext Medium SDF RU"
+      ],
+      [
+       "UnitedSansReg-Black SDF",
+       "Kairos Sans W1G ExtraBold SDF RU"
+      ],
+      [
+       "UnitedSansReg-Medium SDF",
+       "Kairos Sans W1G SDF RU"
+      ],
+      [
+       "UnitedSansReg-Thin SDF",
+       "Kairos Sans W1G ExtraBold SDF RU"
+      ],
+      [
+       "UnitedSansSemiExt-Bold SDF",
+       "Kairos Sans W1G Ext Medium SDF RU"
+      ],
+      [
+       "UnitedSansSemiExt-Light SDF",
+       "Kairos Sans W1G Ext SDF RU"
+      ],
+      [
+       "UnitedSansSemiExt-Medium SDF",
+       "Kairos Sans W1G Ext SDF RU"
+      ],
+      [
+       "UnitedSansSemiExt-Thin SDF",
+       "Kairos Sans W1G Ext SDF RU"
+      ],
+      [
+       "UnitedSerifReg-Black SDF",
+       "Kairos Sans W1G ExtraBold SDF RU"
+      ]
+     ]
+    },
+    "fallback_lang": "de",
+    "subtitles": {
+     "0-opening": [
+      "АДЛЕГЛАСЦЬ У СВЕТЛАВЫХ ГАДАХ",
+      "РАТЫФІКАЦЫЯ ЗОРНАЙ ЛІГІ",
+      "УРАЧЫСТАСЦЬ У ГОНАР ІЭНА КЭМЕРАНА ЯК «ПЕРШАГА СЯРОД РОЎНЫХ»",
+      "РЫЧАРД КЭМЕРАН: 6-Ы ПЕРШЫ ЛОРД",
+      "НА КАРАНАЦЫЙНАЙ УРАЧЫСТАСЦІ АДЗНАЧЫЛІ 180-ГОДДЗЕ ЗОРНАЙ ЛІГІ",
+      "ВАЕННАЯ РЭАКЦЫЯ",
+      "КЭМЕРАН АБЯЦАЕ: «МЫ ПАСТАВІМ ПЕРЫФЕРЫЮ НА СВАЁ МЕСЦА»"
+     ],
+     "1A-prologue": [
+      "ВЫТВОРЧАСЦЬ HAREBRAINED SCHEMES",
+      "Я — Камея з Дома Арана,",
+      "вярхоўная лэдзі Аўрыганскага Краю,",
+      "СУМЕСНА З PARADOX INTERACTIVE\nвярхоўная лэдзі Аўрыганскага Краю,",
+      "СУМЕСНА З PARADOX INTERACTIVE",
+      "пратэктар Карамадзіра,\nСУМЕСНА З PARADOX INTERACTIVE",
+      "СУМЕСНА З PARADOX INTERACTIVE",
+      "і Меч Рэстаўрацыі.\nСУМЕСНА З PARADOX INTERACTIVE",
+      "і Меч Рэстаўрацыі.",
+      "Але я не герой… што б ні казалі гісторыі.",
+      "Герой ахвяраваў бы больш, а на кампрамісы ішоў бы радзей.",
+      "Герой зрабіў бы лепш.",
+      "Вы, вядома, гэта ведаеце — вы там былі.",
+      "Бацька любіў расказваць мне гісторыі пра даўнія часы,",
+      "пра Зорную Лігу.",
+      "Залаты век дабрабыту,",
+      "які падтрымлівалі вялікія мехварыёры мінуўшчыны —",
+      "апекуны нявінных,",
+      "абаронцы міру.",
+      "Я заўсёды марыла крочыць іх шляхам!",
+      "Я была занадта малой, каб разумець праўду.",
+      "Урэшце, не гераізм",
+      "і не высакародная мэта прынеслі мне трон.",
+      "А найманне найміта, дастаткова ўмелага —",
+      "магчыма, нават дастаткова бязлітаснага —",
+      "каб вырваць перамогу.",
+      "Я наняла <b>вас</b>.",
+      "Я дагэтуль не ведаю, ці біліся вы за гонар,",
+      "ці дзеля вострых адчуванняў.",
+      "Ці верылі ў маю справу,",
+      "ці проста ў мае грошы.",
+      "Але ці было гэта высакароднае сэрца ці розум найміта…",
+      "вашыя ўчынкі далі нам надзею.",
+      "Гэта робіць вас героем у вачах гісторыі.",
+      "Ці верыце вы ў гэта?",
+      "Вам вырашаць.",
+      "BATTLETECH: РЭСТАЎРАЦЫЯ"
+     ],
+     "1A-setting": [
+      "Вярхоўны лорд ТАМАЦІ АРАНА II мёртвы.",
+      "АЎРЫГАНСКІ КРАЙ стаіць на раздарожжы.",
+      "Некалі квітнеючае каралеўства акружана магутнымі суседнімі дзяржавамі і вось-вось разваліцца.",
+      "ЛОРД САНТ’ЯГА ЭСПІНОЗА, швагер нябожчыка вярхоўнага лорда,",
+      "перакананы, што інертны САВЕТ ДОМАЎ-ЗАСНАВАЛЬНІКАЎ трэба распусціць.",
+      "Ён прапануе ператварыць хатнюю гвардыю ў прызыўное войска і засяродзіць усю ўладу пад адным тронам.",
+      "Спадчынніца вярхоўнага лорда, высакародная ЛЭДЗІ КАМЕЯ АРАНА,",
+      "аднак хоча вярнуць Краю былую славу, не ператвараючы яго ў аўтарытарную дзяржаву.",
+      "Яна адмаўляецца выконваць загад свайго дзядзькі і адхіляе яго настойлівую просьбу яшчэ раз абмеркаваць прапанову.",
+      "У дзень яе ўзыходжання на трон",
+      "верны капітан гвардыі лэдзі Арана РАДЖУ «МАСТЫФ» МАНТГОМЕРЫ робіць неабходныя падрыхтоўкі,",
+      "каб бяспечна суправадзіць яе на каранацыйную ўрачыстасць у ГОРАД КОРДЫЯ…"
+     ],
+     "1B-betrayal": [
+      "Я памятаю Аўрыганскі Край ранейшых часоў —",
+      "часы Вялікай экспансіі.",
+      "Тады я быў яшчэ хлапчуком.",
+      "З гонарам мы рушылі наперад,",
+      "нясучы святло нашай Кааліцыі шматлікім сістэмам.",
+      "І дзеля чаго?",
+      "Каб глядзець, як наша вялікае каралеўства павольна заняпадае?",
+      "Год за годам Савет вядзе пасяджэнні —",
+      "пакуль наша эканоміка хістаецца,",
+      "а ваўкі выюць ля кожных дзвярэй.",
+      "Пакуль прагныя суседзі плятуць супраць нас змовы!",
+      "Што ж, я кажу: хай ідзе. Не — яшчэ далей.",
+      "Мы сабраліся тут, бо калі лэдзі Арана не дзейнічае,",
+      "дзейнічаць мусіць <b>хтосьці</b>.",
+      "Я ведаю, пра што вас прашу.",
+      "Вы сустрэнеце былых таварышаў,",
+      "а можа, і блізкіх людзей на полі бою.",
+      "Я сам бяру зброю супраць сваёй пляменніцы.",
+      "Але памятайце:",
+      "сёння мы прыносім ахвяры,",
+      "каб заўтра вярнуць нашаму каралеўству",
+      "належную яму славу.",
+      "Належную яму моц!",
+      "І калі вы сёння загінеце —",
+      "ведайце, што вы загінулі",
+      "як сапраўдныя героі Краю!",
+      "Па баявых пастах!",
+      "За Дырэктарат!"
+     ],
+     "1C-coup": [
+      "КАМЕЯ АРАНА МЁРТВАЯ",
+      "ЗРЫНУТАЯ АРЫСТАКРАТКА ЗАГІНУЛА ПАДЧАС УЦЁКАЎ"
+     ],
+     "4A-mastiff": [
+      "Калі нашы войскі яго знайшлі, было ўжо позна.",
+      "Прабач, Камея.",
+      "Ён быў тут",
+      "увесь гэты час.",
+      "Раджу…"
+     ],
+     "4B-revolution": [
+      "Жыхары Аўрыганскага Краю!",
+      "Я — Камея Арана,",
+      "і я вас падвяла.",
+      "Тры доўгія гады",
+      "дырэктар Эспіноза трымаў у турмах,",
+      "марыў голадам",
+      "і забіваў нашых людзей.",
+      "А дзе была я?",
+      "Хавалася ў палацы",
+      "за светлавыя гады адсюль.",
+      "Здабывала падтрымку.",
+      "<b>Планавала</b>.",
+      "Пакуль тайная паліцыя Дырэктарата",
+      "настройвала суседзяў адзін супраць аднаго,",
+      "прымушала вашых блізкіх знікаць,",
+      "забірала вашых дзяцей у войска.",
+      "Мяне тут не было.",
+      "Я не ведала.",
+      "Злачынствы, сведкай якіх я стала тут сёння,",
+      "нельга дараваць.",
+      "Дырэктар Эспіноза, без сумневу, лічыць,",
+      "што мэта апраўдвае сродкі.",
+      "Што Аўрыганскі Край стаў «моцным».",
+      "Што ж, я кажу: моц, пабудаваная на страху, крохкая.",
+      "Дырэктарат — папяровы тыгр,",
+      "і сёння я абвяшчаю Рэстаўрацыю,",
+      "каб сабраць <b>сапраўдную</b> моц нашага народа —",
+      "Нашу стойкасць",
+      "і нашу свабоду.",
+      "Хай Уэлдры стане заклікам да зброі —",
+      "далучайцеся да нас,",
+      "і разам мы вызвалім Дамы-заснавальнікі",
+      "і вернем Карамадзір.",
+      "Не таму, што гэта маё спадчыннае права.",
+      "А таму, што злачынствы Дырэктарата супраць вас,",
+      "аўрыганскага народа,",
+      "больш не застануцца без адказу!",
+      "Вось за што я змагаюся —",
+      "і я клянуся змагацца за вашу свабоду",
+      "да апошняга ўздыху!"
+     ],
+     "6A-ambush": [
+      "Увага, сілы Рэстаўрацыі Арана!",
+      "Гэта камандор Сэмюэл Остэргаард з флоту Канкардата.",
+      "Вас акружае батальён",
+      "самых узнагароджаных мехварыёраў Таўрыянскага Канкардата.",
+      "Ад імя нашых саюзнікаў з Аўрыганскага Дырэктарата",
+      "патрабую неадкладнай і безумоўнай капітуляцыі.",
+      "Але я ведаю, што ты не складзеш зброю, лэдзі Арана.",
+      "Ты — Меч Рэстаўрацыі —",
+      "табе трэба падтрымліваць сваю рэпутацыю.",
+      "І гэта добра.",
+      "Я б не хацеў інакш.",
+      "Я з задавальненнем пафарбую лёд чырвоным",
+      "тваёй крывёю."
+     ],
+     "6B-armory": [
+      "Яшчэ не ўсё скончана, лэдзі Арана.",
+      "Я цябе знайду…",
+      "і за майго сына адпомсцяць.",
+      "Маліся, каб жаўнеры твайго дзядзькі дабраліся да цябе раней за мяне."
+     ],
+     "6C-ruin": [
+      "…І я абяцаю вам, што нашы войскі",
+      "трымаюць трывалую перавагу",
+      "над гэтай фальшывай «Рэстаўрацыяй» —",
+      "часткова дзякуючы падтрымцы нашых новых саюзнікаў",
+      "з Таўрыянскага Канкардата.",
+      "Вось толькі сёння гэтыя саюзнікі —",
+      "на чале з адважным камандором Сэмюэлам Остэргаардам —",
+      "вызвалілі маю ўласную дачку Вікторыю",
+      "з палону бунтаўнікоў.",
+      "І хоць бой быў цяжкі,",
+      "нашы новыя сябры перамаглі",
+      "дзякуючы сваёй мужнасці",
+      "і праведнасці сваёй справы.",
+      "Хутка мы скончым гэтую вайну.",
+      "І тады мы зноў звернем увагу",
+      "на развіццё нашай прамысловасці —",
+      "і паляпшэнне жыцця нашых людзей.",
+      "Хай жыве Таўрыянскі Канкардат,",
+      "і хай жыве Аўрыганскі Дырэктарат!"
+     ],
+     "7-hostage": [
+      "Трэба было слухаць свайго дзядзьку, лэдзі Арана.",
+      "У нас з табой засталіся незавершаныя справы.",
+      "На Iberia па-ранейшаму поўны камплект баявых мехаў,",
+      "а таксама дастаткова агнявой моцы, каб зраўняць з зямлёй горад.",
+      "І ты ведаеш, што адводзіць войскі ўжо позна.",
+      "Калі я дабяруся да Карамадзіра, я патаплю тваю Рэстаўрацыю ў моры агню.",
+      "Кожны сабака ў колерах Арана здохне.",
+      "Ты забрала ў мяне сына, Камея.",
+      "Мая надзея на будучыню памерла разам з ім.",
+      "Цяпер я заб’ю тваю надзею."
+     ],
+     "9-finale": [
+      "Я пачала гэтую Рэстаўрацыю, бо ў мяне ўкралі спадчыннае права…",
+      "і я хацела яго вярнуць.",
+      "Не дзеля людзей Краю,",
+      "а таму, што яно было <b>маім.</b>",
+      "Я хацела вайны, і прычыны былі зусім няправільныя.",
+      "Але на Уэлдры",
+      "я абмяняла гэтую наіўнасць на высакародную мэту.",
+      "Убачыўшы пакуты свайго народа ўласнымі вачыма…",
+      "я зразумела, <b>чаму</b> павінна змагацца.",
+      "На Артру я спазнала пакору.",
+      "Аслепленая праведнасцю,",
+      "я безразважна імкнулася да ўлады…",
+      "і мы ледзь не прайгралі вайну.",
+      "На Гулдры",
+      "я навучылася загартоўваць сэрца.",
+      "Я абрала неабходнасць, а не сумленне.",
+      "Выбар… які ледзь не зламаў мяне.",
+      "Нарэшце, на Карамадзіры, свеце майго нараджэння,",
+      "я знайшла рашучасць —",
+      "і, стоячы над зламаным целам сваёй стрыечнай сястры…",
+      "перамогу.",
+      "Толькі праз гэтыя ўрокі, аплачаныя крывёю,",
+      "я стала кіраўніцай, годнай тытула.",
+      "Вярхоўная лэдзі, гатовая заняць Трон Баклана.",
+      "Пратэктар Карамадзіра.",
+      "Меч Рэстаўрацыі.",
+      "Але мяне дагэтуль мучыць пытанне:",
+      "ці герой я?",
+      "Ці не занадта многае я ахвяравала на алтар перамогі?",
+      "Ці больш важаць мае перамогі, чым мае памылкі?",
+      "Вайна — гэта сутыкненне сумлення і неабходнасці,",
+      "акіян хаосу і крывавых кампрамісаў.",
+      "Вайна фармуе гісторыю,",
+      "а гісторыя выбірае сваіх герояў.",
+      "Што да вас, найміт…",
+      "<b>Вы</b> зрабілі вызваленне Аўрыганскага Краю рэальнасцю.",
+      "Кожнае выпрабаванне, з якім я сутыкалася, стала б для мяне апошнім",
+      "без вашага майстэрства на полі бою.",
+      "Я дагэтуль не ведаю, ці біліся вы за гонар,",
+      "ці дзеля вострых адчуванняў.",
+      "Ці верылі ў маю справу, ці проста ў мае грошы.",
+      "Але ці было гэта высакароднае сэрца ці розум найміта…",
+      "вашыя ўчынкі далі нам надзею.",
+      "Гэта робіць вас героем у вачах гісторыі.",
+      "І ведаеце што?",
+      "Не мае значэння, ці верыце ў гэта <b>вы</b>.",
+      "Бо іншыя вераць,",
+      "як я верыла ў герояў з бацькавых гісторый.",
+      "Урэшце,",
+      "калі нас не стане…",
+      "застануцца гісторыі."
+     ]
+    }
+   },
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/637090/header.jpg?t=1726497883"
+  },
+  "control-resonant": {
+   "name": "Control Resonant",
+   "stores": {
+    "steam": 3669870
+   },
+   "engine": "northlight",
+   "payload_schema": 1,
+   "version": "0.9",
+   "date": "2026-12-12",
+   "changes": "Адаптацыя да патча 1.5: фотарэжым, сюжэтны рэжым і іншыя новыя радкі.",
+   "contents": "Тэкставы пераклад Control Resonant (24575 замен).",
+   "steam_buildid": "27132321",
+   "exe": "CONTROLResonant.exe",
+   "language_name": "Русский",
+   "replaces": "Русский",
+   "credits": "Нейрапераклад: Claude Opus 5.5 (Anthropic) і GPT Sol 6.1 (OpenAI). Кіраўнік праекта: Дзед Агей (https://t.me/Dzed_Ahey).",
+   "page": "https://github.com/stopthatnoise/belloc/releases/tag/control-resonant-v0.9",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/dea88cff595dbbf2bf6eb2a306dca9b80c6871ee/header_alt_assets_0.jpg?t=1796909401",
+   "package": {
+    "url": "https://github.com/stopthatnoise/belloc/releases/download/control-resonant-v0.9/control-resonant-0.9.zip",
+    "sha256": "d5cd87c25a4befe6a9c950b8379cd6730c47138301827c1b6627cba0d5ed9b30",
+    "size": 1301026
+   },
+   "probe": {
+    "schema": 1,
+    "engine": "northlight",
+    "game_id": "control-resonant",
+    "game": "Control Resonant",
+    "steam_appid": 3669870,
+    "steam_buildid": "27132321",
+    "version": "0.9",
+    "northlight": {
+     "dir": "data_pack2/pc",
+     "target": "ru",
+     "source": "en",
+     "keep_source_keys": [
+      "CHOICE_02f1c973-20f3-4d86-9a5f-108da034e571",
+      "CHOICE_03ccb9e9-1e4a-4fd2-a52e-4d94d3d67301",
+      "CHOICE_0e3c4b52-7ec7-47d4-9d37-850ab8c291f1",
+      "CHOICE_0eb105fe-7773-4805-bddc-d502e478db53",
+      "CHOICE_10845056-64cd-4398-86c1-3ae4a54d2afe",
+      "CHOICE_14102d11-8257-4e26-89ec-59a05ddc602a",
+      "CHOICE_238d7103-158c-496d-a841-2675f4fe07b3",
+      "CHOICE_2c7d6827-5282-44fb-b7ef-c0a05c479a53",
+      "CHOICE_391db5e4-21b6-4986-b06d-28f758e42d3d",
+      "CHOICE_3e2772db-dcfc-463e-8d54-cf906d9df924",
+      "CHOICE_41b74ef9-aaf9-4d3b-8f43-a77a69a119ec",
+      "CHOICE_4b307c2e-b0dd-426f-920e-a5c39129f7ec",
+      "CHOICE_4e6e769c-5f2c-4a4a-b787-31f5770a9f57",
+      "CHOICE_6592ec2c-8af9-499d-b88b-17836717295e",
+      "CHOICE_707085fe-d2a5-4e2e-bf75-aa4b33b1d6eb",
+      "CHOICE_72ff8724-760f-45d5-9434-be6369606cdf",
+      "CHOICE_75f3a71f-7b26-4b9e-af68-3b0b86178063",
+      "CHOICE_847371d1-b97b-4cb3-8790-e38094169ec1",
+      "CHOICE_86082f3b-1999-4e6d-8541-3eec48d6d738",
+      "CHOICE_87033cca-2290-40ba-bad7-e7c18cc94c1b",
+      "CHOICE_8d0d3e69-6824-4d5f-880a-8acc4198e060",
+      "CHOICE_9d24d659-aecd-4809-beba-8108566c40b2",
+      "CHOICE_aabd5a7d-ed5d-4a92-b49b-bc72dde7c62c",
+      "CHOICE_cdd11234-2482-4a8e-8207-bbde0447dacf",
+      "CHOICE_d48211ff-53da-401c-94aa-50bb803a0f5d",
+      "CHOICE_e8bfa407-864e-40f0-9f94-5d088a837c6b",
+      "CHOICE_f0fc115b-ce01-4ae4-9860-ffe2c971fb11",
+      "CHOICE_f4766ba5-849c-47a1-8935-ab0d0199387d",
+      "CHOICE_fc76c841-e260-47f5-ad8f-275b0a7bcfaa",
+      "JRPG_LEVEL_LOGIC_DAY_1_LINE_4",
+      "JRPG_LEVEL_LOGIC_DAY_1_LINE_22",
+      "JRPG_LEVEL_LOGIC_DAY_1_LINE_67",
+      "JRPG_LEVEL_LOGIC_DAY_1_LINE_220",
+      "JRPG_LEVEL_LOGIC_DAY_1_LINE_239",
+      "JRPG_LEVEL_LOGIC_DAY_1_LINE_263",
+      "JRPG_LEVEL_LOGIC_DAY_1_LINE_319",
+      "JRPG_LEVEL_LOGIC_DAY_14_LINE_52",
+      "JRPG_LEVEL_LOGIC_DAY_14_LINE_99",
+      "JRPG_LEVEL_LOGIC_DAY_14_LINE_144",
+      "JRPG_LEVEL_LOGIC_DAY_14_LINE_148",
+      "JRPG_LEVEL_LOGIC_DAY_14_LINE_164",
+      "JRPG_LEVEL_LOGIC_DAY_14_LINE_183",
+      "JRPG_LEVEL_LOGIC_DAY_14_LINE_201",
+      "JRPG_LEVEL_LOGIC_DAY_14_LINE_257",
+      "JRPG_LEVEL_LOGIC_DAY_15_LINE_24",
+      "JRPG_LEVEL_LOGIC_DAY_15_LINE_50",
+      "JRPG_LEVEL_LOGIC_DAY_15_LINE_89",
+      "JRPG_LEVEL_LOGIC_DAY_15_LINE_93",
+      "JRPG_LEVEL_LOGIC_DAY_15_LINE_101",
+      "JRPG_LEVEL_LOGIC_DAY_15_LINE_109",
+      "JRPG_LEVEL_LOGIC_DAY_15_B_LINE_76",
+      "JRPG_LEVEL_LOGIC_DAY_15_B_LINE_81",
+      "JRPG_LEVEL_LOGIC_DAY_15_B_LINE_111",
+      "JRPG_LEVEL_LOGIC_DAY_15_B_LINE_128",
+      "JRPG_LEVEL_LOGIC_DAY_15_B_LINE_167",
+      "DATE_TIME_HOUR_AM",
+      "DATE_TIME_HOUR_PM",
+      "MENU_CHALLENGE_FOOTER",
+      "MENU_GAMERTAG",
+      "MENU_OPTIONS_CONTROLLER_ICONS_SCE",
+      "MENU_OPTIONS_FG_2X",
+      "MENU_OPTIONS_FG_3X",
+      "MENU_OPTIONS_FG_4X",
+      "MENU_OPTIONS_FG_5X",
+      "MENU_OPTIONS_FG_6X",
+      "MENU_OPTIONS_SUBMENU_HUD",
+      "MENU_OPTIONS_VSYNC",
+      "MENU_OPTIONS_X2",
+      "MENU_OPTIONS_X4",
+      "GPU_FEATURE_SHADER_MODEL_65",
+      "GPU_FEATURE_TYPEDUAVLOAD"
+     ]
+    }
    }
+  },
+  "expedition-33": {
+   "name": "Clair Obscur: Expedition 33",
+   "stores": {
+    "steam": 1903340
+   },
+   "engine": "unreal-locres",
+   "payload_schema": 1,
+   "version": "0.9",
+   "date": "2026-12-04",
+   "changes": "Першы выпуск: увесь тэкст гульні — 14 066 радкоў. Агучка застаецца англійскай.",
+   "contents": "Перакладзены ўвесь тэкст гульні: дыялогі, кат-сцэны, дзённікі, навыкі, прадметы, інтэрфейс (усяго радкоў: 14066). Агучка застаецца англійскай.",
+   "steam_buildid": "23765773",
+   "exe": "Expedition33_Steam.exe",
+   "language_name": "Русский",
+   "replaces": "Русский",
+   "credits": "Нейрапераклад: мадэль Claude (Anthropic). Кіраўнік праекта: Віталь Аляхновіч.",
+   "page": "https://github.com/stopthatnoise/belloc/releases/tag/expedition-33-v0.9",
+   "package": {
+    "url": "https://github.com/stopthatnoise/belloc/releases/download/expedition-33-v0.9/expedition-33-0.9.zip",
+    "sha256": "851dabd070fdcd0bafa17b5145ab51e5fc49f0ad4e9f7303c7008af5f1504d15",
+    "size": 340063
+   },
+   "probe": {
+    "schema": 1,
+    "engine": "unreal-locres",
+    "game_id": "expedition-33",
+    "game": "Clair Obscur: Expedition 33",
+    "steam_appid": 1903340,
+    "steam_buildid": "23765773",
+    "version": "0.9",
+    "unreal": {
+     "pak": "Sandfall/Content/Paks/pakchunk0-Windows.pak",
+     "locres": "Sandfall/Content/Localization/Game/{lang}/Game.locres",
+     "langs": {
+      "en": "en-US",
+      "ru": "ru",
+      "uk": "uk"
+     },
+     "target": "ru",
+     "mod": "Sandfall/Content/Paks/~mods/Belarusian_P.pak"
+    },
+    "source_lang": "en"
+   },
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/be3305b02d4db0dffa3458537118423bf2792d7e/header.jpg?t=1794930905"
+  },
+  "frostpunk": {
+   "name": "Frostpunk",
+   "stores": {
+    "steam": 323190
+   },
+   "engine": "liquid",
+   "payload_schema": 1,
+   "version": "0.9.1",
+   "date": "2026-12-10",
+   "changes": "Праўкі па здымках з гульні: казанне, «дн.», кнопка «Спыніць», карацейшыя назвы тэхналогій, формы дзеясловаў.",
+   "contents": "Перакладзены ўвесь тэкст гульні і DLC: сцэнарыі, законы і падзеі, будынкі, рэплікі жыхароў, інтэрфейс, меню, субтытры (усяго радкоў: 22744). Па-англійску застаюцца спіс аўтараў у тытрах і надпісы, намаляваныя на тэкстурах. У гульні пераклад правераны выбарачна — пішыце, калі нешта не так.",
+   "steam_buildid": "20303936",
+   "exe": "Frostpunk.exe",
+   "language_name": "Беларуская",
+   "replaces": null,
+   "credits": "Нейрапераклад: мадэль Claude (Anthropic). Кіраўнік праекта: Віталь Аляхновіч.",
+   "page": "https://github.com/stopthatnoise/belloc/releases/tag/frostpunk-v0.9.1",
+   "package": {
+    "url": "https://github.com/stopthatnoise/belloc/releases/download/frostpunk-v0.9.1/frostpunk-0.9.1.zip",
+    "sha256": "d0c2908238a6da0747770c84e907b39596318160d290b5e1907b1764f2dc7b85",
+    "size": 752202
+   },
+   "probe": {
+    "schema": 1,
+    "engine": "liquid",
+    "game_id": "frostpunk",
+    "game": "Frostpunk",
+    "steam_appid": 323190,
+    "steam_buildid": "20303936",
+    "version": "0.9.1",
+    "liquid": {
+     "pack": "localizations",
+     "common": "common",
+     "source": "english",
+     "slot": {
+      "lang": "Portuguese",
+      "native": "Беларуская",
+      "name_key": "UI/Menu/Settings/LanguageNames/Portuguese",
+      "fonts_like": "Russian"
+     },
+     "letters": {
+      "І": "I",
+      "і": "i",
+      "Ў": "Ŭ",
+      "ў": "ŭ",
+      "’": "'"
+     },
+     "fonts": [
+      "fonts/_system.ttf.binfont",
+      "fonts/baron.otf.binfont",
+      "fonts/opensans-regular.ttf.binfont",
+      "fonts/playfair.ttf.binfont",
+      "fonts/playfairbold.ttf.binfont",
+      "fonts/playfairregular.ttf.binfont",
+      "fonts/robotoslab-regular.ttf.binfont",
+      "fonts/robotoslab-bold.ttf.binfont",
+      "fonts/notosanscjksc-medium.otf.binfont"
+     ],
+     "glyphs": {
+      "ŭ": "уй",
+      "Ŭ": "УЙ"
+     },
+     "spare": "þÞðÐŴŵŶŷĦħŊŋŦŧĸĿŀŉĲĳĈĉĜĝĤĥĴĵŜŝ"
+    },
+    "source_lang": "en"
+   },
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/abcd2bf3c275092d637d7dd98e0061dbdd2fd2da/header.jpg?t=1796730944"
   },
   "indiana-jones-great-circle": {
    "name": "Indiana Jones and the Great Circle",
@@ -68,6 +660,7 @@
    "exe": "TheGreatCircle.exe",
    "language_name": "Беларуская",
    "replaces": "Русский",
+   "credits": "Нейрапераклад: мадэль Claude (Anthropic). Кіраўнік праекта: Віталь Аляхновіч.",
    "page": "https://github.com/stopthatnoise/belloc/releases/tag/indiana-jones-great-circle-v0.9.1",
    "package": {
     "url": "https://github.com/stopthatnoise/belloc/releases/download/indiana-jones-great-circle-v0.9.1/indiana-jones-great-circle-0.9.1.zip",
@@ -98,7 +691,8 @@
      ]
     },
     "source_lang": "en"
-   }
+   },
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2677660/151ae5a881f05ef630defef85d99b38146b7055c/header.jpg?t=1778168392"
   },
   "pony-island": {
    "name": "Pony Island",
@@ -115,6 +709,7 @@
    "exe": "PonyIsland.exe",
    "language_name": "Беларуская",
    "replaces": "Русский",
+   "credits": "Нейрапераклад: мадэль Claude (Anthropic). Кіраўнік праекта: Віталь Аляхновіч.",
    "page": "https://github.com/stopthatnoise/belloc/releases/tag/pony-island-v1.0",
    "package": {
     "url": "https://github.com/stopthatnoise/belloc/releases/download/pony-island-v1.0/pony-island-1.0.zip",
@@ -216,7 +811,8 @@
      }
     },
     "source_lang": "en"
-   }
+   },
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/405640/header.jpg?t=1791477267"
   },
   "probably-stolen": {
    "name": "Probably Stolen",
@@ -233,6 +829,7 @@
    "exe": "Probably Stolen.exe",
    "language_name": "Russian",
    "replaces": "Russian",
+   "credits": "Нейрапераклад: мадэль Claude (Anthropic). Кіраўнік праекта: Віталь Аляхновіч.",
    "page": "https://github.com/stopthatnoise/belloc/releases/tag/probably-stolen-v0.9",
    "package": {
     "url": "https://github.com/stopthatnoise/belloc/releases/download/probably-stolen-v0.9/probably-stolen-0.9.zip",
@@ -253,7 +850,8 @@
     "data_dir": "Probably Stolen_Data",
     "font_assets": [],
     "crc_catalog": "Probably Stolen_Data/StreamingAssets/aa/catalog.json"
-   }
+   },
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348910/8e4007011f88fe325fc27b05f676420682c8c6fd/header_alt_assets_3.jpg?t=1796994197"
   },
   "silver-pines": {
    "name": "Silver Pines",
@@ -262,19 +860,20 @@
    },
    "engine": "unity-localization",
    "payload_schema": 1,
-   "version": "1.1",
-   "date": "2026-11-02",
-   "changes": "Рэдактура дыялогаў; літары І і Ў на экранах вынікаў і «Новай гульні+».",
-   "contents": "Перакладзена ўсё, што ёсць у моўных табліцах гульні: дыялогі, нататкі, прадметы, меню, падказкі (усяго радкоў: 3462). Надпісы, намаляваныя на тэкстурах (шыльды, коміксы), застаюцца англійскімі.",
-   "steam_buildid": "25964535",
+   "version": "1.2",
+   "date": "2026-12-04",
+   "changes": "Пераклад пад новую версію гульні: новыя радкі (у тым ліку налада хуткага меню), абноўленыя нататкі.",
+   "contents": "Перакладзена ўсё, што ёсць у моўных табліцах гульні: дыялогі, нататкі, прадметы, меню, падказкі (усяго радкоў: 3463). Надпісы, намаляваныя на тэкстурах (шыльды, коміксы), застаюцца англійскімі.",
+   "steam_buildid": "26489514",
    "exe": "Carpenter.exe",
    "language_name": "Беларуская",
    "replaces": "Русский",
-   "page": "https://github.com/stopthatnoise/belloc/releases/tag/silver-pines-v1.1",
+   "credits": "Нейрапераклад: мадэль Claude (Anthropic). Кіраўнік праекта: Віталь Аляхновіч.",
+   "page": "https://github.com/stopthatnoise/belloc/releases/tag/silver-pines-v1.2",
    "package": {
-    "url": "https://github.com/stopthatnoise/belloc/releases/download/silver-pines-v1.1/silver-pines-1.1.zip",
-    "sha256": "4f2c5982d5eaf909e18e377ca5d03972af1af1f2ece031ba1f308f005c6a4f99",
-    "size": 98820
+    "url": "https://github.com/stopthatnoise/belloc/releases/download/silver-pines-v1.2/silver-pines-1.2.zip",
+    "sha256": "541d1c479832ab137d8f0500c67a4fe54a1db671930a286098ec29bdc28bd2a7",
+    "size": 98827
    },
    "probe": {
     "schema": 1,
@@ -282,8 +881,8 @@
     "game_id": "silver-pines",
     "game": "Silver Pines",
     "steam_appid": 2333000,
-    "steam_buildid": "25964535",
-    "version": "1.1",
+    "steam_buildid": "26489514",
+    "version": "1.2",
     "bundles_dir": "Carpenter_Data/StreamingAssets/aa/StandaloneWindows64",
     "locale": "ru",
     "font_bundles": [
@@ -293,9 +892,11 @@
     "data_dir": "Carpenter_Data",
     "font_assets": [
      "resources.assets"
-    ]
-   }
+    ],
+    "crc_catalog": null
+   },
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2333000/2ce661be5b6e60b8fcc92ecdf3f9dc2dca2a9037/header.jpg?t=1793974979"
   }
  },
- "updated": "2026-11-11"
+ "updated": "2026-12-12"
 }

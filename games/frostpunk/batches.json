@@ -1,0 +1,369 @@
+{
+ "_about": "Пачкі Frostpunk. Хваля 0 — проба стылю (~300 радкоў з розных пластоў, выпадковы зрэз). Хваля 1 — інтэрфейс і назвы: тэрміны, будынкі, законы, тэхналогіі. Хваля 2 — апісанні сістэм гульні (templates, падказкі, рэжымы). Хваля 3 — сюжэт: рашэнні і падзеі, паведамленні, карта, рэплікі жыхароў. Радок бярэ ПЕРШАЯ пачка ў парадку файла; маршрутызацыя па ключы гульні — праз `note` (ctx). messages і oneliners (па 14–15 тыс. слоў) падзелены на тры пачкі кожная (2026-12-04); групы рашэнняў (dl-*) — па службовых папках сцэнарыяў у ключы.",
+ "_repeats": [
+  {
+   "tables": "^(?:generated/(?:dilemmas|templates|messages|quests|cinematics|worldmap|modifiers|endlessmode|scenarios)|oneliners/)",
+   "by": [
+    "en"
+   ]
+  }
+ ],
+ "probe": {
+  "wave": 0,
+  "title": "Проба стылю",
+  "rows": [
+   {
+    "table": "ui/menu",
+    "order": "hash",
+    "slice": [
+     0,
+     40
+    ]
+   },
+   {
+    "table": "generated/society",
+    "order": "hash",
+    "slice": [
+     0,
+     60
+    ]
+   },
+   {
+    "table": "oneliners/morningoneliners",
+    "order": "hash",
+    "slice": [
+     0,
+     50
+    ]
+   },
+   {
+    "table": "generated/messages",
+    "order": "hash",
+    "slice": [
+     0,
+     50
+    ]
+   },
+   {
+    "table": "generated/dilemmas",
+    "order": "hash",
+    "slice": [
+     0,
+     100
+    ]
+   }
+  ]
+ },
+ "ui-menu": {
+  "wave": 1,
+  "title": "Меню, налады, дробныя панэлі",
+  "rows": [
+   {
+    "tables": "^ui/(?!selectionpanel$|otherpanels$|tooltips$|worldmapselectionpanel$|introsubtitles$)"
+   }
+  ]
+ },
+ "ui-panels": {
+  "wave": 1,
+  "title": "Панэлі будынкаў і горада, падказкі",
+  "rows": [
+   {
+    "tables": "^ui/(?:selectionpanel|otherpanels|tooltips|worldmapselectionpanel)$"
+   }
+  ]
+ },
+ "city": {
+  "wave": 1,
+  "title": "Будынкі, тэхналогіі, рэсурсы, жыхары, памылкі",
+  "rows": [
+   {
+    "tables": "^(?:buildings|technologies|resources|population|errors|environment|general|interaction|events|streets|blueprints|configcommon|gameendings|quests|expeditions|tutorial|upgrades|dilemmas)$"
+   }
+  ]
+ },
+ "laws": {
+  "wave": 1,
+  "title": "Кніга законаў",
+  "rows": [
+   {
+    "table": "generated/society"
+   }
+  ]
+ },
+ "tech": {
+  "wave": 1,
+  "title": "Дрэва тэхналогій, здольнасці, мадыфікатары",
+  "rows": [
+   {
+    "tables": "^generated/(?:technologies|abilities|modifiers)$"
+   }
+  ]
+ },
+ "tpl-buildings": {
+  "wave": 2,
+  "title": "Шаблоны будынкаў і рэсурсаў",
+  "rows": [
+   {
+    "table": "generated/templates",
+    "note": "^ctx: Generated/Templates/(?!GameEntities/WorldMap/)"
+   }
+  ]
+ },
+ "systems": {
+  "wave": 2,
+  "title": "Сістэмы гульні: патрэбы, статыстыка, падказкі, рэжымы, сцэнарыі",
+  "rows": [
+   {
+    "tables": "^generated/(?!dilemmas$|templates$|messages$|worldmap$|quests$|cinematics$|diary$|society$|technologies$|abilities$|modifiers$)"
+   }
+  ]
+ },
+ "worldmap-1": {
+  "wave": 3,
+  "title": "Марозныя землі: месцы экспедыцый (1)",
+  "rows": [
+   {
+    "table": "generated/templates",
+    "note": "^ctx: Generated/Templates/GameEntities/WorldMap/ExpeditionSites/[BbRr]"
+   }
+  ]
+ },
+ "worldmap-2": {
+  "wave": 3,
+  "title": "Марозныя землі: месцы экспедыцый (2)",
+  "rows": [
+   {
+    "table": "generated/templates",
+    "note": "^ctx: Generated/Templates/GameEntities/WorldMap/ExpeditionSites/"
+   }
+  ]
+ },
+ "messages-builders": {
+  "wave": 3,
+  "title": "Паведамленні: «Апошняя восень», «Падзенне Вінтэрхоўма», «На краі»",
+  "rows": [
+   {
+    "table": "generated/messages",
+    "note": "^ctx: Generated/MessagesConfig/Messages/(?:Builders|Abilities/|Consequences/|Reconquest/|Winterhome Scenario/)"
+   }
+  ]
+ },
+ "messages-main": {
+  "wave": 3,
+  "title": "Паведамленні: галоўны сюжэт, сцэнарыі, агульныя",
+  "rows": [
+   {
+    "table": "generated/messages",
+    "note": "^ctx: Generated/MessagesConfig/Messages/(?!Tutorial/)"
+   }
+  ]
+ },
+ "messages": {
+  "wave": 3,
+  "title": "Навучанне",
+  "rows": [
+   {
+    "tables": "^(?:generated/messages|messages)$"
+   }
+  ]
+ },
+ "quests": {
+  "wave": 3,
+  "title": "Заданні, ролікі, дзённік, уступ",
+  "rows": [
+   {
+    "tables": "^(?:generated/(?:quests|cinematics|diary)|ui/introsubtitles)$"
+   }
+  ]
+ },
+ "oneliners-morning": {
+  "wave": 3,
+  "title": "Рэплікі: ранішнія і на законы",
+  "rows": [
+   {
+    "tables": "^oneliners/(?:morningoneliners|winterhomemorningoneliners|sociotechreactions)$"
+   }
+  ]
+ },
+ "oneliners-scenarios": {
+  "wave": 3,
+  "title": "Рэплікі: сцэнарыі",
+  "rows": [
+   {
+    "tables": "^oneliners/(?:scenariobuilders|scenarioreconquest|scenariotechheaven|scenariorefugees|winterhomescenario)$"
+   }
+  ]
+ },
+ "oneliners": {
+  "wave": 3,
+  "title": "Рэплікі: астатнія",
+  "rows": [
+   {
+    "tables": "^oneliners/"
+   }
+  ]
+ },
+ "credits": {
+  "wave": 3,
+  "title": "Тытры і каментарыі",
+  "rows": [
+   {
+    "tables": "^(?:credits|devcommentary)$"
+   }
+  ]
+ },
+ "dl-builders-1": {
+  "wave": 3,
+  "title": "Будаўнікі: сцэнарый",
+  "rows": [
+   {
+    "table": "generated/dilemmas",
+    "note": "^ctx: Generated/DilemmasConfig/Dilemmas/Builders Scenario/"
+   }
+  ]
+ },
+ "dl-builders-2": {
+  "wave": 3,
+  "title": "Будаўнікі: наступствы",
+  "rows": [
+   {
+    "table": "generated/dilemmas",
+    "note": "^ctx: Generated/DilemmasConfig/Dilemmas/Builders Consequences/"
+   }
+  ]
+ },
+ "dl-builders-3": {
+  "wave": 3,
+  "title": "Будаўнікі: астатняе",
+  "rows": [
+   {
+    "table": "generated/dilemmas",
+    "note": "^ctx: Generated/DilemmasConfig/Dilemmas/Builders"
+   }
+  ]
+ },
+ "dl-reconquest-1": {
+  "wave": 3,
+  "title": "На краі: дыпламатыя",
+  "rows": [
+   {
+    "table": "generated/dilemmas",
+    "note": "^ctx: Generated/DilemmasConfig/Dilemmas/Reconquest Scenario - Diplomacy/"
+   }
+  ]
+ },
+ "dl-reconquest-2": {
+  "wave": 3,
+  "title": "На краі: сцэнарый і Марозныя землі",
+  "rows": [
+   {
+    "table": "generated/dilemmas",
+    "note": "^ctx: Generated/DilemmasConfig/Dilemmas/Reconquest Scenario/"
+   },
+   {
+    "table": "generated/dilemmas",
+    "note": "^ctx: Generated/DilemmasConfig/Dilemmas/Reconquest Frostland/"
+   }
+  ]
+ },
+ "dl-reconquest-3": {
+  "wave": 3,
+  "title": "На краі: бясконцы рэжым",
+  "rows": [
+   {
+    "table": "generated/dilemmas",
+    "note": "^ctx: Generated/DilemmasConfig/Dilemmas/Reconquest"
+   }
+  ]
+ },
+ "dl-refugees": {
+  "wave": 3,
+  "title": "Уцекачы",
+  "rows": [
+   {
+    "table": "generated/dilemmas",
+    "note": "^ctx: Generated/DilemmasConfig/Dilemmas/Refugees"
+   }
+  ]
+ },
+ "dl-winterhome": {
+  "wave": 3,
+  "title": "Падзенне Вінтэрхоўма",
+  "rows": [
+   {
+    "table": "generated/dilemmas",
+    "note": "^ctx: Generated/DilemmasConfig/Dilemmas/Winterhome"
+   }
+  ]
+ },
+ "dl-frostland": {
+  "wave": 3,
+  "title": "Марозныя землі: агульныя падзеі",
+  "rows": [
+   {
+    "table": "generated/dilemmas",
+    "note": "^ctx: Generated/DilemmasConfig/Dilemmas/Frostland"
+   },
+   {
+    "table": "generated/dilemmas",
+    "note": "^ctx: Generated/DilemmasConfig/Dilemmas/Generic Frostland/"
+   }
+  ]
+ },
+ "dl-custom": {
+  "wave": 3,
+  "title": "Свой сцэнарый і лонданцы",
+  "rows": [
+   {
+    "table": "generated/dilemmas",
+    "note": "^ctx: Generated/DilemmasConfig/Dilemmas/CustomScenario"
+   },
+   {
+    "table": "generated/dilemmas",
+    "note": "^ctx: Generated/DilemmasConfig/Dilemmas/Londoners/"
+   }
+  ]
+ },
+ "dl-techhaven": {
+  "wave": 3,
+  "title": "Каўчэгі",
+  "rows": [
+   {
+    "table": "generated/dilemmas",
+    "note": "^ctx: Generated/DilemmasConfig/Dilemmas/TechHaven"
+   }
+  ]
+ },
+ "dl-main-1": {
+  "wave": 3,
+  "title": "Новы дом: галоўны сцэнарый, фінал, Вера і Парадак",
+  "rows": [
+   {
+    "table": "generated/dilemmas",
+    "note": "^ctx: Generated/DilemmasConfig/Dilemmas/(?:Main Scenario|Endgame|Order|Faith|Fanatism|Consequences/|Alternative food)"
+   }
+  ]
+ },
+ "dl-main-2": {
+  "wave": 3,
+  "title": "Рашэнні і падзеі — астатняе",
+  "rows": [
+   {
+    "table": "generated/dilemmas"
+   }
+  ]
+ },
+ "worldmap-3": {
+  "wave": 3,
+  "title": "Марозныя землі: горад, экспедыцыі, паляпшэнні паселішчаў",
+  "rows": [
+   {
+    "table": "generated/templates",
+    "note": "^ctx: Generated/Templates/GameEntities/WorldMap/"
+   },
+   {
+    "table": "generated/worldmap"
+   }
+  ]
+ }
+}

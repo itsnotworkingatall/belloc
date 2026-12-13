@@ -1,0 +1,6 @@
+key,src_hash,bel,note
+53e067d74b7615c7,5a8d220831bb5ba7,|#color=ffffff|На {Time} апярэджваем графік,
+a98e2ef4b3faeb1c,e1fe5343135f6398,|#color=e60005|На {Time} адстаём ад графіка,
+ccace9fd2bc4f28f,06067fe7629fee31,"Тэрмін: дзень {Day}, {TimeOfDay}",
+508ccee36e066e37,fcbbdd494c2191ea,Стан: на {Time} апярэджваем графік,
+994c10e57fdf5cae,96a3cecc3d9bca63,Стан: |#color=d21820|на {Time} адстаём ад графіка,
