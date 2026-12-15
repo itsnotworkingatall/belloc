@@ -1389,7 +1389,7 @@ fillintheoutlineoftheman.subTasks{waterlock_building}/name,320b258e0d1b9cef,Зн
 fillintheoutlineoftheman.subTasks{waterlock_building}.updates{ask_locals}/entry,7307e831037b2eb3,"Месцазнаходжанне сакрэтнай турмы невядомае, давядзецца шукаць самій.",крыніца: ru
 fillintheoutlineoftheman.subTasks{waterlock_building}.updates{bags_shit}/entry,f2d60edcd337ce3b,У смеццевы кантэйнер на паўднёвым усходзе выкінулі мяшкі з экскрэментамі.,крыніца: ru
 fillintheoutlineoftheman.subTasks{waterlock_building}.updates{boatman_stayaway}/entry,c470912ec4af9736,"Лодачніку сказалі трымацца далей ад абласцей за верф'ю, на ўсходнім баку паўднёвага ўзбярэжжа.",крыніца: ru
-fillintheoutlineoftheman.subTasks{waterlock_building}.updates{broken_glasses}/entry,ea0883ac1462c0fd,У смяццёвы кантэйнер на паўднёвым усходзе выкінулі зламаныя акуляры з тоўстымі лінзамі.,крыніца: ru
+fillintheoutlineoftheman.subTasks{waterlock_building}.updates{broken_glasses}/entry,ea0883ac1462c0fd,У смеццевы кантэйнер на паўднёвым усходзе выкінулі зламаныя акуляры з тоўстымі лінзамі.,крыніца: ru
 fillintheoutlineoftheman.subTasks{waterlock_building}.updates{east_waterlock}/entry,30869524ee12e00e,Каля ўсходняга шлюза стаіць падазрона добра ўмацаваны будынак.,крыніца: ru
 fillintheoutlineoftheman.subTasks{waterlock_building}.updates{entrance_intercom}/entry,d272e00e9c62c4da,"Табе патрэбна важкая прычына, каб цябе пусцілі ў будынак з інтэркомам каля кругавой развязкі Кісаха.",крыніца: ru
 fillintheoutlineoftheman.subTasks{waterlock_building}.updates{hauzmann_office}/entry,69ae7be92f8ad058,"Твой бессардэчны саўдзельнік упэўнены, што пад вывескай рэдакцыі часопіса хаваецца сакрэтная турма.",крыніца: ru
@@ -2233,7 +2233,7 @@ poep4m79syfshkm3/alternative1,f93a8aab45fda9b6,Яна старэйшая за і
 3nshi_5idkgpl_e3/alternative3,480f575510ec3e25,"ПЕРАМОГА, ПАНЦЫР! НАДЗЕІ НАРОДА ІДУЦЬ З ТАБОЙ!",
 c30o8hizo9013adi/alternative1,91d6da7903a3d97a,Лапкі жука мякка пагойдваюцца ў такт тваёй калыханцы.,
 c30o8hizo9013adi/alternative2,52b3dd4b1c32ab2f,"Ты выцягваеш вусны, каб прасвістаць свой тэхна-біт — жук раскрывае надкрыллі, рыхтуючыся да наступнага руху.",
-c30o8hizo9013adi/alternative3,e26a872b7c34f2f4,"Ты адразу ўрываешся ў прыпеў «Суперблок, крошка». Жук чуе цябе і махае лапкамі ў такт.",
+c30o8hizo9013adi/alternative3,e26a872b7c34f2f4,Ты адразу ўрываешся ў прыпеў «Бэйбі з Суперблоку». Жук чуе цябе і махае лапкамі ў такт.,
 c30o8hizo9013adi/alternative4,173edf0e797124f2,"Жук перастае махаць лапкамі пад тваё выкананне песні Ультра-Віялеты. Ты бачыш, як ён збірае ўсе сілы, каб раскінуць іх у адзіную, непамыльную літару V.",
 jnbxa2ly5k29z650/alternative1,bd49eab8297e70da,"«Бачыла? У зялёнага дух мацнейшы, ты аблажалася».",
 nqzwynmpk7dugq5c/alternative1,92696e3ad12a5c6f,"У ФАШЫСТА НЯМА ВОЧАЎ, КАБ БАЧЫЦЬ. ДАРУЙ ГЕРОЮ НАРОДА КРЫПТОНІМ.",
@@ -2252,7 +2252,7 @@ tddkpgnm2m8frb0d.modifier[1]/explanation,095985958cbbd677,Ты паспраба�
 tddkpgnm2m8frb0d.modifier[2]/explanation,5ae91356973ec552,"Ён чуў, як ты назвала яго жуком.",крыніца: ru
 tddkpgnm2m8frb0d.modifier[3]/explanation,1fa8e9aea2c2464d,Не паставіла на яго.,крыніца: ru
 tddkpgnm2m8frb0d.modifier[4]/explanation,75fbcd9ebea34c3a,Спела яму калыханку.,крыніца: ru
-tddkpgnm2m8frb0d.modifier[5]/explanation,3277acfcabe3a04e,"У яго заела песня «Суперблок, крошка».",крыніца: ru
+tddkpgnm2m8frb0d.modifier[5]/explanation,3277acfcabe3a04e,У яго заела песня «Бэйбі з Суперблоку».,крыніца: ru
 tddkpgnm2m8frb0d.modifier[6]/explanation,3ffa823fa93686f0,Ацаніла бандытаў паблізу.,крыніца: ru
 tddkpgnm2m8frb0d.modifier[7]/explanation,b54151951f0710ad,Ён з ультрас.,крыніца: ru
 tddkpgnm2m8frb0d.modifier[8]/explanation,9f694714e3ac4d9a,Жукі любяць тэхна.,крыніца: ru
@@ -3161,7 +3161,7 @@ snsi313s5di6nudg.modifier[7]/explanation,8123755948c0fe25,"Ты з тых, хт�
 vgilm36va6opxssu.modifier[0]/explanation,a1b34d1df4df33f3,Напісала верш.,крыніца: ru
 vgilm36va6opxssu.modifier[10]/explanation,6dc7c07dd407ca42,Узламала яе паштовую скрыню.,крыніца: ru
 vgilm36va6opxssu.modifier[11]/explanation,c4bf78d0204d582c,Пакорпалася ў тэлевізары.,крыніца: ru
-vgilm36va6opxssu.modifier[12]/explanation,fd91ba49ea02d6a7,Прыхапіла Бязмяцежнага ваўка.,крыніца: ru
+vgilm36va6opxssu.modifier[12]/explanation,fd91ba49ea02d6a7,Прыхапіла Спакойнага Ваўка.,крыніца: ru
 vgilm36va6opxssu.modifier[1]/explanation,b96f2acf2d97d51c,Знешне — само раскаянне.,крыніца: ru
 vgilm36va6opxssu.modifier[2]/explanation,2246e0c36225c00d,Азнаёмілася з гісторыяй сваёй службы.,крыніца: ru
 vgilm36va6opxssu.modifier[3]/explanation,2d25030ea5ebd154,Пырнула яе.,крыніца: ru
@@ -4359,7 +4359,7 @@ rqjvnwfmp41d6fmb/alternative1,ae257228c96facf0,"«Беражы сябе, Гер�
 rqjvnwfmp41d6fmb/alternative2,0c0eb70fe74ced4f,"«Беражы сябе, КАСКАД».",
 shpv005gsgxl0c8i/alternative1,7eab5344ca5167fc,Ты зноў глядзіш на гінкё — і гэта ўжо не сімвал тваіх мінулых няўдач і будучых прадчуванняў. Гэта проста дрэва.,
 shpv005gsgxl0c8i/alternative2,68e9a7fdd7171e02,Ты зноў глядзіш на гінкё — і гэта ўжо не рэквізіт тваёй параноідальнай псіходрамы. Гэта проста дрэва.,
-shpv005gsgxl0c8i/alternative3,8e94f11b3534d2fa,Ты зноў глядзіш на гінга — і гэта ўжо не сімвал твайго „жорсткага“ уяўлення пра сябе. Гэта проста дрэва.,
+shpv005gsgxl0c8i/alternative3,8e94f11b3534d2fa,Ты зноў глядзіш на гінкга — і гэта ўжо не сімвал твайго „жорсткага“ ўяўлення пра сябе. Гэта проста дрэва.,
 shpv005gsgxl0c8i/alternative4,02733cc7f8d00f66,"Ты зноў глядзіш на гінкё — і гэта ўжо не мігатлівы плод уяўлення. Гэта проста дрэва.
 ",
 tjo64v2p13i253zh/alternative1,dd6e27812d97741d,"«Не забывай пра мяне, Гершэл».",
@@ -4381,7 +4381,7 @@ ud6rmlyq9vcq4vu1.modifier[3]/explanation,69c030e719a0408e,Ведаеш амат�
 ud6rmlyq9vcq4vu1.modifier[4]/explanation,0440c2c133f35c91,Натхнёная спортам.,крыніца: ru
 ud6rmlyq9vcq4vu1.modifier[5]/explanation,57e32c66ac1f8d31,Сілач паправіць машыну.,крыніца: ru
 y4846razolx4l1_h/alternative1,5072e9c1d4b78508,"«Ёсць яшчэ ідэі, як гэта паправіць? — Яна паказвае на тэлевізар».",
-pp_m7h8w97212bs7/alternative1,52d66ed64ecbc37f,"Здраўнагляд таксама пазбавіл доктара Гонса права практыкаваць — можа, і ў вонкава больш паважанага доктара Г'юга былі праблемы з ліцэнзіяй.",
+pp_m7h8w97212bs7/alternative1,52d66ed64ecbc37f,"Здраўнагляд таксама пазбавіў доктара Гонса права практыкаваць — можа, і ў вонкава больш паважанага доктара Г'юга былі праблемы з ліцэнзіяй.",
 4pe0grydkz7_1rvz/alternative1,f351b69584fa68dd,"Кроплі дажджу выбухаюць навокал. Час здаецца пазнейшым, чым ёсць.",
 4pe0grydkz7_1rvz/alternative2,5ab7a3fb0e1a3b4b,"Вецер цягне ўсё за сабой. Над галавой дрыжаць трамвайныя і электрычныя правады, як лейцы нейкай вялікай нябачнай звярыны.",
 4pe0grydkz7_1rvz/alternative3,9618508c98bdcaef,"Паветра густое. Над галавой трамвайныя правады патрэскваюць, абяцаючы ўсялякія магчымасці.
@@ -4484,12 +4484,12 @@ o30cc1dlioom1n20.modifier[2]/explanation,78a10138cb19f26a,Пакрыўдзіў �
 o30cc1dlioom1n20.modifier[3]/explanation,296f68a4dc1df0d3,Сумуе па страчаным.,крыніца: ru
 o30cc1dlioom1n20.modifier[4]/explanation,3d534ea7c79e3f1e,Не хоча глядзець страху ў вочы.,крыніца: ru
 o30cc1dlioom1n20.modifier[5]/explanation,88db78e0b4d1446b,Не гатовы да гэтага.,крыніца: ru
-191wdtafwch2eidj/alternative1,bfd448b464035547,"«Не трахай мне мазгі, лодачнік. — Згасальнае бурштынавае святло разліваецца па яго голых нагах. — Бюро імпарту і экспарту не сцерпіць перашкод гандлю».",
-191wdtafwch2eidj/alternative2,64eeeea12978dcec,"«Не трахай мне мазгі, лодачнік. — Вецер тузае яго голыя ногі. — Бюро імпарту і экспарту не сцерпіць перашкод гандлю».",
-191wdtafwch2eidj/alternative3,e2f56f48920573d9,"«Не трахай мне мазгі, лодачнік. — Дрыготкае святло ліхтара абмывае яго голыя ногі. — Бюро імпарту і экспарту не сцерпіць перашкод гандлю».",
-191wdtafwch2eidj/alternative4,7229e950d918f9b4,"«Не трахай мне мазгі, лодачнік. — Яго лысіна зіхаціць на сонцы. — Бюро імпарту і экспарту не сцерпіць перашкод гандлю».",
-191wdtafwch2eidj/alternative5,1f7e8b60c5b495d6,"«Не трахай мне мазгі, лодачнік. — Месячнае святло фарбуе яго голыя ногі ў прывідзістае серабро. — Бюро імпарту і экспарту не сцерпіць перашкод гандлю».",
-191wdtafwch2eidj/alternative6,11533642be05498e,"«Не трахай мне мазгі, лодачнік. — Дождж сцякае па яго голых нагах. — Бюро імпарту і экспарту не сцерпіць перашкод гандлю».",
+191wdtafwch2eidj/alternative2,64eeeea12978dcec,"«Не трахай мне мазгі, лодачнік». Вецер тузае яго голыя ногі. «Бюро імпарту і экспарту не сцерпіць перашкод гандлю».",
+191wdtafwch2eidj/alternative1,bfd448b464035547,"«Не трахай мне мазгі, лодачнік». Згасальнае бурштынавае святло разліваецца па яго голых нагах. «Бюро імпарту і экспарту не сцерпіць перашкод гандлю».",
+191wdtafwch2eidj/alternative3,e2f56f48920573d9,"«Не трахай мне мазгі, лодачнік». Дрыготкае святло ліхтара абмывае яго голыя ногі. «Бюро імпарту і экспарту не сцерпіць перашкод гандлю».",
+191wdtafwch2eidj/alternative4,7229e950d918f9b4,"«Не трахай мне мазгі, лодачнік». Яго лысіна зіхаціць на сонцы. «Бюро імпарту і экспарту не сцерпіць перашкод гандлю».",
+191wdtafwch2eidj/alternative5,1f7e8b60c5b495d6,"«Не трахай мне мазгі, лодачнік». Месячнае святло фарбуе яго голыя ногі ў прывідзістае серабро. «Бюро імпарту і экспарту не сцерпіць перашкод гандлю».",
+191wdtafwch2eidj/alternative6,11533642be05498e,"«Не трахай мне мазгі, лодачнік». Дождж сцякае па яго голых нагах. «Бюро імпарту і экспарту не сцерпіць перашкод гандлю».",
 aucusv2auqo3y42_.modifier[0]/explanation,91bb5b025428c1d2,Арганічны імпрынт.,крыніца: ru
 aucusv2auqo3y42_.modifier[10]/explanation,7b86123942415e9f,"Сказала яму, што ён ПСЕЎДАПОД.",крыніца: ru
 aucusv2auqo3y42_.modifier[1]/explanation,98c12b651fe94b97,Імпрынт зроблены сілай.,крыніца: ru
@@ -4773,7 +4773,7 @@ t9hley1wdq3xt8e9.modifier[7]/explanation,eef67e1a24218c66,Аматарка вы�
 9247yfcxs75h53bu.modifier[1]/explanation,5df7fda07bbc02f3,Жывёльны Магнетызм.,крыніца: ru
 9247yfcxs75h53bu.modifier[2]/explanation,24d88a1b5fe1c858,Святарскае ўбранне.,крыніца: ru
 9247yfcxs75h53bu.modifier[3]/explanation,b8b219c3ed16c13d,Штурхнула Фрэдэрыка.,крыніца: ru
-9247yfcxs75h53bu.modifier[4]/explanation,578f68a77ddba3fa,Атакавала пераследавацеля з Базару.,крыніца: ru
+9247yfcxs75h53bu.modifier[4]/explanation,578f68a77ddba3fa,Атакавала пераследніка з Базару.,крыніца: ru
 _urt_859dwyl1ezm/alternative1,ce8c8c46b421cb21,"«Калі вашы спробы навесці таямніцу праваляцца, у іх заўсёды знойдуцца яшчэ копіі: вашыя даныя цалкам заархіваваныя ў загадкавым Спадарожнікавым комплексе Б».",
 _urt_859dwyl1ezm/alternative2,30169f648cdf4937,"«Круціце галавой колькі хочаце, але калі ў вас не атрымаецца, у іх заўсёды знойдуцца яшчэ копіі: вашыя даныя цалкам заархіваваныя ў загадкавым Спадарожнікавым комплексе Б».",
 _urt_859dwyl1ezm/alternative3,5b4657da52488429,"«Ківайце колькі хочаце, але калі ў вас не атрымаецца, у іх заўсёды знойдуцца яшчэ копіі: вашыя даныя цалкам заархіваваныя ў загадкавым Спадарожнікавым комплексе Б».",
