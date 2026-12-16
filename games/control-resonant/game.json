@@ -9,6 +9,19 @@
     "dir": "data_pack2/pc",
     "target": "ru",
     "source": "en",
+    "districts": {
+      "blob": "base-generic-007.rmdblob",
+      "ui_sha256": "d1bb15243a593635220b7dc5f192a9c73903dc94d1ae781f8e49f9e129757a2a",
+      "zones": [
+        "zone_downtown",
+        "zone_frontline",
+        "zone_hiss",
+        "zone_mold",
+        "zone_pattern",
+        "zone_twisted",
+        "zone_undercity"
+      ]
+    },
     "keep_source_keys": [
       "CHOICE_02f1c973-20f3-4d86-9a5f-108da034e571",
       "CHOICE_03ccb9e9-1e4a-4fd2-a52e-4d94d3d67301",
@@ -85,13 +98,13 @@
   },
   "release": {
     "title": "Control Resonant — беларускі пераклад",
-    "version": "0.9",
+    "version": "0.9.2",
     "exe": "CONTROLResonant.exe",
     "file": "control-resonant-bel",
     "language_name": "Русский",
     "replaces": "Русский",
-    "contents": "Тэкставы пераклад Control Resonant ({strings} замен).",
+    "contents": "Дыялогі, інтэрфейс, тэкставыя матэрыялы ({strings} замен) і сем заставак з назвамі раёнаў.",
     "how": "Зачыніце гульню, усталюйце пераклад. У гульні выберыце «Русский».",
-    "changes": "Адаптацыя да патча 1.5: фотарэжым, сюжэтны рэжым і іншыя новыя радкі."
+    "changes": "Выпраўлены правапіс: «параноя», «Браянт-сквер»."
   }
 }

@@ -33,6 +33,8 @@ import zipfile
 from belloc import catalog
 from belloc.install import paths
 
+import stub
+
 VERSIONS = "versions.json"
 STUB = "belloc.exe"                     # запускальнік у корані
 APP_EXE = "belloc.exe"                  # лаўнчар у app-<версія>/
@@ -293,44 +295,97 @@ def _guid(text: str):
     return g
 
 
-def write_shortcut(lnk: str, target: str, description: str):
+def _shortcut_matches(path: str, target: str) -> bool:
+    """GetPath можа вярнуць %SystemDrive% і кароткія імёны 8.3 замест поўнага шляху."""
+    if not path:
+        return False
+    path = os.path.expandvars(path)
+    if same(path, target):
+        return True
+    # Не звяртаемся да сеткавых рэсурсаў з чужога ярлыка.
+    drive = os.path.splitdrive(path)[0]
+    if len(drive) != 2 or drive.lower() != os.path.splitdrive(target)[0].lower():
+        return False
+    return same(os.path.realpath(path), os.path.realpath(target))
+
+
+def write_shortcut(lnk: str, target: str, description: str, *, repair=False):
     """Ярлык .lnk праз IShellLinkW: Юнікод, таму шлях з кірылічным імем карыстальніка не
     губляецца (WScript.Shell запісвае такія шляхі пытальнікамі)."""
     import ctypes
     from ctypes import HRESULT, POINTER, c_void_p, c_wchar_p, wintypes
+    from contextlib import contextmanager
+
     ole32 = ctypes.oledll.ole32
-    try:
-        ole32.CoInitializeEx(None, 2)                     # COINIT_APARTMENTTHREADED
-    except OSError:
-        pass                                              # паток ужо ініцыялізаваны інакш — ок
 
     def call(obj, index, argtypes, *args):
         vtbl = ctypes.cast(obj, POINTER(POINTER(c_void_p))).contents
         return ctypes.WINFUNCTYPE(HRESULT, c_void_p, *argtypes)(vtbl[index])(obj, *args)
 
-    link = c_void_p()
-    ole32.CoCreateInstance(ctypes.byref(_guid("{00021401-0000-0000-C000-000000000046}")), None, 1,
-                           ctypes.byref(_guid("{000214F9-0000-0000-C000-000000000046}")), ctypes.byref(link))
-    try:
-        call(link, 20, [c_wchar_p], target)                              # SetPath
-        call(link, 9, [c_wchar_p], os.path.dirname(target))              # SetWorkingDirectory
-        call(link, 7, [c_wchar_p], description)                          # SetDescription
-        call(link, 17, [c_wchar_p, ctypes.c_int], target, 0)             # SetIconLocation
-        pf = c_void_p()
-        call(link, 0, [c_void_p, POINTER(c_void_p)],                     # QueryInterface(IPersistFile)
-             ctypes.byref(_guid("{0000010B-0000-0000-C000-000000000046}")), ctypes.byref(pf))
+    @contextmanager
+    def interface(iid, source=None):
+        obj = c_void_p()
+        if source is None:
+            clsid = _guid("{00021401-0000-0000-C000-000000000046}")
+            ole32.CoCreateInstance(ctypes.byref(clsid), None, 1, ctypes.byref(_guid(iid)), ctypes.byref(obj))
+        else:
+            call(source, 0, [c_void_p, POINTER(c_void_p)], ctypes.byref(_guid(iid)), ctypes.byref(obj))
         try:
-            call(pf, 6, [c_wchar_p, wintypes.BOOL], lnk, True)          # Save
+            yield obj
         finally:
-            call(pf, 2, [])                                              # Release
-    finally:
-        call(link, 2, [])
+            call(obj, 2, [])                              # Release
 
+    # PROPVARIANT для VT_LPWSTR. Аб'яднанне ўмяшчае два ўказальнікі і на x86, і на x64.
+    class PropVariant(ctypes.Structure):
+        _fields_ = [("vt", ctypes.c_ushort), ("reserved", ctypes.c_ushort * 3),
+                    ("text", c_wchar_p), ("padding", c_void_p)]
 
-def make_shortcuts(target: str, log=print, folders: list[str] | None = None):
-    """Ярлыкі belloc на працоўным стале і ў «Пуску»; не атрымалася — радок у журнале."""
+    initialized = ctypes.windll.ole32.CoInitializeEx(None, 2) >= 0
     try:
-        folders = folders if folders is not None else [known_folder(DESKTOP), known_folder(PROGRAMS)]
+        with interface("{000214F9-0000-0000-C000-000000000046}") as link, \
+                interface("{0000010B-0000-0000-C000-000000000046}", link) as pf:
+            if repair:
+                # IPersistFile.Load без Resolve: не запускаем пошук зніклых файлаў.
+                call(pf, 5, [c_wchar_p, wintypes.DWORD], lnk, 2)   # STGM_READWRITE
+                path = ctypes.create_unicode_buffer(32768)
+                call(link, 3, [c_wchar_p, ctypes.c_int, c_void_p, wintypes.DWORD],
+                     path, len(path), None, 4)             # GetPath(SLGP_RAWPATH)
+                if not _shortcut_matches(path.value, target):
+                    return
+            else:
+                call(link, 20, [c_wchar_p], target)                              # SetPath
+                call(link, 9, [c_wchar_p], os.path.dirname(target))              # SetWorkingDirectory
+                call(link, 7, [c_wchar_p], description)                          # SetDescription
+                call(link, 17, [c_wchar_p, ctypes.c_int], target, 0)             # SetIconLocation
+            with interface("{886D8EEB-8CF2-4446-8D02-CDBA1DBDCF99}", link) as store:  # IPropertyStore
+                key = (wintypes.DWORD * 5)()           # PROPERTYKEY = GUID + DWORD
+                ctypes.oledll.propsys.PSGetPropertyKeyFromName("System.AppUserModel.ID", ctypes.byref(key))
+                if repair:
+                    prev = PropVariant()
+                    call(store, 5, [c_void_p, c_void_p], ctypes.byref(key), ctypes.byref(prev))
+                    try:
+                        if prev.vt == 31 and prev.text == stub.APP_ID:
+                            return
+                    finally:
+                        ole32.PropVariantClear(ctypes.byref(prev))
+                value = PropVariant(vt=31, text=stub.APP_ID)
+                call(store, 6, [c_void_p, c_void_p], ctypes.byref(key), ctypes.byref(value))
+                call(store, 7, [])                        # Commit
+            call(pf, 6, [c_wchar_p, wintypes.BOOL], lnk, True)
+    finally:
+        if initialized:
+            ctypes.windll.ole32.CoUninitialize()
+
+
+def make_shortcuts(target: str, log=print, folders: list[str] | None = None, *, repair=False):
+    """Пры пераездзе ствараем ярлыкі. Пасля абнаўлення дапаўняем толькі свае, калі яны засталіся."""
+    try:
+        if folders is None:
+            folders = [known_folder(DESKTOP), known_folder(PROGRAMS)]
+            if repair and os.environ.get("APPDATA"):
+                # Толькі наяўная копія ярлыка. Не замацоўваем і не адмацоўваем нічога за гульца.
+                folders.append(os.path.join(os.environ["APPDATA"], "Microsoft", "Internet Explorer",
+                                            "Quick Launch", "User Pinned", "TaskBar"))
     except Exception as e:
         log(f"  ярлыкі не зробленыя: {e}")
         return
@@ -338,6 +393,9 @@ def make_shortcuts(target: str, log=print, folders: list[str] | None = None):
         if not d:
             continue
         try:
-            write_shortcut(os.path.join(d, "belloc.lnk"), target, "belloc — беларускія пераклады гульняў")
+            lnk = os.path.join(d, "belloc.lnk")
+            if repair and (not os.path.isfile(lnk) or os.path.islink(lnk)):
+                continue
+            write_shortcut(lnk, target, "belloc — беларускія пераклады гульняў", repair=repair)
         except Exception as e:
             log(f"  ярлык у {d} не зроблены: {e}")

@@ -6,7 +6,8 @@
   schema        версія фармату, якую павінен разумець той, хто ставіць: 1 — базавы;
                 рухавік падымае яе, калі стары код прапусціў бы новае поле і
                 зламала б гульню (2 — unity-localization з crc_catalog; 3 — тое ж з
-                crc_catalog_bin/hash_file або з маналітнай табліцай). SCHEMA —
+                crc_catalog_bin/hash_file або з маналітнай табліцай; 4 — Northlight
+                з застаўкамі раёнаў). SCHEMA —
                 найбольшая версія, якую разумее гэты код
   engine        імя рухавіка ("engine" з game.json)
   game_id, game імя папкі ў games/ і назва гульні
@@ -16,8 +17,8 @@
   strings       {табліца: {ключ: bel}} — толькі перакладзенае
   from_original рэгулярка кавалкаў арыгінала (tables.py): у strings яны — заглушка `[]`,
                 рухавік (FROM_ORIGINAL = True) падстаўляе іх з файлаў гульні
-  assets        [шлях адносна games/<гульня>/] — нашы файлы, патрэбныя apply (вольныя
-                шрыфты і іх ліцэнзіі); усталёўшчык нясе іх побач з payload
+  assets        [шлях адносна games/<гульня>/] — нашы файлы, патрэбныя apply (напрыклад,
+                SVG і вольныя шрыфты); усталёўшчык нясе іх побач з payload
   …             палі рухавіка (engines/<рухавік>/apply.py: payload)
 
 assets_root, from_package — толькі ў памяці, у файл payload не пішуцца: адкуль чытаць
@@ -32,7 +33,7 @@ import os
 from . import tables
 from .config import Loc
 
-SCHEMA = 3
+SCHEMA = 4
 
 
 def build_payload(loc: Loc, engine) -> dict:

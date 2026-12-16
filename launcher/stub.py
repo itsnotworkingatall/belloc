@@ -18,6 +18,17 @@ VERSIONS = "versions.json"
 APP_EXE = "belloc.exe"
 APP_DIR = re.compile(r"app-(\d+(?:\.\d+)*)")
 WATCH = 30
+APP_ID = "Belloc.Launcher"             # адзін для запускальніка, акна і ярлыкоў усіх версій
+
+
+def set_app_id():
+    """Windows групуе акно з ярлыком запускальніка, хоць шлях да exe акна мяняецца."""
+    if sys.platform == "win32":
+        import ctypes
+        try:
+            ctypes.oledll.shell32.SetCurrentProcessExplicitAppUserModelID(APP_ID)
+        except OSError:
+            pass                       # без групавання лаўнчар усё роўна мусіць запусціцца
 
 
 def key(v: str) -> tuple:
@@ -82,6 +93,7 @@ def message(text: str):
 
 
 def main(argv: list[str] | None = None, root: str | None = None) -> int:
+    set_app_id()
     args = sys.argv[1:] if argv is None else argv
     root = root or os.path.dirname(os.path.abspath(sys.executable if getattr(sys, "frozen", False) else __file__))
     tried = []

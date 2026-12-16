@@ -87,6 +87,22 @@ class LintIntegrationTest(unittest.TestCase):
         allow.exact.add("антіас")
         self.assertEqual(self.findings("Антіас", allow), [])
 
+    def test_glossary_stem_does_not_hide_ortho(self):
+        allow = Allowlist()
+        allow.add_glossary_stem("Гняздо")
+        self.assertTrue(allow.allows("Гнязде"))
+        self.assertEqual(len(self.findings("Гнязде", allow)), 1)
+        self.assertEqual(self.findings("Гняздзе", allow), [])
+
+    def test_manual_prefix_also_in_glossary(self):
+        allow = Allowlist()
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "lint_allow.txt"
+            path.write_text("гнязд*\n", encoding="utf-8", newline="\n")
+            allow.load_file(str(path))
+        allow.add_glossary_stem("Гняздо")
+        self.assertEqual(self.findings("Гнязде", allow), [])
+
 
 class CsvInputTest(unittest.TestCase):
     def test_only_bel_column(self):

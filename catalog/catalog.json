@@ -1,14 +1,14 @@
 {
  "schema": 1,
  "launcher": {
-  "version": "0.6.1",
-  "date": "2026-12-12",
-  "changes": "выпраўлена аўтаабнаўленне: лаўнчар 0.6 не праходзіў самаправерку, пакуль спампоўваліся вокладкі; вокладкі ўсіх гульняў каталога і падтрымка Control Resonant — як у 0.6",
-  "page": "https://github.com/stopthatnoise/belloc/releases/tag/launcher-v0.6.1",
+  "version": "0.7.0",
+  "date": "2026-12-15",
+  "changes": "Новая сетка гульняў і ўкладкі з лічыльнікамі. Карткі паказваюць, дзе пераклад ужо ўсталяваны. Выпраўлены рамкі вокладак і падвойны значок на панэлі задач Windows.",
+  "page": "https://github.com/stopthatnoise/belloc/releases/tag/launcher-v0.7.0",
   "package": {
-   "url": "https://github.com/stopthatnoise/belloc/releases/download/launcher-v0.6.1/belloc-launcher_0.6.1.zip",
-   "sha256": "78a2552ccba879e7394314f6f491d54e9936d247dbbd7f873f93f94d74ccfc7d",
-   "size": 108564569
+   "url": "https://github.com/stopthatnoise/belloc/releases/download/launcher-v0.7.0/belloc-launcher_0.7.0.zip",
+   "sha256": "4fbdde8720b62655c379b81b9098016f664ba602b4e37caf432880065ad5d881",
+   "size": 108051534
   }
  },
  "games": {
@@ -19,20 +19,21 @@
    },
    "engine": "glacier",
    "payload_schema": 1,
-   "version": "1.2",
-   "date": "2026-12-04",
-   "changes": "Пераклад пад абнаўленне гульні 1.3.2: новы касцюм «Апоўначная разведка», пазалочаны ПП, выпрабаванне на 7 секунд у паветры.",
+   "version": "1.3",
+   "date": "2026-12-15",
+   "changes": "Выпраўлены правапіс: «у Гняздзе», «Браян», «куцюр», «абарона Грунфельда» і іншае — 9 радкоў.",
    "contents": "Перакладзены інтэрфейс і ўсе субтытры (36915 радкоў). Агучка і юрыдычныя тэксты застаюцца англійскімі.",
    "steam_buildid": "26430236",
    "exe": "007FirstLight.exe",
    "language_name": "Беларуская",
    "replaces": "Русский",
    "credits": "Нейрапераклад: мадэль Claude (Anthropic). Кіраўнік праекта: Віталь Аляхновіч.",
-   "page": "https://github.com/stopthatnoise/belloc/releases/tag/007-first-light-v1.2",
+   "page": "https://github.com/stopthatnoise/belloc/releases/tag/007-first-light-v1.3",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg?t=1796919836",
    "package": {
-    "url": "https://github.com/stopthatnoise/belloc/releases/download/007-first-light-v1.2/007-first-light-1.2.zip",
-    "sha256": "d1797e3afa54c862ea77a9021f3d4681b3ce70203f20a322b28c1531425736b6",
-    "size": 992143
+    "url": "https://github.com/stopthatnoise/belloc/releases/download/007-first-light-v1.3/007-first-light-1.3.zip",
+    "sha256": "70ba41fce2174e7920b503ebc2c2269589967ca72fb2b9bf3941f38d680a7995",
+    "size": 992137
    },
    "probe": {
     "schema": 1,
@@ -41,7 +42,7 @@
     "game": "007 First Light",
     "steam_appid": 3768760,
     "steam_buildid": "26430236",
-    "version": "1.2",
+    "version": "1.3",
     "from_original": "(?s)\\A(?:\\[\\]|.{1000,})\\Z",
     "glacier": {
      "runtime": "Runtime",
@@ -52,8 +53,7 @@
      }
     },
     "source_lang": "en"
-   },
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg?t=1796919836"
+   }
   },
   "battletech": {
    "name": "BATTLETECH",
@@ -62,20 +62,21 @@
    },
    "engine": "battletech-csv",
    "payload_schema": 1,
-   "version": "0.9.1",
-   "date": "2026-12-10",
-   "changes": "Праўкі па гульні: «юніт» для баявых адзінак, «эвакуацыя», «сэнсарны захоп», баяздольнасць пілота, род і склон у рэпліках.",
+   "version": "0.9.2",
+   "date": "2026-12-15",
+   "changes": "Выпраўлены правапіс у двух рэпліках: «на кампадзе», «Пагібель Сакромонта».",
    "contents": "Перакладзена ўсё, што ёсць у моўнай табліцы гульні: кампанія і дыялогі, апісанні мехаў, пілотаў і зброі, падзеі, інтэрфейс, меню (усяго радкоў: 21468), а таксама субтытры відэа. Надпісы, намаляваныя на тэкстурах, і лаўнчар гульні (BattleTechLauncher.exe) застаюцца англійскімі.",
    "steam_buildid": null,
    "exe": "BattleTech.exe",
    "language_name": "руская",
    "replaces": "руская",
    "credits": "Нейрапераклад: мадэль DeepSeek 4.1. Кіраўнік праекта: Антон Макарэвіч",
-   "page": "https://github.com/stopthatnoise/belloc/releases/tag/battletech-v0.9.1",
+   "page": "https://github.com/stopthatnoise/belloc/releases/tag/battletech-v0.9.2",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/637090/header.jpg?t=1726497883",
    "package": {
-    "url": "https://github.com/stopthatnoise/belloc/releases/download/battletech-v0.9.1/battletech-0.9.1.zip",
-    "sha256": "6e8b57bb836ddb91519e1df74b8a4fb6d099d2f0fabe5969497f3445623c2a4f",
-    "size": 2136726
+    "url": "https://github.com/stopthatnoise/belloc/releases/download/battletech-v0.9.2/battletech-0.9.2.zip",
+    "sha256": "2876fdc0f03f4e8cfa8fea9478f738fd3ec3b362e172e6ded0924a65f50d951d",
+    "size": 2136727
    },
    "probe": {
     "schema": 1,
@@ -84,7 +85,7 @@
     "game": "BATTLETECH",
     "steam_appid": 637090,
     "steam_buildid": null,
-    "version": "0.9.1",
+    "version": "0.9.2",
     "battletech_csv": {
      "_about": "Палі рухавіка (дакументацыя — у docstring core/belloc/engines/battletech_csv/__init__.py). Шляхі — адносна папкі гульні. Маніфест правіць не трэба: для CSV у ім ёсць запіс strings_ru-RU без хэша і бандла. extract/apply: CSV, субтытры і TMP 1.x шрыфты (І і Ў ў, FontLocTable).",
      "data_dir": "BattleTech_Data",
@@ -418,8 +419,7 @@
       "застануцца гісторыі."
      ]
     }
-   },
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/637090/header.jpg?t=1726497883"
+   }
   },
   "control-resonant": {
    "name": "Control Resonant",
@@ -427,35 +427,48 @@
     "steam": 3669870
    },
    "engine": "northlight",
-   "payload_schema": 1,
-   "version": "0.9",
-   "date": "2026-12-12",
-   "changes": "Адаптацыя да патча 1.5: фотарэжым, сюжэтны рэжым і іншыя новыя радкі.",
-   "contents": "Тэкставы пераклад Control Resonant (24575 замен).",
+   "payload_schema": 4,
+   "version": "0.9.2",
+   "date": "2026-12-15",
+   "changes": "Выпраўлены правапіс: «параноя», «Браянт-сквер».",
+   "contents": "Дыялогі, інтэрфейс, тэкставыя матэрыялы (24575 замен) і сем заставак з назвамі раёнаў.",
    "steam_buildid": "27132321",
    "exe": "CONTROLResonant.exe",
    "language_name": "Русский",
    "replaces": "Русский",
    "credits": "Нейрапераклад: Claude Opus 5.5 (Anthropic) і GPT Sol 6.1 (OpenAI). Кіраўнік праекта: Дзед Агей (https://t.me/Dzed_Ahey).",
-   "page": "https://github.com/stopthatnoise/belloc/releases/tag/control-resonant-v0.9",
+   "page": "https://github.com/stopthatnoise/belloc/releases/tag/control-resonant-v0.9.2",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/dea88cff595dbbf2bf6eb2a306dca9b80c6871ee/header_alt_assets_0.jpg?t=1796909401",
    "package": {
-    "url": "https://github.com/stopthatnoise/belloc/releases/download/control-resonant-v0.9/control-resonant-0.9.zip",
-    "sha256": "d5cd87c25a4befe6a9c950b8379cd6730c47138301827c1b6627cba0d5ed9b30",
-    "size": 1301026
+    "url": "https://github.com/stopthatnoise/belloc/releases/download/control-resonant-v0.9.2/control-resonant-0.9.2.zip",
+    "sha256": "11de99127f5af172ffbdc94d2f88ff86a55b90feee92e4a390e06631b8c0488b",
+    "size": 1311714
    },
    "probe": {
-    "schema": 1,
+    "schema": 4,
     "engine": "northlight",
     "game_id": "control-resonant",
     "game": "Control Resonant",
     "steam_appid": 3669870,
     "steam_buildid": "27132321",
-    "version": "0.9",
+    "version": "0.9.2",
     "northlight": {
      "dir": "data_pack2/pc",
      "target": "ru",
      "source": "en",
+     "districts": {
+      "blob": "base-generic-007.rmdblob",
+      "ui_sha256": "d1bb15243a593635220b7dc5f192a9c73903dc94d1ae781f8e49f9e129757a2a",
+      "zones": [
+       "zone_downtown",
+       "zone_frontline",
+       "zone_hiss",
+       "zone_mold",
+       "zone_pattern",
+       "zone_twisted",
+       "zone_undercity"
+      ]
+     },
      "keep_source_keys": [
       "CHOICE_02f1c973-20f3-4d86-9a5f-108da034e571",
       "CHOICE_03ccb9e9-1e4a-4fd2-a52e-4d94d3d67301",
@@ -529,7 +542,16 @@
       "GPU_FEATURE_SHADER_MODEL_65",
       "GPU_FEATURE_TYPEDUAVLOAD"
      ]
-    }
+    },
+    "assets": [
+     "districts/zone_downtown_be.svg",
+     "districts/zone_frontline_be.svg",
+     "districts/zone_hiss_be.svg",
+     "districts/zone_mold_be.svg",
+     "districts/zone_pattern_be.svg",
+     "districts/zone_twisted_be.svg",
+     "districts/zone_undercity_be.svg"
+    ]
    }
   },
   "expedition-33": {
@@ -539,20 +561,21 @@
    },
    "engine": "unreal-locres",
    "payload_schema": 1,
-   "version": "0.9",
-   "date": "2026-12-04",
-   "changes": "Першы выпуск: увесь тэкст гульні — 14 066 радкоў. Агучка застаецца англійскай.",
+   "version": "0.9.1",
+   "date": "2026-12-15",
+   "changes": "Выпраўлены назвы прычосак: «Французскае карэ», «Касое карэ».",
    "contents": "Перакладзены ўвесь тэкст гульні: дыялогі, кат-сцэны, дзённікі, навыкі, прадметы, інтэрфейс (усяго радкоў: 14066). Агучка застаецца англійскай.",
    "steam_buildid": "23765773",
    "exe": "Expedition33_Steam.exe",
    "language_name": "Русский",
    "replaces": "Русский",
    "credits": "Нейрапераклад: мадэль Claude (Anthropic). Кіраўнік праекта: Віталь Аляхновіч.",
-   "page": "https://github.com/stopthatnoise/belloc/releases/tag/expedition-33-v0.9",
+   "page": "https://github.com/stopthatnoise/belloc/releases/tag/expedition-33-v0.9.1",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/be3305b02d4db0dffa3458537118423bf2792d7e/header.jpg?t=1794930905",
    "package": {
-    "url": "https://github.com/stopthatnoise/belloc/releases/download/expedition-33-v0.9/expedition-33-0.9.zip",
-    "sha256": "851dabd070fdcd0bafa17b5145ab51e5fc49f0ad4e9f7303c7008af5f1504d15",
-    "size": 340063
+    "url": "https://github.com/stopthatnoise/belloc/releases/download/expedition-33-v0.9.1/expedition-33-0.9.1.zip",
+    "sha256": "83a1c5069866d233a704c62a20c10eb07591449c6a6939ddcbe97f5b6f435e60",
+    "size": 340068
    },
    "probe": {
     "schema": 1,
@@ -561,7 +584,7 @@
     "game": "Clair Obscur: Expedition 33",
     "steam_appid": 1903340,
     "steam_buildid": "23765773",
-    "version": "0.9",
+    "version": "0.9.1",
     "unreal": {
      "pak": "Sandfall/Content/Paks/pakchunk0-Windows.pak",
      "locres": "Sandfall/Content/Localization/Game/{lang}/Game.locres",
@@ -574,8 +597,7 @@
      "mod": "Sandfall/Content/Paks/~mods/Belarusian_P.pak"
     },
     "source_lang": "en"
-   },
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/be3305b02d4db0dffa3458537118423bf2792d7e/header.jpg?t=1794930905"
+   }
   },
   "frostpunk": {
    "name": "Frostpunk",
@@ -584,20 +606,21 @@
    },
    "engine": "liquid",
    "payload_schema": 1,
-   "version": "0.9.1",
-   "date": "2026-12-10",
-   "changes": "Праўкі па здымках з гульні: казанне, «дн.», кнопка «Спыніць», карацейшыя назвы тэхналогій, формы дзеясловаў.",
-   "contents": "Перакладзены ўвесь тэкст гульні і DLC: сцэнарыі, законы і падзеі, будынкі, рэплікі жыхароў, інтэрфейс, меню, субтытры (усяго радкоў: 22744). Па-англійску застаюцца спіс аўтараў у тытрах і надпісы, намаляваныя на тэкстурах. У гульні пераклад правераны выбарачна — пішыце, калі нешта не так.",
+   "version": "0.9.3",
+   "date": "2026-12-15",
+   "changes": "Вычытка: больш за 230 радкоў. Выпраўлены правапіс і формы слоў, рэжым «Трываласць» замест «Вытрываласць», дакладнейшыя кнопкі ў рашэннях.",
+   "contents": "Перакладзены ўвесь тэкст гульні і DLC: сцэнарыі, законы і падзеі, будынкі, рэплікі жыхароў, інтэрфейс, меню, субцітры (усяго радкоў: 22744). Па-англійску застаюцца спіс аўтараў у тытрах і надпісы, намаляваныя на тэкстурах. У гульні пераклад правераны выбарачна — пішыце, калі нешта не так.",
    "steam_buildid": "20303936",
    "exe": "Frostpunk.exe",
    "language_name": "Беларуская",
    "replaces": null,
    "credits": "Нейрапераклад: мадэль Claude (Anthropic). Кіраўнік праекта: Віталь Аляхновіч.",
-   "page": "https://github.com/stopthatnoise/belloc/releases/tag/frostpunk-v0.9.1",
+   "page": "https://github.com/stopthatnoise/belloc/releases/tag/frostpunk-v0.9.3",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/abcd2bf3c275092d637d7dd98e0061dbdd2fd2da/header.jpg?t=1796730944",
    "package": {
-    "url": "https://github.com/stopthatnoise/belloc/releases/download/frostpunk-v0.9.1/frostpunk-0.9.1.zip",
-    "sha256": "d0c2908238a6da0747770c84e907b39596318160d290b5e1907b1764f2dc7b85",
-    "size": 752202
+    "url": "https://github.com/stopthatnoise/belloc/releases/download/frostpunk-v0.9.3/frostpunk-0.9.3.zip",
+    "sha256": "debc74b6252c079c68eec26858cb5efc04c33a1d243de4b34f38acf8d06feda4",
+    "size": 752149
    },
    "probe": {
     "schema": 1,
@@ -606,7 +629,7 @@
     "game": "Frostpunk",
     "steam_appid": 323190,
     "steam_buildid": "20303936",
-    "version": "0.9.1",
+    "version": "0.9.3",
     "liquid": {
      "pack": "localizations",
      "common": "common",
@@ -642,8 +665,7 @@
      "spare": "þÞðÐŴŵŶŷĦħŊŋŦŧĸĿŀŉĲĳĈĉĜĝĤĥĴĵŜŝ"
     },
     "source_lang": "en"
-   },
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/abcd2bf3c275092d637d7dd98e0061dbdd2fd2da/header.jpg?t=1796730944"
+   }
   },
   "indiana-jones-great-circle": {
    "name": "Indiana Jones and the Great Circle",
@@ -652,20 +674,21 @@
    },
    "engine": "idtech",
    "payload_schema": 1,
-   "version": "0.9.1",
-   "date": "2026-11-05",
-   "changes": "Праўкі па вычытцы: назвы і тэрміны, рэплікі; перакладзены 11 радкоў, што заставаліся рускімі.",
-   "contents": "Перакладзены інтэрфейс, дзённік, нататкі і ўсе субтытры (45081 радкоў), разам з DLC «Ордэн волатаў». Агучка і ліцэнзійнае пагадненне застаюцца англійскімі. Версія 0.9.1: гульня яшчэ правяраецца — пішыце, калі нешта не так.",
+   "version": "0.9.2",
+   "date": "2026-12-15",
+   "changes": "Праўкі ў чатырох радках: «Пітая», «Ота Кругер», «Пасля вас».",
+   "contents": "Перакладзены інтэрфейс, дзённік, нататкі і ўсе субтытры (45081 радкоў), разам з DLC «Ордэн волатаў». Агучка і ліцэнзійнае пагадненне застаюцца англійскімі. Версія 0.9.2: гульня яшчэ правяраецца — пішыце, калі нешта не так.",
    "steam_buildid": "23432849",
    "exe": "TheGreatCircle.exe",
    "language_name": "Беларуская",
    "replaces": "Русский",
    "credits": "Нейрапераклад: мадэль Claude (Anthropic). Кіраўнік праекта: Віталь Аляхновіч.",
-   "page": "https://github.com/stopthatnoise/belloc/releases/tag/indiana-jones-great-circle-v0.9.1",
+   "page": "https://github.com/stopthatnoise/belloc/releases/tag/indiana-jones-great-circle-v0.9.2",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2677660/151ae5a881f05ef630defef85d99b38146b7055c/header.jpg?t=1778168392",
    "package": {
-    "url": "https://github.com/stopthatnoise/belloc/releases/download/indiana-jones-great-circle-v0.9.1/indiana-jones-great-circle-0.9.1.zip",
-    "sha256": "395d7e475c2d74c6100921031e5751f30e02a20353573233051193a17b169fe8",
-    "size": 995773
+    "url": "https://github.com/stopthatnoise/belloc/releases/download/indiana-jones-great-circle-v0.9.2/indiana-jones-great-circle-0.9.2.zip",
+    "sha256": "a87924eb5dce0698b574df1f934eaeb61b101ddd1874b6a58427cc811107e810",
+    "size": 995763
    },
    "probe": {
     "schema": 1,
@@ -674,7 +697,7 @@
     "game": "Indiana Jones and the Great Circle",
     "steam_appid": 2677660,
     "steam_buildid": "23432849",
-    "version": "0.9.1",
+    "version": "0.9.2",
     "from_original": "(?s)\\A.+\\Z",
     "idtech": {
      "base": "base",
@@ -691,8 +714,7 @@
      ]
     },
     "source_lang": "en"
-   },
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2677660/151ae5a881f05ef630defef85d99b38146b7055c/header.jpg?t=1778168392"
+   }
   },
   "pony-island": {
    "name": "Pony Island",
@@ -898,5 +920,5 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2333000/2ce661be5b6e60b8fcc92ecdf3f9dc2dca2a9037/header.jpg?t=1793974979"
   }
  },
- "updated": "2026-12-12"
+ "updated": "2026-12-15"
 }

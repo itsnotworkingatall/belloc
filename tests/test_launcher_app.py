@@ -82,12 +82,14 @@ class AppTest(Fixture):
         self.assertEqual(w.selected, "demo")                        # адзіная гульня выбрана адразу
         self.assertEqual(p.primary.text(), "Усталяваць")
         self.assertFalse(p.remove.isVisibleTo(p))
-        self.assertEqual(w.tiles[0].pill.text(), "Можна паставіць")
+        self.assertEqual(w.tiles[0].pill.text(), "Пераклад даступны")
         with redirect_stdout(io.StringIO()):
             p.primary.click()
             self.assertTrue(self.idle())
         self.assertEqual(state.read(self.gamedir)["version"], "1.0")
-        self.assertEqual(w.tiles[0].pill.text(), "Усталявана · 1.0")
+        self.assertEqual(w.tiles[0].pill.text(), "Пераклад усталяваны")
+        self.assertEqual(w.tiles[0].version.text(), "1.0")
+        self.assertEqual(w.tiles[0].dot.property("state"), "installed")
         self.assertEqual(p.primary.text(), "Запусціць гульню")      # усё стаіць — можна гуляць
         self.assertTrue(p.remove.isVisibleTo(p))
         self.assertIn("Беларуская", p.hint.text())
@@ -99,7 +101,7 @@ class AppTest(Fixture):
             self.assertTrue(self.idle())
         self.assertIsNone(state.read(self.gamedir))
         self.assertEqual(p.primary.text(), "Усталяваць")
-        self.assertEqual(w.tiles[0].pill.text(), "Можна паставіць")
+        self.assertEqual(w.tiles[0].pill.text(), "Пераклад даступны")
 
     def test_cover_from_catalog(self):
         """Гульні няма ў кэшы Steam — вокладка спампоўваецца па cover з каталога і трапляе ў кэш."""
@@ -127,6 +129,16 @@ class AppTest(Fixture):
         self.addCleanup(w.close)
         self.assertTrue(wait(lambda: not w.tiles[0].cover.pixmap().isNull()))
         self.assertTrue(wait(lambda: not w.panel.cover.pixmap().isNull()))
+        # Рамку QFrame ужо ўлічыў: вокладка не закрывае правы край і верхнія куты.
+        tile = w.tiles[0]
+        tile.ensurePolished()
+        tile.layout().activate()
+        self.assertEqual(tile.cover.geometry().topLeft(), tile.contentsRect().topLeft())
+        self.assertEqual(tile.cover.geometry().right(), tile.contentsRect().right())
+        cover = tile.cover.pixmap().toImage()
+        for x in (0, cover.width() - 1):
+            self.assertEqual(cover.pixelColor(x, 0).alpha(), 0)
+            self.assertEqual(cover.pixelColor(x, cover.height() - 1).alpha(), 255)
         self.assertEqual(asked, [url])
         self.assertTrue(catalog.cached_cover("demo", url))
         w2 = self.window(self.apps)                     # другі запуск — з кэша, без сеткі
@@ -180,16 +192,64 @@ class AppTest(Fixture):
 
     def test_filters_and_search(self):
         w = self.w
-        self.assertEqual([c.text() for c in w.chips], ["Усе  1", "На камп'ютары  1", "Абнаўленні"])
+        self.assertEqual([c.accessibleName() for c in w.chips], ["Усе гульні 1", "На камп’ютары 1", "Абнаўленні 0"])
+        self.assertTrue(w.chips[2].count.isHidden())
         w.chips[2].click()                                          # абнаўленняў няма
         self.assertFalse(w.tiles[0].isVisibleTo(w))
         self.assertEqual(w.message.text(), "Нічога не знойдзена")
+        self.assertIsNone(w.selected)
+        self.assertTrue(w.panel.isHidden())
         w.chips[1].click()
         self.assertTrue(w.tiles[0].isVisibleTo(w))
         w.search.setText("няма такой")
         self.assertFalse(w.tiles[0].isVisibleTo(w))
         w.search.setText("dem")
         self.assertTrue(w.tiles[0].isVisibleTo(w))
+        self.assertIs(w.panel.item, w.tiles[0].item)
+        self.assertFalse(w.panel.isHidden())
+
+    def test_responsive_grid(self):
+        """Сетка, рамка і ўкладкі пры змене памеру ўжо адкрытага акна."""
+        w = self.w
+        tile = w.tiles[0]
+        w.show()
+        for width, height, cols in [(1216, 796, 3), (640, 480, 1), (1000, 700, 3), (1120, 700, 3), (1600, 900, 4)]:
+            with self.subTest(width=width):
+                w.resize(width, height)
+                for _ in range(4):
+                    self.qapp.processEvents()
+                self.assertEqual(w.cols, cols)
+                self.assertEqual(w.header.narrow, width == 640)
+                self.assertLess(w.chips[0].count.height(), w.chips[0].height())
+                self.assertGreaterEqual(tile.cover.x(), 4)
+                self.assertEqual(tile.cover.width(), tile.width() - 8)
+                self.assertLessEqual(tile.width() * cols + (cols - 1) * self.app.GAP,
+                                     w.grid_scroll.viewport().width())
+                self.assertTrue(tile.property("selected"))
+                self.assertLess(w.panel.primary.y(), w.panel.fields["credits"][0].y())
+                self.assertTrue(w.panel.primary.isVisible())
+
+    def test_update_tab_tracks_state(self):
+        w = self.w
+        tile = w.tiles[0]
+        row = tile.item["row"]
+        row.update(state="installed", mark={"version": "0.9"})
+        w.refresh_item(tile.gid)
+        w.chips[2].click()
+        self.assertEqual(tile.dot.property("state"), "update")
+        self.assertEqual(w.chips[2].count.text(), "1")
+        self.assertIn("0.9", w.panel.version.text())
+        tile.item["busy"] = "Ставіцца…"
+        w.refresh_item(tile.gid)
+        self.assertFalse(tile.progress.isHidden())
+        self.assertEqual(tile.dot.property("state"), "busy")
+        tile.item.pop("busy")
+        row["mark"]["version"] = row["entry"]["version"]
+        w.refresh_item(tile.gid)
+        self.assertTrue(tile.progress.isHidden())
+        self.assertTrue(tile.isHidden())
+        self.assertIsNone(w.panel.item)
+        self.assertTrue(w.chips[2].count.isHidden())
 
     def new_version(self, version="1.1"):
         """У каталогу — навейшая версія перакладу з уласным пакетам."""
@@ -213,7 +273,8 @@ class AppTest(Fixture):
         self.assertEqual(len(self.answers), n)                      # сам і без пытанняў
         self.assertEqual(state.read(self.gamedir)["version"], "1.1")
         self.assertFalse(w.update_bar.isVisibleTo(w))
-        self.assertEqual(w.tiles[0].pill.text(), "Усталявана · 1.1")
+        self.assertEqual(w.tiles[0].pill.text(), "Пераклад усталяваны")
+        self.assertEqual(w.tiles[0].version.text(), "1.1")
         self.assertIn("Аўтаабнаўленне перакладаў: 1", w.log_view.toPlainText())
 
     def test_not_installed_stays(self):
@@ -229,7 +290,7 @@ class AppTest(Fixture):
         w = self.window({})                                         # у Steam гульні няма
         p = w.panel
         self.assertEqual([t.gid for t in w.tiles], ["demo"])       # каталог бачны ўсё роўна
-        self.assertEqual(w.tiles[0].pill.text(), "Няма на камп'ютары")
+        self.assertEqual(w.tiles[0].pill.text(), "Гульня не знойдзена")
         self.assertTrue(p.store.isVisibleTo(p))
         self.assertFalse(p.primary.isVisibleTo(p))
         self.assertTrue(p.folder.isVisibleTo(p))

@@ -37,6 +37,9 @@ def write(game_dir: str, payload: dict, by: str):
     mark = {"game_id": payload.get("game_id"), "version": payload.get("version"),
             "engine": payload.get("engine"), "installed_at": datetime.date.today().isoformat(),
             "steam_buildid": steam.buildid(game_dir, payload.get("steam_appid")), "by": by}
+    schema = payload.get("schema")
+    if type(schema) is int and schema > 1:
+        mark["payload_schema"] = schema
     with open(path(game_dir), "w", encoding="utf-8", newline="\n") as f:
         json.dump(mark, f, ensure_ascii=False, indent=1)
 

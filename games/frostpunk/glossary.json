@@ -18,7 +18,10 @@
    "bel": "цяпло",
    "gender": "н",
    "ru": "тепло, отопление",
-   "pl": "ciepło"
+   "pl": "ciepło",
+   "alt": [
+    "абагрэць"
+   ]
   },
   "Heat zone": {
    "bel": "зона цяпла",
@@ -29,7 +32,12 @@
    "bel": "Надзея",
    "gender": "ж",
    "ru": "Надежда",
-   "pl": "Nadzieja"
+   "pl": "Nadzieja",
+   "lint_overrides": {
+    "hash:5507de2c6e2871ef": "Спадзяёмся",
+    "hash:a44d65ddbdd3f6dd": "спадзявацца",
+    "hash:c5cb0bc52e112c68": "спадзявацца"
+   }
   },
   "Discontent": {
    "bel": "Незадаволенасць",
@@ -65,7 +73,19 @@
    "bel": "Парадак",
    "gender": "м",
    "ru": "Порядок",
-   "pl": "Porządek"
+   "pl": "Porządek",
+   "alt": [
+    "Парадку"
+   ],
+   "lint_overrides": {
+    "hash:392ba26b5ef2af8e": "Загадаць",
+    "hash:2004b339442f80da": "Заказаць",
+    "hash:e887deac2f9b26f7": "Загадайце",
+    "hash:b70d1a4f02777014": "Загадайце",
+    "hash:9f954ffdce66ff90": "Загадайце",
+    "hash:c38e27174036feec": "Загадайце",
+    "hash:9dfd8b5c29564726": "Загадайце"
+   }
   },
   "New Faith": {
    "bel": "Новая вера",
@@ -87,13 +107,19 @@
    "bel": "Праца",
    "ru": "Труд",
    "pl": "Sprawy pracy",
-   "note": "раздзел Кнігі законаў"
+   "note": "раздзел Кнігі законаў",
+   "lint_overrides": {
+    "hash:b5ed3ec87117c24f": "Прафсаюз"
+   }
   },
   "Administration": {
    "bel": "Кіраванне",
    "ru": "Быт",
    "pl": "Administracja",
-   "note": "раздзел Кнігі законаў"
+   "note": "раздзел Кнігі законаў",
+   "alt": [
+    "адміністрацыя"
+   ]
   },
   "Steam Core": {
    "bel": "паравое ядро",
@@ -141,7 +167,10 @@
    "bel": "даследаванні",
    "gender": "мн",
    "ru": "исследования",
-   "pl": "badania"
+   "pl": "badania",
+   "alt": [
+    "даследчы"
+   ]
   },
   "Technology": {
    "bel": "тэхналогія",
@@ -161,7 +190,7 @@
    "pl": "ciężko chorzy"
   },
   "Frostbite": {
-   "bel": "адмаражэнне",
+   "bel": "абмаражэнне",
    "gender": "н",
    "ru": "обморожение",
    "pl": "odmrożenie"
@@ -170,7 +199,10 @@
    "bel": "голад",
    "gender": "м",
    "ru": "голод",
-   "pl": "głód"
+   "pl": "głód",
+   "alt": [
+    "галодны"
+   ]
   },
   "Protest": {
    "bel": "пратэст",
@@ -273,7 +305,10 @@
   "Safety": {
    "bel": "бяспека",
    "gender": "ж",
-   "note": "Builders"
+   "note": "Builders",
+   "alt": [
+    "ахоўны"
+   ]
   },
   "Custom Scenario": {
    "bel": "Свой сцэнарый",
@@ -305,7 +340,10 @@
   },
   "Tier": {
    "bel": "узровень",
-   "gender": "м"
+   "gender": "м",
+   "alt": [
+    "ўзроўню"
+   ]
   },
   "Imperial Exploration Company": {
    "bel": "Імперская даследчая кампанія",
@@ -389,9 +427,9 @@
    "note": "не «вораг народа»"
   },
   "Hulk": {
-   "bel": "кадаўб",
+   "bel": "корпус",
    "gender": "м",
-   "note": "корпус карабля: «Іржавы кадаўб», «Кадаўбы ў лёдзе»"
+   "note": "мн. карпусы: «Іржавы корпус», «Карпусы ў лёдзе». Не «кадаўб»: у ТСБЛМ, ТСБМ, БРС гэта толькі выдзеўбаная пасудзіна, «корпус карабля» — толькі ў «Антыкальцы»"
   },
   "Crawler": {
    "bel": "гусенічны цягач",
@@ -531,7 +569,10 @@
   "Cold": {
    "bel": "Холадна",
    "ru": "Холодно",
-   "pl": "Zimno"
+   "pl": "Zimno",
+   "alt": [
+    "халодны"
+   ]
   },
   "Very Cold": {
    "bel": "Вельмі холадна",
@@ -544,7 +585,13 @@
   "Freezing": {
    "bel": "Мароз",
    "ru": "Мороз",
-   "pl": "Lodowato"
+   "pl": "Lodowato",
+   "lint_overrides": {
+    "hash:17c6bede5241ebc6": "Люты холад",
+    "hash:1701ac5d8b1c67e8": "Мерзнем",
+    "hash:8ac66c11b5e5f555": "мерзнуць",
+    "hash:623236d77360d752": "замярзае"
+   }
   }
  },
  "people": {
@@ -552,13 +599,19 @@
    "bel": "жыхары",
    "gender": "мн",
    "ru": "жители",
-   "pl": "mieszkańcy"
+   "pl": "mieszkańcy",
+   "lint_overrides": {
+    "hash:9f0cb58c90aeeb48": "Вылечана"
+   }
   },
   "Workers": {
    "bel": "рабочыя",
    "gender": "мн",
    "ru": "рабочие",
-   "pl": "robotnicy"
+   "pl": "robotnicy",
+   "lint_overrides": {
+    "hash:ecd29c4343d1254c": "Пралетарыі"
+   }
   },
   "Engineers": {
    "bel": "інжынеры",
@@ -570,7 +623,11 @@
    "bel": "дзеці",
    "gender": "мн",
    "ru": "дети",
-   "pl": "dzieci"
+   "pl": "dzieci",
+   "alt": [
+    "дзяцей",
+    "дзіцячы"
+   ]
   },
   "Convicts": {
    "bel": "зняволеныя",
@@ -683,7 +740,7 @@
   "Desmond": {
    "bel": "Дэзманд",
    "gender": "ж",
-   "note": "уцекачка, маці Клэр"
+   "note": "уцякачка, маці Клэр"
   },
   "Claire": {
    "bel": "Клэр",
@@ -732,6 +789,10 @@
   "Teeth Gang": {
    "bel": "Зубастая банда",
    "gender": "ж"
+  },
+  "Coal Miner": {
+   "bel": "Шахцёр",
+   "gender": "м"
   }
  },
  "resources": {
@@ -855,7 +916,10 @@
    "bel": "Дом",
    "gender": "м",
    "ru": "Дом",
-   "pl": "Dom"
+   "pl": "Dom",
+   "alt": [
+    "дамоў"
+   ]
   },
   "Cookhouse": {
    "bel": "Кухня",
@@ -885,7 +949,10 @@
    "bel": "Лесапільня",
    "gender": "ж",
    "ru": "Лесопилка",
-   "pl": "Tartak"
+   "pl": "Tartak",
+   "alt": [
+    "лесапілень"
+   ]
   },
   "Steam Sawmill": {
    "bel": "Паравая лесапільня",
@@ -1131,7 +1198,10 @@
    "bel": "Турма",
    "gender": "ж",
    "ru": "Тюрьма",
-   "pl": "Więzienie"
+   "pl": "Więzienie",
+   "alt": [
+    "турэмны"
+   ]
   },
   "Propaganda Centre": {
    "bel": "Цэнтр прапаганды",
@@ -1352,6 +1422,22 @@
   "Abandoned Colony": {
    "bel": "Пакінутая калонія",
    "gender": "ж"
+  },
+  "Administration Centre": {
+   "bel": "Адміністрацыя аванпоста",
+   "gender": "ж"
+  },
+  "Outpost Administration": {
+   "bel": "Адміністрацыя аванпоста",
+   "gender": "ж"
+  },
+  "Fishing Docks": {
+   "bel": "Рыбацкая гавань",
+   "gender": "ж"
+  },
+  "Advanced Fishing Docks": {
+   "bel": "Удасканаленая рыбацкая гавань",
+   "gender": "ж"
   }
  },
  "_laws": "Законы Кнігі законаў; тыя, што супадаюць з назвай будынка, — у buildings",
@@ -1559,7 +1645,10 @@
   "Workers Council": {
    "bel": "Рада рабочых",
    "ru": "Совет рабочих",
-   "pl": "Rada robotnicza"
+   "pl": "Rada robotnicza",
+   "alt": [
+    "Плошча Рады"
+   ]
   },
   "Official Doctrine": {
    "bel": "Афіцыйная дактрына",
@@ -1615,6 +1704,17 @@
    "bel": "ПРЫГОН",
    "ru": "ПОРАБОЩЕНИЕ",
    "pl": "NIEWOLA"
+  },
+  "Comfortable Quarters": {
+   "bel": "Утульнае жыллё",
+   "gender": "н"
+  },
+  "Workers' Council": {
+   "bel": "Рада рабочых",
+   "gender": "ж",
+   "alt": [
+    "Плошча Рады"
+   ]
   }
  },
  "places": {
@@ -1635,6 +1735,10 @@
    "gender": "м",
    "ru": "Нью-Лондон",
    "pl": "Nowy Londyn"
+  },
+  "Children's Mine": {
+   "bel": "Дзіцячая Шахта",
+   "gender": "ж"
   },
   "Winterhome": {
    "bel": "Вінтэрхоўм",
@@ -1671,7 +1775,7 @@
    "note": "карта Бясконцага рэжыму"
   },
   "Crater": {
-   "bel": "Кратэр",
+   "bel": "Кратар",
    "gender": "м",
    "note": "карта Бясконцага рэжыму"
   },
@@ -1818,6 +1922,18 @@
    "bel": "Уайтчэпел",
    "gender": "м",
    "note": "be-артыкула няма"
+  },
+  "Children's Hideout": {
+   "bel": "Дзіцячая схованка",
+   "gender": "ж"
+  },
+  "Research Station": {
+   "bel": "Даследчая станцыя",
+   "gender": "ж"
+  },
+  "Research Camp": {
+   "bel": "Даследчы лагер",
+   "gender": "м"
   }
  },
  "scenarios": {
@@ -1867,7 +1983,10 @@
    "pl": "Tryb „Nieskończoność”"
   },
   "Endurance": {
-   "bel": "Вытрываласць",
+   "bel": "Трываласць",
+   "lint_overrides": {
+    "Dreadnought \"Endurance\"": "Трывалы"
+   },
    "ru": "Выносливость",
    "pl": "Wytrwałość"
   },
@@ -1915,6 +2034,18 @@
   "Medical Automatons": {
    "bel": "Аўтаматоны-медыкі",
    "gender": "мн"
+  },
+  "Comfortable housing": {
+   "bel": "Зручнае жытло",
+   "gender": "н"
+  },
+  "Ventilation Plant Coupling": {
+   "bel": "Спараная вентыляцыя",
+   "gender": "ж"
+  },
+  "Ventilation Plant Integration": {
+   "bel": "Інтэграваная вентыляцыя",
+   "gender": "ж"
   }
  },
  "abilities": {

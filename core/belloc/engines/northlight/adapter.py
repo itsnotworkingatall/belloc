@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Тэкставы адаптар; арыгіналы захоўвае стандартны Target belloc."""
+"""Адаптар Northlight; арыгіналы захоўвае стандартны Target belloc."""
 from __future__ import annotations
 
 import json
@@ -10,9 +10,10 @@ import tempfile
 from pathlib import Path
 
 from ... import tables
-from ...install import paths
+from ...install import paths, state
 from ...install.target import Target
-from . import rmd
+from . import districts, rmd
+from .generic import FormatError
 
 NAME, SECTION = "northlight", "northlight"
 TABLE = "strings"
@@ -54,7 +55,12 @@ def _read(root, p, lang):
 
 def payload(loc):
     hashes = {r["key"]: r["src_hash"] for r in tables.load_repo(loc).get(TABLE, []) if r["bel"]}
-    return {SECTION: loc.section(SECTION), "src_hash": {TABLE: hashes}}
+    section = loc.section(SECTION)
+    data = {SECTION: section, "src_hash": {TABLE: hashes}}
+    settings = districts.config(section)
+    if settings:
+        data.update(schema=districts.SCHEMA, assets=districts.assets(settings))
+    return data
 
 
 def extract(loc, out=None):
@@ -73,7 +79,37 @@ def extract(loc, out=None):
 
 
 def installed(game_dir, p):
-    return all(Target(f).ours() and Target(f).installed() for f in _files(game_dir, p, "ru"))
+    if not all(_installed(Target(f)) for f in _files(game_dir, p, "ru")):
+        return False
+    settings = districts.config(_config(p))
+    if not settings:
+        return True
+    graphics = districts.targets(game_dir, settings)
+    mark = state.read(game_dir)
+    # Для тэкставай 0.9 лаўнчар прапануе абнаўленне.
+    expected = isinstance(mark, dict) and mark.get("engine") == NAME \
+        and mark.get("payload_schema") == districts.SCHEMA
+    return (not expected and not _tracked(graphics)) or all(_installed(t) for t in graphics)
+
+
+def _installed(target):
+    return target.ours() and target.installed()
+
+
+def _tracked(targets):
+    return any(os.path.exists(f) for t in targets for f in (t.orig, t.mark))
+
+
+def _file_state(targets):
+    snapshot = {}
+    for target in targets:
+        for path in (target.path, target.orig, target.mark):
+            try:
+                info = os.stat(path)
+                snapshot[path] = info.st_size, info.st_mtime_ns
+            except FileNotFoundError:
+                snapshot[path] = None
+    return snapshot
 
 
 def _check_pair(targets):
@@ -86,12 +122,22 @@ def _check_pair(targets):
 
 
 def apply(game_dir, p, out=None, log=print):
-    files = _files(game_dir, p, "ru")
-    if out and any(os.path.normcase(os.path.abspath(a)) == os.path.normcase(os.path.abspath(b))
-                   for a, b in zip(files, _files(out, p, "ru"))):
-        raise SystemExit("Northlight: --out не можа перапісваць зыходныя файлы гульні")
-    targets = [Target(f) for f in files]
-    _check_pair(targets)
+    settings = districts.config(_config(p))
+    text_targets = [Target(f) for f in _files(game_dir, p, "ru")]
+    graphics = districts.targets(game_dir, settings) if settings else []
+    targets = text_targets + graphics
+    if out:
+        destinations = _files(out, p, "ru")
+        if settings:
+            destinations.extend(t.path for t in districts.targets(out, settings))
+        source_paths = {Path(t.path).resolve() for t in targets}
+        if any(Path(f).resolve() in source_paths for f in destinations):
+            raise SystemExit("Northlight: --out не можа перапісваць зыходныя файлы гульні")
+    _check_pair(text_targets)
+    if graphics:
+        _check_pair(graphics)
+    inputs = targets + [Target(f) for f in _files(game_dir, p, "en")]
+    original_state = _file_state(inputs)
     en = dict(_read(game_dir, p, "en"))
     ru = _read(game_dir, p, "ru")
     translations = p.get("strings", {}).get(TABLE, {})
@@ -110,37 +156,55 @@ def apply(game_dir, p, out=None, log=print):
     raw = rmd.build_st(result)
     # Спачатку поўная зборка і кантрольнае чытанне, толькі потым запіс у гульню.
     with tempfile.TemporaryDirectory(prefix="belloc-northlight-") as temp:
-        staged = [os.path.join(temp, os.path.basename(f)) for f in files]
+        staged = [os.path.join(temp, os.path.basename(t.path)) for t in targets]
         try:
-            rmd.pack(raw, targets[0].source(), targets[1].source(), *staged)
+            rmd.pack(raw, *(t.source() for t in text_targets), *staged[:2])
+            if rmd.read_string_table(*staged[:2])[0] != raw:
+                raise SystemExit("northlight: кантрольнае чытанне не супала")
+            if settings:
+                log("Northlight: збіраю застаўкі раёнаў…")
+                districts.stage(game_dir, p, settings, temp)
         except rmd.PairMismatch as exc:
             raise SystemExit(STEAM_CHANGED) from exc
-        if rmd.read_string_table(*staged)[0] != raw:
-            raise SystemExit("northlight: кантрольнае чытанне не супала")
+        except (FormatError, UnicodeError) as exc:
+            raise SystemExit(f"Northlight: не ўдалося сабраць застаўкі раёнаў. {exc}.") from exc
+        if _file_state(inputs) != original_state:
+            raise SystemExit(STEAM_CHANGED)
         if out:
-            dest = os.path.dirname(_files(out, p, "ru")[0])
-            os.makedirs(dest, exist_ok=True)
-            for src, f in zip(staged, files):
-                shutil.copyfile(src, os.path.join(dest, os.path.basename(f)))
+            for src, dest in zip(staged, destinations, strict=True):
+                os.makedirs(os.path.dirname(dest), exist_ok=True)
+                shutil.copyfile(src, dest)
         else:
             with _transaction(targets):
                 for t in targets:
                     t.base()
-                for src, t in zip(staged, targets):
+                for src, t in zip(staged, targets, strict=True):
                     shutil.copyfile(src, t.path)
                     t.written()
     log(f"Northlight: перакладзена {done}; прапушчана праз зменены або невядомы арыгінал: {stale}")
-    return {"strings": done, "stale": stale}
+    result = {"strings": done, "stale": stale}
+    if settings:
+        result["districts"] = len(settings["zones"])
+        log(f"Northlight: застаўкі раёнаў — {result['districts']}")
+    return result
 
 
 def restore(game_dir, p, log=print):
-    targets = [Target(f) for f in _files(game_dir, p, "ru")]
-    replaced = _check_pair(targets)
-    if not any(os.path.exists(f) for t in targets for f in (t.orig, t.mark)):
+    groups = [[Target(f) for f in _files(game_dir, p, "ru")]]
+    settings = districts.config(_config(p))
+    if settings:
+        groups.append(districts.targets(game_dir, settings))
+    targets = []
+    for pair in groups:
+        if not _tracked(pair):
+            continue
+        replaced = _check_pair(pair)
+        if not all(replaced) and not all(t.installed() for t in pair):
+            raise SystemExit("Northlight: няма поўнай пары рэзервовых копій для выдалення")
+        targets.extend(pair)
+    if not targets:
         log("Northlight: пераклад ужо выдалены")
         return
-    if not all(replaced) and not all(t.installed() for t in targets):
-        raise SystemExit("Northlight: няма поўнай пары рэзервовых копій для выдалення")
     with _transaction(targets):
         messages = [t.restore() for t in targets]
     for message in messages:

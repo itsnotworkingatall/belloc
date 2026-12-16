@@ -10,11 +10,11 @@ appid 2677660). Агульныя правілы — [AGENTS.md](../../AGENTS.md)
 
 ## Спампаваць
 
-Апошняя версія перакладу — **[0.9.1](https://github.com/stopthatnoise/belloc/releases/tag/indiana-jones-great-circle-v0.9.1)**, што змянілася — [CHANGELOG.md](CHANGELOG.md).
+Апошняя версія перакладу — **[0.9.2](https://github.com/stopthatnoise/belloc/releases/tag/indiana-jones-great-circle-v0.9.2)**, што змянілася — [CHANGELOG.md](CHANGELOG.md).
 
 - **[Лаўнчар belloc](https://github.com/stopthatnoise/belloc/releases/latest)** — сам знойдзе гульню, паставіць пераклад і будзе
   яго абнаўляць.
-- Або ўсталёўшчык толькі для гэтай гульні: з рэліза спампуйце `IndianaJonesGreatCircle_BE_0.9.1.zip`,
+- Або ўсталёўшчык толькі для гэтай гульні: з рэліза спампуйце `IndianaJonesGreatCircle_BE_0.9.2.zip`,
   запусціце exe і выберыце «Усталяваць». Пасля абнаўлення гульні ў Steam пераклад
   знікае — запусціце ўсталёўшчык (або лаўнчар) яшчэ раз.
 

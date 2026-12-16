@@ -158,6 +158,46 @@ class UpdateTest(unittest.TestCase):
         with open(os.path.join(folder, "belloc.lnk"), "rb") as f:
             data = f.read()
         self.assertIn("Андрэй".encode("utf-16-le"), data)            # шлях не ператвораны ў «??????»
+        self.assertIn(stub.APP_ID.encode("utf-16-le"), data)
+
+    @unittest.skipUnless(sys.platform == "win32", "ярлыкі — толькі Windows")
+    def test_shortcut_path_alias(self):
+        import ctypes
+        from unittest.mock import patch
+        target = os.path.join(self.root, update.STUB)
+        short = ctypes.create_unicode_buffer(32768)
+        self.assertTrue(ctypes.windll.kernel32.GetShortPathNameW(target, short, len(short)))
+        with patch.dict(os.environ, {"BELLOC_TEST_ROOT": os.path.dirname(short.value)}):
+            self.assertTrue(update._shortcut_matches(os.path.join("%BELLOC_TEST_ROOT%", update.STUB), target))
+            self.assertFalse(update._shortcut_matches(os.path.join("%BELLOC_TEST_ROOT%", "app-0.5",
+                                                                   update.APP_EXE), target))
+
+    @unittest.skipUnless(sys.platform == "win32", "ярлыкі — толькі Windows")
+    def test_repair_shortcuts(self):
+        from pathlib import Path
+        from unittest.mock import patch
+        target = os.path.join(self.root, update.STUB)
+        old, other, missing = [Path(self.tmp, d) for d in ("Пуск", "Іншы", "Стол")]
+        for d in (old, other, missing):
+            d.mkdir()
+        link, foreign = old / "belloc.lnk", other / "belloc.lnk"
+        with patch.object(stub, "APP_ID", "Belloc.Test"):
+            update.write_shortcut(str(link), target, "Мая назва")
+            update.write_shortcut(str(foreign), os.path.join(self.root, "app-0.5", update.APP_EXE), "Іншы")
+        before = foreign.read_bytes()
+
+        def repair():
+            update.make_shortcuts(target, self.logs.append, [old, other, missing], repair=True)
+            self.assertEqual(self.logs, [])
+
+        repair()
+        self.assertIn(stub.APP_ID.encode("utf-16-le"), link.read_bytes())
+        self.assertIn("Мая назва".encode("utf-16-le"), link.read_bytes())
+        self.assertEqual(foreign.read_bytes(), before)
+        self.assertFalse((missing / "belloc.lnk").exists())
+        os.utime(link, (1000000000, 1000000000))
+        repair()                                              # не перапісвае на кожным старце
+        self.assertEqual(link.stat().st_mtime, 1000000000)
 
 
 class StubTest(unittest.TestCase):

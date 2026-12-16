@@ -25,8 +25,8 @@
  },
  "release": {
   "title": "Беларускі пераклад Clair Obscur: Expedition 33",
-  "version": "0.9",
-  "changes": "Першы выпуск: увесь тэкст гульні — 14 066 радкоў. Агучка застаецца англійскай.",
+  "version": "0.9.1",
+  "changes": "Выпраўлены назвы прычосак: «Французскае карэ», «Касое карэ».",
   "exe": "Expedition33_Steam.exe",
   "file": "Expedition33_BE",
   "language_name": "Русский",

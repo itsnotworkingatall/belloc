@@ -40,6 +40,15 @@
    "note": "",
    "checked": "2026-12-12"
   },
+  "en:Academy of Gondishapur": {
+   "be": null,
+   "ru": "Академия Гондишапура",
+   "desc": "Sasanian center of education in Iran",
+   "qid": "Q414464",
+   "type": "academy, hospital, university",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Achillea millefolium": {
    "be": "Крываўнік лекавы",
    "ru": "Тысячелистник обыкновенный",
@@ -87,6 +96,25 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Afrasiab": {
+   "be": null,
+   "ru": "Афрасиаб (правитель)",
+   "desc": "Mythical king and hero of Turan",
+   "qid": "Q383717",
+   "type": "fictional human, mythical character",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Aghlabid Basins": {
+   "be": null,
+   "ru": null,
+   "desc": "Historic water reservoirs in Kairouan, Tunisia",
+   "qid": "Q2887594",
+   "type": "architectural ensemble",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Agnatic seniority": {
    "be": null,
    "ru": null,
@@ -95,6 +123,16 @@
    "type": "system",
    "note": "",
    "checked": "2026-12-11"
+  },
+  "en:Agni": {
+   "be": "Агні",
+   "ru": "Агни",
+   "desc": "Hindu fire god",
+   "qid": "Q394867",
+   "type": "fire deity, Hindu deity, Rigvedic deities",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Agoraphobia": {
    "be": null,
@@ -141,6 +179,15 @@
    "note": "",
    "checked": "2026-12-12"
   },
+  "en:Akṣapāda Gautama": {
+   "be": null,
+   "ru": null,
+   "desc": "Ancient Indian philosopher",
+   "qid": "Q142352886",
+   "type": "human",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Al-Andalus": {
    "be": "Аль-Андалус",
    "ru": "Аль-Андалус",
@@ -157,6 +204,26 @@
    "qid": "Q1565700",
    "note": "",
    "checked": "2026-12-12"
+  },
+  "en:Al-Zamakhshari": {
+   "be": null,
+   "ru": "Махмуд аз-Замахшари",
+   "desc": "Scholar",
+   "qid": "Q482451",
+   "type": "human",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Alan Gua": {
+   "be": null,
+   "ru": "Алан-гоа",
+   "desc": "Mongol semi-mythical clan princess",
+   "qid": "Q2504245",
+   "type": "legendary human figure",
+   "sex": "ж",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Alawites": {
    "be": null,
@@ -178,6 +245,17 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Alexius of Rome": {
+   "be": null,
+   "ru": "Алексий, человек Божий",
+   "desc": "Greek Christian monk",
+   "qid": "Q137947",
+   "type": "human",
+   "sex": "м",
+   "tarask": "Аляксей Рымскі",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Almohad Caliphate": {
    "be": null,
    "ru": "Альмохадский халифат",
@@ -194,6 +272,24 @@
    "type": "triple star system",
    "note": "",
    "checked": "2026-12-11"
+  },
+  "en:Althing": {
+   "be": "Альтынг",
+   "ru": "Альтинг",
+   "desc": "National legislature of Iceland",
+   "qid": "Q131279",
+   "type": "tricameral legislature, unicameral legislature",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Ambidexterity": {
+   "be": "Амбідэкстрыя",
+   "ru": "Амбидекстрия",
+   "desc": "Ability to do any task equally well with either hand",
+   "qid": "Q457332",
+   "type": "laterality",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Amir al-Mu'minin": {
    "be": null,
@@ -224,6 +320,25 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Anahita": {
+   "be": null,
+   "ru": "Анахита",
+   "desc": "Iranian goddess",
+   "qid": "Q484278",
+   "type": "water deity",
+   "sex": "ж",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Ancient Kano City Walls": {
+   "be": null,
+   "ru": "Древние городские стены Кано",
+   "desc": "National monument of Nigeria in Kano",
+   "qid": "Q25043923",
+   "type": "city walls, cultural heritage, monument",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Andalusia": {
    "be": "Андалусія",
    "ru": "Андалусия",
@@ -232,6 +347,15 @@
    "type": "autonomous community of Spain",
    "note": "",
    "checked": "2026-12-12"
+  },
+  "en:Angkor Wat": {
+   "be": "Ангкор-Ват",
+   "ru": "Ангкор-Ват",
+   "desc": "Buddhist temple complex in Cambodia",
+   "qid": "Q43473",
+   "type": "archaeological site, Buddhist temple, Hindu temple",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Anglerfish": {
    "be": null,
@@ -261,6 +385,16 @@
    "note": "",
    "checked": "2026-11-11"
   },
+  "en:Anthony the Great": {
+   "be": "Антоній Вялікі",
+   "ru": "Антоний Великий",
+   "desc": "Egyptian Christian monk and hermit (died 356)",
+   "qid": "Q170547",
+   "type": "human",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Antioch": {
    "be": "Антыёхія",
    "ru": "Антиохия",
@@ -278,6 +412,14 @@
    "type": "official residence, palace, palace of the Popes",
    "note": "",
    "checked": "2026-11-11"
+  },
+  "en:Aquamanile": {
+   "be": "Акваманіл",
+   "ru": "Водолей (сосуд)",
+   "desc": "Water vessel in the form of an animal or human figure",
+   "qid": "Q378845",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Archduchy of Austria": {
    "be": "Эрцгерцагства Аўстрыя",
@@ -316,6 +458,34 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Ariadne": {
+   "be": "Арыядна",
+   "ru": "Ариадна",
+   "desc": "Daughter of Minos in Greek mythology",
+   "qid": "Q184874",
+   "type": "mythological Greek character",
+   "sex": "ж",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Arianism": {
+   "be": "Арыянства",
+   "ru": "Арианство",
+   "desc": "Christological doctrine attributed to Arius",
+   "qid": "Q83922",
+   "type": "religious belief",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Arion (horse)": {
+   "be": null,
+   "ru": "Арион (конь)",
+   "desc": "Mythical horse",
+   "qid": "Q842435",
+   "type": "mythological horse",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Arjuna": {
    "be": "Арджуна",
    "ru": "Арджуна",
@@ -343,6 +513,14 @@
    "note": "",
    "checked": "2026-12-04"
   },
+  "en:Armillary sphere": {
+   "be": "Армілярная сфера",
+   "ru": "Армиллярная сфера",
+   "desc": "Model of objects in the sky consisting of a framework of rings",
+   "qid": "Q328720",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Artemis": {
    "be": "Артэміда",
    "ru": "Артемида",
@@ -352,6 +530,15 @@
    "sex": "ж",
    "note": "",
    "checked": "2026-11-21"
+  },
+  "en:Asawira": {
+   "be": null,
+   "ru": null,
+   "desc": "",
+   "qid": "Q3624765",
+   "type": "corps",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Ashoka": {
    "be": "Ашока",
@@ -371,6 +558,52 @@
    "type": "indigenous people",
    "note": "у Indiana Jones — ашанінка",
    "checked": "2026-11-11"
+  },
+  "en:Assyria": {
+   "be": "Асірыя",
+   "ru": "Ассирия",
+   "desc": "Major Mesopotamian civilization",
+   "qid": "Q41137",
+   "type": "historical country",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Aswaran": {
+   "be": null,
+   "ru": "Саваран",
+   "desc": "Sasanian Empire cavalry force",
+   "qid": "Q4403680",
+   "type": "cavalry, military unit",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Atar": {
+   "be": null,
+   "ru": "Атар (бог)",
+   "desc": "Zoroastrian god and personification of holy fire",
+   "qid": "Q3272422",
+   "type": "concept",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Atlantis": {
+   "be": "Атлантыда",
+   "ru": "Атлантида",
+   "desc": "Fictional island in Plato's works",
+   "qid": "Q25373",
+   "type": "fictional island, mythical continent, mythological island",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Aubert of Avranches": {
+   "be": null,
+   "ru": null,
+   "desc": "8th century bishop of Avranches",
+   "qid": "Q758463",
+   "type": "human",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Augustine of Hippo": {
    "be": "Аўгусцін Аўрэлій",
@@ -400,6 +633,26 @@
    "note": "",
    "checked": "2026-12-11"
   },
+  "en:Avranches": {
+   "be": null,
+   "ru": "Авранш",
+   "desc": "Subprefecture and commune in Normandy, France",
+   "qid": "Q204430",
+   "type": "commune of France",
+   "be_label": "Аўранш",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Ayurveda": {
+   "be": null,
+   "ru": "Аюрведа",
+   "desc": "Pseudoscientific alternative medicine originating from India",
+   "qid": "Q132325",
+   "type": "alternative therapy, crenotherapy, healing knowledge",
+   "tarask": "аюрвэда",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Ayutthaya Kingdom": {
    "be": null,
    "ru": "Аютия (государство)",
@@ -428,6 +681,43 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Babak Fort": {
+   "be": null,
+   "ru": "Крепость Бабека",
+   "desc": "Castle in Kaleybar County, Iranian national heritage site",
+   "qid": "Q627928",
+   "type": "castle, cultural property",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Babak Khorramdin": {
+   "be": null,
+   "ru": "Бабек",
+   "desc": "9th-century Iranian revolutionary leader",
+   "qid": "Q379997",
+   "type": "human",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Babylonia": {
+   "be": "Вавілонія",
+   "ru": "Вавилония",
+   "desc": "Ancient Amorite-Akkadian state in Mesopotamia",
+   "qid": "Q47690",
+   "type": "ancient civilization, historical country",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Badami cave temples": {
+   "be": null,
+   "ru": "Пещерные храмы Бадами",
+   "desc": "6th-8th century Hindu and Jain cave temples in Karnataka, India",
+   "qid": "Q825236",
+   "type": "Hindu temple, Jain temple, stone sculpture",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Bahram (god)": {
    "be": null,
    "ru": "Веретрагна",
@@ -438,6 +728,35 @@
    "note": "",
    "checked": "2026-12-12"
   },
+  "en:Bahram Chobin": {
+   "be": null,
+   "ru": "Бахрам Чубин",
+   "desc": "Sasanian general and political leader (died 591)",
+   "qid": "Q311283",
+   "type": "human",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Bahram V": {
+   "be": "Бахрам V",
+   "ru": "Бахрам V",
+   "desc": "Shahanshah of the Sasanian Empire from 420 to 438",
+   "qid": "Q299271",
+   "type": "human",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Bald Mountain (folklore)": {
+   "be": null,
+   "ru": "Лысая гора (мифология)",
+   "desc": "Witchcraft location in Slavic mythology",
+   "qid": "Q4270649",
+   "type": "mythical location",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Balkan Wars": {
    "be": "Балканскія войны",
    "ru": "Балканские войны",
@@ -447,6 +766,25 @@
    "note": "",
    "checked": "2026-12-04"
   },
+  "en:Balthazar (magus)": {
+   "be": null,
+   "ru": null,
+   "desc": "King of Arabia and youngest of three Magi who visited Jesus",
+   "qid": "Q1996453",
+   "type": "human biblical figure",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Baltic Sea": {
+   "be": "Балтыйскае мора",
+   "ru": "Балтийское море",
+   "desc": "Sea in northern Europe",
+   "qid": "Q545",
+   "type": "inland sea, marginal sea",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Banjo": {
    "be": "Банджа",
    "ru": "Банджо",
@@ -455,6 +793,15 @@
    "type": "type of musical instrument",
    "note": "",
    "checked": "2026-12-04"
+  },
+  "en:Barcelona Royal Shipyard": {
+   "be": null,
+   "ru": "Драссанас",
+   "desc": "Historic building in Catalonia, Spain",
+   "qid": "Q263924",
+   "type": "shipyard",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Basil of Caesarea": {
    "be": "Васілій Вялікі",
@@ -476,6 +823,15 @@
    "note": "",
    "checked": "2026-11-11"
   },
+  "en:Battle of Nahrawan": {
+   "be": null,
+   "ru": "Битва при Нахраване",
+   "desc": "Battle between Ali ibn Abi Talib and the Kharijites (658)",
+   "qid": "Q2484843",
+   "type": "battle",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Battle of Tours": {
    "be": "Бітва пад Турам (732)",
    "ru": "Битва при Пуатье (732)",
@@ -485,6 +841,15 @@
    "be_label": "Бітва пад Турам",
    "note": "",
    "checked": "2026-12-11"
+  },
+  "en:Bayard (legend)": {
+   "be": null,
+   "ru": null,
+   "desc": "Magical horse in Medieval and Renaissance poetry",
+   "qid": "Q658782",
+   "type": "fictional horse, mythological horse",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Bede": {
    "be": "Беда Вялебны",
@@ -544,6 +909,14 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Beyul": {
+   "be": null,
+   "ru": null,
+   "desc": "Hidden valleys in Buddhism",
+   "qid": "Q4900264",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Binah (Kabbalah)": {
    "be": null,
    "ru": "Бина (сфира)",
@@ -561,6 +934,15 @@
    "type": "city of the United Kingdom, college town, metropolis",
    "note": "",
    "checked": "2026-12-04"
+  },
+  "en:Black Beauty": {
+   "be": null,
+   "ru": "Чёрный Красавчик",
+   "desc": "1877 novel by Anna Sewell",
+   "qid": "Q880092",
+   "type": "literary work",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Black Death": {
    "be": "Чорная смерць",
@@ -599,6 +981,16 @@
    "note": "",
    "checked": "2026-12-12"
   },
+  "en:Bodhisattva": {
+   "be": null,
+   "ru": "Бодхисаттва",
+   "desc": "Buddhist term for aspirant to enlightenment",
+   "qid": "Q178149",
+   "type": "religious concept",
+   "tarask": "Бодгісатва",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Boehmeria nivea": {
    "be": "Рамі белае",
    "ru": "Рами белое",
@@ -607,6 +999,16 @@
    "type": "taxon",
    "note": "",
    "checked": "2026-12-04"
+  },
+  "en:Boethius": {
+   "be": "Баэцый",
+   "ru": "Боэций",
+   "desc": "Roman senator and philosopher (480–524 AD)",
+   "qid": "Q102851",
+   "type": "human",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Bogomilism": {
    "be": "Багамілы",
@@ -626,6 +1028,15 @@
    "note": "",
    "checked": "2026-12-11"
   },
+  "en:Book of Genesis": {
+   "be": "Кніга Быццё",
+   "ru": "Книга Бытия",
+   "desc": "First book of the Bible",
+   "qid": "Q9184",
+   "type": "book of the Bible, literary work",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Borgia Apartments": {
    "be": null,
    "ru": "Апартаменты Борджиа",
@@ -634,6 +1045,16 @@
    "type": "art museum, room",
    "note": "",
    "checked": "2026-11-11"
+  },
+  "en:Borjigin": {
+   "be": "Барджыгін",
+   "ru": "Борджигин",
+   "desc": "Member of Genghis Khan's Mongol sub-clan",
+   "qid": "Q1059073",
+   "type": "clan, dynasty, noble family",
+   "be_label": "Дынастыя Барджыгінаў",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Born in the purple": {
    "be": null,
@@ -663,6 +1084,15 @@
    "be_label": "Баснійская царква",
    "note": "",
    "checked": "2026-12-10"
+  },
+  "en:Boxer (Animal Farm)": {
+   "be": null,
+   "ru": null,
+   "desc": "Cart horse from the novella Animal Farm",
+   "qid": "Q844583",
+   "type": "character from Animal Farm, fictional horse",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Brahman": {
    "be": null,
@@ -702,6 +1132,16 @@
    "note": "",
    "checked": "2026-12-04"
   },
+  "en:Brutus of Troy": {
+   "be": null,
+   "ru": "Брут Троянский",
+   "desc": "Legendary first king of Britain",
+   "qid": "Q994929",
+   "type": "legendary king of Britain",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Buddhas of Bamiyan": {
    "be": "Баміянскія статуі Буды",
    "ru": "Бамианские статуи Будды",
@@ -729,6 +1169,16 @@
    "be_label": "Іканаборства",
    "note": "",
    "checked": "2026-12-10"
+  },
+  "en:Cadell Ddyrnllwg": {
+   "be": null,
+   "ru": "Каделл Тирнллуг",
+   "desc": "King of Powys",
+   "qid": "Q2575163",
+   "type": "human",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Cainites": {
    "be": null,
@@ -775,6 +1225,23 @@
    "note": "",
    "checked": "2026-12-11"
   },
+  "en:Candi of Indonesia": {
+   "be": null,
+   "ru": "Чанди (храм)",
+   "desc": "Hindu and Buddhist temples and sanctuaries in Indonesia",
+   "qid": "Q2736554",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Cangzhou": {
+   "be": null,
+   "ru": "Цанчжоу",
+   "desc": "Prefecture-level city in Hebei, People's Republic of China",
+   "qid": "Q58695",
+   "type": "big city, prefecture-level city of China",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Canna (plant)": {
    "be": "Канна",
    "ru": "Канна (растение)",
@@ -794,6 +1261,15 @@
    "tarask": "кананічка",
    "note": "",
    "checked": "2026-12-12"
+  },
+  "en:Cantiga": {
+   "be": null,
+   "ru": "Кантига",
+   "desc": "Medieval monophonic song",
+   "qid": "Q2281713",
+   "type": "literary genre, music genre, song type",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Cardiff": {
    "be": "Кардыф",
@@ -823,6 +1299,15 @@
    "note": "",
    "checked": "2026-12-12"
   },
+  "en:Carmina Burana": {
+   "be": null,
+   "ru": "Carmina Burana",
+   "desc": "Medieval manuscript of poems and dramatic texts",
+   "qid": "Q157150",
+   "type": "collection of literary works, group of poems, illuminated manuscript",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Carolingian Empire": {
    "be": "Каралінгская імперыя",
    "ru": "Каролингская империя",
@@ -849,6 +1334,16 @@
    "type": "building, villa",
    "note": "у Indiana Jones — Казіна Пія IV",
    "checked": "2026-11-11"
+  },
+  "en:Caspar (magus)": {
+   "be": null,
+   "ru": null,
+   "desc": "One of three Magi who visited Jesus",
+   "qid": "Q7401079",
+   "type": "human biblical figure",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Cassava": {
    "be": "Маніёк",
@@ -877,6 +1372,34 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Cathay": {
+   "be": null,
+   "ru": null,
+   "desc": "Alternative name for China in some languages",
+   "qid": "Q1050868",
+   "type": "names of China",
+   "tarask": "Катай",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Cathedral of Saint Sophia, Novgorod": {
+   "be": "Сафійскі сабор (Ноўгарад)",
+   "ru": "Софийский собор (Великий Новгород)",
+   "desc": "Cathedral church of the Archbishop of Novgorod and mother church of Novgorodian Eparchy",
+   "qid": "Q303756",
+   "type": "architectural landmark, Eastern Orthodox cathedral",
+   "be_label": "Сафійскі сабор, Ноўгарад",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Cathedral school": {
+   "be": "Саборныя школы",
+   "ru": "Соборная школа",
+   "desc": "Centers of advanced education of the Early Middle Ages",
+   "qid": "Q1238718",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Catherine of Alexandria": {
    "be": "Кацярына Александрыйская",
    "ru": "Екатерина Александрийская",
@@ -896,6 +1419,25 @@
    "be_label": "Каталіцкая Царква",
    "note": "",
    "checked": "2026-12-10"
+  },
+  "en:Censer": {
+   "be": null,
+   "ru": null,
+   "desc": "Vessel for burning incense or perfume",
+   "qid": "Q1264081",
+   "type": "vessel",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Central Sulawesi": {
+   "be": "Цэнтральны Сулавесі",
+   "ru": "Центральный Сулавеси",
+   "desc": "Province in Sulawesi, Indonesia",
+   "qid": "Q5065",
+   "type": "province of Indonesia",
+   "be_label": "Правінцыя Цэнтральны Сулавесі",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Cesare Borgia": {
    "be": "Чэзарэ Борджыя",
@@ -925,6 +1467,15 @@
    "be_label": "Чачапояс",
    "note": "горад і правінцыя — Чачапояс (Indiana Jones)",
    "checked": "2026-11-11"
+  },
+  "en:Chalice of Doña Urraca": {
+   "be": "Пацір Доньі Уракі",
+   "ru": null,
+   "desc": "Jewel-encrusted onyx chalice, alleged to be the Holy Chalice",
+   "qid": "Q5795665",
+   "type": "chalice",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Chan Buddhism": {
    "be": null,
@@ -983,6 +1534,25 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Chetak": {
+   "be": null,
+   "ru": null,
+   "desc": "Horse of Maharana Pratap",
+   "qid": "Q2722737",
+   "type": "horse",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Chiron": {
+   "be": "Хірон",
+   "ru": "Хирон",
+   "desc": "Centaur from Greek mythology",
+   "qid": "Q183417",
+   "type": "centaur",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Chola dynasty": {
    "be": "Дзяржава Чола",
    "ru": "Чола",
@@ -991,6 +1561,15 @@
    "type": "historical country",
    "note": "",
    "checked": "2026-12-11"
+  },
+  "en:Christendom": {
+   "be": null,
+   "ru": "Христианский мир",
+   "desc": "Countries where Christianity prevails",
+   "qid": "Q641707",
+   "type": "concept",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Christianity": {
    "be": "Хрысціянства",
@@ -1009,6 +1588,15 @@
    "type": "Christian holy day, federal holiday in the United States, public holiday",
    "note": "",
    "checked": "2026-12-04"
+  },
+  "en:Church of Saint George, Lalibela": {
+   "be": null,
+   "ru": "Церковь Святого Георгия (Лалибэла)",
+   "desc": "Rock-hewn church in Lalibela, Ethiopia",
+   "qid": "Q7971367",
+   "type": "church building, monolithic church",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Church of the Holy Sepulchre": {
    "be": "Храм Магілы Гасподняй",
@@ -1056,6 +1644,16 @@
    "note": "калі ў арыгінале па-лацінску — «Клаака Максіма» (Indiana Jones)",
    "checked": "2026-11-11"
   },
+  "en:Cluny": {
+   "be": null,
+   "ru": "Клюни (коммуна)",
+   "desc": "Commune in France",
+   "qid": "Q192982",
+   "type": "commune of France",
+   "tarask": "Клюні",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Cluny Abbey": {
    "be": "Клюні",
    "ru": "Клюни",
@@ -1073,7 +1671,16 @@
    "type": "human",
    "sex": "м",
    "note": "",
-   "checked": "2026-12-11"
+   "checked": "2026-12-15"
+  },
+  "en:Coffee in Sweden": {
+   "be": null,
+   "ru": "Кофе в Швеции",
+   "desc": "",
+   "qid": "Q131861051",
+   "type": "aspect in a geographic region",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Coleus": {
    "be": null,
@@ -1084,6 +1691,16 @@
    "be_label": "колеус",
    "note": "",
    "checked": "2026-12-04"
+  },
+  "en:Collegiate church": {
+   "be": "Калегіяцкі касцёл",
+   "ru": "Коллегиальная церковь",
+   "desc": "Church where the daily office of worship is maintained by a college of canons",
+   "qid": "Q1509716",
+   "type": "type of building",
+   "be_label": "Калегіяльны касцёл",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Colosseum": {
    "be": "Калізей",
@@ -1113,6 +1730,15 @@
    "type": "social group",
    "note": "",
    "checked": "2026-12-12"
+  },
+  "en:Composite bow": {
+   "be": null,
+   "ru": "Композитный лук",
+   "desc": "Bow made from horn, wood, and sinew laminated together",
+   "qid": "Q186476",
+   "type": "weapon type",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Confucianism": {
    "be": "Канфуцыянства",
@@ -1168,6 +1794,15 @@
    "note": "",
    "checked": "2026-12-11"
   },
+  "en:Copenhagen": {
+   "be": "Капенгаген",
+   "ru": "Копенгаген",
+   "desc": "Capital and most populous city of Denmark",
+   "qid": "Q1748",
+   "type": "big city, city, cycling city",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Corbie Abbey": {
    "be": null,
    "ru": "Корби (аббатство)",
@@ -1221,6 +1856,25 @@
    "note": "",
    "checked": "2026-12-04"
   },
+  "en:Councils of Toledo": {
+   "be": null,
+   "ru": "Толедские соборы",
+   "desc": "Synods held in present-day Toledo, Spain from the 5th-7th centuries",
+   "qid": "Q1783761",
+   "type": "Wikimedia disambiguation page",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Cowpox": {
+   "be": null,
+   "ru": "Коровья оспа",
+   "desc": "Disease of humans and animals",
+   "qid": "Q1066011",
+   "type": "type of disease",
+   "tarask": "каровіна воспа",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Cricket": {
    "be": "Крыкет",
    "ru": "Крикет",
@@ -1229,6 +1883,15 @@
    "type": "type of sport",
    "note": "",
    "checked": "2026-12-04"
+  },
+  "en:Crossbow": {
+   "be": "Арбалет",
+   "ru": "Арбалет",
+   "desc": "Bow-like ranged weapon",
+   "qid": "Q181947",
+   "type": "weapon type",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Crown Jewels of the United Kingdom": {
    "be": null,
@@ -1264,6 +1927,15 @@
    "type": "logographic writing system, natural writing system, syllabary",
    "note": "",
    "checked": "2026-11-11"
+  },
+  "en:Curse of Ham": {
+   "be": null,
+   "ru": null,
+   "desc": "Biblical curse imposed on Canaan",
+   "qid": "Q1270037",
+   "type": "Bible story",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Cycad": {
    "be": "Сагаўнікавыя",
@@ -1301,6 +1973,45 @@
    "note": "",
    "checked": "2026-12-11"
   },
+  "en:Darius the Great": {
+   "be": "Дарый I",
+   "ru": "Дарий I",
+   "desc": "Persian ruler from 522 to 486 BCE",
+   "qid": "Q44387",
+   "type": "human",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Date of Easter": {
+   "be": null,
+   "ru": "Пасхалия",
+   "desc": "",
+   "qid": "Q56318457",
+   "type": "algorithm",
+   "tarask": "Пасхалія",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Death (Discworld)": {
+   "be": null,
+   "ru": "Смерть (Плоский мир)",
+   "desc": "Fictional character in Discworld series",
+   "qid": "Q1984009",
+   "type": "anthropomorphic personification, Discworld character, Grim Reaper or other personification of death in a work of fiction",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Dehqan": {
+   "be": null,
+   "ru": null,
+   "desc": "Socioeconomic class in Sassanian and Islamic Iran",
+   "qid": "Q5252356",
+   "type": "noble title",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Desert Fathers": {
    "be": null,
    "ru": "Отцы-пустынники",
@@ -1319,6 +2030,16 @@
    "note": "",
    "checked": "2026-12-11"
   },
+  "en:Devi (wife of Ashoka)": {
+   "be": null,
+   "ru": null,
+   "desc": "Indian queen",
+   "qid": "Q16227428",
+   "type": "human",
+   "sex": "ж",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Dhawan": {
    "be": null,
    "ru": null,
@@ -1326,6 +2047,17 @@
    "qid": "Q21493367",
    "note": "",
    "checked": "2026-11-20"
+  },
+  "en:Diana (mythology)": {
+   "be": "Дыяна (багіня)",
+   "ru": "Диана (богиня)",
+   "desc": "Roman goddess of hunting and the wild",
+   "qid": "Q132543",
+   "type": "epithet, Roman deity",
+   "sex": "ж",
+   "be_label": "Дыяна",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Dievas": {
    "be": "Дзіевас",
@@ -1354,6 +2086,14 @@
    "tarask": "Адзетыя ў неба",
    "note": "",
    "checked": "2026-12-10"
+  },
+  "en:Divan (furniture)": {
+   "be": null,
+   "ru": "Софа",
+   "desc": "Couch-like sitting furniture",
+   "qid": "Q2354542",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Divisions of the world in Islam": {
    "be": null,
@@ -1391,6 +2131,22 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Dragon King": {
+   "be": null,
+   "ru": "Лун-ван",
+   "desc": "Chinese water and weather deity",
+   "qid": "Q135337914",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Draugr": {
+   "be": null,
+   "ru": "Драуг",
+   "desc": "Undead creature from Norse mythology",
+   "qid": "Q1255927",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Druze": {
    "be": "Друзы",
    "ru": "Друзы",
@@ -1418,6 +2174,24 @@
    "type": "county-level city of China",
    "note": "",
    "checked": "2026-12-11"
+  },
+  "en:Dyaus": {
+   "be": null,
+   "ru": "Дьяус",
+   "desc": "Vedic god of the sky",
+   "qid": "Q1133509",
+   "type": "god, Hindu deity",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Détente": {
+   "be": null,
+   "ru": "Разрядка международной напряжённости",
+   "desc": "Relaxation of strained international relations by verbal communication",
+   "qid": "Q155705",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Eastern Orthodoxy": {
    "be": "Праваслаўе",
@@ -1484,6 +2258,17 @@
    "note": "",
    "checked": "2026-12-12"
   },
+  "en:Edward the Martyr": {
+   "be": "Эдуард Мучанік",
+   "ru": "Эдуард Мученик",
+   "desc": "King of the English from 975 to 978",
+   "qid": "Q192920",
+   "type": "human",
+   "sex": "м",
+   "be_label": "Эдуард Пакутнік",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Egypt": {
    "be": "Егіпет",
    "ru": "Египет",
@@ -1502,6 +2287,15 @@
    "note": "у Indiana Jones — піястры",
    "checked": "2026-11-11"
   },
+  "en:Eisteddfod": {
+   "be": null,
+   "ru": "Эйстетвод",
+   "desc": "Type of Welsh festival of literature, music and performance",
+   "qid": "Q670265",
+   "tarask": "айстэдвэд",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:El Cid": {
    "be": "Сід Кампеадор",
    "ru": "Сид Кампеадор",
@@ -1510,7 +2304,7 @@
    "type": "human",
    "sex": "м",
    "note": "",
-   "checked": "2026-12-10"
+   "checked": "2026-12-15"
   },
   "en:Elective monarchy": {
    "be": "Выбарная манархія",
@@ -1520,6 +2314,53 @@
    "type": "form of government",
    "note": "",
    "checked": "2026-12-11"
+  },
+  "en:Elixir": {
+   "be": null,
+   "ru": "Эликсир",
+   "desc": "Sweet-flavored liquid used for medicinal purposes",
+   "qid": "Q7005626",
+   "type": "medication",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Enbarr": {
+   "be": null,
+   "ru": null,
+   "desc": "Horse in the Irish Mythological Cycle",
+   "qid": "Q634475",
+   "type": "mythological horse",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Epic of Koroghlu": {
+   "be": null,
+   "ru": "Кёроглы (эпос)",
+   "desc": "Heroic epic poem of the Turkic peoples",
+   "qid": "Q1587884",
+   "type": "epic poem",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Epona": {
+   "be": null,
+   "ru": "Эпона",
+   "desc": "Gallo-Roman goddess of horses and fertility",
+   "qid": "Q835976",
+   "type": "Celtic deity, death deity",
+   "sex": "ж",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Equuleus": {
+   "be": "Малы Конь (сузор’е)",
+   "ru": "Малый Конь",
+   "desc": "Constellation in the northern celestial hemisphere",
+   "qid": "Q10438",
+   "type": "constellation, IAU constellation",
+   "be_label": "Малы Конь",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Escallonia": {
    "be": null,
@@ -1594,6 +2435,14 @@
    "note": "у Indiana Jones — заняпалыя анёлы",
    "checked": "2026-11-11"
   },
+  "en:Faloodeh": {
+   "be": null,
+   "ru": "Фалуде",
+   "desc": "Traditional Iranian cold dessert",
+   "qid": "Q2986506",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Falun Mine": {
    "be": null,
    "ru": null,
@@ -1621,6 +2470,14 @@
    "note": "",
    "checked": "2026-12-04"
   },
+  "en:Feng shui": {
+   "be": null,
+   "ru": "Фэншуй",
+   "desc": "Chinese traditional practice",
+   "qid": "Q170537",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Fern": {
    "be": null,
    "ru": "Папоротники",
@@ -1641,6 +2498,33 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Fiddle": {
+   "be": null,
+   "ru": "Народная скрипка",
+   "desc": "Bowed string instrument",
+   "qid": "Q510487",
+   "tarask": "скрыпка",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Field of the Cloth of Gold": {
+   "be": null,
+   "ru": "Поле золотой парчи",
+   "desc": "1520 Anglo-French meeting in Calais, France",
+   "qid": "Q1030061",
+   "type": "meeting, summit",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Fika, Nigeria": {
+   "be": null,
+   "ru": null,
+   "desc": "LGA and town in Yobe State, Nigeria",
+   "qid": "Q5448220",
+   "type": "local government area of Nigeria",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Fimbulwinter": {
    "be": null,
    "ru": "Фимбульветр",
@@ -1649,6 +2533,16 @@
    "type": "mythological event",
    "note": "",
    "checked": "2026-12-04"
+  },
+  "en:Fjölnir": {
+   "be": null,
+   "ru": "Фьёльнир",
+   "desc": "Legendary King of Sweden",
+   "qid": "Q1400296",
+   "type": "Norse mythical character",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Flag of the United States": {
    "be": "Сцяг ЗША",
@@ -1669,6 +2563,15 @@
    "note": "",
    "checked": "2026-12-12"
   },
+  "en:Florence Cathedral": {
+   "be": "Санта-Марыя-дэль-Ф’ёрэ",
+   "ru": "Санта-Мария-дель-Фьоре",
+   "desc": "Church in Tuscany, Italy",
+   "qid": "Q191739",
+   "type": "cathedral, minor basilica, museum",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Florence Nightingale": {
    "be": "Флорэнс Найцінгейл",
    "ru": "Найтингейл, Флоренс",
@@ -1687,6 +2590,15 @@
    "note": "",
    "checked": "2026-12-12"
   },
+  "en:Four-player chess": {
+   "be": null,
+   "ru": "Четверные немецкие шахматы",
+   "desc": "Family of chess variants specially designed for four players",
+   "qid": "Q690264",
+   "tarask": "шахматы для чацьвярых",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Franciscans": {
    "be": "Францысканцы",
    "ru": "Францисканцы",
@@ -1695,6 +2607,14 @@
    "type": "Catholic order, former entity, mendicant order",
    "note": "",
    "checked": "2026-12-12"
+  },
+  "en:Frankincense": {
+   "be": "Ладан",
+   "ru": "Ладан",
+   "desc": "Aromatic resin from Boswellia trees",
+   "qid": "Q173486",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Frashokereti": {
    "be": null,
@@ -1744,6 +2664,15 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Friday prayer": {
+   "be": null,
+   "ru": "Джума-намаз",
+   "desc": "Weekly Islamic obligatory ritual",
+   "qid": "Q924037",
+   "type": "prayer, salah",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Fridtjof Nansen": {
    "be": "Фрыцьёф Нансен",
    "ru": "Нансен, Фритьоф",
@@ -1790,6 +2719,15 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Gaocheng Astronomical Observatory": {
+   "be": null,
+   "ru": "Обсерватория Гаочэн",
+   "desc": "UNESCO World Heritage Site",
+   "qid": "Q675482",
+   "type": "astronomical observatory, cultural heritage of China",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Gardens of Vatican City": {
    "be": "Ватыканскія сады",
    "ru": "Ватиканские сады",
@@ -1829,6 +2767,16 @@
    "note": "",
    "checked": "2026-11-22"
   },
+  "en:Gerðr": {
+   "be": null,
+   "ru": "Герд (мифология)",
+   "desc": "Norse deity",
+   "qid": "Q1127847",
+   "type": "goddess, Jötunn, Norse deity",
+   "sex": "ж",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Geum": {
    "be": "Панікніца",
    "ru": "Гравилат",
@@ -1837,6 +2785,16 @@
    "type": "taxon",
    "note": "",
    "checked": "2026-12-04"
+  },
+  "en:Ghana Empire": {
+   "be": "Гана (гістарычная дзяржава)",
+   "ru": "Империя Гана",
+   "desc": "Empire in West Africa from c. 200s to c. 1200s",
+   "qid": "Q206789",
+   "type": "historical country",
+   "be_label": "Гана",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Ghazi (warrior)": {
    "be": null,
@@ -1918,6 +2876,15 @@
    "note": "",
    "checked": "2026-12-04"
   },
+  "en:Grani": {
+   "be": null,
+   "ru": "Грани (лошадь)",
+   "desc": "Horse owned by the hero Sigurd",
+   "qid": "Q2418385",
+   "type": "mythological horse, Norse mythical character",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Great Pyramid of Giza": {
    "be": "Піраміда Хеопса",
    "ru": "Пирамида Хеопса",
@@ -1954,6 +2921,42 @@
    "sex": "м",
    "note": "",
    "checked": "2026-12-11"
+  },
+  "en:Gringolet": {
+   "be": null,
+   "ru": null,
+   "desc": "Sir Gawain's horse from Arthurian legend",
+   "qid": "Q3116762",
+   "type": "fictional horse, mythological horse",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Guangzhou": {
+   "be": "Гуанчжоу",
+   "ru": "Гуанчжоу",
+   "desc": "Capital and largest city of Guangdong, China",
+   "qid": "Q16572",
+   "type": "big city, megacity, metropolis",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Gundeshapur": {
+   "be": null,
+   "ru": "Гондишапур",
+   "desc": "Sassanid city in Dezful County, Iran",
+   "qid": "Q1302971",
+   "type": "ancient city, archaeological site, cultural property",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Gunung Mulu National Park": {
+   "be": null,
+   "ru": "Мулу",
+   "desc": "National park in Sarawak, Malaysia",
+   "qid": "Q61535",
+   "type": "national park",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Hadith": {
    "be": "Хадзіс",
@@ -2027,6 +3030,14 @@
    "type": "big city, city of Iran",
    "note": "",
    "checked": "2026-12-11"
+  },
+  "en:Hammam": {
+   "be": null,
+   "ru": "Хаммам",
+   "desc": "Place of public bathing common in Muslim societies",
+   "qid": "Q28077",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Hanafi school": {
    "be": null,
@@ -2175,6 +3186,23 @@
    "note": "",
    "checked": "2026-12-12"
   },
+  "en:Hieros gamos": {
+   "be": null,
+   "ru": "Иерогамия",
+   "desc": "Divine marriage",
+   "qid": "Q1334402",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:High King of Ireland": {
+   "be": null,
+   "ru": "Верховный король Ирландии",
+   "desc": "Royal title in Gaelic Ireland",
+   "qid": "Q889997",
+   "type": "noble title",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Himalayas": {
    "be": "Гімалаі",
    "ru": "Гималаи",
@@ -2184,6 +3212,15 @@
    "note": "",
    "checked": "2026-11-11"
   },
+  "en:Himavanta": {
+   "be": null,
+   "ru": null,
+   "desc": "Legendary forest at the Himalayas",
+   "qid": "Q1619023",
+   "type": "mythical forest",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Hinduism": {
    "be": "Індуізм",
    "ru": "Индуизм",
@@ -2192,6 +3229,24 @@
    "type": "culture, exonym, lifestyle",
    "note": "",
    "checked": "2026-12-10"
+  },
+  "en:Hippocampus (mythology)": {
+   "be": "Гіпакамп (міфалогія)",
+   "ru": "Гиппокампус (мифология)",
+   "desc": "Mythological creature in Phoenician and Greek mythology",
+   "qid": "Q816795",
+   "type": "mythical creature, mythological horse, water horse",
+   "be_label": "гіпакамп",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Hippodrome": {
+   "be": null,
+   "ru": "Гипподром",
+   "desc": "Ancient Greek stadium for horse and chariot racing",
+   "qid": "Q184949",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Hirsau Abbey": {
    "be": null,
@@ -2265,6 +3320,15 @@
    "note": "",
    "checked": "2026-12-11"
   },
+  "en:Huaisheng Mosque": {
+   "be": null,
+   "ru": "Мечеть Хуайшэн",
+   "desc": "Mosque in Guangzhou, Guangdong, China",
+   "qid": "Q992508",
+   "type": "cultural heritage of China, mosque",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Huayan": {
    "be": null,
    "ru": "Хуаянь",
@@ -2328,6 +3392,15 @@
    "note": "",
    "checked": "2026-12-04"
   },
+  "en:Immaculate Conception": {
+   "be": null,
+   "ru": "Непорочное зачатие Девы Марии",
+   "desc": "Teaching that Mary was conceived free from original sin",
+   "qid": "Q185606",
+   "type": "artistic theme, human fertilization, Marian devotion",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Inca Empire": {
    "be": "Імперыя Інкаў",
    "ru": "Империя инков",
@@ -2365,6 +3438,43 @@
    "note": "",
    "checked": "2026-11-11"
   },
+  "en:Indra": {
+   "be": "Індра",
+   "ru": "Индра",
+   "desc": "Hindu god of rain, lightning, storm and weather",
+   "qid": "Q128335",
+   "type": "Buddhist deity, Hindu deity, Rigvedic deities",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Influenza": {
+   "be": "Грып",
+   "ru": "Грипп",
+   "desc": "Infectious disease",
+   "qid": "Q2840",
+   "type": "symptom or sign, type of disease",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Inquisition": {
+   "be": "Святая інквізіцыя",
+   "ru": "Святая инквизиция",
+   "desc": "System of tribunals enforcing Catholic orthodoxy",
+   "qid": "Q43173",
+   "type": "legal system, Officiality, religious organization",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Iram of the Pillars": {
+   "be": null,
+   "ru": "Ирам",
+   "desc": "Ancient tribe mentioned in the Quran",
+   "qid": "Q382136",
+   "type": "ancient city, mythical location",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Iraq": {
    "be": "Ірак",
    "ru": "Ирак",
@@ -2373,6 +3483,15 @@
    "type": "country, sovereign state",
    "note": "",
    "checked": "2026-11-11"
+  },
+  "en:Iron Lion of Cangzhou": {
+   "be": null,
+   "ru": null,
+   "desc": "Lion statue in Cangzhou, Hebei, China",
+   "qid": "Q6072648",
+   "type": "cultural heritage of China, statue",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Isidore of Seville": {
    "be": "Ісідор Севільскі",
@@ -2392,6 +3511,15 @@
    "type": "major religious group",
    "note": "",
    "checked": "2026-12-10"
+  },
+  "en:Isle of Man": {
+   "be": "Востраў Мэн",
+   "ru": "Остров Мэн",
+   "desc": "British Crown Dependency in the Irish Sea",
+   "qid": "Q9676",
+   "type": "Crown Dependencies",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Ismailism": {
    "be": null,
@@ -2422,6 +3550,15 @@
    "note": "",
    "checked": "2026-12-11"
   },
+  "en:Iwan": {
+   "be": "Айван",
+   "ru": "Айван",
+   "desc": "Structure in Iranian and Islamic architecture",
+   "qid": "Q636232",
+   "type": "building component, building part",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Jade Emperor": {
    "be": null,
    "ru": "Юй-ди",
@@ -2442,6 +3579,24 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Jaisalmer": {
+   "be": "Джайсалмер",
+   "ru": "Джайсалмер",
+   "desc": "City in Rajasthan, India",
+   "qid": "Q242898",
+   "type": "city",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Jaisalmer Fort": {
+   "be": null,
+   "ru": null,
+   "desc": "Fort in Jaisalmer, Rajasthan, India",
+   "qid": "Q3634368",
+   "type": "fort",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Jamukha": {
    "be": null,
    "ru": "Джамуха",
@@ -2452,6 +3607,26 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Jason": {
+   "be": "Ясон",
+   "ru": "Ясон",
+   "desc": "Greek mythological hero and leader of the Argonauts",
+   "qid": "Q176758",
+   "type": "mythological Greek character",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Javidhan": {
+   "be": null,
+   "ru": null,
+   "desc": "",
+   "qid": "Q16366078",
+   "type": "human",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Jellyfish": {
    "be": "Медузы",
    "ru": "Медуза",
@@ -2460,6 +3635,16 @@
    "type": "organisms known by a particular common name",
    "note": "",
    "checked": "2026-12-04"
+  },
+  "en:Jeroboam": {
+   "be": "Ераваам",
+   "ru": "Иеровоам I",
+   "desc": "Biblical figure and monarch",
+   "qid": "Q313219",
+   "type": "human, human biblical figure",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Jirga": {
    "be": null,
@@ -2520,6 +3705,15 @@
    "note": "",
    "checked": "2026-12-12"
   },
+  "en:Jomsborg": {
+   "be": "Ёмсбарг",
+   "ru": "Йомсборг",
+   "desc": "Semi-legendary Viking stronghold",
+   "qid": "Q1702716",
+   "type": "fortification",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Jomsvikings": {
    "be": null,
    "ru": "Йомсвикинги",
@@ -2567,6 +3761,24 @@
    "note": "",
    "checked": "2026-12-12"
   },
+  "en:Kalinga architecture": {
+   "be": null,
+   "ru": null,
+   "desc": "Architecture style in Kalinga region",
+   "qid": "Q13640694",
+   "type": "architectural style",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Kamakura": {
+   "be": "Камакура",
+   "ru": "Камакура",
+   "desc": "City in Kantō",
+   "qid": "Q200267",
+   "type": "ancient city, big city, city of Japan",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Karaite Judaism": {
    "be": null,
    "ru": "Караимизм",
@@ -2585,6 +3797,14 @@
    "type": "big city, county-level city of China",
    "note": "",
    "checked": "2026-12-11"
+  },
+  "en:Kelpie": {
+   "be": null,
+   "ru": "Келпи (мифология)",
+   "desc": "Shape-shifting water spirit in Scottish folklore",
+   "qid": "Q1125907",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Khafre": {
    "be": "Хефрэн",
@@ -2645,6 +3865,24 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Khutbah": {
+   "be": null,
+   "ru": "Хутба",
+   "desc": "Type of Islamic sermon",
+   "qid": "Q738826",
+   "type": "Islamic term",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Khvarenah": {
+   "be": null,
+   "ru": "Фарн (божество)",
+   "desc": "God of glory, splendor and fortune in Zoroastrianism",
+   "qid": "Q2601301",
+   "type": "deity",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Kingdom of Albania (medieval)": {
    "be": null,
    "ru": "Албания (средневековое королевство)",
@@ -2702,6 +3940,53 @@
    "note": "",
    "checked": "2026-12-11"
   },
+  "en:Kingdom of Powys": {
+   "be": "Каралеўства Повіс",
+   "ru": "Поуис (королевство)",
+   "desc": "400s–1160 kingdom in east-central Wales",
+   "qid": "Q769782",
+   "type": "historical country, petty kingdom",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Kingdom of Simien": {
+   "be": null,
+   "ru": "Сымен (царство)",
+   "desc": "Kingdom of Beta Israel in the Ethiopian Empire",
+   "qid": "Q6412652",
+   "type": "historical country, realm",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Kingdom of the Isles": {
+   "be": "Каралеўства Астравоў",
+   "ru": "Королевство Островов",
+   "desc": "Norse-Gaelic polity in the British Isles (849–1265)",
+   "qid": "Q459188",
+   "type": "historical country, kingdom",
+   "be_label": "Каралеўства Мэна і Астравоў",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Kingdom of Valencia": {
+   "be": "Каралеўства Валенсія",
+   "ru": "Королевство Валенсия",
+   "desc": "State on the Mediterranean coast of Iberia (1238–1707)",
+   "qid": "Q142417",
+   "type": "historical country, kingdom",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Knight of the Swan": {
+   "be": null,
+   "ru": "Рыцарь Лебедя",
+   "desc": "Character in a medieval tale",
+   "qid": "Q138836",
+   "type": "fictional human, legendary figure, literary character",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Knights Hospitaller": {
    "be": "Гаспітальеры",
    "ru": "Госпитальеры",
@@ -2729,6 +4014,24 @@
    "note": "",
    "checked": "2026-12-12"
   },
+  "en:Koh Ker": {
+   "be": null,
+   "ru": "Кахкае",
+   "desc": "Capital of the Khmer Empire",
+   "qid": "Q1778458",
+   "type": "archaeological site",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Konark Sun Temple": {
+   "be": null,
+   "ru": "Храм Солнца (Конарак)",
+   "desc": "13th-century UNESCO world heritage site in Odisha, India",
+   "qid": "Q752091",
+   "type": "Hindu temple, ruins, sun temple",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Kouropalates": {
    "be": null,
    "ru": "Куропалат",
@@ -2744,8 +4047,17 @@
    "desc": "Volcanic caldera in the Sunda Strait, Indonesia",
    "qid": "Q82613",
    "type": "caldera, former island",
-   "note": "",
+   "note": "у нас — Кракатау: «у» на канцы нязменных запазычаных слоў не пераходзіць у «ў», як у «ноу-хау», «фрау»",
    "checked": "2026-12-04"
+  },
+  "en:Kraków": {
+   "be": "Кракаў",
+   "ru": "Краков",
+   "desc": "City in Poland",
+   "qid": "Q31487",
+   "type": "big city, city or town, city with powiat rights in Poland",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Kriegsmarine": {
    "be": "Крыгсмарынэ",
@@ -2765,6 +4077,24 @@
    "note": "",
    "checked": "2026-12-11"
   },
+  "en:Kumari Kandam": {
+   "be": null,
+   "ru": null,
+   "desc": "Mythical lost Tamil continent",
+   "qid": "Q628900",
+   "type": "mythical continent",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Kōtoku-in": {
+   "be": null,
+   "ru": "Котоку-ин",
+   "desc": "Buddhist temple in Kamakura, Japan",
+   "qid": "Q672056",
+   "type": "Buddhist temple",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Lahore": {
    "be": "Лахор",
    "ru": "Лахор",
@@ -2782,6 +4112,15 @@
    "type": "lake",
    "note": "у Indiana Jones — возера Хамар",
    "checked": "2026-11-11"
+  },
+  "en:Lalibela": {
+   "be": "Лалібэла",
+   "ru": "Лалибэла",
+   "desc": "Town in Amhara Region, Ethiopia",
+   "qid": "Q207590",
+   "type": "human settlement",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Lamium": {
    "be": "Яснотка",
@@ -2819,6 +4158,70 @@
    "note": "",
    "checked": "2026-12-04"
   },
+  "en:Leonine City": {
+   "be": "Леанінскі мур",
+   "ru": "Леонинская стена",
+   "desc": "9th-century walls in Rome",
+   "qid": "Q370350",
+   "type": "defensive wall",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Leviathan": {
+   "be": "Левіяфан",
+   "ru": "Левиафан",
+   "desc": "Biblical sea monster",
+   "qid": "Q192677",
+   "type": "biblical character, mythological serpent",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Liath Macha and Dub Sainglend": {
+   "be": null,
+   "ru": null,
+   "desc": "Pair of chariot-horses in Irish mythology",
+   "qid": "Q1162012",
+   "type": "group of mythical creatures",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Library of Alexandria": {
+   "be": "Александрыйская бібліятэка",
+   "ru": "Александрийская библиотека",
+   "desc": "Library in ancient Alexandria, Egypt",
+   "qid": "Q435",
+   "type": "cultural institution, library, research library",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Libuše": {
+   "be": "Лібуша",
+   "ru": "Либуше",
+   "desc": "Legendary princess and ancestor of the Czech people",
+   "qid": "Q610179",
+   "type": "legendary figure",
+   "sex": "ж",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Lin'an, Hangzhou": {
+   "be": null,
+   "ru": "Линьань",
+   "desc": "District in Zhejiang, People's Republic of China",
+   "qid": "Q1022464",
+   "type": "Municipal district",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Lingua franca": {
+   "be": "Лінгва франка",
+   "ru": "Лингва франка",
+   "desc": "Concept in linguistics",
+   "qid": "Q80839",
+   "type": "type of language",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Liverpool": {
    "be": "Ліверпул",
    "ru": "Ливерпуль",
@@ -2837,6 +4240,14 @@
    "note": "",
    "checked": "2026-12-12"
   },
+  "en:Logia": {
+   "be": null,
+   "ru": "Логии",
+   "desc": "Divine saying",
+   "qid": "Q1868072",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Lollardy": {
    "be": null,
    "ru": null,
@@ -2845,6 +4256,15 @@
    "type": "Christian movement, heresy, religious movement",
    "note": "",
    "checked": "2026-12-10"
+  },
+  "en:Longbow": {
+   "be": null,
+   "ru": "Длинный лук",
+   "desc": "Type of ranged weapon that uses arrows",
+   "qid": "Q10729167",
+   "type": "weapon type",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Lotharingia": {
    "be": null,
@@ -2900,6 +4320,34 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Mahishmati": {
+   "be": null,
+   "ru": null,
+   "desc": "Ancient city in present-day central India",
+   "qid": "Q6734124",
+   "type": "ancient city",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Mahāsammata": {
+   "be": null,
+   "ru": null,
+   "desc": "",
+   "qid": "Q6732662",
+   "type": "human",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Maidan": {
+   "be": null,
+   "ru": null,
+   "desc": "Index of articles associated with the same name",
+   "qid": "Q104845332",
+   "type": "Wikimedia set index article",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Maiden's Tower": {
    "be": null,
    "ru": "Девичья башня (Стамбул)",
@@ -2908,6 +4356,14 @@
    "type": "architectural landmark, lighthouse, monument",
    "note": "",
    "checked": "2026-12-11"
+  },
+  "en:Maisir": {
+   "be": null,
+   "ru": null,
+   "desc": "Islamic views on gambling",
+   "qid": "Q6737014",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Maitreya": {
    "be": null,
@@ -2946,6 +4402,15 @@
    "type": "Islamic denomination, madhhab, religious movement",
    "note": "",
    "checked": "2026-12-10"
+  },
+  "en:Malla-yuddha": {
+   "be": null,
+   "ru": null,
+   "desc": "Traditional wrestling style originating from the Indian subcontinent",
+   "qid": "Q6744011",
+   "type": "wrestling style",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Malva": {
    "be": "Мальва",
@@ -3003,6 +4468,24 @@
    "note": "",
    "checked": "2026-12-11"
   },
+  "en:Mare Nostrum": {
+   "be": null,
+   "ru": "Mare Nostrum",
+   "desc": "Roman expression of dominion over the Mediterranean Sea",
+   "qid": "Q1922873",
+   "type": "foreign policy doctrine",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Marengo (horse)": {
+   "be": null,
+   "ru": null,
+   "desc": "War horse of Napoleon Bonaparte",
+   "qid": "Q176271",
+   "type": "horse",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Marl": {
    "be": "Мергель",
    "ru": "Мергель",
@@ -3027,6 +4510,14 @@
    "type": "position",
    "note": "",
    "checked": "2026-12-04"
+  },
+  "en:Mausoleum": {
+   "be": "Маўзалей",
+   "ru": "Мавзолей",
+   "desc": "Burial chamber of a deceased person",
+   "qid": "Q162875",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Maximus the Confessor": {
    "be": null,
@@ -3055,6 +4546,37 @@
    "type": "holy city, holy city of Islam, human settlement",
    "note": "",
    "checked": "2026-12-11"
+  },
+  "en:Medea": {
+   "be": "Медэя",
+   "ru": "Медея",
+   "desc": "Daughter of King Aeëtes of Colchis in Greek mythology",
+   "qid": "Q174278",
+   "type": "mythological Greek character",
+   "sex": "ж",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Melchior (magus)": {
+   "be": null,
+   "ru": null,
+   "desc": "One of the Biblical Magi",
+   "qid": "Q3062478",
+   "type": "human biblical figure",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Menelik I": {
+   "be": null,
+   "ru": "Менелик I",
+   "desc": "Mythical Emperor of Ethiopia from c. 975 to 950 BC",
+   "qid": "Q365687",
+   "type": "human",
+   "sex": "м",
+   "be_label": "Менелік I",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Menkaure": {
    "be": "Мікерын",
@@ -3101,6 +4623,15 @@
    "note": "",
    "checked": "2026-12-04"
   },
+  "en:Michael (archangel)": {
+   "be": "Архангел Міхаіл",
+   "ru": "Архангел Михаил",
+   "desc": "Angel in Abrahamic religions",
+   "qid": "Q45581",
+   "type": "angel in Judaism, angels in Christianity, archangel",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Military Order of Aviz": {
    "be": "Авіскі ордэн",
    "ru": "Ависский орден",
@@ -3109,6 +4640,33 @@
    "type": "order, order of chivalry, religious military order",
    "note": "",
    "checked": "2026-12-12"
+  },
+  "en:Minaret": {
+   "be": "Мінарэт",
+   "ru": "Минарет",
+   "desc": "Architectural feature of mosques",
+   "qid": "Q48356",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Mireuksa": {
+   "be": null,
+   "ru": null,
+   "desc": "Buddhist temple in Iksan, South Korea",
+   "qid": "Q6873175",
+   "type": "archaeological site, historic site, Korean Buddhist temple",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Mithra": {
+   "be": null,
+   "ru": "Митра (бог)",
+   "desc": "Zoroastrian divinity of covenant, light, and oath",
+   "qid": "Q12614595",
+   "type": "god",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Mithraeum": {
    "be": null,
@@ -3137,6 +4695,24 @@
    "note": "",
    "checked": "2026-12-12"
   },
+  "en:Montjuïc": {
+   "be": null,
+   "ru": "Монтжуик",
+   "desc": "Hill in Barcelona, Spain",
+   "qid": "Q1122701",
+   "type": "administrative quarter in Barcelona, mountain",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Moors": {
+   "be": "Маўры",
+   "ru": "Мавры",
+   "desc": "Historical term used for various Muslim peoples",
+   "qid": "Q169260",
+   "type": "ethnonym",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Moraine": {
    "be": "Марэна",
    "ru": "Морена",
@@ -3144,6 +4720,15 @@
    "qid": "Q2610088",
    "note": "",
    "checked": "2026-12-04"
+  },
+  "en:Morvarc'h": {
+   "be": null,
+   "ru": null,
+   "desc": "Horse from Breton mythology",
+   "qid": "Q3324634",
+   "type": "fictional horse",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Mount Athos": {
    "be": "Афон",
@@ -3218,6 +4803,15 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Multilingualism": {
+   "be": "Шматмоўе",
+   "ru": "Многоязычие",
+   "desc": "Use of multiple languages",
+   "qid": "Q30081",
+   "type": "field of study, social system",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Mundhum": {
    "be": null,
    "ru": null,
@@ -3225,6 +4819,15 @@
    "qid": "Q17011684",
    "note": "",
    "checked": "2026-12-12"
+  },
+  "en:Muraqabah": {
+   "be": null,
+   "ru": "Муракаба",
+   "desc": "Sufi method of meditation",
+   "qid": "Q2275149",
+   "type": "Islamic term, Sufi terminology",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Murasaki Shikibu": {
    "be": "Мурасакі Сікібу",
@@ -3235,6 +4838,15 @@
    "sex": "ж",
    "note": "",
    "checked": "2026-12-12"
+  },
+  "en:Muslim conquest of the Iberian Peninsula": {
+   "be": null,
+   "ru": "Арабское завоевание Пиренейского полуострова",
+   "desc": "8th-century conquest by the Umayyads",
+   "qid": "Q1455917",
+   "type": "conquest, invasion, war",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Muwashshah": {
    "be": null,
@@ -3254,6 +4866,26 @@
    "note": "",
    "checked": "2026-12-12"
   },
+  "en:Myrrh": {
+   "be": "Міра (смала)",
+   "ru": "Мирра (смола)",
+   "desc": "Aromatic resin from the Commiphora myrrha tree",
+   "qid": "Q203635",
+   "type": "balsam, crude drug, herbal medicinal product",
+   "be_label": "мірра",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Nagarjuna": {
+   "be": "Нагарджуна",
+   "ru": "Нагарджуна",
+   "desc": "Indian Mahayana Buddhist philosopher from the early 1st millenium CE",
+   "qid": "Q171195",
+   "type": "human",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Nagid": {
    "be": null,
    "ru": "Нагид",
@@ -3272,6 +4904,14 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Names of Istanbul": {
+   "be": null,
+   "ru": null,
+   "desc": "",
+   "qid": "Q3020238",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Nasir al-Din al-Tusi": {
    "be": "Насір ад-Дзін Тусі",
    "ru": "Насир ад-Дин Туси",
@@ -3281,6 +4921,15 @@
    "sex": "м",
    "note": "",
    "checked": "2026-12-12"
+  },
+  "en:National anthem of Palestine": {
+   "be": null,
+   "ru": "Гимн Государства Палестина",
+   "desc": "",
+   "qid": "Q845207",
+   "type": "national anthem",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Nephilim": {
    "be": null,
@@ -3302,6 +4951,15 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Neustria": {
+   "be": "Нейстрыя",
+   "ru": "Нейстрия",
+   "desc": "Western part of the kingdom of the Franks",
+   "qid": "Q106577",
+   "type": "historical country",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Nikola Tesla": {
    "be": "Нікола Тэсла",
    "ru": "Тесла, Никола",
@@ -3321,6 +4979,14 @@
    "note": "",
    "checked": "2026-11-11"
   },
+  "en:Nithing pole": {
+   "be": null,
+   "ru": "Нитсшест",
+   "desc": "Germanic pagan item",
+   "qid": "Q603257",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Nizari Isma'ilism": {
    "be": null,
    "ru": "Низариты",
@@ -3329,6 +4995,16 @@
    "type": "Islamic denomination, sect",
    "note": "",
    "checked": "2026-12-10"
+  },
+  "en:Noah": {
+   "be": "Ной",
+   "ru": "Ной",
+   "desc": "Biblical prophet known for building an ark",
+   "qid": "Q81422",
+   "type": "human biblical figure",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Norman Conquest": {
    "be": "Нармандскае заваяванне Англіі",
@@ -3347,6 +5023,15 @@
    "type": "ethnic group",
    "note": "",
    "checked": "2026-12-11"
+  },
+  "en:Norway": {
+   "be": "Нарвегія",
+   "ru": "Норвегия",
+   "desc": "Country in Northern Europe",
+   "qid": "Q20",
+   "type": "country, sovereign state",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Norwich": {
    "be": "Норыдж",
@@ -3374,6 +5059,17 @@
    "type": "big city, city, county town",
    "note": "",
    "checked": "2026-12-04"
+  },
+  "en:Notus": {
+   "be": "Нот (міфалогія)",
+   "ru": "Нот (мифология)",
+   "desc": "South wind god in Greek mythology",
+   "qid": "Q903273",
+   "type": "Anemoi",
+   "sex": "м",
+   "be_label": "Нот",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Novgorod Republic": {
    "be": "Наўгародская дзяржава",
@@ -3411,6 +5107,24 @@
    "sex": "м",
    "note": "",
    "checked": "2026-12-10"
+  },
+  "en:Níð": {
+   "be": null,
+   "ru": "Нитс",
+   "desc": "Loss of honor in Germanic societies",
+   "qid": "Q3359988",
+   "type": "insult, word",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Nūr (Islam)": {
+   "be": null,
+   "ru": null,
+   "desc": "Metaphysical light in Islamic tradition",
+   "qid": "Q4811264",
+   "type": "Islamic term, Sufi terminology",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Oblate": {
    "be": null,
@@ -3470,6 +5184,17 @@
    "note": "",
    "checked": "2026-11-20"
   },
+  "en:Old St. Peter's Basilica": {
+   "be": null,
+   "ru": "Базилика Святого Петра (IV—XVI века)",
+   "desc": "Former church in Rome",
+   "qid": "Q810126",
+   "type": "destroyed church",
+   "be_label": "Базіліка Святога Пятра",
+   "tarask": "Старая базыліка Сьвятога Пятра",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Old Swiss Confederacy": {
    "be": "Швейцарскі саюз",
    "ru": "Швейцарский союз (1291—1798)",
@@ -3487,6 +5212,23 @@
    "type": "written work",
    "note": "",
    "checked": "2026-12-04"
+  },
+  "en:Orange, Vaucluse": {
+   "be": "Аранж",
+   "ru": "Оранж",
+   "desc": "Commune in Provence-Alpes-Côte d'Azur, France",
+   "qid": "Q187796",
+   "type": "commune of France",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Oratory (worship)": {
+   "be": null,
+   "ru": "Ораторий",
+   "desc": "Place set aside for prayer in Catholicism",
+   "qid": "Q580499",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Order of Alcántara": {
    "be": "Алькантара (рыцарскі ордэн)",
@@ -3557,6 +5299,15 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Paduraksa": {
+   "be": null,
+   "ru": "Кори-агунг",
+   "desc": "Type of gateway found in Indonesia",
+   "qid": "Q12501912",
+   "type": "structure of worship",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Palace of Aachen": {
    "be": null,
    "ru": "Ахенский дворец",
@@ -3565,6 +5316,15 @@
    "type": "palace",
    "note": "",
    "checked": "2026-12-11"
+  },
+  "en:Palas": {
+   "be": null,
+   "ru": null,
+   "desc": "German medieval castle hall",
+   "qid": "Q829300",
+   "be_label": "палас",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Palatine Chapel, Aachen": {
    "be": null,
@@ -3575,6 +5335,15 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Panacea (medicine)": {
+   "be": null,
+   "ru": "Панацея",
+   "desc": "Supposed universal remedy",
+   "qid": "Q910154",
+   "type": "mythological object",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Pangu": {
    "be": "Паньгу",
    "ru": "Паньгу",
@@ -3584,6 +5353,15 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Pangur Bán": {
+   "be": null,
+   "ru": "Пангур Бан",
+   "desc": "9th century Irish poem",
+   "qid": "Q2624870",
+   "type": "literary work",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Panopticon": {
    "be": "Паноптыкон",
    "ru": "Паноптикум",
@@ -3592,6 +5370,16 @@
    "type": "architectural style",
    "note": "",
    "checked": "2026-12-04"
+  },
+  "en:Pantheon, Rome": {
+   "be": "Пантэон (Рым)",
+   "ru": "Пантеон (Рим)",
+   "desc": "Roman temple, later church, in Rome",
+   "qid": "Q99309",
+   "type": "ancient Roman structure, archaeological artifact museum, historical civil building museum",
+   "be_label": "Пантэон",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Papal States": {
    "be": "Папская вобласць",
@@ -3611,6 +5399,14 @@
    "note": "",
    "checked": "2026-12-11"
   },
+  "en:Pas d'armes": {
+   "be": null,
+   "ru": "Падарм",
+   "desc": "14th–15th century chivalric practice",
+   "qid": "Q3367136",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Passetto di Borgo": {
    "be": "Пасета",
    "ru": "Пассетто",
@@ -3619,6 +5415,15 @@
    "type": "secret passage",
    "note": "у нас — Пасэта-дзі-Борга: пасля с у запазычаннях — э",
    "checked": "2026-11-11"
+  },
+  "en:Patala": {
+   "be": null,
+   "ru": "Патала",
+   "desc": "Underworld in Indian religions",
+   "qid": "Q2362004",
+   "type": "religious concept, underworld",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Patrician (ancient Rome)": {
    "be": "Патрыцыі",
@@ -3637,6 +5442,24 @@
    "type": "heresy",
    "note": "",
    "checked": "2026-12-10"
+  },
+  "en:Pedasus": {
+   "be": null,
+   "ru": null,
+   "desc": "Figures and places in Greek mythology and history",
+   "qid": "Q1197983",
+   "type": "set of mythological Greek characters",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Pegasus": {
+   "be": "Пегас",
+   "ru": "Пегас",
+   "desc": "Winged horse in Greek mythology",
+   "qid": "Q162797",
+   "type": "mythological horse, winged horse",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Perkūnas": {
    "be": "Пяркунас",
@@ -3685,6 +5508,14 @@
    "note": "",
    "checked": "2026-12-11"
   },
+  "en:Phantom island": {
+   "be": "Востраў-прывід",
+   "ru": "Остров-призрак",
+   "desc": "Island recorded on maps but proven nonexistent",
+   "qid": "Q129264",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Phlox": {
    "be": "Флёкс",
    "ru": "Флокс",
@@ -3702,6 +5533,25 @@
    "type": "taxon",
    "note": "",
    "checked": "2026-12-04"
+  },
+  "en:Piast dynasty": {
+   "be": "Пясты",
+   "ru": "Пясты",
+   "desc": "First ruling dynasty of Poland (960–1370)",
+   "qid": "Q201615",
+   "type": "dynasty",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Plagues of Egypt": {
+   "be": null,
+   "ru": "Десять казней египетских",
+   "desc": "Ten disasters inflicted by God on Egypt in the story of the Exodus",
+   "qid": "Q184569",
+   "type": "Bible story, decad",
+   "tarask": "Кары эгіпецкія",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Plymouth": {
    "be": "Плімут",
@@ -3808,6 +5658,15 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Prise d'Orange": {
+   "be": null,
+   "ru": "Взятие Оранжа",
+   "desc": "12th-century poem",
+   "qid": "Q3211966",
+   "type": "literary work",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Privet": {
    "be": "Біручына",
    "ru": "Бирючина",
@@ -3826,6 +5685,14 @@
    "note": "",
    "checked": "2026-12-11"
   },
+  "en:Puranas": {
+   "be": null,
+   "ru": "Пураны",
+   "desc": "Hindu scriptures",
+   "qid": "Q188602",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Pure Land Buddhism": {
    "be": null,
    "ru": "Школа Чистой земли",
@@ -3834,6 +5701,26 @@
    "type": "school of Buddhism",
    "note": "",
    "checked": "2026-12-10"
+  },
+  "en:Pyusawhti": {
+   "be": null,
+   "ru": null,
+   "desc": "King of Pagan",
+   "qid": "Q7263962",
+   "type": "human",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Přemysl the Ploughman": {
+   "be": "Пржэмысл",
+   "ru": "Пржемысл Пахарь",
+   "desc": "Bohemian peasant and husband of Princess Libuše",
+   "qid": "Q1237858",
+   "type": "legendary figure",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Qarmatians": {
    "be": null,
@@ -3863,6 +5750,16 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Queen of Sheba": {
+   "be": "Царыца Саўская",
+   "ru": "Царица Савская",
+   "desc": "Historical figure in the Abrahamic religions",
+   "qid": "Q159888",
+   "type": "human biblical figure",
+   "sex": "ж",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Quranism": {
    "be": null,
    "ru": "Коранизм",
@@ -3871,6 +5768,24 @@
    "type": "Islamic denomination",
    "note": "",
    "checked": "2026-12-10"
+  },
+  "en:Qutb Minar": {
+   "be": "Кутб-Мінар",
+   "ru": "Кутб-Минар",
+   "desc": "Minaret in the Mehrauli area of Delhi, India",
+   "qid": "Q187635",
+   "type": "minaret",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Qutb Minar complex": {
+   "be": null,
+   "ru": null,
+   "desc": "UNESCO World Heritage Site in Mehrauli, India",
+   "qid": "Q1074330",
+   "type": "ancient monument, building complex",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Rabbinic Judaism": {
    "be": null,
@@ -3899,6 +5814,16 @@
    "type": "film",
    "note": "",
    "checked": "2026-11-11"
+  },
+  "en:Ramesses II": {
+   "be": "Рамсес II",
+   "ru": "Рамсес II",
+   "desc": "Pharaoh of Egypt from 1279 to 1213 BC",
+   "qid": "Q1523",
+   "type": "human",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Rammelsberg": {
    "be": null,
@@ -3931,6 +5856,34 @@
    "note": "",
    "checked": "2026-12-11"
   },
+  "en:Red Hand of Ulster": {
+   "be": null,
+   "ru": "Красная рука Ольстера",
+   "desc": "Symbol used in heraldry to denote the Irish province of Ulster",
+   "qid": "Q117037",
+   "type": "heraldic badge",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Rehoboam": {
+   "be": "Раваам",
+   "ru": "Ровоам",
+   "desc": "Biblical figure; first monarch of the Kingdom of Judah",
+   "qid": "Q211663",
+   "type": "human biblical figure",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Reynard the Fox": {
+   "be": null,
+   "ru": "Роман о Лисе",
+   "desc": "Cycle of medieval, allegorical, Flemish fable",
+   "qid": "Q505194",
+   "type": "literary cycle",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Riebeckite": {
    "be": null,
    "ru": "Рибекит",
@@ -3939,6 +5892,14 @@
    "type": "mineral species",
    "note": "",
    "checked": "2026-12-04"
+  },
+  "en:Ringen": {
+   "be": null,
+   "ru": null,
+   "desc": "German language term for grappling (wrestling)",
+   "qid": "Q495575",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Ripoll": {
    "be": null,
@@ -3959,6 +5920,25 @@
    "note": "",
    "checked": "2026-12-12"
   },
+  "en:Rocinante": {
+   "be": null,
+   "ru": "Росинант",
+   "desc": "Don Quixote's horse",
+   "qid": "Q1918252",
+   "type": "fictional horse, literary character",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Roger I of Tosny": {
+   "be": null,
+   "ru": "Роже I де Тосни",
+   "desc": "Norman noble",
+   "qid": "Q361739",
+   "type": "human",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Roller shutter": {
    "be": null,
    "ru": "Рольставни",
@@ -3976,6 +5956,16 @@
    "type": "abolished municipality in Italy, big city, border city",
    "note": "",
    "checked": "2026-11-11"
+  },
+  "en:Roxana": {
+   "be": "Раксана",
+   "ru": "Роксана",
+   "desc": "Iranian noblewoman, wife of Alexander the Great",
+   "qid": "Q190055",
+   "type": "human",
+   "sex": "ж",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Royal Astronomical Society": {
    "be": "Брытанскае каралеўскае астранамічнае таварыства",
@@ -4070,6 +6060,23 @@
    "note": "",
    "checked": "2026-12-12"
   },
+  "en:Sahn": {
+   "be": null,
+   "ru": null,
+   "desc": "Islamic architectural feature",
+   "qid": "Q2064809",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Saint": {
+   "be": "Святы",
+   "ru": "Святой",
+   "desc": "Recognition of a person as being holy",
+   "qid": "Q43115",
+   "type": "canonization status, title",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Saint Catherine's Monastery": {
    "be": "Манастыр Святой Кацярыны",
    "ru": "Монастырь Святой Екатерины",
@@ -4132,6 +6139,25 @@
    "be_label": "Пётр",
    "note": "",
    "checked": "2026-11-11"
+  },
+  "en:Saint-Guilhem-le-Désert": {
+   "be": null,
+   "ru": null,
+   "desc": "Commune in Occitania, France",
+   "qid": "Q499751",
+   "type": "commune of France",
+   "be_label": "Сен-Гілян-ле-Дэзер",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Saint-Guilhem-le-Désert Abbey": {
+   "be": null,
+   "ru": null,
+   "desc": "Abbey in Hérault, France",
+   "qid": "Q981723",
+   "type": "abbey",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Saladin": {
    "be": "Саладзін",
@@ -4198,6 +6224,15 @@
    "note": "",
    "checked": "2026-12-04"
   },
+  "en:Santa Reparata, Florence": {
+   "be": null,
+   "ru": null,
+   "desc": "Former cathedral in Florence, Italy",
+   "qid": "Q684119",
+   "type": "cathedral, museum",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Saoshyant": {
    "be": null,
    "ru": "Саошьянт",
@@ -4206,6 +6241,24 @@
    "type": "saying",
    "note": "",
    "checked": "2026-12-10"
+  },
+  "en:Sar-i Sang": {
+   "be": null,
+   "ru": "Сарисанг",
+   "desc": "Place in Badakhshan Province, Afghanistan",
+   "qid": "Q941919",
+   "type": "town",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Saveh": {
+   "be": "Савэ",
+   "ru": "Саве (город)",
+   "desc": "City in Markazi province, Iran",
+   "qid": "Q765518",
+   "type": "city of Iran",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Sayf al-Dawla": {
    "be": null,
@@ -4226,6 +6279,16 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Sceafa": {
+   "be": null,
+   "ru": "Шеф (король)",
+   "desc": "Ancient Lombardic king in English legend",
+   "qid": "Q120317",
+   "type": "mythical character",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Schutzstaffel": {
    "be": "СС",
    "ru": "СС",
@@ -4234,6 +6297,16 @@
    "type": "military organization, paramilitary organization, squadron",
    "note": "",
    "checked": "2026-11-11"
+  },
+  "en:Scota": {
+   "be": null,
+   "ru": "Скота",
+   "desc": "Character in medieval Irish and Scottish legend",
+   "qid": "Q124419473",
+   "type": "legendary figure",
+   "sex": "ж",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Sebastokrator": {
    "be": "Севастакратар",
@@ -4254,6 +6327,15 @@
    "tarask": "Другая англа-бурская вайна",
    "note": "",
    "checked": "2026-12-04"
+  },
+  "en:Seeress (Germanic)": {
+   "be": null,
+   "ru": "Вёльва",
+   "desc": "Woman said to foretell future events and perform sorcery",
+   "qid": "Q1477129",
+   "type": "Norse mythical character, occupation",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Sei Shōnagon": {
    "be": "Сэй Сёнагон",
@@ -4345,6 +6427,16 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Shibi (king)": {
+   "be": null,
+   "ru": null,
+   "desc": "King in Hindu texts",
+   "qid": "Q7496049",
+   "type": "character, mythical character",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Shield-maiden": {
    "be": null,
    "ru": null,
@@ -4372,6 +6464,15 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Shurṭa": {
+   "be": null,
+   "ru": null,
+   "desc": "Police of the Arab Caliphates",
+   "qid": "Q7505438",
+   "type": "law enforcement agency",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Signal": {
    "be": null,
    "ru": "Сигнал",
@@ -4381,6 +6482,16 @@
    "tarask": "сыгнал",
    "note": "",
    "checked": "2026-12-04"
+  },
+  "en:Sigurd the Crusader": {
+   "be": "Сігурд I Крыжак",
+   "ru": "Сигурд I Крестоносец",
+   "desc": "King of Norway from 1103 to 1130",
+   "qid": "Q313005",
+   "type": "human",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Silk Road": {
    "be": "Вялікі шаўковы шлях",
@@ -4410,6 +6521,25 @@
    "type": "Catholic church building, chapel, cultural property",
    "note": "",
    "checked": "2026-11-11"
+  },
+  "en:Skald": {
+   "be": null,
+   "ru": "Скальд",
+   "desc": "Old Norse poet",
+   "qid": "Q947305",
+   "type": "profession",
+   "be_label": "скальд",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Skinfaxi and Hrímfaxi": {
+   "be": null,
+   "ru": "Скинфакси и Хримфакси",
+   "desc": "Pair of horses in Norse mythology",
+   "qid": "Q241555",
+   "type": "group of creatures in Norse mythology",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Sky burial": {
    "be": "Паветранае пахаванне",
@@ -4456,6 +6586,15 @@
    "type": "taxon",
    "note": "",
    "checked": "2026-12-04"
+  },
+  "en:Somapura Mahavihara": {
+   "be": "Пахарпурская віхара",
+   "ru": "Вихара в Пахарпуре",
+   "desc": "Ancient Buddhist monastery in modern day Bangladesh",
+   "qid": "Q305044",
+   "type": "ruins, vihāra",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:South Slavs": {
    "be": "Паўднёвыя славяне",
@@ -4519,6 +6658,15 @@
    "note": "",
    "checked": "2026-11-11"
   },
+  "en:Stadice": {
+   "be": null,
+   "ru": null,
+   "desc": "Village in Ústí nad Labem, Czech Republic",
+   "qid": "Q7596262",
+   "type": "cadastral area in the Czech Republic, municipal part of the Czech Republic",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Stamp mill": {
    "be": null,
    "ru": null,
@@ -4527,6 +6675,24 @@
    "note": "",
    "checked": "2026-12-11"
   },
+  "en:Star of Bethlehem": {
+   "be": "Віфлеемская зорка",
+   "ru": "Вифлеемская звезда",
+   "desc": "Biblical star revealing Christ's birth",
+   "qid": "Q211221",
+   "type": "biblical concept, phenomenon, star",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Status quo": {
+   "be": "Статус-кво",
+   "ru": "Статус-кво",
+   "desc": "Latin term meaning the existing state of affairs",
+   "qid": "Q201610",
+   "type": "Latin phrase, redewendung, social science concept",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Stele": {
    "be": "Стэла",
    "ru": "Стела",
@@ -4534,6 +6700,24 @@
    "qid": "Q178743",
    "note": "",
    "checked": "2026-11-11"
+  },
+  "en:Sterope": {
+   "be": null,
+   "ru": "Стеропа",
+   "desc": "Name of multiple Greek mythological figures",
+   "qid": "Q6464974",
+   "type": "Wikimedia human name disambiguation page",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Stigmata": {
+   "be": null,
+   "ru": "Стигматы",
+   "desc": "Marks resembling the wounds of Jesus",
+   "qid": "Q190940",
+   "tarask": "стыгмата",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Sturmbannführer": {
    "be": "Штурмбанфюрар",
@@ -4636,6 +6820,24 @@
    "note": "",
    "checked": "2026-12-04"
   },
+  "en:Sutra": {
+   "be": null,
+   "ru": "Сутра",
+   "desc": "Text in Hinduism, Buddhism, or Jainism, often a collection of aphorisms",
+   "qid": "Q209680",
+   "type": "literary genre, religious concept",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Svaðilfari": {
+   "be": "Свадзільфары",
+   "ru": "Свадильфари",
+   "desc": "Horse in Nordic Mythology",
+   "qid": "Q1125073",
+   "type": "mythological horse, Norse mythical animal",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Sweyn II of Denmark": {
    "be": "Свен II Эстрыдсен",
    "ru": "Свен II Эстридсен",
@@ -4682,6 +6884,15 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Tafsir": {
+   "be": "Тафсір",
+   "ru": "Тафсир",
+   "desc": "Exegesis of the Quran",
+   "qid": "Q335414",
+   "type": "genre",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Tagetes": {
    "be": "Аксаміткі",
    "ru": "Бархатцы",
@@ -4690,6 +6901,15 @@
    "type": "taxon",
    "note": "",
    "checked": "2026-12-04"
+  },
+  "en:Taifa": {
+   "be": null,
+   "ru": "Тайфа",
+   "desc": "Independent states of al-Andalus",
+   "qid": "Q217177",
+   "type": "first-order class",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Tamilakam": {
    "be": null,
@@ -4718,6 +6938,15 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Tarkhan": {
+   "be": null,
+   "ru": "Тархан (звание)",
+   "desc": "Ancient Central Asian title",
+   "qid": "Q918008",
+   "type": "honorific, noble title",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Tausret": {
    "be": null,
    "ru": "Таусерт",
@@ -4744,6 +6973,15 @@
    "qid": "Q468438",
    "note": "",
    "checked": "2026-12-04"
+  },
+  "en:Ten Lost Tribes": {
+   "be": null,
+   "ru": "Десять потерянных колен",
+   "desc": "Israelites exiled from ancient Israel by the Assyrians",
+   "qid": "Q1125226",
+   "type": "decad, group of biblical humans",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Tephra": {
    "be": null,
@@ -4780,6 +7018,16 @@
    "tarask": "Тайскі бат",
    "note": "",
    "checked": "2026-11-11"
+  },
+  "en:Thar Desert": {
+   "be": "Тар (пустыня)",
+   "ru": "Тар (пустыня)",
+   "desc": "Arid region in India and Pakistan",
+   "qid": "Q172691",
+   "type": "desert, WWF ecoregion",
+   "be_label": "Тар",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:The Buddha": {
    "be": "Гаўтама Буда",
@@ -4846,6 +7094,24 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Tibetan Empire": {
+   "be": "Вялікі Тыбет",
+   "ru": "Тибетское царство",
+   "desc": "Empire in East Asia (618 – 842/848)",
+   "qid": "Q2431480",
+   "type": "historical country",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Tidal island": {
+   "be": null,
+   "ru": "Приливный остров",
+   "desc": "Island accessible by foot at low tide",
+   "qid": "Q555937",
+   "tarask": "прыліўны востраў",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Tilapia": {
    "be": null,
    "ru": "Тиляпии",
@@ -4874,6 +7140,32 @@
    "note": "",
    "checked": "2026-12-11"
   },
+  "en:Tomb of the General": {
+   "be": null,
+   "ru": null,
+   "desc": "Goguryeo-era tomb in Ji'an, China",
+   "qid": "Q840771",
+   "type": "archaeological site, cultural heritage of China, tomb",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Torana (architecture)": {
+   "be": null,
+   "ru": null,
+   "desc": "Free-standing ornamental or arched gateway",
+   "qid": "Q731341",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Tosny": {
+   "be": null,
+   "ru": "Тони (коммуна)",
+   "desc": "Part of Les Trois Lacs in Normandy, France",
+   "qid": "Q477776",
+   "type": "commune of France, delegated commune",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Tower of Hercules": {
    "be": "Вежа Геркулеса",
    "ru": "Башня Геркулеса",
@@ -4882,6 +7174,50 @@
    "type": "ancient lighthouse, fortified tower, lighthouse",
    "note": "",
    "checked": "2026-12-11"
+  },
+  "en:Trial by combat": {
+   "be": null,
+   "ru": "Судебный поединок",
+   "desc": "Method of settling accusations within Germanic law by dueling",
+   "qid": "Q788874",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Tribe of Dan": {
+   "be": "Данава пакаленне",
+   "ru": "Колено Даново",
+   "desc": "One of the twelve Tribes of Israel",
+   "qid": "Q2121613",
+   "type": "historical ethnic group",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Trojan War": {
+   "be": "Траянская вайна",
+   "ru": "Троянская война",
+   "desc": "Legendary war in Greek mythology",
+   "qid": "Q42937",
+   "type": "military operation, mythical war",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Troll": {
+   "be": "Троль",
+   "ru": "Тролль",
+   "desc": "Supernatural being in Nordic folklore",
+   "qid": "Q12581",
+   "type": "mythical people",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Trowulan": {
+   "be": "Травулан",
+   "ru": null,
+   "desc": "District in Mojokerto Regency, Jawa Timur Province, Indonesia",
+   "qid": "Q962410",
+   "type": "archaeological site, Candi",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Tuff": {
    "be": null,
@@ -4963,6 +7299,26 @@
    "note": "",
    "checked": "2026-12-11"
   },
+  "en:Umayyad Mosque": {
+   "be": null,
+   "ru": "Мечеть Омейядов",
+   "desc": "Mosque in Damascus, Syria",
+   "qid": "Q183562",
+   "type": "architectural landmark, educational institution, mosque",
+   "be_label": "Мячэць Амеядаў",
+   "tarask": "Амэядзкі мячэт",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Umayyad state of Córdoba": {
+   "be": "Кардоўскі эмірат",
+   "ru": "Кордовский эмират",
+   "desc": "State in Islamic Iberia (756–1031 CE)",
+   "qid": "Q1337854",
+   "type": "historical country",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Union Jack": {
    "be": "Сцяг Вялікабрытаніі",
    "ru": "Флаг Великобритании",
@@ -4981,6 +7337,16 @@
    "note": "",
    "checked": "2026-12-04"
   },
+  "en:University of Constantinople": {
+   "be": null,
+   "ru": "Константинопольский университет",
+   "desc": "Defunct Eastern Roman university",
+   "qid": "Q850247",
+   "type": "university",
+   "be_label": "Канстанцінопальскі ўніверсітэт",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:University of Oxford": {
    "be": "Оксфардскі ўніверсітэт",
    "ru": "Оксфордский университет",
@@ -4998,6 +7364,17 @@
    "type": "ancient city, archaeological site",
    "note": "",
    "checked": "2026-11-11"
+  },
+  "en:Urraca of León and Castile": {
+   "be": null,
+   "ru": "Уррака (королева Кастилии)",
+   "desc": "Queen of León, Castile, and Galicia from 1109 to 1126",
+   "qid": "Q128701",
+   "type": "human",
+   "sex": "ж",
+   "be_label": "Урака I",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Vaccinium vitis-idaea": {
    "be": "Брусніцы",
@@ -5026,6 +7403,15 @@
    "type": "yana",
    "note": "",
    "checked": "2026-12-10"
+  },
+  "en:Valencia": {
+   "be": "Валенсія",
+   "ru": "Валенсия",
+   "desc": "Municipality in Spain",
+   "qid": "Q8818",
+   "type": "municipality of Spain, municipality of the Valencian Community",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Valentinianism": {
    "be": null,
@@ -5073,6 +7459,15 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Varangians": {
+   "be": "Варагі",
+   "ru": "Варяги",
+   "desc": "Slavic and Greek designation of Vikings",
+   "qid": "Q48343",
+   "type": "ethnic group",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Vardapet": {
    "be": null,
    "ru": "Вардапет",
@@ -5110,6 +7505,16 @@
    "note": "у тэксце і «Ватыканскія музеі»",
    "checked": "2026-11-11"
   },
+  "en:Vercingetorix": {
+   "be": "Верцынгетарыг",
+   "ru": "Верцингеториг",
+   "desc": "Gallic chieftain (c. 82 – 46 BC)",
+   "qid": "Q178953",
+   "type": "human",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Via Giulia": {
    "be": null,
    "ru": "Виа Джулия",
@@ -5119,6 +7524,70 @@
    "note": "у Indiana Jones — віа Джулія",
    "checked": "2026-11-11"
   },
+  "en:Vikings": {
+   "be": "Вікінгі",
+   "ru": "Викинги",
+   "desc": "Norse seafarers, merchants and raiders",
+   "qid": "Q12567",
+   "type": "culture, historical ethnic group, historical period",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Virgin birth of Jesus": {
+   "be": "Бязгрэшнае зачацце Ісуса Хрыста",
+   "ru": "Непорочное зачатие Иисуса Христа",
+   "desc": "Belief that Jesus was born to a virgin woman",
+   "qid": "Q859115",
+   "type": "Christian doctrine, Christian dogma, miraculous birth",
+   "be_label": "Беззаганнае зачацце Ісуса Хрыста",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Visegrád, Hungary": {
+   "be": "Вішэград",
+   "ru": "Вишеград (Венгрия)",
+   "desc": "Town in central Hungary",
+   "qid": "Q548097",
+   "type": "town in Hungary",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Visigothic Kingdom": {
+   "be": "Каралеўства вестготаў",
+   "ru": "Вестготское королевство",
+   "desc": "418–720 kingdom in Iberia",
+   "qid": "Q126936",
+   "type": "historical country",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Vortigern": {
+   "be": "Вортыгерн",
+   "ru": "Вортигерн",
+   "desc": "5th-century ruler in Sub-Roman Britain",
+   "qid": "Q326585",
+   "type": "human whose existence is disputed",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Votive crown": {
+   "be": null,
+   "ru": "Вотивная корона",
+   "desc": "Votive offering in medieval Europe",
+   "qid": "Q2534815",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Walayah": {
+   "be": null,
+   "ru": null,
+   "desc": "Guardianship in Islam",
+   "qid": "Q7961292",
+   "type": "Islamic term, Sufi terminology",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Waldensians": {
    "be": null,
    "ru": "Вальденсы",
@@ -5127,6 +7596,16 @@
    "type": "Christian denomination, religious movement",
    "note": "",
    "checked": "2026-12-10"
+  },
+  "en:Wali": {
+   "be": null,
+   "ru": null,
+   "desc": "Islamic understanding of saints",
+   "qid": "Q4231368",
+   "type": "Islamic religious occupation, rank, Sufi terminology",
+   "tarask": "валі",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Wallada bint al-Mustakfi": {
    "be": null,
@@ -5146,6 +7625,15 @@
    "type": "city walls, defensive wall",
    "note": "",
    "checked": "2026-12-11"
+  },
+  "en:Wartburg": {
+   "be": "Замак Вартбург",
+   "ru": "Замок Вартбург",
+   "desc": "Castle in Eisenach, Germany",
+   "qid": "Q151545",
+   "type": "building, castle, museum",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Wawel Cathedral": {
    "be": "Сабор Святых Станіслава і Вацлава",
@@ -5193,6 +7681,15 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Wheel of Fortune (medieval)": {
+   "be": null,
+   "ru": null,
+   "desc": "Symbol of fate in medieval and ancient philosophy",
+   "qid": "Q3087892",
+   "type": "allegory",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:White hole": {
    "be": "Белая дзіра",
    "ru": "Белая дыра",
@@ -5222,6 +7719,16 @@
    "note": "",
    "checked": "2026-12-11"
   },
+  "en:Wittiza": {
+   "be": null,
+   "ru": "Витица",
+   "desc": "Visigoth King of Hispania from 694 to c.710",
+   "qid": "Q350672",
+   "type": "human",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Workhouse": {
    "be": null,
    "ru": "Работный дом",
@@ -5240,6 +7747,14 @@
    "note": "",
    "checked": "2026-12-12"
   },
+  "en:Yakhchāl": {
+   "be": null,
+   "ru": "Яхчал",
+   "desc": "Ancient Persian ice house",
+   "qid": "Q952940",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Yama": {
    "be": null,
    "ru": "Яма (индуизм)",
@@ -5249,6 +7764,25 @@
    "sex": "м",
    "note": "",
    "checked": "2026-12-11"
+  },
+  "en:Yarlung dynasty": {
+   "be": null,
+   "ru": null,
+   "desc": "Historical dynasty in Tibet",
+   "qid": "Q1672160",
+   "type": "dynasty",
+   "note": "",
+   "checked": "2026-12-15"
+  },
+  "en:Yazdegerd III": {
+   "be": null,
+   "ru": "Йездегерд III",
+   "desc": "Last Sasanian King from 632 to 651",
+   "qid": "Q208463",
+   "type": "human",
+   "sex": "м",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Yazidism": {
    "be": null,
@@ -5270,6 +7804,15 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Yngling": {
+   "be": "Інглінгі",
+   "ru": "Инглинги",
+   "desc": "Mythological Swedish and Norwegian royal dynasty",
+   "qid": "Q913138",
+   "type": "dynasty",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Yogachara": {
    "be": null,
    "ru": "Йогачара",
@@ -5278,6 +7821,15 @@
    "type": "spiritual practice",
    "note": "",
    "checked": "2026-12-10"
+  },
+  "en:York city walls": {
+   "be": null,
+   "ru": "Йоркские городские стены",
+   "desc": "Grade I listed urban defence in England",
+   "qid": "Q4205980",
+   "type": "city walls",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Yuriev Monastery": {
    "be": "Свята-Юр’еў манастыр",
@@ -5307,6 +7859,17 @@
    "tarask": "зэйдызм",
    "note": "",
    "checked": "2026-12-10"
+  },
+  "en:Zephyrus": {
+   "be": "Зефір (міфалогія)",
+   "ru": "Зефир (мифология)",
+   "desc": "West wind god in Greek mythology",
+   "qid": "Q467515",
+   "type": "Anemoi",
+   "sex": "м",
+   "be_label": "Зефір",
+   "note": "",
+   "checked": "2026-12-15"
   },
   "en:Zhengyi Dao": {
    "be": null,
@@ -5353,6 +7916,15 @@
    "note": "",
    "checked": "2026-12-10"
   },
+  "en:Árvakr and Alsviðr": {
+   "be": null,
+   "ru": null,
+   "desc": "Pair of horses in Norse mythology",
+   "qid": "Q2070630",
+   "type": "group of creatures in Norse mythology",
+   "note": "",
+   "checked": "2026-12-15"
+  },
   "en:Ülgen": {
    "be": null,
    "ru": "Ульгень",
@@ -5389,57 +7961,82 @@
   "en:armenian empire": "en:Greater Armenia (kingdom)",
   "en:ashaninka": "en:Asháninka",
   "en:asháninka people": "en:Asháninka",
+  "en:babieca": "en:El Cid",
   "en:baht": "en:Thai baht",
   "en:bektashi order": "en:Bektashism",
   "en:belvedere courtyard": "en:Cortile del Belvedere",
+  "en:binky (discworld)": "en:Death (Discworld)",
   "en:blackshirt": "en:Blackshirts",
+  "en:caliphate of córdoba": "en:Umayyad state of Córdoba",
   "en:camicie nere": "en:Blackshirts",
+  "en:canute the great": "en:Cnut",
   "en:casina di pio iv": "en:Casina Pio IV",
   "en:catholicism": "en:Catholic Church",
   "en:chachapoya": "en:Chachapoya culture",
   "en:chachapoyan": "en:Chachapoya culture",
   "en:chachapoyas": "en:Chachapoyas, Peru",
   "en:cognatic primogeniture": "en:Primogeniture",
+  "en:computus": "en:Date of Easter",
   "en:dar al-harb": "en:Divisions of the world in Islam",
   "en:edward i of england": "en:Edward I",
   "en:fallen angels": "en:Fallen angel",
+  "en:fengshui": "en:Feng shui",
+  "en:fida'i": "en:National anthem of Palestine",
+  "en:fika (sweden)": "en:Coffee in Sweden",
   "en:gautama buddha": "en:The Buddha",
+  "en:gellone abbey": "en:Saint-Guilhem-le-Désert Abbey",
   "en:ghaznavids": "en:Ghaznavid Empire",
   "en:gizeh": "en:Giza",
   "en:great pyramid": "en:Great Pyramid of Giza",
   "en:great sphinx": "en:Great Sphinx of Giza",
   "en:hitler": "en:Adolf Hitler",
   "en:hnefatafl": "en:Tafl games",
+  "en:house of borjigin": "en:Borjigin",
   "en:ibadi islam": "en:Ibadism",
   "en:ilex": "en:Holly",
   "en:inca": "en:Inca Empire",
+  "en:incense burner": "en:Censer",
   "en:indiana jones": "en:Indiana Jones (character)",
   "en:journey to the center of the earth": "en:Journey to the Centre of the Earth",
   "en:kailash": "en:Mount Kailash",
   "en:khentkawes": "en:Khentkaus I",
+  "en:koroghlu": "en:Epic of Koroghlu",
+  "en:la prise d'orange": "en:Prise d'Orange",
+  "en:liath macha": "en:Liath Macha and Dub Sainglend",
   "en:ligustrum": "en:Privet",
+  "en:lin'an city": "en:Lin'an, Hangzhou",
   "en:lira": "en:Italian lira",
   "en:lire": "en:Italian lira",
+  "en:maha sammata": "en:Mahāsammata",
+  "en:maydan": "en:Maidan",
   "en:melek taus": "en:Tawûsî Melek",
   "en:messalians": "en:Euchites",
+  "en:miklagard": "en:Names of Istanbul",
   "en:mussolini": "en:Benito Mussolini",
   "en:mvsn": "en:Blackshirts",
+  "en:nithing": "en:Níð",
   "en:norman conquest of england": "en:Norman Conquest",
   "en:nur ad-din (died 1174)": "en:Nur al-Din Zengi",
   "en:nyame": "en:Nyankapon-Nyame-Odomankoma",
   "en:order of aviz": "en:Military Order of Aviz",
   "en:outremer": "en:Crusader states",
+  "en:pandidakterion": "en:University of Constantinople",
   "en:piastre": "en:Egyptian pound",
   "en:piastres": "en:Egyptian pound",
   "en:pius xi": "en:Pope Pius XI",
+  "en:polyglotism": "en:Multilingualism",
   "en:pontifical swiss guard": "en:Swiss Guard",
   "en:porphyrogennetos": "en:Born in the purple",
   "en:rhus": "en:Sumac",
+  "en:rodrigo díaz de vivar": "en:El Cid",
+  "en:rota fortunae": "en:Wheel of Fortune (medieval)",
   "en:sahabah": "en:Companions of the Prophet",
   "en:saint brigid": "en:Brigid of Kildare",
+  "en:saint sophia cathedral, novgorod": "en:Cathedral of Saint Sophia, Novgorod",
   "en:santo domingo de silos abbey": "en:Abbey of Santo Domingo de Silos",
   "en:scammony": "en:Convolvulus scammonia",
   "en:shieldmaiden": "en:Shield-maiden",
+  "en:shurta": "en:Shurṭa",
   "en:ss": "en:Schutzstaffel",
   "en:stamping mill": "en:Stamp mill",
   "en:stoudios monastery": "en:Monastery of Stoudios",
@@ -5450,12 +8047,18 @@
   "en:the tiber river": "en:Tiber",
   "en:tiber river": "en:Tiber",
   "en:tiron abbey": "en:Tironensian Order",
+  "en:torana": "en:Torana (architecture)",
+  "en:turkish bath": "en:Hammam",
   "en:twosret": "en:Tausret",
+  "en:umayyad conquest of hispania": "en:Muslim conquest of the Iberian Peninsula",
   "en:vatican": "en:Vatican City",
   "en:vatican apostolic library": "en:Vatican Library",
   "en:vatican gardens": "en:Gardens of Vatican City",
   "en:verethragna": "en:Bahram (god)",
+  "en:visegrád": "en:Visegrád, Hungary",
+  "en:visegrád castle": "en:Visegrád, Hungary",
   "en:voluntary militia for national security": "en:Blackshirts",
+  "en:völva": "en:Seeress (Germanic)",
   "en:yazidis": "en:Yezidis",
   "en:zunism": "en:Zunbil dynasty",
   "en:śvētāmbara": "en:Śvetāmbara"
