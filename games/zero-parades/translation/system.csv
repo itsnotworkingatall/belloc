@@ -1212,7 +1212,7 @@ truth_serum_effect/source,05d3914235d3c67c,Атрымана ад ін'екцыі
 unrealised_loss_effect/source,e14284233ced63ff,Атрымана пры ўзнятай трывозе (эфект «Нерэалізаваны Стратак»),крыніца: ru
 uv_last_look_effect/source,4fe3450b4be73e8e,Атрымана за развітальны позірк на Ультра-Віялету,крыніца: ru
 yana_ritual_effect/source,1195156e55d51bb1,"Атрымана пры ўваходжанні ў вобраз Тэмпа, калі дапамагаеш Яне",крыніца: ru
-all_plots_tend_toward_death/description,ebeccb2a0bf9a03e,"Опера даручыла табе забіць Факунда Рэйеса, лусіянскага міністра масавай культуры. Каб гэта зладзіць, спатрэбяцца план, зброя і атрад.",крыніца: ru
+all_plots_tend_toward_death/description,ebeccb2a0bf9a03e,"Опера даручыла табе забіць Факунда Рэеса, лусіянскага міністра масавай культуры. Каб гэта зладзіць, спатрэбяцца план, зброя і атрад.",крыніца: ru
 all_plots_tend_toward_death/task_alternative_description,664cb377dcebae2f,███████████████████████████████████████,
 all_plots_tend_toward_death/task_alternative_name,bc1ca3c885261094,[ВЫДАЛЕНА],крыніца: ru
 all_plots_tend_toward_death.subTasks{await_opp}/name,62282d3423786de1,Дачакацца падыходнага моманту,крыніца: ru
@@ -1241,7 +1241,7 @@ all_plots_tend_toward_death.subTasks{hauzmann_payphone}/name,6660475d25c1702a,П
 all_plots_tend_toward_death.subTasks{hauzmann_payphone}.updates{fix_fax}/entry,b38d5948766049ac,"Канстанц хоча, каб ты паправіла факс у фотасалоне.",крыніца: ru
 all_plots_tend_toward_death.subTasks{hauzmann_payphone}.updates{phone_fax}/entry,da443ee248081df7,Зашыфраваны факс накіраваў цябе да таксафона на паўночным захадзе Завулка Вечарынак.,крыніца: ru
 all_plots_tend_toward_death.subTasks{hauzmann_payphone}.updates{pra_phone}/entry,d6e30602c9863b80,Запіска накіравала цябе да таксафона на паўночным захадзе Завулка Вечарынак.,крыніца: ru
-all_plots_tend_toward_death.subTasks{kill_lich}/name,d8f3e94d21975873,Разлічыцца з Факунда Рэйесам,крыніца: ru
+all_plots_tend_toward_death.subTasks{kill_lich}/name,d8f3e94d21975873,Разлічыцца з Факунда Рэесам,крыніца: ru
 all_plots_tend_toward_death.subTasks{kill_lich}.updates{boatman_job}/entry,ffa83474c7fb4a16,"Лодачнік заплаціць табе, калі дапаможаш выгрузіць скрыні ў доках.",крыніца: ru
 all_plots_tend_toward_death.subTasks{kill_lich}.updates{bomb_placed}/entry,ec5b96fd45a98943,Ты ўстанавіла бомбу на багажнай паліцы ў трамваі.,крыніца: ru
 all_plots_tend_toward_death.subTasks{kill_lich}.updates{bomb_placement}/entry,35b430f243790295,"Ты наладзіла аўтамат на прайграванне «Бэйбі з Суперблоку», але яшчэ трэба закласці саму бомбу ў трамваі.",крыніца: ru
@@ -3004,9 +3004,9 @@ rro8r521fhnq9ytx/alternative1,eb614b26a2097d3f,"Маладая Кармуна ў
 3wpd3qr63w1ah9ye/alternative2,9cec8ce2b5c9df7b,"Твой дублёр коратка ківае табе, калі ты падыходзіш; яго валасы мокрыя і зліпліся ад дажджу. Зверху на вас абодвух глядзіць Ультра-Віялета.",
 3wpd3qr63w1ah9ye/alternative3,c9b81227cd61954e,"Твой дублёр коратка ківае табе, калі ты падыходзіш; яго валасы мокрыя і зліпліся ад дажджу. Зверху на вас абодвух глядзіць прыгожая маладая жанчына.",
 8fjpst5i2i8uh5uj.modifier[0]/explanation,c671edef5dcb9cc3,Некіраваныя Ракетныя Удары.,крыніца: ru
-8fjpst5i2i8uh5uj.modifier[1]/explanation,12f9617cb8279288,Мел так і сказала.,крыніца: ru
-8fjpst5i2i8uh5uj.modifier[2]/explanation,f91cf3bced226a04,"Сказала, што Мел хоча, каб ты яму нашкодзіла.",крыніца: ru
-8fjpst5i2i8uh5uj.modifier[3]/explanation,2fb07a11d5e8b029,"Сказала яму, што Мел прыгожая.",крыніца: ru
+8fjpst5i2i8uh5uj.modifier[1]/explanation,12f9617cb8279288,Мэл так і сказала.,крыніца: ru
+8fjpst5i2i8uh5uj.modifier[2]/explanation,f91cf3bced226a04,"Сказала, што Мэл хоча, каб ты яму нашкодзіла.",крыніца: ru
+8fjpst5i2i8uh5uj.modifier[3]/explanation,2fb07a11d5e8b029,"Сказала яму, што Мэл прыгожая.",крыніца: ru
 8fjpst5i2i8uh5uj.modifier[4]/explanation,98074a9a84064897,Ён няўдачнік.,крыніца: ru
 8fjpst5i2i8uh5uj.modifier[5]/explanation,776aa4d12dc16664,Не першае яго абуджэнне.,крыніца: ru
 8fjpst5i2i8uh5uj.modifier[6]/explanation,9708d40d098c0e49,"Сказала, што не будзеш гэтага рабіць.",крыніца: ru
@@ -3014,7 +3014,7 @@ rro8r521fhnq9ytx/alternative1,eb614b26a2097d3f,"Маладая Кармуна ў
 8fjpst5i2i8uh5uj.modifier[8]/explanation,eabb9cd7ca5e8416,Дала яму ляпас.,крыніца: ru
 8fjpst5i2i8uh5uj.modifier[9]/explanation,49518a60d4bae8d9,Яшчэ адна незавершаная справа.,крыніца: ru
 t9dsmf4qugfrbg9_.modifier[0]/explanation,3450e707520f8256,Перапрасіла.,крыніца: ru
-t9dsmf4qugfrbg9_.modifier[1]/explanation,2303e58ace7642bb,"Ты не ведаеш, як выглядае Мел.",крыніца: ru
+t9dsmf4qugfrbg9_.modifier[1]/explanation,2303e58ace7642bb,"Ты не ведаеш, як выглядае Мэл.",крыніца: ru
 t9dsmf4qugfrbg9_.modifier[2]/explanation,fbc12f2583c8355c,Расказала яму пра змовы.,крыніца: ru
 t9dsmf4qugfrbg9_.modifier[3]/explanation,910f992548d81d70,"Сказала яму, што не зробіш таго, пра што прасіла Меліта.",крыніца: ru
 t9dsmf4qugfrbg9_.modifier[4]/explanation,63ca9370e67c4eea,Рэгістратар прывідаў.,крыніца: ru
@@ -3434,7 +3434,7 @@ fgbpkm4qu2j8yu6o.modifier[6]/explanation,2563706991f213d0,Самы Канчат�
 fgbpkm4qu2j8yu6o.modifier[7]/explanation,1795e695435de4cb,Пачула яе стогн.,крыніца: ru
 fgbpkm4qu2j8yu6o.modifier[8]/explanation,904fa4b17f31372b,Некалькі разоў яе раззлавала.,крыніца: ru
 fgbpkm4qu2j8yu6o.modifier[9]/explanation,d0a0186aa65e29cc,Постматэрыяліст-матэрыяліст.,крыніца: ru
-gpxyjtb_kz19k9i4/alternative1,f778e2d6d37ed40d,"«Мне зноў патрэбна твая дапамога, Мел».",
+gpxyjtb_kz19k9i4/alternative1,f778e2d6d37ed40d,"«Мне зноў патрэбна твая дапамога, Мэл».",
 h88s6tjewfof3hxh/alternative1,bb7ed9f7f7da950b,«Пастаў мяне на месца. У мяне наперадзе цэлы дзень».,
 h88s6tjewfof3hxh/alternative2,bd99cc789581e759,«Пастаў мяне на месца. Дзень толькі пачаўся».,
 h88s6tjewfof3hxh/alternative3,da952493d7bde885,«Пастаў мяне на месца. Заспявай мне постгістарычную калыханку».,
@@ -3454,7 +3454,7 @@ p3n8u61ey0pjbiax/alternative1,410d94de4912b75d,«Мяне ўжо ўцягнул�
 pudl_pb2i3xdu_td/alternative1,ad39637486fb1f16,«Што ты ведаеш пра „Гаўзмана“?»,
 t2nqhnwoy4rbcyle/alternative1,434f4fb82b51a440,"«Вядома, выбірай».",
 u1ogq7v1xhedszr6.modifier[0]/explanation,16e47f8cb9eead82,Сакрэтныя шыфры.,крыніца: ru
-u1ogq7v1xhedszr6.modifier[1]/explanation,cf2c559488bd988c,Спрабавала зваць яе «Мел».,крыніца: ru
+u1ogq7v1xhedszr6.modifier[1]/explanation,cf2c559488bd988c,Спрабавала зваць яе «Мэл».,крыніца: ru
 u1ogq7v1xhedszr6.modifier[2]/explanation,bdd18e8bb45ede70,Разгадала шыфр.,крыніца: ru
 u1ogq7v1xhedszr6.modifier[3]/explanation,d8d8e353a1a311a3,Псеўда-ПСЕЎДАПОД.,крыніца: ru
 u1ogq7v1xhedszr6.modifier[4]/explanation,2c5a924be33cda45,Прачытала гісторыю службы.,крыніца: ru
@@ -4735,7 +4735,7 @@ d85rw_q2m0ltjttb.modifier[3]/explanation,c2b02b302bf6c8b0,Амаль копія 
 d85rw_q2m0ltjttb.modifier[4]/explanation,de22d7994f54d5e7,Малітва Кармуны.,крыніца: ru
 dvasnpxhqxtr91ci/alternative1,2f79b1fc2ffdd240,«У мяне для вас нічога няма. Але вы можаце ісці». (Схлусіць.),
 fk_9bs85pefq3pod/alternative1,0763a374731d917e,"«Што гэта значыць? Хочаш сказаць, Аноніма ўсё зразумеў няправільна?»",
-j6bi38k_o11s6760/alternative1,ae452e0da5361819,«Кіньце ўжо гэтае „бедны Дантэ“. Яна назвала вас Факунда Рэйес. Чаму?»,
+j6bi38k_o11s6760/alternative1,ae452e0da5361819,«Кіньце ўжо гэтае „бедны Дантэ“. Яна назвала вас Факунда Рэес. Чаму?»,
 b0z71g6h127odoi_/alternative1,1756f000905f0ad2,Закансервавана наглуха… Проста каля вады… Там нават ёсць падводныя дзверы. Тлумачэнне тут адно:,
 pn64i7h83bhixp7p/alternative1,658c854243409c6e,"«Хутка ж вы забылі прыемны голас, праўда?»",
 pn64i7h83bhixp7p/alternative2,d524ea1c98712abd,"«Так. Калі не памыляюся, адзін з найгоршых галасоў, якія вы калі-небудзь чулі».",
