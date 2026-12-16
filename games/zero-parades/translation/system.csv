@@ -1206,7 +1206,7 @@ sleepy_effect/source,c9d7196b907bff63,Атрымана пры ўжыванні �
 sneaky_photo_effect/description,73a275347f434192,Зрабіць удалы здымак Лусіі падчас задання «Месяц»,крыніца: ru
 sneaky_photo_effect/source,b133ed5893372e81,Атрымана за ўдалы здымак,крыніца: ru
 stone_age_mentality_effect/source,dda89eb8b9be07d3,Атрымана пры ўжыванні травы,крыніца: ru
-tomas_viagra_effect/source,cfa752c56763c03f,Атрымана пры прыёме прэпарата ад ЛВСД,крыніца: ru
+tomas_viagra_effect/source,cfa752c56763c03f,Атрымана пры прыёме прэпарата ад ЛАСКі,крыніца: ru
 tonio_sweeping_effect/source,005df06128b1ebdf,Атрымана за доўгае падмятанне,крыніца: ru
 truth_serum_effect/source,05d3914235d3c67c,Атрымана ад ін'екцыі Эсці,крыніца: ru
 unrealised_loss_effect/source,e14284233ced63ff,Атрымана пры ўзнятай трывозе (эфект «Нерэалізаваны Стратак»),крыніца: ru
@@ -1724,7 +1724,7 @@ thereactivatedasset.subTasks{petre_boatman}/name,4af9ad0a7fd858a5,Распыта
 thereactivatedasset.subTasks{petre_boatman}.updates{location_clue}/entry,0dddbad644b7ec6e,"Табе казалі, што Лодачніка можна знайсці ў заходняй частцы докаў.",крыніца: ru
 whats_wrong_pseudo/description,35d712512ea99a7a,З тваім напарнікам нешта здарылася яшчэ да твайго прыезду. Як ён дайшоў да такога? Ці можна прывесці яго да прытомнасці?,крыніца: ru
 whats_wrong_pseudo.subTasks{attempt_revive_pseudopod}/name,43cc53e4b4b9e4aa,Прывясці ПСЕЎДАПОДА ў прытомнасць,крыніца: ru
-whats_wrong_pseudo.subTasks{attempt_revive_pseudopod}.updates{gonza_stamp}/entry,54713559281a391b,"Гонса мяркуе, што твой дублёр пакутуе на хваробу пад назвай «ЛВСД», і даў табе сумнеўныя лекі, каб яе лячыць.",крыніца: ru
+whats_wrong_pseudo.subTasks{attempt_revive_pseudopod}.updates{gonza_stamp}/entry,54713559281a391b,"Гонса мяркуе, што твой дублёр пакутуе на хваробу пад назвай «ЛАСК», і даў табе сумнеўныя лекі, каб яе лячыць.",крыніца: ru
 whats_wrong_pseudo.subTasks{board_narc}/name,54ba58903a065a8e,Пераканаць Гонса адкласці пятлю,крыніца: ru
 whats_wrong_pseudo.subTasks{board_narc}.updates{girlfriend}/entry,350b40ed83e36ae6,"Марка, стукач з медычнай рады, зусім не стукач — ён выконвае даручэнне сваёй жахлівай дзяўчыны.",крыніца: ru
 whats_wrong_pseudo.subTasks{board_narc}.updates{marco_after}/entry,f211101881c1b956,"Ты пагаварыла з меркаваным «стукачом з медычнай рады». Ён сцвярджае, што дзейнічае ад чыйгосьці імя, але не ад медычнай рады.",крыніца: ru
@@ -2921,7 +2921,7 @@ y95_ormybh2dg9j_/alternative2,ef89736c670eae00,«Мае абавязкі вяд�
 9hundeq93hgvivct.modifier[1]/explanation,1368b93e8275e5ff,Сувязь усталявана.,крыніца: ru
 9hundeq93hgvivct.modifier[2]/explanation,f0574c8a2f0f752c,Навальніца пахвін.,крыніца: ru
 9hundeq93hgvivct.modifier[3]/explanation,1731a995b86c74ad,Кепска цалуецца.,крыніца: ru
-9hundeq93hgvivct.modifier[4]/explanation,cc1741275b2fdcde,Лячэнне ад ЛВСД.,крыніца: ru
+9hundeq93hgvivct.modifier[4]/explanation,cc1741275b2fdcde,Лячэнне ад ЛАСКі.,крыніца: ru
 9hundeq93hgvivct.modifier[5]/explanation,b8ab9074df24d588,Паклікала яго з сабой.,крыніца: ru
 9hundeq93hgvivct.modifier[6]/explanation,a29b082b19fc493d,Не прыйшла на спатканне.,крыніца: ru
 9hundeq93hgvivct.modifier[7]/explanation,73a580bce3e8b04f,Кінула яго.,крыніца: ru
@@ -3712,7 +3712,7 @@ d1xmfzubzx6ctwrq/alternative1,2bd4b5ffbe1e7ef6,КАЛЕЙДАСКОП узбро
 djagsyvhb41ktrzc.modifier[0]/explanation,f8243dfc6140349d,Бандыту спадабалася песня.,крыніца: ru
 djagsyvhb41ktrzc.modifier[1]/explanation,d79dc006097e8c31,Песня не ўразіла.,крыніца: ru
 djagsyvhb41ktrzc.modifier[2]/explanation,0cf0ab5aad49439a,ДОБРЫЯ МУНІЦЫПАЛЬНЫЯ БІТЫ.,крыніца: ru
-djagsyvhb41ktrzc.modifier[3]/explanation,03327b4a6d990cbe,Прыняла лекі ад ЛВСД.,крыніца: ru
+djagsyvhb41ktrzc.modifier[3]/explanation,03327b4a6d990cbe,Прыняла лекі ад ЛАСКі.,крыніца: ru
 djagsyvhb41ktrzc.modifier[4]/explanation,a42ab65caf2bb209,Абдымала бомбу.,крыніца: ru
 djagsyvhb41ktrzc.modifier[5]/explanation,c671edef5dcb9cc3,Некіраваныя Ракетныя Удары.,крыніца: ru
 djagsyvhb41ktrzc.modifier[6]/explanation,28ce57e1dd33d950,Мішэнь для кулі.,крыніца: ru
