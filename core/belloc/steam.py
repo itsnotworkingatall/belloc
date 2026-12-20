@@ -25,6 +25,7 @@ def steam_roots() -> list[str]:
         pass
     roots += [r"C:\Program Files (x86)\Steam", os.path.expanduser("~/.steam/steam"),
               os.path.expanduser("~/.local/share/Steam"),
+              os.path.expanduser("~/.var/app/com.valvesoftware.Steam/.local/share/Steam"),   # Flatpak
               os.path.expanduser("~/Library/Application Support/Steam")]
     libs = []
     for root in roots:
