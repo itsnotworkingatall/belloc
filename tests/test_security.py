@@ -46,6 +46,7 @@ class InsideTest(unittest.TestCase):
             with self.subTest(g), self.assertRaises(SystemExit):
                 paths.game_id(g)
 
+    @unittest.skipUnless(sys.platform == "win32", "tasklist.exe — толькі Windows")
     def test_tasklist_full_path(self):
         self.assertTrue(os.path.isabs(tasklist()))
 
@@ -223,8 +224,8 @@ class PackageTest(unittest.TestCase):
             with self.subTest(rel), self.assertRaises(SystemExit):
                 payload.asset(p, rel)
         # local.json мейнтейнера: абсалютны шлях — як ёсць
-        self.assertEqual(payload.asset({"assets_root": self.tmp}, "C:/Windows/Fonts/a.ttf"),
-                         "C:/Windows/Fonts/a.ttf")
+        font = os.path.abspath(os.path.join(os.sep, "Windows", "Fonts", "a.ttf"))  # C:\… на Windows
+        self.assertEqual(payload.asset({"assets_root": self.tmp}, font), font)
         with self.assertRaises(SystemExit):
             payload.asset({"assets_root": self.tmp}, "../../.ssh/id_ed25519")
 
