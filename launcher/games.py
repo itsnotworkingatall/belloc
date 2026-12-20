@@ -23,17 +23,30 @@ class Busy(Exception):
 
 # ---------------------------------------------------------------- налады лаўнчара
 
-def settings_path() -> str:
-    """%LOCALAPPDATA%/belloc/launcher.json: папкі гульняў, пазначаныя ўручную."""
+def _old_settings_path() -> str:
     return os.path.join(os.path.dirname(catalog.cache_dir()), "launcher.json")
 
 
+def settings_path() -> str:
+    """launcher.json: папкі гульняў, пазначаныя ўручную. Windows — %LOCALAPPDATA%/belloc,
+    Linux — $XDG_CONFIG_HOME/belloc (~/.config/belloc): налады не ў кэшы, які чысцяць."""
+    if os.environ.get("LOCALAPPDATA"):
+        return _old_settings_path()
+    base = os.environ.get("XDG_CONFIG_HOME") or os.path.expanduser("~/.config")
+    return os.path.join(base, "belloc", "launcher.json")
+
+
 def load_settings() -> dict:
-    try:
-        with open(settings_path(), encoding="utf-8") as f:
-            return json.load(f)
-    except (OSError, ValueError):
-        return {}
+    # на Linux налады раней ляжалі ў ~/.cache/belloc — чытаем іх, пакуль няма новых
+    for path in (settings_path(), _old_settings_path()):
+        try:
+            with open(path, encoding="utf-8") as f:
+                return json.load(f)
+        except OSError:
+            continue
+        except ValueError:
+            return {}
+    return {}
 
 
 def save_settings(s: dict):

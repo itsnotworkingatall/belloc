@@ -507,7 +507,7 @@ def publish_launcher(zip_path: str, changes: str = "", catalog_path: str | None 
 
 
 def cache_dir() -> str:
-    base = os.environ.get("LOCALAPPDATA") or os.path.expanduser("~/.cache")
+    base = os.environ.get("LOCALAPPDATA") or os.environ.get("XDG_CACHE_HOME") or os.path.expanduser("~/.cache")
     return os.path.join(base, "belloc", "packages")
 
 
