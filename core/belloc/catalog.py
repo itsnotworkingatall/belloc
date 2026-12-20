@@ -146,8 +146,11 @@ def verify(data: bytes, sig: bytes, public_key: str | None = None) -> bool:
     """Ці sig — сапраўдны подпіс data ключом PUBLIC_KEY."""
     from Crypto.Signature import eddsa
     # eddsa грузіць іх па імені — без яўнага імпарту PyInstaller іх у exe не кладзе
-    from Crypto.Math import _IntegerNat  # noqa: F401
-    from Crypto.PublicKey import _edwards, _ec_lib  # noqa: F401
+    try:
+        from Crypto.Math import _IntegerNat  # noqa: F401
+        from Crypto.PublicKey import _edwards, _ec_lib  # noqa: F401
+    except ImportError:  # pycryptodome 3.x (Linux, Nix): гэтых модуляў няма, а eddsa яны не патрэбныя
+        pass
     try:
         key = eddsa.import_public_key(bytes.fromhex(public_key or PUBLIC_KEY))
         eddsa.new(key, "rfc8032").verify(data, base64.b64decode(sig.strip(), validate=True))
