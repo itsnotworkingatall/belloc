@@ -1,0 +1,11 @@
+{
+ "items": {"wave": 1, "title": "Прадметы і істоты",
+           "rows": [{"table": "Item Labels"}, {"table": "Killscore Labels"}]},
+ "ui": {"wave": 1, "title": "Меню, кіраванне, сувязь і цітры",
+        "rows": [{"table": "Menu Labels"}, {"table": "Pause Labels"}, {"table": "Extra Labels"},
+                 {"table": "Info Labels"}, {"table": "Input Table"}, {"table": "Other Labels"},
+                 {"table": "Steam Table"}, {"table": "Credits Labels"}]},
+ "tutorial": {"wave": 2, "title": "Рыбалка, падказкі і навучанне",
+              "rows": [{"table": "Fishing Labels"}, {"table": "Player Labels"}, {"table": "Tutorial Labels"}]},
+ "dialogue": {"wave": 2, "title": "Размовы і заданні", "rows": [{"table": "NPC Labels"}]}
+}

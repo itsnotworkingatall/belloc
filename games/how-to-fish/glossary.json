@@ -1,0 +1,52 @@
+{
+ "places": {
+  "Lucky Bait Casino": {"bel": "казіно «Шчаслівая прынада»"}
+ },
+ "items": {
+  "Crab-Fishing Rod": {"bel": "вуда на крабаў"},
+  "Fishing Rod": {"bel": "вуда"},
+  "Empty Beer Can": {"bel": "пустая бляшанка з-пад піва"},
+  "Professional Boss Lure": {"bel": "прафесійная прынада на боса"},
+  "Boat": {"bel": "лодка"},
+  "Radar": {"bel": "радар"},
+  "Lighter": {"bel": "запальнічка"},
+  "Flash Drive": {"bel": "флэшка"}
+ },
+ "creatures": {
+  "Clam": {"bel": "малюск"},
+  "Leech": {"bel": "п’яўка", "alt": ["п’явак"]},
+  "Dripper": {"bel": "Стыляга"},
+  "The Old Pike": {"bel": "Старая шчупачыха"},
+  "Tuna": {"bel": "тунец"},
+  "Bowhead Whale": {"bel": "грэнландскі кіт"},
+  "Spider Crab": {"bel": "краб-павук", "alt": ["краба-павука"]},
+  "Angelfish": {"bel": "скалярыя"},
+  "Footsnail": {"bel": "Слімаканог"},
+  "Red Snapper": {"bel": "чырвоны луцыян"},
+  "Triggerfish": {"bel": "спінарог"},
+  "Voxelfish": {"bel": "воксельная рыба"},
+  "Superdwarf Fish": {"bel": "рыба-суперкарлік"},
+  "Koi Fish": {"bel": "карп коі"},
+  "Sengarat": {"bel": "сенгарат"},
+  "Sailfish": {"bel": "ветразнік"},
+  "Isopod": {"bel": "раўнаногі рак"},
+  "Yellow Boxfish": {"bel": "жоўты кузавок"},
+  "Bristlemouth": {"bel": "шчацінкарот"},
+  "Amberjack": {"bel": "серыёла"},
+  "Narwhal": {"bel": "нарвал"},
+  "Manta": {"bel": "манта"},
+  "Goblin Shark": {"bel": "акула-гоблін"},
+  "Pufferfish": {"bel": "іглабрух"},
+  "Bing Bong": {"bel": "Бінг-Бонг"}
+ },
+ "terms": {
+  "Bait": {"bel": "прынада"},
+  "Controller": {"bel": "геймпад"},
+  "Decals": {"bel": "дэкалі"},
+  "Lure": {"bel": "прынада"},
+  "Drip Creature": {"bel": "стыльная істота", "note": "Асаблівы ўлоў, які прымае гульнявы аўтамат."},
+  "Trick Shot": {"bel": "трукавы стрэл"},
+  "Endangered Species": {"bel": "від пад пагрозай знікнення"},
+  "Steam Relay": {"bel": "Steam Relay", "note": "Назва сэрвісу."}
+ }
+}

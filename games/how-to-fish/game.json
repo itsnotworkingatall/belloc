@@ -1,0 +1,30 @@
+{
+ "name": "How to Fish",
+ "engine": "unity-localization",
+ "steam_appid": 4001890,
+ "source_lang": "en",
+ "hint_lang": "ru",
+ "extra_hints": ["uk"],
+ "credits": "GPT 6.3 Astra Max\nНейрапераклад. Чалавек яшчэ не вычытаў увесь тэкст.",
+ "unity": {
+  "data_dir": "How to Fish/How to Fish_Data",
+  "bundles": "How to Fish/How to Fish_Data/StreamingAssets/aa/StandaloneWindows64",
+  "extract_langs": ["en", "ru", "uk"],
+  "preview_locale": "ru",
+  "crc_catalog_bin": "How to Fish/How to Fish_Data/StreamingAssets/aa/catalog.bin",
+  "hash_file": "How to Fish/How to Fish_Data/StreamingAssets/aa/catalog.hash"
+ },
+ "release": {
+  "title": "Беларускі пераклад How to Fish",
+  "version": "0.1",
+  "changes": "Першы тэставы пераклад усіх моўных табліц.",
+  "exe": "How to Fish.exe",
+  "file": "HowToFish_BE",
+  "language_name": "Беларуская",
+  "menu": "Налады → Мова",
+  "replaces": "Русский",
+  "readme": "release/readme.txt",
+  "contents": "Перакладзены меню, падказкі, дыялогі і назвы прадметаў. Усяго радкоў у моўных табліцах — {strings}.",
+  "how": "Ён змяняе бандл рускай мовы, catalog.bin і catalog.hash. Арыгіналы захоўваюцца побач з канчаткам .orig."
+ }
+}

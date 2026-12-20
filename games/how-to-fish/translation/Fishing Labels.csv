@@ -1,0 +1,9 @@
+key,src_hash,bel,note
+fishing.drop,133e42a26208a73c,Адпусціць істоту {0},
+fishing.pullBack,a39c7848486710da,Замахнуцца вудай (утрымлівай {0}),
+fishing.throw,667717ee3be87fdc,Закінуць (адпусці {0}),
+fishing.reel,0206049e3ebeb3ff,Падматаць лёску (утрымлівай або часта цісні {0}),
+fishing.reelOrDrop,8a892863a017475b,Падматаць лёску (утрымлівай або часта цісні {0}) | Адпусціць істоту {1},
+fishing.releaseLine,44bbe01c7e9ed8c7,Папусціць лёску (утрымлівай {0}),
+fishing.endangered,33c28e6c63059764,Від пад пагрозай знікнення,
+fishing.creatureCaught,7ca353089c6471b2,Істота злоўлена!,

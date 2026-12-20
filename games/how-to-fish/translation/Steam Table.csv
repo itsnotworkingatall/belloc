@@ -1,0 +1,9 @@
+key,src_hash,bel,note
+steam.relayReady,57d7a412b15e9e2f,Steam Relay гатовы,
+steam.waiting,1139bc9576a00672,Чаканне Steam...,
+steam.connecting,de9b8550e6536a50,Злучэнне са Steam...,
+steam.reconnecting,47beaf6c34c725c1,Паўторнае злучэнне са Steam...,
+steam.connectionLost,6c44751e62681094,Сувязь страчана,
+steam.connectionFailed,596c52f1eb65c1c3,Не ўдалося злучыцца,
+steam.relayUnavailable,9919ef40ab7212c3,Steam Relay недаступны,
+steam.checking,4de95de3b25a8021,Праверка Steam Relay...,

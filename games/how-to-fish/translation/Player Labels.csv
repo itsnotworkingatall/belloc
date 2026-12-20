@@ -1,0 +1,11 @@
+key,src_hash,bel,note
+player.warning,86f56fe8221f029d,УВАГА,
+player.cantProgress,14f2ab4edb1c43f9,"Калі кінеш сяброў, далей не пройдзеш",
+player.whatHaveICaught,2f7271b15d639f7c,Хм... Што гэта мне папалася?,
+player.extraInventorySlot,b9f4716fb81ed4fd,Яшчэ адна ячэйка інвентару,
+player.newCreatureCaught,0c4e74a52e5e4694,Злоўлена новая істота,
+player.youAreDead,3456804e14d299f3,Табе канец,
+player.cantRespawn,8d5399e5cf9d5004,Падчас бою з босам нельга адрадзіцца,
+player.friendsCanRevive,14c2e1adc13619d2,Сябры могуць цябе ажывіць,
+player.respawn,0ff3e5c94e2811d7,Адрадзіцца {0},
+player.dripChance,cde26fa00faf6e1f,Шанец злавіць стыльную істоту,
