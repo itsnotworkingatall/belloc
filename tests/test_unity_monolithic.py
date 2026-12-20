@@ -11,6 +11,8 @@ import struct
 import sys
 import tempfile
 import unittest
+from pathlib import Path
+from unittest.mock import patch
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "core"))
 
@@ -18,6 +20,7 @@ from belloc import payload as payload_mod  # noqa: E402
 from belloc.engines import unity_localization  # noqa: E402
 from belloc.engines.unity_localization import catalog_bin, english, monolithic  # noqa: E402
 from belloc.engines.unity_localization.apply import _targets, payload  # noqa: E402
+from belloc.engines.unity_localization.common import _string_bundle  # noqa: E402
 from belloc.engines.unity_localization.extract import need_last_resort  # noqa: E402
 
 RULES = {"dialogue": "/dialog_lines$",
@@ -262,8 +265,11 @@ class PayloadTest(unittest.TestCase):
         sec = {**self.BASE, "crc_catalog_bin": "aa/catalog.bin"}
         with self.assertRaises(SystemExit):
             payload(FakeLoc(sec))
-        p = payload(FakeLoc({**sec, "hash_file": "aa/catalog.hash"}))
-        self.assertEqual(p["schema"], 3)
+        sec["hash_file"] = "aa/catalog.hash"
+        self.assertEqual(payload(FakeLoc(sec))["schema"], 5)
+        self.assertLessEqual(5, payload_mod.SCHEMA)
+        mono = {**sec, "monolithic_table": "T", "table_bundle": "*.bundle"}
+        self.assertEqual(payload(FakeLoc(mono))["schema"], 3)
 
     def test_monolithic_needs_bundle(self):
         with self.assertRaises(SystemExit):
@@ -315,6 +321,74 @@ class TargetsTest(unittest.TestCase):
                      os.path.join(self.game, "aa", "catalog.bin"),
                      os.path.join(self.game, "aa", "catalog.hash")):
             self.assertIn(path, paths)
+
+    def test_string_bundle_names(self):
+        root = Path(self.game, "aa", "Win")
+        base = "localization-string-tables-example(ru)_assets_all"
+        plain, hashed = root / (base + ".bundle"), root / (base + "_" + "ab" * 16 + ".bundle")
+        (root / (base + "_copy.bundle")).touch()
+        (root / (base + "_copy_assets_all.bundle")).touch()
+        (root / (base + "_" + "a" * 31 + ".bundle")).touch()
+        with self.assertRaises(SystemExit):
+            _string_bundle(str(root), "ru")
+        hashed.touch()
+        self.assertEqual(_string_bundle(str(root), "ru"), str(hashed))
+        plain.touch()
+        with self.assertRaises(SystemExit):
+            _string_bundle(str(root), "ru")
+        hashed.unlink()
+        self.assertEqual(_string_bundle(str(root), "ru"), str(plain))
+
+    def test_string_table_catalog(self):
+        root = Path(self.game, "aa")
+        bundle = root / "Win" / ("localization-string-tables-example(ru)_assets_all_" + "a" * 32 + ".bundle")
+        bundle.write_bytes(b"abc")
+        binary, digest = root / "catalog.bin", root / "catalog.hash"
+        orig = catalog(entry(bundle.name.encode(), 11, 3, tag=True), entry(b"font.bundle", 22, 1))
+        p = self.payload(strings={}, font_bundles=[],
+                         crc_catalog_bin="aa/catalog.bin", hash_file="aa/catalog.hash")
+
+        def write(base, dst, want):
+            self.assertEqual(Path(base).read_bytes(), b"abc")
+            Path(dst).write_bytes(b"changed")
+            return 1
+
+        mod = "belloc.engines.unity_localization.apply."
+        with patch(mod + "_shared", return_value={}), patch(mod + "_patch_strings", write):
+            # Калі памер не супадае з запісам у каталогу, бандл павінен застацца некранутым.
+            binary.write_bytes(catalog(entry(bundle.name.encode(), 11, 42)))
+            with self.assertRaises(ValueError):
+                unity_localization.apply(self.game, p, log=lambda _: None)
+            self.assertEqual(bundle.read_bytes(), b"abc")
+            self.assertFalse(list(root.rglob("*.orig")))
+            binary.write_bytes(orig)
+            # Правяраем --out і дзве ўсталёўкі запар. Другі раз памер для пошуку
+            # ў каталогу трэба ўзяць з .orig, бо запісаны бандл ужо даўжэйшы.
+            for out in (str(root / "out"), None, None):
+                result = unity_localization.apply(self.game, p, out, log=lambda _: None)
+                self.assertEqual(result["crc"], 1)
+                dest = Path(out) if out else root
+                expected = catalog(entry(bundle.name.encode(), 0, 3, tag=True), entry(b"font.bundle", 22, 1))
+                self.assertEqual((dest / binary.name).read_bytes(), expected)
+                self.assertEqual((dest / digest.name).read_bytes(), catalog_bin.hash_hex(expected))
+                self.assertEqual(unity_localization.installed(self.game, p), not out)
+                if out:
+                    self.assertEqual(binary.read_bytes(), orig)
+                    self.assertEqual(bundle.read_bytes(), b"abc")
+            # Steam можа аднавіць толькі каталог або яго хэш, пакінуўшы наш бандл.
+            for path, original in ((binary, orig), (digest, b"0" * 32)):
+                with self.subTest(restored=path.name):
+                    path.write_bytes(original)
+                    self.assertEqual(bundle.read_bytes(), b"changed")
+                    self.assertFalse(unity_localization.installed(self.game, p))
+                    unity_localization.apply(self.game, p, log=lambda _: None)
+                    self.assertTrue(unity_localization.installed(self.game, p))
+                    self.assertEqual(binary.read_bytes(), expected)
+                    self.assertEqual(digest.read_bytes(), catalog_bin.hash_hex(expected))
+        unity_localization.restore(self.game, p, log=lambda _: None)
+        self.assertEqual(binary.read_bytes(), orig)
+        self.assertEqual(digest.read_bytes(), b"0" * 32)
+        self.assertEqual(bundle.read_bytes(), b"abc")
 
     def test_outside_refused(self):
         with self.assertRaises(SystemExit):

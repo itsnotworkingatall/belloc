@@ -7,7 +7,7 @@
                 рухавік падымае яе, калі стары код прапусціў бы новае поле і
                 зламала б гульню (2 — unity-localization з crc_catalog; 3 — тое ж з
                 crc_catalog_bin/hash_file або з маналітнай табліцай; 4 — Northlight
-                з застаўкамі раёнаў). SCHEMA —
+                з застаўкамі раёнаў; 5 — Unity StringTable з catalog.bin). SCHEMA —
                 найбольшая версія, якую разумее гэты код
   engine        імя рухавіка ("engine" з game.json)
   game_id, game імя папкі ў games/ і назва гульні
@@ -33,7 +33,7 @@ import os
 from . import tables
 from .config import Loc
 
-SCHEMA = 4
+SCHEMA = 5
 
 
 def build_payload(loc: Loc, engine) -> dict:

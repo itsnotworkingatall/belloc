@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import glob
 import os
+import re
 
 
 NAME = "unity-localization"
@@ -17,7 +18,14 @@ def key_of(entry: dict) -> str:
 
 
 def _string_bundles(bundles: str, lang: str) -> list[str]:
-    return glob.glob(os.path.join(bundles, f"localization-string-tables-*({lang})_assets_all.bundle"))
+    # У адной зборцы Addressables частка моў можа мець хэш у імені бандла,
+    # а частка — не. Дазваляем толькі гэтыя два варыянты, каб не падхапіць
+    # выпадковую копію. Калі падыходзяць абодва, _string_bundle спыніць працу.
+    pattern = re.compile(r"localization-string-tables-[^()]*\(" + re.escape(lang)
+                         + r"\)_assets_all(?:_[0-9a-f]{32})?\.bundle", re.I | re.ASCII)
+    names = glob.iglob("localization-string-tables-*.bundle", root_dir=bundles)
+    return [os.path.join(bundles, name) for name in names
+            if pattern.fullmatch(name) and os.path.isfile(os.path.join(bundles, name))]
 
 
 def _string_bundle(bundles: str, lang: str) -> str:

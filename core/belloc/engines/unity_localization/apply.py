@@ -1,7 +1,7 @@
 """payload, apply, restore, installed: наш пераклад → файлы гульні (або --out).
 
 Рэжым — па game.json:
-  - StringTable: перапісваецца бандл мовы + шрыфты (+ m_Crc у catalog.json, crc.py);
+  - StringTable: перапісваецца бандл мовы + шрыфты (CRC у catalog.json або catalog.bin з catalog.hash);
   - маналітная табліца: адзін бандл з табліцай (monolithic.py) + CRC у catalog.bin
     і md5 у catalog.hash (catalog_bin.py) + шрыфты.
 """
@@ -35,9 +35,11 @@ def payload(loc: Loc) -> dict:
     if sec.get("crc_catalog_bin"):
         if not sec.get("hash_file"):
             raise SystemExit("unity: з crc_catalog_bin патрэбен hash_file (catalog.hash)")
-        # стары лаўнчар не ведае ні catalog.bin, ні catalog.hash: паставіў бы
-        # пераклад, які гульня адкідвае на старце
-        p.update(crc_catalog_bin=sec["crc_catalog_bin"], hash_file=sec["hash_file"], schema=3)
+        # Лаўнчары са схемамі 3 і 4 абнаўляюць catalog.bin толькі для маналітных
+        # табліц. Для StringTable пазначаем схему 5, каб стары лаўнчар прапанаваў
+        # абнаўленне. Інакш гульня адкіне зменены бандл праз несупадзенне CRC.
+        p.update(crc_catalog_bin=sec["crc_catalog_bin"], hash_file=sec["hash_file"],
+                 schema=3 if sec.get("monolithic_table") else 5)
     return p
 
 
@@ -95,17 +97,11 @@ def _want(payload: dict) -> tuple[dict[str, str], int]:
 
 def _apply_monolithic(game_dir: str, payload: dict, out: str | None, log) -> dict:
     from ... import tables
-    from . import catalog_bin, english, monolithic
-    from .tmp_fonts import font_type_tree, patch_assets, patch_bundle
+    from . import english, monolithic
     bundles = inside(game_dir, payload["bundles_dir"])
     table = _one(bundles, payload["table_bundle"])
     want, clash = _want(payload)
     pat = tables.from_original(payload.get("from_original"))
-
-    # памеры арыгіналаў — да запісу: па ім catalog_bin шукае запіс бандла ў каталогу
-    targets = [table] + [os.path.join(bundles, one(n)) for n in payload["font_bundles"]]
-    sizes = {os.path.basename(p): os.path.getsize(Target(p).source())
-             for p in targets if os.path.exists(p)}
 
     log("Тэкст…")
     done = [0, 0, 0]
@@ -115,53 +111,52 @@ def _apply_monolithic(game_dir: str, payload: dict, out: str | None, log) -> dic
                                    orig=english.all_texts if pat is not None else None,
                                    pat=pat)
 
-    write_to(Target(table), out, write_table)
+    crc = _write_bundle(game_dir, payload, table, out, write_table, log)
     log(f"  запісана радкоў: {done[0]}"
         + (f" (няма ў гэтай версіі гульні: {done[1]})" if done[1] else "")
         + (f" (без пары для {tables.PLACEHOLDER}: {done[2]})" if done[2] else "")
         + (f" (адзін ключ з розным перакладам у розных табліцах: {clash})" if clash else ""))
     res = {"strings": done[0], "missing": done[1], "placeholders": done[2]}
 
-    if payload.get("crc_catalog_bin"):
-        log("CRC бандлаў у catalog.bin і md5 у catalog.hash…")
-        crcs = [0, []]
-
-        def write_catalog(base, dst):
-            with open(base, "rb") as f:
-                data = f.read()
-            new, crcs[0], crcs[1] = catalog_bin.zero_crc(data, sizes)
-            with open(dst, "wb") as f:
-                f.write(new)
-
-        catalog = write_to(Target(inside(game_dir, payload["crc_catalog_bin"])), out, write_catalog)
-        log(f"  абнулена CRC: {crcs[0]}"
-            + (f" (без запісу CRC у каталогу: {', '.join(crcs[1])})" if crcs[1] else ""))
-        with open(catalog, "rb") as f:
-            digest = catalog_bin.hash_hex(f.read())
-        hash_path = inside(game_dir, payload["hash_file"])
-        write_to(Target(hash_path), out, lambda base, dst: _write_bytes(dst, digest))
-        res["crc"] = crcs[0]
-
-    log("Шрыфты (І і Ў)…")
-    for name in payload["font_bundles"]:
-        path = os.path.join(bundles, one(name))
-        if not os.path.exists(path):
-            log(f"  няма {name} — прапускаю")
-            continue
-        write_to(Target(path), out, lambda base, dst: patch_bundle(base, dst, None))
-    if payload.get("font_assets"):
-        nodes = next((font_type_tree(Target(os.path.join(bundles, one(n))).source())
-                      for n in payload["font_bundles"]
-                      if os.path.exists(os.path.join(bundles, one(n)))), None)
-        if nodes is None:
-            log("  няма бандла шрыфтоў для тыпавога дрэва — font_assets прапускаю")
-        for name in payload["font_assets"] if nodes is not None else []:
-            path = inside(game_dir, payload["data_dir"], one(name))
-            if not os.path.exists(path):
-                log(f"  няма {name} — прапускаю")
-                continue
-            write_to(Target(path), out, lambda base, dst: patch_assets(base, dst, nodes))
+    if crc is not None:
+        res["crc"] = crc
+    _fonts(game_dir, payload, out, log)
     return res
+
+
+def _write_bundle(game_dir: str, payload: dict, table: str, out: str | None, write, log) -> int | None:
+    """Праверыць бінарны каталог да змены гульні, затым запісаць бандл і каталог."""
+    if not payload.get("crc_catalog_bin"):
+        write_to(Target(table), out, write)
+        return None
+
+    from . import catalog_bin
+    catalog = Target(inside(game_dir, payload["crc_catalog_bin"]))
+    hash_file = Target(inside(game_dir, payload["hash_file"]))
+    bundles = inside(game_dir, payload["bundles_dir"])
+    # Імя бандла можа сустракацца ў каталогу двойчы. Патрэбны запіс
+    # пазнаём па памеры арыгінала, таму і пры паўторнай усталёўцы чытаем
+    # памер праз Target.source(), пакуль бандл яшчэ не перапісаны.
+    targets = [table] + [os.path.join(bundles, one(n)) for n in payload["font_bundles"]]
+    sizes = {os.path.basename(p): os.path.getsize(Target(p).source())
+             for p in targets if os.path.exists(p)}
+
+    # Спачатку правяраем абодва файлы. Калі фармат каталога змяніўся,
+    # спыняемся да першага запісу, каб бандл і каталог засталіся ўзгодненымі.
+    if not os.path.isfile(hash_file.source()):
+        raise SystemExit(f"няма файла хэша каталога: {hash_file.path}")
+    with open(catalog.source(), "rb") as f:
+        data, count, absent = catalog_bin.zero_crc(f.read(), sizes)
+    # Без новага хэша Addressables можа ўзяць з кэша каталог са старымі CRC.
+    digest = catalog_bin.hash_hex(data)
+
+    write_to(Target(table), out, write)
+    log("CRC бандлаў у catalog.bin і md5 у catalog.hash…")
+    write_to(catalog, out, lambda base, dst: _write_bytes(dst, data))
+    write_to(hash_file, out, lambda base, dst: _write_bytes(dst, digest))
+    log(f"  абнулена CRC: {count}"
+        + (f" (без запісу CRC у каталогу: {', '.join(absent)})" if absent else ""))
+    return count
 
 
 def _write_bytes(dst: str, data: bytes) -> None:
@@ -173,7 +168,6 @@ def apply(game_dir: str, payload: dict, out: str | None = None, log=print) -> di
     """Радкі локалі + І/і/Ў/ў у шрыфтах. out — папка для вынікаў, гульня не чапаецца."""
     if payload.get("monolithic_table"):
         return _apply_monolithic(game_dir, payload, out, log)
-    from .tmp_fonts import font_type_tree, patch_assets, patch_bundle
     bundles = inside(game_dir, payload["bundles_dir"])
     strings = _string_bundle(bundles, one(payload["locale"]))
     shared = _shared(bundles)
@@ -191,7 +185,7 @@ def apply(game_dir: str, payload: dict, out: str | None = None, log=print) -> di
 
     def write_strings(base, dst):
         done[0] = _patch_strings(base, dst, want)
-    write_to(Target(strings), out, write_strings)
+    crc = _write_bundle(game_dir, payload, strings, out, write_strings, log)
     log(f"  перакладзена радкоў: {done[0]}"
         + (f" (няма ў гэтай версіі гульні: {missing})" if missing else ""))
 
@@ -205,6 +199,18 @@ def apply(game_dir: str, payload: dict, out: str | None = None, log=print) -> di
         write_to(Target(inside(game_dir, payload["crc_catalog"])), out, write_catalog)
         log(f"  абнулена: {crcs[0]}")
 
+    res = {"strings": done[0], "missing": missing}
+    if crc is not None:
+        res["crc"] = crc
+    _fonts(game_dir, payload, out, log)
+    return res
+
+
+def _fonts(game_dir: str, payload: dict, out: str | None, log):
+    if not payload["font_bundles"] and not payload.get("font_assets"):
+        return
+    from .tmp_fonts import font_type_tree, patch_assets, patch_bundle
+    bundles = inside(game_dir, payload["bundles_dir"])
     log("Шрыфты (І і Ў)…")
     for name in payload["font_bundles"]:
         path = os.path.join(bundles, one(name))
@@ -224,7 +230,6 @@ def apply(game_dir: str, payload: dict, out: str | None = None, log=print) -> di
                 log(f"  няма {name} — прапускаю")
                 continue
             write_to(Target(path), out, lambda base, dst: patch_assets(base, dst, nodes))
-    return {"strings": done[0], "missing": missing}
 
 
 def _targets(game_dir: str, payload: dict) -> list[Target]:
@@ -251,10 +256,17 @@ def restore(game_dir: str, payload: dict, log=print):
 
 def installed(game_dir: str, payload: dict) -> bool:
     bundles = inside(game_dir, payload["bundles_dir"])
-    if payload.get("monolithic_table"):
-        try:
-            return Target(_one(bundles, payload["table_bundle"])).installed()
-        except SystemExit:
-            return False                   # бандла няма (іншая версія гульні)
-    strings = _string_bundles(bundles, one(payload["locale"]))
-    return bool(strings) and Target(strings[0]).installed()
+    try:
+        if payload.get("monolithic_table"):
+            table = _one(bundles, payload["table_bundle"])
+        else:
+            table = _string_bundle(bundles, one(payload["locale"]))
+    except SystemExit:
+        return False  # бандла няма або выбар неадназначны
+    if not Target(table).installed():
+        return False
+    # Пасля абнаўлення гульні бандл можа застацца нашым, а каталог — ужо не.
+    if payload.get("crc_catalog_bin"):
+        return all(Target(inside(game_dir, payload[key])).installed()
+                   for key in ("crc_catalog_bin", "hash_file"))
+    return True
