@@ -899,7 +899,11 @@ class Window(QMainWindow):
             return
         upd = catalog.launcher_update(getattr(self, "cat", None), VERSION)
         if upd:
-            QDesktopServices.openUrl(QUrl(upd["page"]))
+            QDesktopServices.openUrl(QUrl(catalog.LINUX_DOCS if self.from_source() else upd["page"]))
+
+    def from_source(self) -> bool:
+        """Лаўнчар з зыходнікаў на Linux (git, Nix, пакет): zip рэліза — для Windows, абнаўляюцца іначай."""
+        return self.root is None and sys.platform != "win32"
 
     def show_launcher(self, cat):
         """Палосы пра сам лаўнчар: «гатовы — перазапусціць», «ёсць новы — спампаваць»,
@@ -923,8 +927,8 @@ class Window(QMainWindow):
         elif upd and not (auto and self.preparing):
             self.launcher_label.setText(f"Ёсць новы лаўнчар {upd['version']} (у вас {VERSION})"
                                         + (f": {upd['changes']}" if upd.get("changes") else ""))
-            self.launcher_btn.setText("Спампаваць")
-            self.launcher_btn.setToolTip(upd["page"])
+            self.launcher_btn.setText("Як абнавіць" if self.from_source() else "Спампаваць")
+            self.launcher_btn.setToolTip(catalog.LINUX_DOCS if self.from_source() else upd["page"])
             self.launcher_bar.setVisible(True)
         else:
             self.launcher_bar.setVisible(False)

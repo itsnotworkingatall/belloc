@@ -330,9 +330,10 @@ class AppTest(Fixture):
         w.load()
         self.assertTrue(wait(lambda: w.launcher_bar.isVisibleTo(w)))
         self.assertIn("Ёсць новы лаўнчар 9.9", w.launcher_label.text())
-        self.assertEqual(w.launcher_btn.text(), "Спампаваць")
+        linux = sys.platform != "win32"                             # з зыходнікаў: на Linux — дакументацыя
+        self.assertEqual(w.launcher_btn.text(), "Як абнавіць" if linux else "Спампаваць")
         w.launcher_btn.click()
-        self.assertEqual(self.opened, [page])
+        self.assertEqual(self.opened, [catalog.LINUX_DOCS if linux else page])
 
     def test_launcher_auto_update(self):
         import update
