@@ -20,12 +20,13 @@ glossary.json:
 
 Крыжаваныя спасылкі: "bel": "гл. <ключ>" — ключ мусіць існаваць.
 
-Два слаі, як у перакладу (гл. AGENTS.md):
+Слаі ад агульнага да прыватнага (гл. AGENTS.md):
+  dicts/ui.json                       секцыя menu — цэлыя подпісы кнопак і пунктаў меню
   games/<гульня>/glossary.json        публічны — назвы па некалькі слоў, без апісанняў і цытат
   local/<гульня>/glossary.local.json  лакальны, неабавязковы — той жа фармат: рашэнні, дзе
                                       ключ або заўвага — цытата тэксту гульні (дэвізы, рэплікі,
-                                      фразы). Лінтэр, `glossary` і даведнікі бачаць абодва;
-                                      аднолькавы ключ у той жа секцыі — бярэцца лакальны.
+                                      фразы). Пры аднолькавым ключы ў той жа секцыі
+                                      перамагае апошні слой.
 
     python -m belloc glossary <гульня>            # праверка + local/<гульня>/build/glossary.md
     python -m belloc glossary <гульня> --check    # код 1, калі md састарэў
@@ -38,11 +39,13 @@ import re
 
 from .ortho import text_problems
 
+GRAMMAR_LABELS = ("м", "ж", "н", "мн")
+
 TITLES = {
     "characters": "Персанажы", "places": "Месцы", "items": "Прадметы",
     "organizations": "Арганізацыі", "races": "Расы", "terms": "Тэрміны",
     "factions": "Фракцыі", "mechs": "Мехі", "vehicles": "Тэхніка",
-    "ships": "Караблі",
+    "ships": "Караблі", "menu": "Меню і налады",
 }
 
 
@@ -52,7 +55,7 @@ def load(path: str) -> dict:
 
 
 def load_layers(paths: list[str]) -> dict:
-    """Слаі гласарыя (публічны, лакальны) у адзін: секцыі зліваюцца, наступны слой перамагае."""
+    """Секцыі зліваюцца, наступны слой перамагае."""
     data: dict = {}
     for path in paths:
         for key, value in load(path).items():
@@ -71,6 +74,9 @@ def sections(data: dict):
 
 def validate(data: dict) -> list[str]:
     errors = []
+    seen = set()
+    if "menu" in data and not isinstance(data["menu"], dict):
+        errors.append("menu: секцыя мусіць быць аб'ектам")
     keys = {en for _, entries in sections(data) for en in entries}
     # «armor class» → ключ «armor class (AC)» / «black mage, black magician»
     heads = {k.lower() for k in keys} | {re.split(r" \(|, ", k.lower())[0] for k in keys}
@@ -79,6 +85,25 @@ def validate(data: dict) -> list[str]:
             if not isinstance(info, dict):
                 errors.append(f"{sec}/{en}: запіс мусіць быць аб'ектам")
                 continue
+            if info.get("gender", "") not in (*GRAMMAR_LABELS, ""):
+                errors.append(f"{sec}/{en}: невядомы род")
+            if sec == "menu":
+                label = " ".join(en.split()).casefold()
+                if not label or label in seen:
+                    errors.append(f"menu/{en}: пусты або паўторны подпіс")
+                seen.add(label)
+                alt = info.get("alt", [])
+                by_key = info.get("by_key", {})
+                if not isinstance(alt, list) or not isinstance(by_key, dict) or any(
+                        not all(key.partition("/")) for key in by_key):
+                    errors.append(f"menu/{en}: alt — спіс, by_key — слоўнік «табліца/ключ → пераклад»")
+                    continue
+                for value in [info.get("bel"), *alt, *by_key.values()]:
+                    if not isinstance(value, str) or not value.strip():
+                        errors.append(f"menu/{en}: патрэбны непусты пераклад")
+                    else:
+                        errors.extend(f"menu/{en}: {msg}" for msg in text_problems(value))
+                continue
             if "bel" not in info:
                 errors.append(f"{sec}/{en}: няма поля bel")
             # «1) гл. dexterity 2) …» — нумар наступнага значэння не частка ключа
@@ -86,8 +111,6 @@ def validate(data: dict) -> list[str]:
                                   info.get("bel", "")):
                 if ref.strip().lower() not in heads:
                     errors.append(f"{sec}/{en}: спасылка на неіснуючы ключ «{ref.strip()}»")
-            if info.get("gender", "м") not in ("м", "ж", "н", "мн", ""):
-                errors.append(f"{sec}/{en}: невядомы род «{info['gender']}»")
             for name in ("alt", "aliases"):
                 value = info.get(name, [])
                 if not isinstance(value, list) or not all(isinstance(v, str) and v for v in value):
@@ -111,7 +134,7 @@ def row(*cells: str) -> str:
 def render(data: dict, title: str) -> str:
     out = [f"# Гласарый — {title} (беларускі пераклад)\n",
            "> Уласныя назвы і тэрміны. Поле «род»: м/ж/н/мн.",
-           "> Файл генеруецца з `glossary.json` — праўкі ўносьце туды.\n"]
+           "> Крыніцы — `dicts/ui.json`, гласарый гульні і лакальны слой.\n"]
     for sec, entries in sections(data):
         if not entries:
             continue
@@ -119,7 +142,16 @@ def render(data: dict, title: str) -> str:
                 "| Арыгінал | Беларуская | Род | Заўвага |", "|---|---|---|---|"]
         for en in sorted(entries):
             info = entries[en]
-            out.append(row(en, info.get("bel", ""), info.get("gender", ""), info.get("note", "")))
+            note = info.get("note", "")
+            if sec == "menu":
+                details = [note]
+                if info.get("alt"):
+                    details.append("Таксама можна «" + "», «".join(info["alt"]) + "»")
+                details.extend(f"`{key}` → {bel}" for key, bel in info.get("by_key", {}).items())
+                note = " · ".join(filter(None, details))
+            # У даведнік ідзе толькі ўмоўная пазнака граматычнага роду або ліку.
+            label = next((s for s in GRAMMAR_LABELS if s == info.get("gender")), "")
+            out.append(row(en, info.get("bel", ""), label, note))
         out.append("")
     return "\n".join(out)
 
@@ -129,6 +161,8 @@ def run(glossary_paths: list[str], md_path: str, title: str, check: bool) -> int
     errors = validate(data)
     for e in errors:
         print("  памылка:", e)
+    if errors:
+        return 1
     total = sum(len(e) for _, e in sections(data))
     empty = sum(1 for _, e in sections(data) for i in e.values()
                 if isinstance(i, dict) and not i.get("bel"))
@@ -139,9 +173,9 @@ def run(glossary_paths: list[str], md_path: str, title: str, check: bool) -> int
         if current != text:
             print(f"{md_path} састарэў")
             return 1
-        return 1 if errors else 0
+        return 0
     os.makedirs(os.path.dirname(os.path.abspath(md_path)), exist_ok=True)
     with open(md_path, "w", encoding="utf-8", newline="\n") as f:
         f.write(text)
     print("запісана:", md_path)
-    return 1 if errors else 0
+    return 0

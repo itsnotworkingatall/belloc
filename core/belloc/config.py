@@ -93,8 +93,9 @@ class Loc:
 
     @property
     def glossaries(self) -> list[str]:
-        """Слаі гласарыя, што ёсць: публічны і лакальны (glossary.py)."""
-        files = [self.glossary, self.local_path("glossary.local.json")]
+        """Агульныя подпісы інтэрфейсу, гласарый гульні і лакальныя рашэнні."""
+        files = [os.path.join(ROOT, "dicts", "ui.json"),
+                 self.glossary, self.local_path("glossary.local.json")]
         return [f for f in files if os.path.exists(f)]
 
     @property

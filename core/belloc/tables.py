@@ -359,20 +359,23 @@ def stats(loc: Loc, max_rows: int = 40):
     print(f"  {'УСЯГО':{w}} {done:6}/{total:<6} ({done * 100 // max(total, 1)}%)")
 
 
-def pairs(loc: Loc, out: str, hint_out: str | None = None):
+def pairs(loc: Loc, out: str, hint_out: str | None = None, *, locations=None):
     """{арыгінал: bel} для лінтэра — лакальна, у build/ (патрэбны source/).
 
     Калі `hint_out` зададзены — побач пішам {арыгінал: падказка} (звычайна
     руская): лінтэр бярэ адтуль род для праверкі `gender`.
+    Для праверкі ui захоўваем у памяці ўсе ўжыванні подпісу да выдалення дубляў.
     """
     if not has_source(loc):
         raise SystemExit(f"{loc.id}: pairs патрабуе тэксту гульні — спачатку extract")
     res, clash, hints = {}, 0, {}
     hint_lang = loc.hint_lang
-    for rows in load_all(loc).values():
+    for table, rows in load_all(loc).items():
         for r in rows:
             if r["bel"].strip():
                 src = effective_text(loc, r)
+                if locations is not None:
+                    locations.setdefault(src, []).append((table, r["key"], r["bel"]))
                 if src in res and res[src] != r["bel"]:
                     clash += 1
                     continue

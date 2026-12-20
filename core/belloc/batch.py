@@ -233,11 +233,13 @@ def apply(loc: Loc, names: list[str], dry_run=False):
     tables.stats(loc)
 
 
-def pairs(loc: Loc, name: str) -> str:
+def pairs(loc: Loc, name: str, *, locations=None) -> str:
     res, clash = {}, 0
     for w in read_work(loc, name):
         if w["bel"].strip():
             src = tables.effective_text(loc, w)
+            if locations is not None:
+                locations.setdefault(src, []).append((w["table"], w["key"], w["bel"]))
             if src in res and res[src] != w["bel"]:
                 clash += 1
                 continue

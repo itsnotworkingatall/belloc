@@ -32,6 +32,7 @@
                  з --ink-prefix глядзіць толькі на цела радка, бо ва ўмовах
                  флагаў уласныя назвы наўмысна застаюцца англійскімі;
                  поле "alt" у гласарыі дадае іншыя законныя перадачы тэрміна)
+  ui           — цэлы подпіс меню разыходзіцца з секцыяй menu гласарыя
   prefix       — службовая ink-умова ў пачатку радка зменена (патрабуе --ink-prefix)
 
 --paradox (CK3 і іншыя гульні Paradox): placeholders параўноўвае разметку
@@ -99,7 +100,7 @@ SENTENCE_END_RE = re.compile(r"""[.!?…]+[»”"')\]]*(?=\s|$)\s*|\n+""")
 MONO_CHECKS = ["spell", "names", "ruwords", "ruletters", "rusuffix", "ushort",
                "ortho", "latin", "dash"]
 BI_CHECKS = ["tags", "placeholders", "ws", "endpunct", "lenratio", "dupes",
-             "untranslated", "glossary", "prefix", "gender"]
+             "untranslated", "glossary", "ui", "prefix", "gender"]
 ALL_CHECKS = MONO_CHECKS + BI_CHECKS
 
 
@@ -799,6 +800,39 @@ def check_dupes(segs):
     return findings
 
 
+def ui_label(text: str) -> str:
+    """Увесь подпіс без разметкі, незалежна ад рэгістра і пераносаў."""
+    # Сума з назвай валюты пасля выдалення колькасці выглядала б як пункт меню.
+    if PLACEHOLDER_RE.search(text):
+        return ""
+    return " ".join(clean_markup(text).split()).casefold()
+
+
+def ui_from_hashes(loc, labels):
+    """Без extract пазнаём толькі дакладныя хэшы вядомых варыянтаў подпісу."""
+    from ..tables import expand, from_original, load_repo
+
+    known = {src_hash(s): s for label in labels
+             for s in (label, label.lower(), label.upper(), label.title(), label.capitalize())}
+    pat = from_original(loc.raw.get("from_original"))
+    for table, rows in load_repo(loc).items():
+        for r in rows:
+            src = known.get(r["src_hash"])
+            if src and r["bel"].strip():
+                yield Segment(table, r["key"], src, expand(r["bel"], src, pat))
+
+
+def check_ui(seg, info, locations):
+    """Адзін арыгінал можа мець розныя значэнні нават у адной пачцы."""
+    rows = locations.get(seg.src) if locations else None
+    for table, key, bel in rows or [(seg.file, seg.key, seg.dst)]:
+        override = info.get("by_key", {}).get(f"{table}/{key}")
+        expected = [override] if override else [info["bel"], *info.get("alt", [])]
+        if ui_label(bel) not in map(ui_label, expected):
+            msg = f"«{excerpt(seg.src)}» → чакаецца «{expected[0]}» — {excerpt(bel)}"
+            yield Finding("ui", table, key, msg)
+
+
 def _strings(value) -> list[str]:
     """Спіс непустых радкоў з поля гласарыя; іншае (радок, null) — пусты спіс.
 
@@ -808,7 +842,7 @@ def _strings(value) -> list[str]:
     return [v for v in value if isinstance(v, str) and v.strip()] if isinstance(value, list) else []
 
 
-def load_glossary(path: str) -> tuple[list[tuple[str, str, list[str], dict[str, str], list[str]]], list[str]]:
+def load_glossary(path: str, *, menu=None) -> tuple[list[tuple[str, str, list[str], dict[str, str], list[str]]], list[str]]:
     """Вяртае (тэрміны для праверкі glossary, усе беларускія значэнні).
 
     Правяраюцца толькі адназначныя ўласныя назвы. У белы спіс ідуць
@@ -820,6 +854,11 @@ def load_glossary(path: str) -> tuple[list[tuple[str, str, list[str], dict[str, 
     terms, all_bel = [], []
     for cat, entries in data.items():
         if cat.startswith("_") or not isinstance(entries, dict):
+            continue
+        # Подпісы кнопак не шукаем у сказах і не дадаём у белы спіс арфаграфіі.
+        if cat == "menu":
+            if menu is not None:
+                menu.update(entries)
             continue
         for en, info in entries.items():
             bel = info.get("bel") if isinstance(info, dict) else info
@@ -985,7 +1024,7 @@ def check_glossary(seg, compiled):
 
 # ---------------------------------------------------------------- запуск
 
-def main():
+def main(*, locations=None, ui_repo=None):
     ap = argparse.ArgumentParser(
         description="Лінтэр беларускіх перакладаў",
         formatter_class=argparse.RawDescriptionHelpFormatter, epilog=__doc__)
@@ -1007,7 +1046,7 @@ def main():
                     help="дадатковы спіс вядомых беларускіх формаў "
                          "(адна на радок, можна .gz) — да hunspell-слоўніка")
     ap.add_argument("--glossary", action="append", default=[], metavar="FILE",
-                    help="гласарый JSON (можна некалькі: публічны і лакальны слой)")
+                    help="гласарый JSON (можна некалькі: ад агульнага да лакальнага)")
     ap.add_argument("--allow", nargs="*", default=[], metavar="FILE",
                     help="белы спіс словаў (адзін на радок, * у канцы = прэфікс)")
     ap.add_argument("--ink-prefix", action="store_true",
@@ -1036,7 +1075,11 @@ def main():
                     help="колькі знаходак кожнай праверкі паказваць у кансолі")
     args = ap.parse_args()
 
-    if not (args.pairs or args.mono or args.text or args.csv):
+    if ui_repo is not None:
+        if args.checks != "ui":
+            sys.exit(f"{ui_repo.id}: спачатку extract. Без тэксту даступна толькі --checks ui")
+        print("Без extract: толькі дакладныя хэшы подпісаў меню ў асноўных варыянтах рэгістра.")
+    elif not (args.pairs or args.mono or args.text or args.csv):
         ap.error("трэба хаця б адзін уваходны файл "
                  "(--pairs / --mono / --text / --csv)")
 
@@ -1053,7 +1096,7 @@ def main():
     if not args.ru_dict:
         enabled -= {"ruwords"}
     if not args.glossary:
-        enabled -= {"glossary"}
+        enabled -= {"glossary", "ui"}
     if not args.ink_prefix:
         enabled -= {"prefix"}
     if args.hint:
@@ -1090,27 +1133,30 @@ def main():
             seg.dst_body = pdx_body(seg.dst_body)
             if seg.src is not None:
                 seg.src_body = pdx_body(seg.src_body)
-    bi_segs = [s for s in segs if s.src is not None]
 
     allow = Allowlist()
     for path in args.allow:
         allow.load_file(path)
     glossary = []
+    menu = {}
     if args.glossary:
         by_en, all_bel = {}, []
         for path in args.glossary:          # аднолькавы тэрмін у наступным слоі перамагае
-            t, b = load_glossary(path)
+            t, b = load_glossary(path, menu=menu)
             by_en.update((term[0], term) for term in t)
             all_bel += b
-        glossary = compile_glossary(list(by_en.values()))
+        if "glossary" in enabled:
+            glossary = compile_glossary(list(by_en.values()))
         for bel in all_bel:
             # націск разрэзаў бы слова напалам, таму спачатку strip_stress
             for w in CYR_WORD_RE.findall(strip_stress(bel)):
                 allow.add_glossary_stem(w)
 
+    if ui_repo is not None:
+        segs.extend(ui_from_hashes(ui_repo, menu))
+    bi_segs = [s for s in segs if s.src is not None]
+    menu = {ui_label(k): v for k, v in menu.items()} if "ui" in enabled else {}
     findings: list[Finding] = []
-
-    wordlist = load_wordlist(args.wordlist) if args.wordlist else set()
 
     if "gender" in enabled:
         # слоўнік усіх формаў перакладу — каб адрозніць дзеяслоў ад назоўніка
@@ -1121,6 +1167,7 @@ def main():
             HINT_WORDS.update(_ru(w) for w in CYR_WORD_RE.findall(clean_markup(text)))
 
     if enabled & {"spell", "names", "ruwords"}:
+        wordlist = load_wordlist(args.wordlist) if args.wordlist else set()
         findings += check_spell_and_ruwords(
             segs, args.be_dict, args.ru_dict, allow, enabled, wordlist)
     if "latin" in enabled:
@@ -1136,7 +1183,6 @@ def main():
     per_seg_bi = {"tags": check_tags, "placeholders": check_placeholders,
                   "ws": check_ws, "endpunct": check_endpunct,
                   "lenratio": check_lenratio, "untranslated": check_untranslated,
-                  "glossary": lambda s: check_glossary(s, glossary),
                   "prefix": check_prefix, "gender": check_gender}
 
     for seg in segs:
@@ -1145,6 +1191,14 @@ def main():
                 for msg in fn(seg):
                     findings.append(Finding(name, seg.file, seg.key, msg))
     for seg in bi_segs:
+        # Для цэлага подпісу дзейнічае рашэнне меню, нават калі ў гульні
+        # ёсць аднайменны тэрмін (напрыклад, назва валюты).
+        info = menu.get(ui_label(seg.src)) if menu else None
+        if info:
+            findings.extend(check_ui(seg, info, locations))
+        elif "glossary" in enabled:
+            for msg in check_glossary(seg, glossary):
+                findings.append(Finding("glossary", seg.file, seg.key, msg))
         for name, fn in per_seg_bi.items():
             if name in enabled:
                 for msg in fn(seg):

@@ -1,5 +1,13 @@
 {
   "_about": "Гласарый Probably Stolen. bel — наш варыянт, ru — як у афіцыйным рускім (толькі падказка), gender: м/ж. Імёны кліентаў-апісанняў (Lower Level Citizen і пад.) — у ClientName праз [g:м|ж] (STYLE.md). Карпарацыі і брэнды — лацінкай.",
+  "menu": {
+    "Credits": {
+      "bel": "Аўтары",
+      "alt": ["Стваральнікі"],
+      "by_key": {"Mechanic/mech_credits": "Крэдыты"},
+      "note": "У краме гэта валюта станцыі."
+    }
+  },
   "characters": {
     "The Mentor": {
       "bel": "Настаўнік",

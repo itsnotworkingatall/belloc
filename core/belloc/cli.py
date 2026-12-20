@@ -10,7 +10,8 @@
   stats      прагрэс перакладу па табліцах (працуе і без тэксту гульні)
   pairs      {арыгінал: bel} у build/pairs.json
   lint       pairs + лінтэр з гласарыем, белымі спісамі і слоўнікамі → build/lint_report.md
-             (лішнія опцыі ідуць у лінтэр: --checks, --skip, --max-print …)
+             (опцыі ідуць у лінтэр: --checks, --skip, --max-print …)
+             --checks ui працуе і без extract па хэшах подпісаў
   glossary   праверыць glossary.json і сабраць build/glossary.md (--check)
   idioms     выразы «Антыкалькі» ў рускім слупку → build/idioms.md (для вычыткі; --only-idioms)
   fantasy-report  тэрміны «Дапаможніка для перакладчыкаў фэнтэзі» ў гульні → build/fantasy.md
@@ -75,10 +76,12 @@ def game_lint_args(args) -> list[str]:
     return out
 
 
-def run_lint(loc, pairs, report, extra, hint=None):
+def run_lint(loc, pairs, report, extra, hint=None, *, locations=None):
     """Лінтэр з гласарыем, белымі спісамі і слоўнікамі гэтай гульні."""
     from . import lint
-    argv = ["belloc.lint", "--pairs", pairs, "--report", report, *dicts.lint_args()]
+    argv = ["belloc.lint", "--report", report, *dicts.lint_args()]
+    if pairs is not None:
+        argv += ["--pairs", pairs]
     if hint and os.path.exists(hint):
         argv += ["--hint", hint]
     for path in loc.glossaries:
@@ -89,7 +92,7 @@ def run_lint(loc, pairs, report, extra, hint=None):
     if not dicts.lint_args():
         print("(слоўнікаў няма — spell/names/ruwords выключаныя; `python -m belloc dicts`)")
     sys.argv = argv
-    return lint.main()
+    return lint.main(locations=locations, ui_repo=loc if pairs is None else None)
 
 
 def main(argv=None):
@@ -271,10 +274,15 @@ def main(argv=None):
     elif args.cmd == "pairs":
         tables.pairs(loc, args.out or os.path.join(loc.build, "pairs.json"))
     elif args.cmd == "lint":
+        if not tables.has_source(loc):
+            os.makedirs(loc.build, exist_ok=True)
+            return run_lint(loc, None, os.path.join(loc.build, "lint-ui.md"), extra)
         pairs = os.path.join(loc.build, "pairs.json")
         hints = os.path.join(loc.build, "pairs_hint.json")
-        tables.pairs(loc, pairs, hints)
-        return run_lint(loc, pairs, os.path.join(loc.build, "lint_report.md"), extra, hints)
+        locations = {}
+        tables.pairs(loc, pairs, hints, locations=locations)
+        return run_lint(loc, pairs, os.path.join(loc.build, "lint_report.md"), extra, hints,
+                        locations=locations)
     elif args.cmd == "idioms":
         from . import antykalka
         return antykalka.idioms_report(loc, args.out or os.path.join(loc.build, "idioms.md"),
@@ -299,8 +307,10 @@ def main(argv=None):
         else:
             code = 0
             for n in names:
-                code |= run_lint(loc, batch.pairs(loc, n),
-                                 os.path.join(loc.build, f"lint-{n}.md"), extra) or 0
+                locations = {}
+                pairs = batch.pairs(loc, n, locations=locations)
+                code |= run_lint(loc, pairs, os.path.join(loc.build, f"lint-{n}.md"), extra,
+                                 locations=locations) or 0
             return code
     elif args.cmd == "glossary":
         return glossary.run(loc.glossaries, os.path.join(loc.build, "glossary.md"),

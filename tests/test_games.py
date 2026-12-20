@@ -84,9 +84,13 @@ class GamesTest(unittest.TestCase):
     def test_glossary(self):
         for gid in GAMES:
             with self.subTest(gid):
-                path = os.path.join(ROOT, "games", gid, "glossary.json")
-                if os.path.exists(path):
-                    self.assertEqual(glossary.validate(glossary.load(path)), [])
+                loc = config.load(os.path.join(ROOT, "games", gid))
+                data = glossary.load_layers(loc.glossaries)
+                self.assertEqual(glossary.validate(data), [])
+                overrides = {k for info in data["menu"].values() for k in info.get("by_key", {})}
+                if overrides:
+                    keys = {f"{t}/{r['key']}" for t, rows in tables.load_repo(loc).items() for r in rows}
+                    self.assertFalse(overrides - keys, f"Невядомыя ключы меню: {overrides - keys}")
 
     def test_no_local_paths(self):
         for gid in GAMES:

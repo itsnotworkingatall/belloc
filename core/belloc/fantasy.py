@@ -195,7 +195,9 @@ def report(loc, out_md: str, examples: int = 5) -> int:
 
     gloss = {}
     if loc.glossaries:
-        for _, entries in glossary.sections(glossary.load_layers(loc.glossaries)):
+        for section, entries in glossary.sections(glossary.load_layers(loc.glossaries)):
+            if section == "menu":
+                continue
             for en, info in entries.items():
                 if isinstance(info, dict) and info.get("bel"):
                     for f in en_forms(en) + [en]:
