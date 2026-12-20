@@ -14,6 +14,8 @@
   пачку радкоў, і правілы такой працы;
 - [docs/launcher.md](docs/launcher.md) — каталог перакладаў, пакеты, метка
   ўсталёўкі, версіі і лаўнчар;
+- [docs/linux.md](docs/linux.md) — лаўнчар на Linux і NixOS: усталёўка, Steam і Proton,
+  абмежаванні;
 - [docs/engines.md](docs/engines.md) — рухавікі, шрыфты, новы рухавік; падрабязнасці
   кожнага — у docstring `core/belloc/engines/<рухавік>/__init__.py`;
 - [docs/pravapis/](docs/pravapis/README.md) — Правілы беларускай арфаграфіі і пунктуацыі
