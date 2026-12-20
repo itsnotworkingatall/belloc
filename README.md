@@ -31,7 +31,7 @@
 | Clair Obscur: Expedition 33 | **[0.9.1](https://github.com/stopthatnoise/belloc/releases/tag/expedition-33-v0.9.1)** — праверка ў гульні працягваецца; лаўнчар з 0.5.1 |
 | Control Resonant | **[0.9.2](https://github.com/stopthatnoise/belloc/releases/tag/control-resonant-v0.9.2)** — тэкст і застаўкі раёнаў, праверка ў гульні працягваецца. Лаўнчар з 0.6.2 |
 | Frostpunk | **[0.9.3](https://github.com/stopthatnoise/belloc/releases/tag/frostpunk-v0.9.3)** — праверка ў гульні працягваецца; лаўнчар з 0.5.2 |
-| How to Fish | **[0.1](https://github.com/stopthatnoise/belloc/releases/tag/how-to-fish-v0.1)** — тэставая версія для Windows. Лаўнчар 0.7.0 яе не падтрымлівае. Скарыстайцеся асобным усталёўшчыкам. |
+| How to Fish | **[0.1](https://github.com/stopthatnoise/belloc/releases/tag/how-to-fish-v0.1)** — тэставая версія для Windows. Лаўнчар з 0.7.1 або асобны ўсталёўшчык. |
 
 Усе выпускі — у [Releases](https://github.com/stopthatnoise/belloc/releases). Windows можа
 папярэдзіць пра невядомага выдаўца (exe не падпісаны): «Падрабязней» → «Усё роўна
