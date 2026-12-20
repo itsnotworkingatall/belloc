@@ -1,14 +1,14 @@
 {
  "schema": 1,
  "launcher": {
-  "version": "0.7.0",
-  "date": "2026-12-15",
-  "changes": "Новая сетка гульняў і ўкладкі з лічыльнікамі. Карткі паказваюць, дзе пераклад ужо ўсталяваны. Выпраўлены рамкі вокладак і падвойны значок на панэлі задач Windows.",
-  "page": "https://github.com/stopthatnoise/belloc/releases/tag/launcher-v0.7.0",
+  "version": "0.7.1",
+  "date": "2026-12-20",
+  "changes": "Лаўнчар цяпер усталёўвае і абнаўляе беларускі пераклад How to Fish.",
+  "page": "https://github.com/stopthatnoise/belloc/releases/tag/launcher-v0.7.1",
   "package": {
-   "url": "https://github.com/stopthatnoise/belloc/releases/download/launcher-v0.7.0/belloc-launcher_0.7.0.zip",
-   "sha256": "4fbdde8720b62655c379b81b9098016f664ba602b4e37caf432880065ad5d881",
-   "size": 108051534
+   "url": "https://github.com/stopthatnoise/belloc/releases/download/launcher-v0.7.1/belloc-launcher_0.7.1.zip",
+   "sha256": "146768dc035f1cbe9f3d3b5c102ef4ccd2d687d72c1d837e9e8519d9f1556830",
+   "size": 108053048
   }
  },
  "games": {
