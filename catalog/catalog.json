@@ -667,6 +667,47 @@
     "source_lang": "en"
    }
   },
+  "how-to-fish": {
+   "name": "How to Fish",
+   "stores": {
+    "steam": 4001890
+   },
+   "engine": "unity-localization",
+   "payload_schema": 5,
+   "version": "0.1",
+   "date": "2026-12-20",
+   "changes": "Першы тэставы пераклад усіх моўных табліц.",
+   "contents": "Перакладзены меню, падказкі, дыялогі і назвы прадметаў. Усяго радкоў у моўных табліцах — 646.",
+   "steam_buildid": "25604825",
+   "exe": "How to Fish.exe",
+   "language_name": "Беларуская",
+   "replaces": "Русский",
+   "credits": "GPT 6.3 Astra Max\nНейрапераклад. Чалавек яшчэ не вычытаў увесь тэкст.",
+   "page": "https://github.com/stopthatnoise/belloc/releases/tag/how-to-fish-v0.1",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/45c4ddff4901e32c4b8b643e1b97d0d01898d299/header.jpg?t=1797504747",
+   "package": {
+    "url": "https://github.com/stopthatnoise/belloc/releases/download/how-to-fish-v0.1/how-to-fish-0.1.zip",
+    "sha256": "075f60236b3c5d95ef29a8854c51d7d19408e73e2c0a11fc845a8a25b1c84c72",
+    "size": 13716
+   },
+   "probe": {
+    "schema": 5,
+    "engine": "unity-localization",
+    "game_id": "how-to-fish",
+    "game": "How to Fish",
+    "steam_appid": 4001890,
+    "steam_buildid": "25604825",
+    "version": "0.1",
+    "bundles_dir": "How to Fish/How to Fish_Data/StreamingAssets/aa/StandaloneWindows64",
+    "locale": "ru",
+    "font_bundles": [],
+    "data_dir": "How to Fish/How to Fish_Data",
+    "font_assets": [],
+    "crc_catalog": null,
+    "crc_catalog_bin": "How to Fish/How to Fish_Data/StreamingAssets/aa/catalog.bin",
+    "hash_file": "How to Fish/How to Fish_Data/StreamingAssets/aa/catalog.hash"
+   }
+  },
   "indiana-jones-great-circle": {
    "name": "Indiana Jones and the Great Circle",
    "stores": {
@@ -920,5 +961,5 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2333000/2ce661be5b6e60b8fcc92ecdf3f9dc2dca2a9037/header.jpg?t=1793974979"
   }
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-20"
 }
