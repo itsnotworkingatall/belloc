@@ -9,11 +9,11 @@
     python -m belloc ttf-glyphs <папка>            # праверыць (нічога не мяняе)
     python -m belloc ttf-glyphs <папка> --apply    # запісаць змены
 
+Абодва рэжымы працуюць толькі ў зададзенай папцы. У падпапках могуць быць арыгіналы.
 Патрабуе fonttools.
 """
 from __future__ import annotations
 
-import glob
 import os
 
 ALIASES = {
@@ -31,6 +31,7 @@ BEL_ALPHABET = (
 def patch(path, apply_changes):
     from fontTools.ttLib import TTFont
 
+    name = os.path.basename(path)
     font = TTFont(path)
     cmap = font.getBestCmap()
     added = []
@@ -39,14 +40,13 @@ def patch(path, apply_changes):
             continue
         glyph = cmap.get(source)
         if glyph is None:
-            print(f"  {os.path.basename(path)}: няма нават U+{source:04X} — прапускаю")
+            print(f"  {name}: няма нават U+{source:04X} — прапускаю")
             continue
         for table in font["cmap"].tables:
             table.cmap[target] = glyph
         added.append((target, glyph))
 
     missing = [c for c in BEL_ALPHABET if ord(c) not in font.getBestCmap()]
-    name = os.path.basename(path)
     if added:
         chars = ", ".join(f"U+{u:04X}→{g}" for u, g in added)
         print(f"  {name}: {'дадана' if apply_changes else 'трэба дадаць'} {chars}")
@@ -58,8 +58,12 @@ def patch(path, apply_changes):
 
 
 def run(fonts_dir: str, apply_changes: bool) -> int:
-    paths = sorted(glob.glob(os.path.join(fonts_dir, "*.ttf")) +
-                   glob.glob(os.path.join(fonts_dir, "*.otf")))
+    if not os.path.isdir(fonts_dir):
+        raise SystemExit(f"Папкі не знойдзена: {fonts_dir}")
+    with os.scandir(fonts_dir) as entries:
+        paths = sorted(entry.path for entry in entries
+                       if entry.name.lower().endswith((".ttf", ".otf"))
+                       and entry.is_file(follow_symlinks=False))
     if not paths:
         raise SystemExit(f"Шрыфтоў не знойдзена ў {fonts_dir}")
     print(f"Шрыфтоў: {len(paths)} у {fonts_dir}")

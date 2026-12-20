@@ -10,10 +10,13 @@ glossary.json:
         "note": "…",                     # неабавязкова
         "alt": ["…"],                    # іншыя законныя перадачы (для лінтэра)
         "lint_overrides": {"…": "…"},    # арыгінальны радок або "hash:<src_hash>" → чаканы выраз
+        "aliases": ["…"],                # іншыя напісанні ў арыгінале (Motele, Motol)
         "ru": "…", "de": "…", "key": "…"  # падказкі: як у RU/DE, дзе ў гульні
       }
     }
   }
+
+Усе палі, акрамя bel, неабавязковыя.
 
 Крыжаваныя спасылкі: "bel": "гл. <ключ>" — ключ мусіць існаваць.
 
@@ -85,6 +88,14 @@ def validate(data: dict) -> list[str]:
                     errors.append(f"{sec}/{en}: спасылка на неіснуючы ключ «{ref.strip()}»")
             if info.get("gender", "м") not in ("м", "ж", "н", "мн", ""):
                 errors.append(f"{sec}/{en}: невядомы род «{info['gender']}»")
+            for name in ("alt", "aliases"):
+                value = info.get(name, [])
+                if not isinstance(value, list) or not all(isinstance(v, str) and v for v in value):
+                    errors.append(f"{sec}/{en}: {name} мусіць быць спісам непустых радкоў")
+            for alias in info.get("aliases", []) if isinstance(info.get("aliases"), list) else []:
+                if isinstance(alias, str) and alias[:1].islower():
+                    errors.append(f"{sec}/{en}: aliases «{alias}» з малой літары — гэта агульнае "
+                                  f"слова, а не назва; лінтэр яго не ўлічвае")
             bel = info.get("bel", "")
             if isinstance(bel, str):
                 for msg in text_problems(bel):

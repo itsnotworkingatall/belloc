@@ -799,7 +799,16 @@ def check_dupes(segs):
     return findings
 
 
-def load_glossary(path: str) -> tuple[list[tuple[str, str, list[str], dict[str, str]]], list[str]]:
+def _strings(value) -> list[str]:
+    """Спіс непустых радкоў з поля гласарыя; іншае (радок, null) — пусты спіс.
+
+    Радок замест спісу інакш разабраўся б на асобныя літары, і кожная стала б
+    «асновай» (праверка заўсёды праходзіла б) ці «назвай» (спрацоўвала б усюды).
+    """
+    return [v for v in value if isinstance(v, str) and v.strip()] if isinstance(value, list) else []
+
+
+def load_glossary(path: str) -> tuple[list[tuple[str, str, list[str], dict[str, str], list[str]]], list[str]]:
     """Вяртае (тэрміны для праверкі glossary, усе беларускія значэнні).
 
     Правяраюцца толькі адназначныя ўласныя назвы. У белы спіс ідуць
@@ -819,14 +828,20 @@ def load_glossary(path: str) -> tuple[list[tuple[str, str, list[str], dict[str, 
             all_bel.append(bel)
             # «alt» — іншыя законныя перадачы тэрміна (Coast War →
             # Берагавая вайна): іх асновы таксама лічацца за трапленне
-            alt = info.get("alt", []) if isinstance(info, dict) else []
+            info = info if isinstance(info, dict) else {}
+            alt = _strings(info.get("alt"))
+            # «aliases» — іншыя напісанні назвы ў арыгінале (Motele, Motol):
+            # любое з іх у арыгінале патрабуе тэрміна ў перакладзе. Як і ключ,
+            # з малой літары — агульнае слова (motel), а не назва; пісьменствы
+            # без рэгістру (іўрыт) праходзяць
+            aliases = [a for a in _strings(info.get("aliases")) if not a[:1].islower()]
             all_bel += alt
             # крыжаваныя спасылкі («гл. …»), агульныя словы (з малой літары)
             # і запісы з некалькімі варыянтамі перакладу не правяраюцца
             if not en[:1].isupper() or bel.startswith("гл.") or "1)" in bel:
                 continue
-            overrides = info.get("lint_overrides", {}) if isinstance(info, dict) else {}
-            terms.append((en, bel, alt, overrides if isinstance(overrides, dict) else {}))
+            overrides = info.get("lint_overrides", {})
+            terms.append((en, bel, alt, overrides if isinstance(overrides, dict) else {}, aliases))
     return terms, all_bel
 
 
@@ -862,11 +877,20 @@ def glossary_stem(word: str) -> str:
 
 def compile_glossary(terms):
     compiled = []
-    for en, bel, alt, *override_fields in terms:
-        en_re = re.compile(r"\b" + re.escape(en) + r"\b")
+    for en, bel, alt, *rest in terms:
+        overrides = rest[0] if rest else {}
+        # en_re — адзінае месца, дзе вырашаецца, якія напісанні ў арыгінале
+        # азначаюць тэрмін: ключ, «aliases» і тое ж КАПСАМ (загалоўкі, крыкі,
+        # інтэрфейс). Таму ўкладзеныя назвы і lint_overrides працуюць для іх
+        # без асобных правілаў. Пісьменствы без рэгістру не мяняюцца.
+        names = [n for n in (en, *(rest[1] if len(rest) > 1 else [])) if n]
+        names += [n.upper() for n in names if n.upper() != n]
+        # Даўжэйшае напісанне першым: інакш «Ono» перахапіла б «Ono Puncho»
+        # і назва накрыла б менш тэксту.
+        names = sorted(dict.fromkeys(names), key=len, reverse=True)
+        en_re = re.compile(r"\b(?:" + "|".join(map(re.escape, names)) + r")\b")
         variants = [stems for variant in [bel, *alt]
                     if (stems := [glossary_stem(w) for w in CYR_WORD_RE.findall(fold(variant))])]
-        overrides = override_fields[0] if override_fields else {}
         compiled_overrides = {
             source: (variant, re.compile(r"(?<!\w)" + re.escape(fold(variant).lower()) + r"(?!\w)"))
             for source, variant in overrides.items()
@@ -935,12 +959,19 @@ def check_glossary(seg, compiled):
         # таму для самой назвы хапае аднаго слова.
         return (None if any(st in dst_low for stems in variants for st in stems) else bel), False
 
+    def finding(index, bel):
+        # Называем напісанне, знойдзенае ў арыгінале: «Motol (Motele)», «ANNA (Anna)».
+        en = compiled[index][0]
+        found = compiled[index][2].search(src_text)
+        name = en if found is None or found.group() == en else f"{found.group()} ({en})"
+        return f"«{name}» → чакаецца «{bel}» — {excerpt(seg.dst)}"
+
     matched, nested = matching_glossary_terms(src_text, compiled)
     partial = set()
     for index in matched:
         bel, whole = check(index)
         if bel is not None:
-            yield f"«{compiled[index][0]}» → чакаецца «{bel}» — {excerpt(seg.dst)}"
+            yield finding(index, bel)
         elif not whole:
             partial.add(index)
     # Назва супала толькі часткова («Children's Mine» → «вугальная шахта») —
@@ -949,7 +980,7 @@ def check_glossary(seg, compiled):
         if covers & partial:
             bel, _ = check(index)
             if bel is not None:
-                yield f"«{compiled[index][0]}» → чакаецца «{bel}» — {excerpt(seg.dst)}"
+                yield finding(index, bel)
 
 
 # ---------------------------------------------------------------- запуск
