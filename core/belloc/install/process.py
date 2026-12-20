@@ -1,8 +1,30 @@
-"""Ці запушчаная гульня: па імені exe і шляху працэсу (Windows)."""
+"""Ці запушчаная гульня: па імені exe і шляху працэсу (Windows), па appid Steam (Linux)."""
 from __future__ import annotations
 
 import os
 import subprocess
+import sys
+
+
+def steam_launched(appid: int) -> bool:
+    """Linux: Steam запускае кожную гульню (і праз Proton) пад `reaper SteamLaunch AppId=<appid>`;
+    кантэйнеры Steam і Proton не хаваюць яго з /proc."""
+    want = f"AppId={appid}".encode()
+    try:
+        pids = os.listdir("/proc")
+    except OSError:
+        return False                        # /proc няма (кантэйнер, chroot): не ведаем — як і без tasklist на Windows
+    for pid in pids:
+        if not pid.isdigit():
+            continue
+        try:
+            with open(f"/proc/{pid}/cmdline", "rb") as f:
+                args = f.read().split(b"\0")
+        except OSError:
+            continue                        # працэс ужо скончыўся
+        if b"SteamLaunch" in args and want in args:
+            return True
+    return False
 
 
 def process_path(pid: int) -> str | None:
@@ -28,9 +50,14 @@ def tasklist() -> str:
     return os.path.join(os.environ.get("SystemRoot", r"C:\Windows"), "System32", "tasklist.exe")
 
 
-def game_running(exe: str, game: str) -> bool:
+def game_running(exe: str, game: str, appid: int | None = None) -> bool:
     """Ці запушчаная гульня з гэтага каталога (копія ў іншым месцы не замінае).
     Калі шлях працэсу не ўдалося даведацца — лічым, што запушчаная."""
+    if sys.platform == "linux":
+        # гульню, запушчаную не праз Steam (свая папка), тут не бачна
+        return appid is not None and steam_launched(appid)
+    if sys.platform != "win32":
+        return False                        # macOS і іншыя: ні tasklist, ні /proc — не ведаем, як і раней
     try:
         # вывад — у кодавай старонцы OEM (памяць з неразрыўным прабелам): патрэбныя толькі імя і PID
         out = subprocess.run([tasklist(), "/FO", "CSV", "/NH", "/FI", f"IMAGENAME eq {exe}"],

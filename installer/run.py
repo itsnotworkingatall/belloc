@@ -95,7 +95,7 @@ def main(argv=None, payload_path: str | None = None, catalog_src: str = catalog.
               f"({payload['steam_buildid']}). Пераклад ставіцца па ключах — новыя радкі,\n"
               + (f"калі яны ёсць, застануцца на мове «{rel['replaces']}»." if rel.get("replaces")
                  else "калі яны ёсць, застануцца на мове арыгінала."))
-    if game_running(rel["exe"], game):
+    if game_running(rel["exe"], game, payload.get("steam_appid")):
         print(f"\nЗачыніце {payload['game']} і запусціце ўсталёўшчык нанова.")
         pause(auto)
         return 1
