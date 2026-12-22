@@ -184,7 +184,7 @@ game_over/red_disc,1637f5ea625f9f62,"МУНІЦЫПАЛЬНАЯ ГВАРДЫЯ �
 game_over/roundabout_crash,31fa5f1ed6cf90f9,АБРАБАВАННЕ ПАД НАРКОТЫКАМІ СКОНЧЫЛАСЯ КРЫВАВАЙ АВАРЫЯЙ НА МАЛОЙ ХУТКАСЦІ: АБОДВА ПАДАЗРОНЫЯ ЗАГІНУЛІ НА МЕСЦЫ,крыніца: ru
 game_over/silhouette_shot,06280b13f0b549e7,"ГІСТОРЫЯ КАХАННЯ СКОНЧЫЛАСЯ КРЫВЁЙ, КУЛЯЙ І ЖЫЦЦЁМ ЗА КРАТАМІ",крыніца: ru
 game_over/silo_suicide,3219863d5884307d,СМЯРОТНАЕ ПАДЗЕННЕ Ў РАКЕТНУЮ ШАХТУ: НА ПЛЯЦОЎЦЫ ПРАЕКТА AUTONOMÍA — ЧАРГОВАЯ СМЕРЦЬ,крыніца: ru
-game_over/sorry_card,4437d1234fad5080,"НЯЎЖО ПАПРАСІЦЬ ПРАБАЧЭННЯ ТАК СКЛАДАНА? ПРОДАЖЫ ПАШТОВАК З ПРАБАЧЭННЯМІ ПАДАЮЦЬ, А САМАГУБСТВЫ РАСЦУЦЬ",крыніца: ru
+game_over/sorry_card,4437d1234fad5080,"НЯЎЖО ПАПРАСІЦЬ ПРАБАЧЭННЯ ТАК СКЛАДАНА? ПРОДАЖЫ ПАШТОВАК З ПРАБАЧЭННЯМІ ПАДАЮЦЬ, А САМАГУБСТВЫ РАСТУЦЬ",крыніца: ru
 game_over/suicide_pill,835eb3009d62ea03,ПАСЛЯ ВЫЯЎЛЕННЯ ТРУПА МЕДЫЧНАЯ КАМІСІЯ ЗАКРЫВАЕ ЎРАЧА БЕЗ ЛІЦЭНЗІІ,крыніца: ru
 game_over/thanks_for_playing,d8c9b52e23dbed81,Дзякуй за гульню!,крыніца: ru
 game_over/vending_machine,de6127b1d61a530d,"КАВАМАНКА, ЗАГІНУЛАЯ ПРАЗ УЛАСНУЮ НЕЦЯРПЛІВАСЦЬ, СТАНОВІЦЦА ЎВАСАБЛЕННЕМ СУЧАСНАСЦІ",крыніца: ru
@@ -735,7 +735,7 @@ menu/settings_name_profiles,3513fbe356abedc7,Профілі адаптацыі �
 menu/settings_name_render,aa8314781d37b49d,Якасць рэндэрынгу,крыніца: ru
 menu/settings_name_scaling,4b1bcafb1ea04fda,Маштабаванне інтэрфейсу,крыніца: ru
 menu/settings_name_sensitivity,d65b01c014258c0a,Адчувальнасць мышы/джойсціка,крыніца: ru
-menu/settings_name_sensor,bfb2565b88e9d5fe,Сэнсар пужаючага кантэнту,крыніца: ru
+menu/settings_name_sensor,bfb2565b88e9d5fe,Сэнсар палохаючага кантэнту,крыніца: ru
 menu/settings_name_speaker_ps5,f00522c09952f7f6,Тып гуку,крыніца: ru
 menu/settings_name_speaker,f00522c09952f7f6,Тып гуку,крыніца: ru
 menu/settings_name_speech,731091fd8f72816f,Тэкст у маўленне,крыніца: ru
@@ -791,7 +791,7 @@ menu/settings_option_panning_,69538a46354847fa,Л/П,крыніца: ru
 menu/settings_option_profiles_conductive,95f9537748a5438f,Кандуктыўная тугавухасць,крыніца: ru
 menu/settings_option_profiles_default,fd0560ebbf83d2d5,Па змаўчанні,крыніца: ru
 menu/settings_option_profiles_mixed,bbe234af62a572ac,Змяшаная тугавухасць,крыніца: ru
-menu/settings_option_profiles_sensorinueural,a79e819316341a10,Нейрасэнсарная тугавухасць,крыніца: ru
+menu/settings_option_profiles_sensorinueural,a79e819316341a10,Нейрасенсарная тугавухасць,крыніца: ru
 menu/settings_option_render_high,b23a21f09d20500a,Высокая якасць,крыніца: ru
 menu/settings_option_render_low,72fc461a4239afeb,Нізкая якасць,крыніца: ru
 menu/settings_option_render_med,b41d26f1f17b3859,Сярэдняя якасць,крыніца: ru
@@ -1548,7 +1548,7 @@ recruit_holocene_task.subTasks{contact_miho}.updates{cipher_plaintext}/entry,4d9
 recruit_holocene_task.subTasks{contact_miho}.updates{collab}/entry,2c046c4d129a8baf,"ГАЛАЦЭН сцвярджае, што ведае, хто здрадзіў Хворай Зграі, але не скажа, пакуль ты не дапаможаш яму.",крыніца: ru
 recruit_holocene_task.subTasks{contact_miho}.updates{fax_location}/entry,165de11e23205686,"Факс прыйшоў з касмічнай праграмы, якая некалі размяшчалася на дне ракетнай шахты ў Масіве Пітол.",крыніца: ru
 recruit_holocene_task.subTasks{contact_miho}.updates{metal_stripper}/entry,b779cc06f36fe64d,"Жанчына, якая здымала метал каля шахты, папярэдзіла цябе пра гібрыдаў дэльфіна і чалавека.",крыніца: ru
-recruit_holocene_task.subTasks{contact_miho}.updates{miho_fax}/entry,1f93bd7c050f284d,"Някая істота пад назвай «М.І.Г.А». выклікала цябе, заявіўшы, што валодае інфармацыяй вышэйшай важнасці.",крыніца: ru
+recruit_holocene_task.subTasks{contact_miho}.updates{miho_fax}/entry,1f93bd7c050f284d,"Нейкая істота пад назвай «М.І.Г.А». выклікала цябе, заявіўшы, што валодае інфармацыяй вышэйшай важнасці.",крыніца: ru
 recruit_holocene_task.subTasks{contact_miho}.updates{miho_is_holo}/entry,80e6f711c0f18fb5,Факс даслаў ГАЛАЦЭН.,крыніца: ru
 recruit_holocene_task.subTasks{contact_miho}.updates{no_fax}/entry,9858df384db56a5d,"ГАЛАЦЭН даслаў табе факс, які ты прапусціла: ён піша, што мае для цябе важную інфармацыю.",крыніца: ru
 recruit_holocene_task.subTasks{contact_miho}.updates{tram_station}/entry,20bfc4c0d697b63c,"Каб дабрацца да Масіва Пітол, можна скарыстацца станцыямі аэратрамвая ў горадзе.",крыніца: ru
@@ -1723,16 +1723,16 @@ thereactivatedasset.subTasks{lose_your_tail}.updates{bazaar}/entry,11b850def13cd
 thereactivatedasset.subTasks{petre_boatman}/name,4af9ad0a7fd858a5,Распытаць Лодачніка пра ПСЕЎДАПОДА,крыніца: ru
 thereactivatedasset.subTasks{petre_boatman}.updates{location_clue}/entry,0dddbad644b7ec6e,"Табе казалі, што Лодачніка можна знайсці ў заходняй частцы докаў.",крыніца: ru
 whats_wrong_pseudo/description,35d712512ea99a7a,З тваім напарнікам нешта здарылася яшчэ да твайго прыезду. Як ён дайшоў да такога? Ці можна прывесці яго да прытомнасці?,крыніца: ru
-whats_wrong_pseudo.subTasks{attempt_revive_pseudopod}/name,43cc53e4b4b9e4aa,Прывясці ПСЕЎДАПОДА ў прытомнасць,крыніца: ru
+whats_wrong_pseudo.subTasks{attempt_revive_pseudopod}/name,43cc53e4b4b9e4aa,Прывесці ПСЕЎДАПОДА ў прытомнасць,крыніца: ru
 whats_wrong_pseudo.subTasks{attempt_revive_pseudopod}.updates{gonza_stamp}/entry,54713559281a391b,"Гонса мяркуе, што твой дублёр пакутуе на хваробу пад назвай «ЛАСК», і даў табе сумнеўныя лекі, каб яе лячыць.",крыніца: ru
 whats_wrong_pseudo.subTasks{board_narc}/name,54ba58903a065a8e,Пераканаць Гонса адкласці пятлю,крыніца: ru
-whats_wrong_pseudo.subTasks{board_narc}.updates{girlfriend}/entry,350b40ed83e36ae6,"Марка, стукач з медычнай рады, зусім не стукач — ён выконвае даручэнне сваёй жахлівай дзяўчыны.",крыніца: ru
-whats_wrong_pseudo.subTasks{board_narc}.updates{marco_after}/entry,f211101881c1b956,"Ты пагаварыла з меркаваным «стукачом з медычнай рады». Ён сцвярджае, што дзейнічае ад чыйгосьці імя, але не ад медычнай рады.",крыніца: ru
+whats_wrong_pseudo.subTasks{board_narc}.updates{girlfriend}/entry,350b40ed83e36ae6,"Марка, стукач са здраўнагляду, зусім не стукач — ён выконвае даручэнне сваёй жахлівай дзяўчыны.",крыніца: ru
+whats_wrong_pseudo.subTasks{board_narc}.updates{marco_after}/entry,f211101881c1b956,"Ты пагаварыла з меркаваным «стукачом са здраўнагляду». Ён сцвярджае, што дзейнічае ад чыйгосьці імя, але не ад здраўнагляду.",крыніца: ru
 whats_wrong_pseudo.subTasks{board_narc}.updates{marco}/entry,a180f8ebc3b197b0,"Доктар Гонса патрабуе, каб ты прынесла яму зуб стукача.",крыніца: ru
 whats_wrong_pseudo.subTasks{board_narc}.updates{teeth_failed}/entry,0c5fda17bb25f038,"Зуб у Марка здабыць не ўдалося. Магчыма, Гонса ацэніць старанне.",крыніца: ru
-whats_wrong_pseudo.subTasks{board_narc}.updates{teeth_secured}/entry,b167f3ba16c0f1c8,"Ты выбіла Марка адзін зуб. Аддай яго Гонса, каб ён паверыў, што ты не з медычнай рады.",крыніца: ru
+whats_wrong_pseudo.subTasks{board_narc}.updates{teeth_secured}/entry,b167f3ba16c0f1c8,"Ты выбіла Марка адзін зуб. Аддай яго Гонса, каб ён паверыў, што ты не са здраўнагляду.",крыніца: ru
 whats_wrong_pseudo.subTasks{get_a_second_opinion}/name,23b2ecef2b8f211f,Атрымаць другое меркаванне пра стан ПСЕЎДАПОДА,крыніца: ru
-whats_wrong_pseudo.subTasks{get_a_second_opinion}.updates{Gonza_Narc}/entry,f0632db7d663e33e,"Доктар Гонса занадта ўзрушаны праз «стукача з медычнай рады» каля клінікі, каб дапамагчы.",крыніца: ru
+whats_wrong_pseudo.subTasks{get_a_second_opinion}.updates{Gonza_Narc}/entry,f0632db7d663e33e,"Доктар Гонса занадта ўзрушаны праз «стукача са здраўнагляду» каля клінікі, каб дапамагчы.",крыніца: ru
 whats_wrong_pseudo.subTasks{get_a_second_opinion}.updates{abe_refuse}/entry,f4e862d02ab646e7,"Доктар Г'юга адмовіўся ставіць дыягназ, не аглянуўшы пацыента, але сказаў, што ёсць лекары, якія могуць.",крыніца: ru
 whats_wrong_pseudo.subTasks{get_a_second_opinion}.updates{demo_hugo}/entry,64f8eb2874a802e3,Плывучы дом доктара Г'юга зачынены.,крыніца: ru
 whats_wrong_pseudo.subTasks{get_a_second_opinion}.updates{hugo_mentioned_gonza}/entry,b454e60bf3e3e716,"Доктар Г'юга нехаця згадаў нейкага «доктара Гонса», чыя клініка ў Завулку Вечарынак.",крыніца: ru
@@ -2114,7 +2114,7 @@ veq2z3ijj5nz_hwg/alternative3,e6939a95706e03e1,"«Я, насамрэч, не з 
 lm5johfafonoqdql.modifier[0]/explanation,efee6fe8f5e576a5,Назвала яе імя.,крыніца: ru
 lm5johfafonoqdql.modifier[1]/explanation,b3a887c29bc31a7d,Неперажытая эратычная рэч.,крыніца: ru
 lm5johfafonoqdql.modifier[2]/explanation,f0c12faa8aa26b82,"Сказала, што яна кахае цябе.",крыніца: ru
-lm5johfafonoqdql.modifier[3]/explanation,4f537fb355598ca2,Спытала пра ПРЫГУНА.,крыніца: ru
+lm5johfafonoqdql.modifier[3]/explanation,4f537fb355598ca2,Спытала пра СКАКУНА.,крыніца: ru
 lm5johfafonoqdql.modifier[4]/explanation,c1809c58453d8fbd,Утрымлівала яе на провадзе.,крыніца: ru
 lm5johfafonoqdql.modifier[5]/explanation,801b79b4924196c4,Цягнік дадому.,крыніца: ru
 lm5johfafonoqdql.modifier[6]/explanation,a70fd5222e3fd072,Схільнасць да вялікай рызыкі.,крыніца: ru
@@ -2475,7 +2475,7 @@ tckbdzodfuavsab1.modifier[8]/explanation,2377d6ed52184b74,Эсці цябе пы
 4cpomm4x4epjmurm.modifier[6]/explanation,242a0ede1711e227,"Чакае, пакуль ты сабярэшся.",крыніца: ru
 4cpomm4x4epjmurm.modifier[7]/explanation,08e2a6c552b715d5,"Хутчэй за ўсё, не твой вораг.",крыніца: ru
 4cpomm4x4epjmurm.modifier[8]/explanation,d36e9f0ede392d22,Мужчынская справа.,крыніца: ru
-4cpomm4x4epjmurm.modifier[9]/explanation,4d74976aad92eff5,Прасвярліла яго позіркам.,крыніца: ru
+4cpomm4x4epjmurm.modifier[9]/explanation,4d74976aad92eff5,Прасвідравала яго позіркам.,крыніца: ru
 5_a31b4j2xyqlqyu/alternative1,9627591c0c75607a,"Ён павольна ківае. У паўзмроку немагчыма зразумець, ці глядзіць ён на цябе.",
 8ym76bavhdxcdvri/alternative1,dbb3c30defa00d50,"«Я думаў, гэта твая шчаслівая шапка». Ён вывучае згібы папяровага карабля. «Чаму?»",
 9c8kwmo512mqzmgz.modifier[0]/explanation,693428566b6d6287,Ты заўважыла будынак.,крыніца: ru
@@ -2531,7 +2531,7 @@ vsmiz07pq86nxidv.modifier[1]/explanation,752cba96b13c243c,Даўгапят зд�
 vsmiz07pq86nxidv.modifier[2]/explanation,6884f4d42fc5174b,Сапраўдная ментальная сувязь.,крыніца: ru
 vsmiz07pq86nxidv.modifier[3]/explanation,3d5523e90bf937fe,Сапраўдная нейрахірургія.,крыніца: ru
 vsmiz07pq86nxidv.modifier[4]/explanation,917e28d1e72977b8,Агледзела месца для трэпанацыі.,крыніца: ru
-vsmiz07pq86nxidv.modifier[5]/explanation,66d89336b6d42c9d,Разравала сувязь са сваёй Зграяй.,крыніца: ru
+vsmiz07pq86nxidv.modifier[5]/explanation,66d89336b6d42c9d,Разарвала сувязь са сваёй Зграяй.,крыніца: ru
 vsmiz07pq86nxidv.modifier[6]/explanation,c3cda5e5ef03419f,Уключыла доктарскі твар.,крыніца: ru
 vsmiz07pq86nxidv.modifier[7]/explanation,d30317c9d7718298,Укараніла неапазнаныя аб'екты.,крыніца: ru
 jl56vp_8vepbi3ai/alternative1,1a177b5fa3a3d987,"Гэта тая наводка, якую даў мне Гаўзман.",
@@ -2576,7 +2576,7 @@ k9kvlzijftdymjv9/alternative2,5d040728da3fdfe9,"Прынамсі, тата Ка�
 k9kvlzijftdymjv9/alternative3,daa2d3e34125e001,"Прынамсі, доктар Г'юга надзейна ахоўвае гэтае месца.",
 elxm2tgwpp3ddlqo.modifier[0]/explanation,10427ed8b4ebee59,Пагаварыла з Рамзесам пра музыку.,крыніца: ru
 elxm2tgwpp3ddlqo.modifier[1]/explanation,90cbfb783dd160f9,Стральба — добра. Этыка — дрэнна.,крыніца: ru
-elxm2tgwpp3ddlqo.modifier[2]/explanation,a9f93e7675aeeb49,Саўндтрэк да саманенавісці.,крыніца: ru
+elxm2tgwpp3ddlqo.modifier[2]/explanation,a9f93e7675aeeb49,Саўндтрэк да саманянавісці.,крыніца: ru
 elxm2tgwpp3ddlqo.modifier[3]/explanation,7cf6fa30ceb86cfe,Фанатка лу-попа.,крыніца: ru
 elxm2tgwpp3ddlqo.modifier[4]/explanation,7e50da66a7d6dbc8,Ветэранка рыскання па паліцах.,крыніца: ru
 elxm2tgwpp3ddlqo.modifier[5]/explanation,3c1652adc6fea27e,Добра спалучаецца з дапатопнай травой.,крыніца: ru
@@ -2894,7 +2894,7 @@ vnwj2whvkak515pp.modifier[3]/explanation,30f316ee14a63f29,«Чалавечая �
 vnwj2whvkak515pp.modifier[4]/explanation,d79b33d705b155a1,Няправільна зразумела пытанні для імпарцёраў.,крыніца: ru
 vnwj2whvkak515pp.modifier[5]/explanation,5cd14cb7096e502e,Падражніла яе.,крыніца: ru
 vnwj2whvkak515pp.modifier[6]/explanation,29c061fa9ed32952,Філасофствала.,крыніца: ru
-vnwj2whvkak515pp.modifier[7]/explanation,2e2cf5a0d05424c2,Памолілася ў свяцілішчы.,крыніца: ru
+vnwj2whvkak515pp.modifier[7]/explanation,2e2cf5a0d05424c2,Памалілася ў свяцілішчы.,крыніца: ru
 vnwj2whvkak515pp.modifier[8]/explanation,3fe75204992cef34,Вывела яе з раўнавагі.,крыніца: ru
 vnwj2whvkak515pp.modifier[9]/explanation,1f383dde4e05ff5d,Ведаеш яе першае ўспамінанне.,крыніца: ru
 wfsywms2hdy5vtrs/alternative1,36de1fcd99004168,"«Не, але мая легенда — так. Нешта жаласнае пра тое, як месячнае святло блытаюць са снегам, пра тугу па радзіме… Пра гэта нават думаць няёмка, шчыра».",
@@ -3154,7 +3154,7 @@ snsi313s5di6nudg.modifier[0]/explanation,1514cca7d07635bb,Вывучыла ўл�
 snsi313s5di6nudg.modifier[1]/explanation,3db1b57e7eb46db4,Вялікае непадзеленае каханне.,крыніца: ru
 snsi313s5di6nudg.modifier[2]/explanation,c9a619df22e20838,Трагічна разведзены.,крыніца: ru
 snsi313s5di6nudg.modifier[3]/explanation,e2bfb4cf8718f0f2,Назвала яго мегавычварэнцам.,крыніца: ru
-snsi313s5di6nudg.modifier[4]/explanation,5ff6c91b7554f313,Прыкарманіла яго цягніковае кола.,крыніца: ru
+snsi313s5di6nudg.modifier[4]/explanation,5ff6c91b7554f313,Схавала ў кішэню яго цягніковае кола.,крыніца: ru
 snsi313s5di6nudg.modifier[5]/explanation,26db69b1037fca4a,Катэгарычна адмовілася перапрашаць.,крыніца: ru
 snsi313s5di6nudg.modifier[6]/explanation,2dbfef281d9febf1,Ужо перапрасіла.,крыніца: ru
 snsi313s5di6nudg.modifier[7]/explanation,8123755948c0fe25,"Ты з тых, хто вечна перапрашае.",крыніца: ru
@@ -3472,7 +3472,7 @@ x3r0__8go6vm318e/alternative3,4dd5636dd07069e4,«Я хачу засынаць п
 x3r0__8go6vm318e/alternative4,4dd5636dd07069e4,«Я хачу засынаць пад твае словы ў вушах».,
 y3tfm0ftsydgk0lj/alternative1,0682c40b11c53388,«Я знайшла твой шыфр. Гэта крыптаграфія для адстаючых?»,
 y3tfm0ftsydgk0lj/alternative2,17d2e441201ac758,«Я знайшла твой аднаразовы ключ. Гэта крыптаграфія для адстаючых?»,
-y3tfm0ftsydgk0lj/alternative3,8cd01a0d4ab028f3,«Твае базавыя шыфры Рэзеды мяне не праведуць».,
+y3tfm0ftsydgk0lj/alternative3,8cd01a0d4ab028f3,«Твае базавыя шыфры Рэзеды мяне не правядуць».,
 z3g64sa0kxrbcxk4/alternative1,acd16eeebc255bbb,"«Ітак, Вандроўны рыцар — КАСКАД, Чашнік — МАЛАДАЯ КРОЎ, Астраном — ГАЛАЦЭН, і Блазан — ПСЕЎДАПОД».",
 z3g64sa0kxrbcxk4/alternative2,6ee74346a9f354b6,"«Ітак, Вандроўны рыцар — КАСКАД, Чашнік — Ё-Ё, Астраном — ГАЛАЦЭН, і Блазан — ПСЕЎДАПОД». ",
 z9dwzuiriew_4bdx/alternative1,934e1b48b565f53c,«Гаўзман. Ён вельмі гэтым цікавіцца».,
@@ -4637,7 +4637,7 @@ _azpazkkord97hro/alternative1,382fb978631bedb2,"«Раскажы мне, што 
 aovxql48nh3605oq/alternative1,d588fb79954b1649,"Ты адварочваешся, але бакавым зрокам заўважаеш, што Рэно пакідае на стале канверт.",
 bwonfihps3240tkv/alternative1,40049480175abbb4,«Карацей…»,
 cdik4p8cxqvy0ru6/alternative1,da8cd76d4a5bd9a2,«Гэтыя агні табе замінаюць?» (Пакруціцца.),
-cdik4p8cxqvy0ru6/alternative2,7f84e53f94779d85,"«Гэтыя агні табе замінаюць?» (Пакруціцца, трэсучы ліхтарыкам.)",
+cdik4p8cxqvy0ru6/alternative2,7f84e53f94779d85,"«Гэтыя агні табе замінаюць?» (Пакруціцца, трасучы ліхтарыкам.)",
 emybsiynwtxozsap/alternative1,708c3c9609cba0c2,"«Ладна, мне пара». [Выйсці.]",
 emybsiynwtxozsap/alternative2,1aaaaa398d8b6ce4,"«Мне трэба бегчы. Каб без прыступак, пакуль мяне не будзе». [Выйсці.]",
 g0c5y5nj3d2g0j73/alternative1,0bf3dbdbf0ae0344,Паглядзець на Рэно.,
@@ -5015,7 +5015,7 @@ mlk4phjy69bo86ck/alternative1,5b384b2497cf712c,«Са мной гэта не п�
 9nt2tkonlzwgn_8n.modifier[0]/explanation,efee6fe8f5e576a5,Назвала яе імя.,крыніца: ru
 9nt2tkonlzwgn_8n.modifier[1]/explanation,b3a887c29bc31a7d,Неперажыты сэксуальны вопыт.,крыніца: ru
 9nt2tkonlzwgn_8n.modifier[2]/explanation,3f2db1a892183af0,Яна кахае цябе.,крыніца: ru
-9nt2tkonlzwgn_8n.modifier[3]/explanation,4f537fb355598ca2,Спытала ў яе пра ПРЫГУНА.,крыніца: ru
+9nt2tkonlzwgn_8n.modifier[3]/explanation,4f537fb355598ca2,Спытала ў яе пра СКАКУНА.,крыніца: ru
 9nt2tkonlzwgn_8n.modifier[4]/explanation,86ff47a44f3c7931,Пранікненне.,крыніца: ru
 k9y_2jjj8yy0ndtt/alternative3,14fbfac1a0ec4fa7,Твой працадаўца моўчкі працягвае табе мятлу.,крыніца: ru
 ysz6u6ncm5y6ggm_/alternative1,56cf4800ca9eafcf,«Хопіць гэтай херні. Дублёр мне ўсё расказаў. Я проста зрабіла ўсю брудную працу за цябе».,крыніца: ru
