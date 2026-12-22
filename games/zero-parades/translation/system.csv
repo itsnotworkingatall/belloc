@@ -1435,7 +1435,7 @@ make_a_deal.subTasks{exit_papers}/name,f5c91cf159122dae,Дастаць Ульт�
 make_a_deal.subTasks{exit_papers}.updates{kibble_price}/entry,5c23e138b39bf5e9,Рэно пагадзіўся зрабіць дакументы ўзамен на дзесяць кілаграмаў корму для дзікоў.,крыніца: ru
 make_a_deal.subTasks{exit_papers}.updates{means_of_escape}/entry,09f6f8902dd84b76,Дакументы дазволяць Ультра-Віялеце ўцячы з Партафіра і ад сваёй зорнасці.,крыніца: ru
 make_a_deal.subTasks{exit_papers}.updates{reno_address}/entry,94ba8ec959f7ae5c,Рэно жыве ў пентхаўсе на самым версе Жыллёвай кампаніі. Уваход каля моста ў Завулку Вечарынак.,крыніца: ru
-make_a_deal.subTasks{exit_papers}.updates{reno_entry}/entry,8f1d549d53a081de,Меліта прапанавала пракрасціся да Рэно праз галоўны ўваход пад выглядам уборшчыцы або пашукаць іншы шлях праз дах.,крыніца: ru
+make_a_deal.subTasks{exit_papers}.updates{reno_entry}/entry,8f1d549d53a081de,Меліта прапанавала пракрасціся да Рэно праз галоўны ўваход пад выглядам прыбіральшчыцы або пашукаць іншы шлях праз дах.,крыніца: ru
 make_a_deal.subTasks{exit_papers}.updates{reno_exit}/entry,c92467d27f131bc3,"Рэно, сябар Тэмпа, павінен быў дастаць дакументы.",крыніца: ru
 make_a_deal.subTasks{exit_papers}.updates{reno_location}/entry,735d8a726025683d,Рэно жыве ў пентхаўсе ў Жыллёвай кампаніі на паўночным захадзе ад Завулка Вечарынак.,крыніца: ru
 make_a_deal.subTasks{exit_papers}.updates{reno_train}/entry,dfbbb63d77899ab0,Рэно вельмі засмучаны з-за зніклай мадэлі цягніка.,крыніца: ru
@@ -2265,7 +2265,7 @@ od00_h1uyi9vq38h/alternative3,c1bea4495f913518,"Святло прабіваец�
 a7wo7q01z040fvhp/alternative1,652943f28656857b,"«Добра, у гэтым я табе давяраю». (Паставіць 10 сола на тыгра.)",
 733yqreledcahka6.modifier[0]/explanation,7385e59e4bbfcecd,"Кармуна распавяла, як трэба.",крыніца: ru
 733yqreledcahka6.modifier[1]/explanation,29ebbe54cd26fc59,Табе варта апранацца як зорка.,крыніца: ru
-733yqreledcahka6.modifier[2]/explanation,e0e726872f82e9c4,Пад рэчывамі шопінг ідзе бадзёрэй.,крыніца: ru
+733yqreledcahka6.modifier[2]/explanation,e0e726872f82e9c4,Пад рэчывамі шопінг ідзе больш бадзёра.,крыніца: ru
 733yqreledcahka6.modifier[3]/explanation,4bb81be8ae1a9ac9,Звар'яцелая на правілах.,крыніца: ru
 733yqreledcahka6.modifier[4]/explanation,b1ced84d41fd0a0a,Пошукі «Таго Самага».,крыніца: ru
 733yqreledcahka6.modifier[5]/explanation,75150c27d7aa7602,Цябе сфатаграфавалі.,крыніца: ru
@@ -2882,7 +2882,7 @@ qiemxmlqf30z_1pq/alternative1,5755975bceaa659e,«Чаму ты б'еш бедн�
 s0fukogj7pr5usoi/alternative1,df90a156a4736f1d,«У цябе ёсць любімы верш?»,
 s0fukogj7pr5usoi/alternative2,746aa936d9f99ce1,«Ты гатовая адчуць гнеў Валадаркі ценяў?»,
 t4sq6im3a7v9gftq.modifier[0]/explanation,6875d7df465f82f4,Жорсткі падыход.,крыніца: ru
-t4sq6im3a7v9gftq.modifier[1]/explanation,29c061fa9ed32952,Філасофствала.,крыніца: ru
+t4sq6im3a7v9gftq.modifier[1]/explanation,29c061fa9ed32952,Філасофствавала.,крыніца: ru
 t4sq6im3a7v9gftq.modifier[2]/explanation,7f032455eb45de89,Поўная раскаяння.,крыніца: ru
 t4sq6im3a7v9gftq.modifier[3]/explanation,e3f680e1e84a36aa,Ублыталася ў змову.,крыніца: ru
 vnwj2whvkak515pp.modifier[0]/explanation,5d87662a0c491f8c,"Сказала, што яна была «адстойнай».",крыніца: ru
@@ -2893,7 +2893,7 @@ vnwj2whvkak515pp.modifier[2]/explanation,2363cc87de4ff363,Удалы верш.,�
 vnwj2whvkak515pp.modifier[3]/explanation,30f316ee14a63f29,«Чалавечая пасылка».,крыніца: ru
 vnwj2whvkak515pp.modifier[4]/explanation,d79b33d705b155a1,Няправільна зразумела пытанні для імпарцёраў.,крыніца: ru
 vnwj2whvkak515pp.modifier[5]/explanation,5cd14cb7096e502e,Падражніла яе.,крыніца: ru
-vnwj2whvkak515pp.modifier[6]/explanation,29c061fa9ed32952,Філасофствала.,крыніца: ru
+vnwj2whvkak515pp.modifier[6]/explanation,29c061fa9ed32952,Філасофствавала.,крыніца: ru
 vnwj2whvkak515pp.modifier[7]/explanation,2e2cf5a0d05424c2,Памалілася ў свяцілішчы.,крыніца: ru
 vnwj2whvkak515pp.modifier[8]/explanation,3fe75204992cef34,Вывела яе з раўнавагі.,крыніца: ru
 vnwj2whvkak515pp.modifier[9]/explanation,1f383dde4e05ff5d,Ведаеш яе першае ўспамінанне.,крыніца: ru
