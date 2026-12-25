@@ -367,7 +367,7 @@ menu/build_flavor_action_2,2d11a3e2f9796631,Крохкія косці,крыні
 menu/build_flavor_action_3,3872b6330de4882a,Чалавек асераднёны,крыніца: ru
 menu/build_flavor_action_4,fcd148b9109c418e,Жалезная дзева,крыніца: ru
 menu/build_flavor_action_5,45a7679ede8b1ad8,Рэкардсменка,крыніца: ru
-menu/build_flavor_intellect_1,7b2416c5c5a99719,Пустая чэрапная каробка,крыніца: ru
+menu/build_flavor_intellect_1,7b2416c5c5a99719,Пустая чарапная каробка,крыніца: ru
 menu/build_flavor_intellect_2,6d0b0a35b1c274e8,Зорак з неба не хапае,крыніца: ru
 menu/build_flavor_intellect_3,5bc437dc21158149,Адно да аднаго,крыніца: ru
 menu/build_flavor_intellect_4,249dc2796a4c576b,Чалавек-калькулятар,крыніца: ru
@@ -464,7 +464,7 @@ menu/save_toast_savingblocked,99d8e44e8ea92ca7,Хуткае захаванне �
 menu/saving_icon_description,709060891bb31b4f,"Гульня рэгулярна захоўваецца аўтаматычна. Калі ласка, не выключайце гульню, калі адлюстроўваецца значок аўтазахавання.",крыніца: ru
 menu/setting_description_auto-select,634ce88ad89529b1,Аўтаматычны выбар аб'ектаў паблізу падчас перамяшчэння.,крыніца: ru
 menu/setting_description_control_conditioning,82f50d70853fc433,Адкрывае або закрывае меню абумоўлення.,крыніца: ru
-menu/setting_description_control_inventory,82a31d81c45951a2,Адкрывае або закрывае меню інвентара.,крыніца: ru
+menu/setting_description_control_inventory,82a31d81c45951a2,Адкрывае або закрывае меню інвентару.,крыніца: ru
 menu/setting_description_control_journal,68a4e8f20e2664d6,Адкрывае або закрывае меню журнала.,крыніца: ru
 menu/setting_description_control_lookat,1fe7f986c4955f01,Камера рухаецца насустрач курсору мышы.,крыніца: ru
 menu/setting_description_control_map,ee0c692d3c1bf433,Адкрывае або закрывае меню карты.,крыніца: ru
@@ -477,7 +477,7 @@ menu/setting_name_control_desc_conditioning,82f50d70853fc433,Адкрывае а
 menu/setting_name_control_desc_dossier,1588483846660352,Адкрывае або закрывае меню дасье.,крыніца: ru
 menu/setting_name_control_desc_exert,4c2e453dd55e8c58,Уключае або выключае актывацыю намаганняў падчас праверак навыкаў у дыялогах / Паказвае кантэкстныя пункты меню.,крыніца: ru
 menu/setting_name_control_desc_interact,dd98cd4cc3067311,Узаемадзеянне з прадметамі ў свеце гульні.,крыніца: ru
-menu/setting_name_control_desc_inventory,82a31d81c45951a2,Адкрывае або закрывае меню інвентара.,крыніца: ru
+menu/setting_name_control_desc_inventory,82a31d81c45951a2,Адкрывае або закрывае меню інвентару.,крыніца: ru
 menu/setting_name_control_desc_journal,68a4e8f20e2664d6,Адкрывае або закрывае меню журнала.,крыніца: ru
 menu/setting_name_control_desc_lookdown,901ae9f2f35d9ca1,Апускае камеру і выбірае аб'екты знізу.,крыніца: ru
 menu/setting_name_control_desc_lookleft,3dd74f1fbb9ad5a9,Перамяшчае камеру і выбірае аб'екты злева.,крыніца: ru
@@ -655,7 +655,7 @@ menu/settings_description_outlinecolor,c2b3e97fce6a385a,"Карыстальні�
 menu/settings_description_outlinethickness,497501c6e543b3b2,"Выберыце таўшчыню абводкі прадметаў, з якімі можна ўзаемадзейнічаць.",крыніца: ru
 menu/settings_description_panning,1dd0cbff35efa381,Рэгулюе баланс левага і правага аўдыяканалаў.,крыніца: ru
 menu/settings_description_photosensitivity,3ab85b0533900e02,"Калі гэтая налада ўключана, у візуальных эфектах і анімацыях не будзе яркіх выбліскаў.",крыніца: ru
-menu/settings_description_profiles,dfaa9a54fc79f443,"Выберыце патрэбную перадналаду для тых, хто слаба чуе, з рознымі тыпамі дэфектаў слыху.",крыніца: ru
+menu/settings_description_profiles,dfaa9a54fc79f443,"Змяніце прэсет эквалайзера так, каб ён кампенсаваў розныя тыпы пагаршэння слыху.",крыніца: ru
 menu/settings_description_redcheckcolor,30db13bf548a14ec,Карыстальніцкі колер для чырвоных праверак.,крыніца: ru
 menu/settings_description_refreshrate,03d9aac023f2916f,Задае частату абнаўлення экрана ў поўнаэкранным рэжыме.,крыніца: ru
 menu/settings_description_render,d955fc345f42129a,"Рэгулюе агульную якасць рэндэрынгу графікі ў гульні. На старых прыстасаваннях гульня будзе працаваць больш плаўна, калі знізіць гэтую наладу.",крыніца: ru
@@ -812,11 +812,11 @@ menu/settings_panning_format,aa3819d669c0dac6,Л:{0}% П:{1}%,крыніца: ru
 menu/settings_percentage_format,6c04e61698da54fc,{0}%,
 menu/settings_play_test_sounds_title,438f7e0968de25d7,Прайграць тэставы ўзор аўдыя,крыніца: ru
 menu/settings_refresh_rate_format,1f5aecbe9a841890,{0} Гц,крыніца: ru
-menu/settings_resolution_description,c19d9693c4aadd65,Устанаўлівае разрознасць экрана ў гульні. Памяншэнне гэтага параметра можа павысіць прадукцыйнасць. У аконным рэжыме памер акна падладзіцца пад разрознасць.,крыніца: ru
+menu/settings_resolution_description,c19d9693c4aadd65,Устанаўлівае раздзяляльнасць экрана ў гульні. Памяншэнне гэтага параметра можа павысіць прадукцыйнасць. У аконным рэжыме памер акна падладзіцца пад раздзяляльнасць.,крыніца: ru
 menu/settings_resolution_dropdown_format,7ced487d00faeabc,{0} x {1} ({2}:{3}),
-menu/settings_resolution_popup,fb0a454e9a8f767d,"Змяніць разрознасць?
+menu/settings_resolution_popup,fb0a454e9a8f767d,"Змяніць раздзяляльнасць?
 (Адмена праз {0} сек)",крыніца: ru
-menu/settings_resolution_title,66e8aa762f6db8c4,Разрознасць экрана,крыніца: ru
+menu/settings_resolution_title,66e8aa762f6db8c4,Раздзяляльнасць экрана,крыніца: ru
 menu/settings_share_analytics_description,725122cc1da529b7,"Аналітыка дазваляе ZA/UM збіраць ананімныя даныя пра ваша праходжанне, каб у далейшым паляпшаць баланс і іншыя функцыі гульні.",крыніца: ru
 menu/settings_share_analytics_title,fa08db646b6ef5be,Перадаваць аналітычныя дадзеныя,крыніца: ru
 menu/settings_steamdeck_performance_warning,f50d32512369ee4d,Павышэнне значэння можа негатыўна паўплываць на прадукцыйнасць і час працы акумулятара Steam Deck.,крыніца: ru
@@ -1013,7 +1013,7 @@ expat_pilot/alternativeNames_0,22f33caa326d93e1,Чалавек у капітан
 feralboarmatriarch/alternativeNames_0,f6b1c2448f939b3a,Тэмпа дэль Сур,крыніца: ru
 feralpoet/alternativeNames_0,5ca2cab1627c01d4,Сквотэр,крыніца: ru
 feralpoet/alternativeNames_1,9d2d4aca27e803a1,Ан,крыніца: ru
-frederick/alternativeNames_0,0de61b04099a2857,Тэлефонны сэксаголік,крыніца: ru
+frederick/alternativeNames_0,0de61b04099a2857,Тэлефонны сексаголік,крыніца: ru
 ghost_carmuna/alternativeNames_0,80efa836d4e67228,Маладая жанчына,крыніца: ru
 ghost_nestor/alternativeNames_0,961d65fecfbfaacc,Вусаты прывід,крыніца: ru
 ghost_probable/alternativeNames_0,94e4dde881e66728,Цёмны джэнтльмен,крыніца: ru
@@ -1083,7 +1083,7 @@ east_housing_campaign/alternativeNames_0,110ca6aa45c9d64a,Кватэра Эсц�
 ex_pilots_group/alternativeNames_0,28c269c4501945f4,"Экспаты, экс-пілоты",крыніца: ru
 fire_door/alternativeNames_0,2fa946ce79e49c2a,Зачыненыя супрацьпажарныя дзверы,крыніца: ru
 fire_door/alternativeNames_1,8dea11c3de8ed80c,Прыкметныя супрацьпажарныя дзверы,крыніца: ru
-fogged_mirror_tv/alternativeNames_0,16da082c96b3e576,Адрэмантаваны тэлевізар,крыніца: ru
+fogged_mirror_tv/alternativeNames_0,16da082c96b3e576,Адрамантаваны тэлевізар,крыніца: ru
 gonza_clinic/alternativeNames_0,55d5ba52a83831fa,Пазапрацоўная клініка,крыніца: ru
 gonza_desk/alternativeNames_0,18ac82b2e94cf8e2,Непрыбраны стол,крыніца: ru
 goons_group/alternativeNames_0,8fe3655da47906f3,Амбасадары лусіянскіх брэндаў,крыніца: ru
@@ -1457,7 +1457,7 @@ make_a_deal.subTasks{find_human_capital}.updates{oskar_bruce}/entry,32532f48e8f6
 make_a_deal.subTasks{find_human_capital}.updates{represent}/entry,a079460e61d72e28,Прадстаўнік EMTERR зможа вывесці цябе на патрэбных людзей — у наваколлі іх павінна быць некалькі.,крыніца: ru
 make_a_deal.subTasks{find_human_capital}.updates{why_find}/entry,ee62f43f4b131b8e,"Кіраўнік аддзела чалавечага капіталу EMTERR — менавіта той, хто зможа абмяняць для цябе зняволенага.",крыніца: ru
 make_a_deal.subTasks{reconnect_dante}/name,e335f5b9cc0015ad,Аднавіць сувязь з лусіянскім зняволеным,крыніца: ru
-make_a_deal.subTasks{reconnect_dante}.updates{auto_negotiator}/entry,a10acf671509e9e2,"Аўтаперагаворнік Voskol можа адсачыць мясцовую бесправадную сетку, калі ўжыць яго каля артэрыі Базара.",крыніца: ru
+make_a_deal.subTasks{reconnect_dante}.updates{auto_negotiator}/entry,a10acf671509e9e2,"Аўтаперамоўшчык Voskol можа адсачыць мясцовую бесправадную сетку, калі ўжыць яго каля артэрыі Базара.",крыніца: ru
 make_a_deal.subTasks{reconnect_dante}.updates{hack_payphones}/entry,69b3d0c402b7a855,"Магчыма, атрымаецца перанастроіць таксафоны і выйсці на яго інтэрком.",крыніца: ru
 make_a_deal.subTasks{reconnect_dante}.updates{melita}/entry,a3d572ace695544b,"Па словах Меліты, артэрыя Renotel у Кантрабандным базары можа тут дапамагчы.",крыніца: ru
 make_a_deal.subTasks{reconnect_dante}.updates{renotel_expert}/entry,e455f4016ff19acb,"Магчыма, супрацоўнік Renotel зможа табе дапамагчы.",крыніца: ru
@@ -1476,7 +1476,7 @@ procureinthreatre/description,52e74b9143f152ae,"Для выканання зад
 procureinthreatre.subTasks{buyagun}/name,2561874c97eae744,Купіць пісталет,крыніца: ru
 procureinthreatre.subTasks{buyagun}.updates{ask_boatman_gun}/entry,968d697742c394ac,Лодачнік можа даць табе наводку.,крыніца: ru
 procureinthreatre.subTasks{buyagun}.updates{boatman_directions}/entry,b083a78e7aff4781,Лодачнік параіў схадзіць увечары на стаянку тук-тукаў каля кальцавой развязкі Кісаха.,крыніца: ru
-procureinthreatre.subTasks{buyagun}.updates{dockworkers_gun}/entry,3ba3fe2b35256c72,"Докскія рабочыя Базара могуць ведаць, як зброя ходзіць па горадзе.",крыніца: ru
+procureinthreatre.subTasks{buyagun}.updates{dockworkers_gun}/entry,3ba3fe2b35256c72,"Рабочыя з докаў каля Базара могуць ведаць, як зброя ходзіць па горадзе.",крыніца: ru
 procureinthreatre.subTasks{buyagun}.updates{goat_eyes}/entry,d1c40435a4c7ec0d,"Казавокі з выгляду такі тып, якому ўжо даводзілася гандляваць стваламі. Ён бывае ўначы.",крыніца: ru
 procureinthreatre.subTasks{buyagun}.updates{melita}/entry,cc2678377b11a12f,Меліта параіла звярнуцца да банды адзуры. Патрэбны чалавек можа быць каля кругавой развязкі Кісаха.,крыніца: ru
 procureinthreatre.subTasks{buyagun}.updates{need_money}/entry,1565e0f33ecfb95f,Казавокі можа дастаць пісталет пад аванс. Ён бывае ўначы.,крыніца: ru
@@ -1514,7 +1514,7 @@ pump_n_dump.subTasks{mysterious_gap}.updates{check_fail}/entry,83e59d22057c58f8,
 pump_n_dump.subTasks{mysterious_gap}.updates{gap_meaning}/entry,4ed5019db282e9d2,"Гэтая «прагаліна» можа быць важнай разведзвесткай, а Фрэдэрык — ключ да яе.",крыніца: ru
 pump_n_dump.subTasks{mysterious_gap}.updates{high_net_worth}/entry,999c03590b4da1b5,Павінен быць спосаб прымусіць Фрэдэрыка ставіцца да цябе сур'ёзней.,крыніца: ru
 pump_n_dump.subTasks{mysterious_gap}.updates{model_train}/entry,9c02b986d7e82a43,"На вечарынцы Фрэдэрык выпадкова зламаў дарагую мадэль цягніка. Магчыма, яму няёмка.",крыніца: ru
-pump_n_dump.subTasks{mysterious_gap}.updates{who_has_info_Frederik}/entry,7bf440aece29f1f7,"Сэксаголік, які званіў з таксафона ў доках, працуе на EMTERR.",крыніца: ru
+pump_n_dump.subTasks{mysterious_gap}.updates{who_has_info_Frederik}/entry,7bf440aece29f1f7,"Сексаголік, які званіў з таксафона ў доках, працуе на EMTERR.",крыніца: ru
 pump_n_dump.subTasks{mysterious_gap}.updates{who_has_info_Oskar}/entry,257affcde9810261,"Ты сустрэла чалавека на імя Оскар, які сцвярджае, што працуе на EMTERR.",крыніца: ru
 pump_n_dump.subTasks{mysterious_gap}.updates{who_has_info}/entry,07a1d502805c515b,"Кажуць, у аднаго з перагаворшчыкаў Банка ёсць важная інфармацыя, патрэбная для твайго задання.",крыніца: ru
 pump_n_dump.subTasks{party_alley_meet}/name,3fbe0c801ce30637,Сустрэцца з куратарам Фрэдэрыка,крыніца: ru
@@ -1656,7 +1656,7 @@ recruit_ramses_task.subTasks{hijack_the_delivery}.updates{got_numbers}/entry,eea
 recruit_ramses_task.subTasks{hijack_the_delivery}.updates{order_from_PA}/entry,74570d939494f6f9,Пастаўшчык прывозіць тавар толькі ў Завулак Вечарынак. Заказы прымаюць праз таксафон каля паўночна-ўсходняй лесвіцы.,крыніца: ru
 recruit_ramses_task.subTasks{hijack_the_delivery}.updates{ramses_will_join_in_PA}/entry,857e23146d73689d,Пасля заказу Рамзес просіць патэлефанаваць яму — ён хоча цябе падстрахаваць.,крыніца: ru
 recruit_ramses_task.subTasks{listen_to_gonza_recording}/name,adbdd817d0e790bf,Праслухаць запісы Гонса,крыніца: ru
-recruit_ramses_task.subTasks{listen_to_gonza_recording}.updates{wait_a_day_gonza}/entry,fde2bc797f17e736,"Кабінет Гонса цяпер на праслухоўцы. Рамзес сказаў, што яму патрэбна паўдня, каб пачараваць.",крыніца: ru
+recruit_ramses_task.subTasks{listen_to_gonza_recording}.updates{wait_a_day_gonza}/entry,fde2bc797f17e736,"Кабінет Гонса цяпер на праслухоўцы. Рамзес сказаў, што яму патрэбна паўдня на яго чараўніцтвы.",крыніца: ru
 recruit_ramses_task.subTasks{tell_ramses_about_gonza}/name,c5a9b7b6a40df14b,Расказаць Рамзесу пра доктара Гонса,крыніца: ru
 squatters/description,9fd3ef557dc88cac,"Афіцэру Маўрыта даручылі выгнаць сквотэраў з Палаца культуры. Ён не можа зрабіць гэта сам са сваіх прычын, але, можа, ты зможаш.",крыніца: ru
 squatters.subTasks{Bomb}/name,f6092ccbc5fcf72a,Расказаць сквотэрам пра бомбу,крыніца: ru
@@ -1673,7 +1673,7 @@ squatters.subTasks{locate}.updates{building_down}/entry,f375eb3bc83dc413,Пат�
 squatters.subTasks{locate}.updates{musicians}/entry,3d897775f7648685,"Двое музыкаў, з якімі працуе Септымус, зніклі, калі шукалі месца для здымак кліпа.",крыніца: ru
 squatters.subTasks{report}/name,3c50ebf61f3cb9a3,Далажыць Маўрыта,крыніца: ru
 squatters.subTasks{report}.updates{outside}/entry,61c55b2a0dd4f75f,"Хутчэй за ўсё, ён там, дзе ты яго пакінула, — проста каля ўваходу ў Палац культуры.",крыніца: ru
-squatters.subTasks{reveries}/name,36767ff2d83db5a8,Вывудзіць з гэтых дзіўных бачанняў усё пра песню,крыніца: ru
+squatters.subTasks{reveries}/name,36767ff2d83db5a8,Вывудзіць з гэтых дзіўных уяўленняў усё пра песню,крыніца: ru
 squatters.subTasks{reveries}.updates{1}/entry,717fb9d49ffe9a98,"Ты бачыла, як Нестар сраў.",крыніца: ru
 squatters.subTasks{reveries}.updates{2}/entry,cc7303c7f1793ad3,Аперант ВЕРАГОДНАСЦЬ даручыла маладой жанчыне даставіць Нестару падарунак на «вечарынку праслухоўвання» у яго кабінеце.,крыніца: ru
 squatters.subTasks{reveries}.updates{3}/entry,25299e98f44bfa99,"Нестар, вярхоўны кіраўнік Партафіра, адмовіўся выступіць з вітальнай прамовай перад дэлегацыяй Суперблока.",крыніца: ru
@@ -1865,11 +1865,11 @@ tableauofghosts.reinforcedStateModifiers.skillModifiers[0]/description,361a2839c
 tellthemwerediplomats/description,eb125dd23b293c2b,Ты і твой напарнік сцякаеце крывёй на падлозе кафэ з настольнымі гульнямі. Ты міжволі сціскаеш у руках дыпламатычны пашпарт і ўсміхаешся… гэты інцыдэнт толькі што стаў <i>міжнародным</i>.,крыніца: ru
 tellthemwerediplomats/dissonanceTriggerDescription,12379002da20aba4,Пры выбары «канспіралагічных» варыянтаў,крыніца: ru
 tellthemwerediplomats/uniqueEffectsDescription,304acb6148b6d010,"Калі ўсё ляціць кату пад хвост, заяўляй пра дыпламатычны імунітэт",крыніца: ru
-the_umbral_host/description,1f61b7b310963a6f,"Плашч з ценяў. Карону нясуць наперад на бяссветным паветры, перадаецца ў спадчыну пашрамаваны меч. Гораду патрэбная новая ноч. Спадарыня чакае.",крыніца: ru
+the_umbral_host/description,1f61b7b310963a6f,Плашч з ценяў. Карону нясуць наперад на бяссветным паветры. У спадчыну перадаецца меч пакрыты шрамамі. Гораду патрэбная новая ноч. Спадарыня чакае.,крыніца: ru
 the_umbral_host/dissonanceTriggerDescription,aed634a116a2bacf,Калі спіш ноччу (з 21:00 да 4:00),крыніца: ru
 the_umbral_host/uniqueEffectsDescription,be5ae073574f6d3f,Прымі царства ценяў,крыніца: ru
 theemptyfloor/description,82f708dcb50af2f7,"Пара ўзяцца за справу. Прынамсі, ты ўвесь час гэта паўтараеш. Але, здаецца, ніхто, акрамя цябе, не разумее, што тут ёсць праца, якую трэба зрабіць. Так што, вядома, ты яе зробіш. Так, халера! „Што б ні каштавала“ — вось твой дэвіз. І гора таму, хто стане ў цябе на шляху.",крыніца: ru
-theemptyfloor/dissonanceTriggerDescription,28a9f26bb19736f0,Пры нявыкананні задання,крыніца: ru
+theemptyfloor/dissonanceTriggerDescription,28a9f26bb19736f0,Пры невыкананні задання,крыніца: ru
 theineffablemelancholyofluzianelectropopthought/description,7005b3b530acc59f,"Голас, які гучыць у пустой зале і кліча да чагосьці, што ты пакінула ў глыбіні сэрца. Гэта нумараванае абмежаванае выданне мае галаграфічны штамп, які пацвярджае сапраўднасць.",крыніца: ru
 theineffablemelancholyofluzianelectropopthought/dissonanceTriggerDescription,4c5a9f6b6bf50cd0,Пры пагардзе да лу-попу,крыніца: ru
 theineffablemelancholyofluzianelectropopthought/uniqueEffectsDescription,67fa2cd227059606,Цікаўнасць да лусіянскіх плётак,крыніца: ru
@@ -1887,14 +1887,14 @@ unrealisedloss/description,99a22fe17d215379,"Крэдыт і Дэбет — з�
 unrealisedloss/dissonanceTriggerDescription,b6ee6d6f03d8f503,"Пры куплі цыгарэтаў, алкаголю ці кавы",крыніца: ru
 wangway/description,ff0ad66b71ddf95b,"Некалі ў далёкім краі адзін мужчына папрасіў сваіх паслядоўнікаў з'есці старонкі працы ўсяго яго жыцця. Пасля гэтага ён загадаў ім спаражняцца адзін на аднаго, каб давесці сваю адданасць. А як бы ўчыніла ты?",крыніца: ru
 wangway/dissonanceTriggerDescription,33d18ddec186ac43,Праяўленне хоць якіх-небудзь прыкметаў шкадавання,крыніца: ru
-wangway/uniqueEffectsDescription,d3678a8f8483daaa,Хай слова «ван» увойдзе ў твой слоўнік,крыніца: ru
+wangway/uniqueEffectsDescription,d3678a8f8483daaa,Хай слова «ванг» увойдзе ў твой слоўнік,крыніца: ru
 chain_cutters/shortDescription,e23d89c38e65762f,Балтарэз.,крыніца: ru
 flashlight/shortDescription,3359b5e8dbab324a,Ліхтарык.,крыніца: ru
 lockpick/shortDescription,053e88419c3f9ee3,Адмычка.,крыніца: ru
 prybar/shortDescription,81651dc9839ad923,Цвікадзёр.,крыніца: ru
 screwdriver/shortDescription,d0ea23c0699972c4,Адвёртка.,крыніца: ru
 0qc1vmcssrkcoj__/alternative1,84c2d903794b4f95,"«Пачакай, не чапляйся да яе і да курткі, якую яна відавочна сцягнула — мы ж цяпер прадстаўляем <i>ультрас</i>».",
-0qc1vmcssrkcoj__/alternative2,088a1e347d164a67,«Не трэба грубіць патэнцыйнай ультрасцы. Нават калі яна… у гадах і трохі не ў тэме».,
+0qc1vmcssrkcoj__/alternative2,088a1e347d164a67,«Не трэба грубіць патэнцыйнай ультрас. Нават калі яна… у гадах і трохі не ў тэме».,
 _hoxn3_e6hsnzy3m.modifier[0]/explanation,562928c6cd4619d2,Прыкінулася фанаткай.,крыніца: ru
 _hoxn3_e6hsnzy3m.modifier[1]/explanation,483035ed5aaa4278,Усім начхаць на мір.,крыніца: ru
 _hoxn3_e6hsnzy3m.modifier[2]/explanation,18eb2cee264449cd,Меланхолія ад лу-попу.,крыніца: ru
@@ -1915,7 +1915,7 @@ nzkzn8zh7hnuulw6/alternative1,68b61cbbfbadbb0d,«Так?»,
 rm3vanyi660epgwn/alternative1,6a05084d4aba37a4,«Ты сур'ёзна носіш гэтую футболку? Бо іронія — гэта зусім не мунглоў. Забіся».,
 tavt3cj4jjcp11xi/alternative1,a4447563dfddfddd,"«Ты носіш твар Ультра-Віялеты і нават не ведаеш, <i>хто</i> яна такая?»",
 xcwstucsy9dt4ulr/alternative1,554e8475debf942d,"«Твой убор — гэта касцюм крутой асобы, ці ты сцягнула гэтую куртку ў апошняй дзяўчыны, якую занудзіла да смерці?»",
-xcwstucsy9dt4ulr/alternative2,8f489a1151c830e2,"«Касцюмы? Кінь. Мы не водзімся з позерамі — „Калі я здраджваю сабе, я паміраю сотню разоў“, зразумела, сучка?»",
+xcwstucsy9dt4ulr/alternative2,8f489a1151c830e2,"«Касцюмы? Кінь. Мы не водзімся з пазёрамі — „Калі я здраджваю сабе, я паміраю сотню разоў“, зразумела, сучка?»",
 z1ju5nw_emqenuds/alternative1,758a099ef97bd033,"«Я чула, што насамрэч яе схапілі радыкалы-контркультурнікі».",
 0onpq6pdklk6y1i9.modifier[0]/explanation,070fcbbf4199679f,Пасядзела на парэнчах і сабралася з духам.,крыніца: ru
 0onpq6pdklk6y1i9.modifier[1]/explanation,920d8670eca8f62d,Ідэальны скачок.,крыніца: ru
@@ -1950,7 +1950,7 @@ e17439jaf2h6antd.modifier[1]/explanation,03ef7f6f224838f6,Белая палас�
 e17439jaf2h6antd.modifier[2]/explanation,4d2c9179f412452e,Няўпэўненасць у сабе.,крыніца: ru
 e17439jaf2h6antd.modifier[3]/explanation,ebebbba5b6484de2,Нябачная плюшавая цацка.,крыніца: ru
 e17439jaf2h6antd.modifier[4]/explanation,a01144e92e5455c8,Жывёльны камуфляж.,крыніца: ru
-e17439jaf2h6antd.modifier[5]/explanation,f817bd6cefb715a5,Паветраны збочэнец.,крыніца: ru
+e17439jaf2h6antd.modifier[5]/explanation,f817bd6cefb715a5,Паветраны збочанец.,крыніца: ru
 fu7agaifr76tiqsv.modifier[0]/explanation,a09359590e8feaa0,Дрыжыкі пасля какаіну.,крыніца: ru
 fu7agaifr76tiqsv.modifier[1]/explanation,9d2f2d8aacc27f5f,Ногі стаміліся пасля пад'ёму на слуп.,крыніца: ru
 fu7agaifr76tiqsv.modifier[2]/explanation,7b218290aabdf971,Амаль спартыўнае адзенне.,крыніца: ru
@@ -2280,7 +2280,7 @@ cvsbw3s_3yy8zsm6.modifier[0]/explanation,b287b0e3384f0ded,Спытала яе п
 cvsbw3s_3yy8zsm6.modifier[1]/explanation,0b4c6b9ac3390776,Назвала яе зладзейкай.,крыніца: ru
 cvsbw3s_3yy8zsm6.modifier[2]/explanation,a8e02f2111637533,Зноў назвала яе зладзейкай.,крыніца: ru
 cvsbw3s_3yy8zsm6.modifier[3]/explanation,e66a8125c7c3fd4e,Яна адрывалася.,крыніца: ru
-cvsbw3s_3yy8zsm6.modifier[4]/explanation,f817bd6cefb715a5,Паветраны збочэнец.,крыніца: ru
+cvsbw3s_3yy8zsm6.modifier[4]/explanation,f817bd6cefb715a5,Паветраны збочанец.,крыніца: ru
 cvsbw3s_3yy8zsm6.modifier[5]/explanation,ce01a0b057d3d032,Яна ўсё яшчэ прыгожая.,крыніца: ru
 cvsbw3s_3yy8zsm6.modifier[6]/explanation,8f901ff1d4680d44,Агледзела палац.,крыніца: ru
 cvsbw3s_3yy8zsm6.modifier[7]/explanation,110b1ccc90f34290,Абрабавала яе.,крыніца: ru
@@ -2321,7 +2321,7 @@ k4wkhbac4vsx07jw/alternative1,cf87b23d0f70cff8,«Так».,
 y12j0rtl59dulv__/alternative1,9df116a9431a0b48,"«Доктар супраць доктара. Павінна быць цікава». Ён пасміхаецца і нахіляецца, каб уключыць.",
 8_bh4vio_m79ea7l/alternative1,da45036b4d163959,Некранутая карціна дзяцінства Караліны чакае яе вяртання.,
 7q1tez93b53pze1o/alternative1,3d9c438fb2049f8f,«Гэты тэлефонны хам — што з ім наогул?»,
-9km20jrhb1tnc9_r/alternative1,a811b1b05d8666f7,"«Я чула, што шмат хто прыязджае ў Партафіра дзеля тэлефоннага сэксу».",
+9km20jrhb1tnc9_r/alternative1,a811b1b05d8666f7,"«Я чула, што шмат хто прыязджае ў Партафіра дзеля тэлефоннага сексу».",
 ibzt0pqy8u3ni5vi/alternative1,7ea9c6f91dfaaf6e,"«Усе мы хочам сваёй чаргі, цукарка. Нават ты. Мы бачылі, як ты там лавіла кайф».",
 iocy8zhqzm57jlom/alternative1,31123ca8d686a6e3,"«Калі адказаць на тваё пытанне: раней такія трапляліся, але ўжо гады як не».",
 oq6t6e9w6krpg1je.modifier[0]/explanation,343093225a96a1fb,Ужо зразумела абрыўкі яго мовы.,крыніца: ru
@@ -2445,7 +2445,7 @@ y724qcdqhbr2z21_.modifier[0]/explanation,59127e271f69f194,Заклінальні
 y724qcdqhbr2z21_.modifier[1]/explanation,2355f2a08bfbf108,Прыняла долю тэрміта.,крыніца: ru
 _fl_u3akig4aw6sz/description,2150c7bb35ce00cb,Актываваць манеўры ўхілення.,
 dwntbgkz52ohmy8c/description,f3746c48f7d1b871,Што зараз адбываецца?,
-ehoyt3awx32gbnst.modifier[0]/explanation,9b0aac5b4568dce2,СОСКАД.,крыніца: ru
+ehoyt3awx32gbnst.modifier[0]/explanation,9b0aac5b4568dce2,САСКАД.,крыніца: ru
 ehoyt3awx32gbnst.modifier[1]/explanation,039f8824485c9c73,Музычна адораная забойца.,крыніца: ru
 ehoyt3awx32gbnst.modifier[2]/explanation,7ea0fd9841ffa9a2,Падвоіць стаўку.,крыніца: ru
 ehoyt3awx32gbnst.modifier[3]/explanation,7ef57ccdc71361cd,Знаўца рэфлексаў.,крыніца: ru
@@ -2511,7 +2511,7 @@ c94jxq_0ux3pnaj8/alternative1,4b895f498b2935d0,Маляваць далей.,
 fotfksejo_p3z1fg.modifier[0]/explanation,aeab668cf7d675e3,"Сказала, што ён нездаровы.",крыніца: ru
 fotfksejo_p3z1fg.modifier[1]/explanation,6af56ab347ea4598,"Прачытала яго дысертацыю і зразумела, як ён мысліць.",крыніца: ru
 fotfksejo_p3z1fg.modifier[2]/explanation,a95988d5bafd8a25,Лікбез па дыстанцыйным назіранні.,крыніца: ru
-fotfksejo_p3z1fg.modifier[3]/explanation,425fbc3df4bd8281,Параноідальныя думкі.,крыніца: ru
+fotfksejo_p3z1fg.modifier[3]/explanation,425fbc3df4bd8281,Паранаідальныя думкі.,крыніца: ru
 fotfksejo_p3z1fg.modifier[4]/explanation,49418fb97983d5ef,Сродак супраць цвілі напагатове.,крыніца: ru
 mrsry_53dgvatd14/alternative1,b323af2dc837cb91,"«Ён хоча, каб я <i>прасвідравала яму дзірку ў чэрапе</i> і дастала адтуль даўгапята?»",
 mrsry_53dgvatd14/alternative2,ad728a8370830622,"«Ён хоча, каб я <i>прасвідравала яму дзірку ў чэрапе</i> і дастала адтуль пухліну?»",
@@ -2939,7 +2939,7 @@ sbv3u31f0y896d5p/alternative2,469a717220fe3527,"«Здаецца, нармаль
 t9qifqxh8pxjfr67/alternative1,b194a38956df4d82,"Яшчэ адзін сябар, якога я падвяла.",
 xsjsb_7m51nnj9g4.modifier[0]/explanation,923b3801da3963c1,Суцяшэнне лысінай.,крыніца: ru
 xsjsb_7m51nnj9g4.modifier[1]/explanation,2d231860a139c146,Ідэі скончыліся.,крыніца: ru
-xsjsb_7m51nnj9g4.modifier[2]/explanation,f2e1ec283affe915,Ультранаруга.,крыніца: ru
+xsjsb_7m51nnj9g4.modifier[2]/explanation,f2e1ec283affe915,Ультра-Віялетальна.,крыніца: ru
 xxpszm70279nsa3c/alternative1,4778b8af60d4a4ba,"Ты вяртаешся да распластанага, перакуленага цела свайго дублёра.",
 ydzgmkut1p9rbm1x/alternative1,987e8456b5c76cbc,Тут больш нічога не зробіш. [Пайсці.],
 ydzgmkut1p9rbm1x/alternative2,db4c9bc978e6c0ad,«Я вярнуся пазней». [Пайсці.],
@@ -2950,7 +2950,7 @@ ydzgmkut1p9rbm1x/alternative2,db4c9bc978e6c0ad,«Я вярнуся пазней�
 6m4kxghk_hiynj2b/alternative1,898c133f552e2cf9,"«Ну, калі ты настойваеш…» Ён махае пальцамі ў твой бок.",
 6m4kxghk_hiynj2b/alternative2,75616c74adeb07aa,«Паднясі свае ўзліванні…»,
 6n_0sqscf3c_cqw6/alternative1,5dc5b1ec254fcee5,"«Так, так! Акропленая крывёй арэна…» Усмешка спаўзае з яго твару. «Калізей, дзе мы прынялі апошні бой».",
-6yw1bv1n0wmaigh5/alternative1,aec47df86b3e4f28,"«Не хачу гэтага казаць, але ён у вельмі дрэнным стане. Падсеў на мясцовую сэкс-лінію».",
+6yw1bv1n0wmaigh5/alternative1,aec47df86b3e4f28,"«Не хачу гэтага казаць, але ён у вельмі дрэнным стане. Падсеў на мясцовую секс-лінію».",
 9_ajunp6j0s4bbew/alternative1,a9e64701e91d6c29,"Ён залпам улівае спіртное ў горла, шырока расплюшчыўшы вочы і ўставіўшыся на дождж.",
 9_ajunp6j0s4bbew/alternative2,cbc6b6a0dfbc0cdb,"Ён залпам улівае спіртное ў горла, шырока расплюшчыўшы вочы і ўставіўшыся на зоркі.",
 _dssh9b423woc8yf/alternative1,81741f54c6d31407,«Ці не <i>пусціць пад адхон</i> гэты мадэльны цягнік вашыя таемныя дамовы?»,
@@ -2986,7 +2986,7 @@ dzmt5zb3hc1ft7cd.modifier[2]/explanation,164a726a471b7f94,Ёсць ліхтар�
 dzmt5zb3hc1ft7cd.modifier[3]/explanation,eaece3800c4fec4f,Побач падазроны будынак.,крыніца: ru
 dzmt5zb3hc1ft7cd.modifier[4]/explanation,b0b3fd7769544b6d,Агледзела турму звонку.,крыніца: ru
 dzmt5zb3hc1ft7cd.modifier[5]/explanation,c7f37bf97ebe58c8,Паглынальніца паперы.,крыніца: ru
-dzmt5zb3hc1ft7cd.modifier[6]/explanation,46182b7fa6d62fbb,Рэгулярна капаешся ў мотлаху.,крыніца: ru
+dzmt5zb3hc1ft7cd.modifier[6]/explanation,46182b7fa6d62fbb,Рэгулярна капаешся ў смецці.,крыніца: ru
 dzmt5zb3hc1ft7cd.modifier[7]/explanation,b569524d8d0bc74c,Пазваніла ў інтэрком.,крыніца: ru
 dzmt5zb3hc1ft7cd.modifier[8]/explanation,317758035d2ef63c,Браня смеццевага вешчуна +2.,крыніца: ru
 dzmt5zb3hc1ft7cd.modifier[9]/explanation,49780813db786201,Частка брані смеццевага вешчуна.,крыніца: ru
@@ -3011,7 +3011,7 @@ rro8r521fhnq9ytx/alternative1,eb614b26a2097d3f,"Маладая Кармуна ў
 8fjpst5i2i8uh5uj.modifier[5]/explanation,776aa4d12dc16664,Не першае яго абуджэнне.,крыніца: ru
 8fjpst5i2i8uh5uj.modifier[6]/explanation,9708d40d098c0e49,"Сказала, што не будзеш гэтага рабіць.",крыніца: ru
 8fjpst5i2i8uh5uj.modifier[7]/explanation,7ad066d7ced79cb2,Гäнг паабяцаў падтрымаць яго.,крыніца: ru
-8fjpst5i2i8uh5uj.modifier[8]/explanation,eabb9cd7ca5e8416,Дала яму ляпас.,крыніца: ru
+8fjpst5i2i8uh5uj.modifier[8]/explanation,eabb9cd7ca5e8416,Дала яму аплявуху.,крыніца: ru
 8fjpst5i2i8uh5uj.modifier[9]/explanation,49518a60d4bae8d9,Яшчэ адна незавершаная справа.,крыніца: ru
 t9dsmf4qugfrbg9_.modifier[0]/explanation,3450e707520f8256,Перапрасіла.,крыніца: ru
 t9dsmf4qugfrbg9_.modifier[1]/explanation,2303e58ace7642bb,"Ты не ведаеш, як выглядае Мэл.",крыніца: ru
@@ -3036,7 +3036,7 @@ v__w2thbfpmsqji9.modifier[8]/explanation,c671edef5dcb9cc3,Некіраваныя
 v__w2thbfpmsqji9.modifier[9]/explanation,34ec6aeb7650c50b,Працяг цябе.,крыніца: ru
 3egcns11z893t2fo/alternative1,17075c101d3ae725,І не дазваляй яму табе нічога граць.,
 es95b_09d5i0ztbe/alternative1,c94b613beef7019b,Свет яшчэ не гатовы пра гэта даведацца.,
-hqv91b32bwdr_jpq/alternative1,3843f17ab6e4dea1,"«Пачакай, „фан“? У нас з Ві запланаваны вялікі колаб».",
+hqv91b32bwdr_jpq/alternative1,3843f17ab6e4dea1,"«Пачакай, „фан“? У нас з Ві запланаваны вялікі калаб».",
 n4yhoxqzaetls5y7/alternative1,92de038b402e64bf,"Ультра-Віялета ўсё яшчэ хоча, каб ты далучылася да яе фан-клуба.",
 ca55ev93ciabxupf.modifier[0]/explanation,5df7fda07bbc02f3,Жывёльны Магнетызм.,крыніца: ru
 ca55ev93ciabxupf.modifier[10]/explanation,dd7aa27a195a620d,Прачытала сігіл.,крыніца: ru
@@ -3077,7 +3077,7 @@ ca55ev93ciabxupf.modifier[9]/explanation,4623747f9767efaa,Ведзьмінска
 5moavgr9w9t5ht4z/alternative1,6e91548cb474112b,«Трэба было аддаць яе нашай салодзенькай бомбачцы».,
 5qkgwkhwxsdmg_gz.modifier[0]/explanation,8d3dda6abece1330,Бомба! У тваёй кішэні.,крыніца: ru
 5qkgwkhwxsdmg_gz.modifier[1]/explanation,2b481b670dff09b4,Тут была ВЕРАГОДНАСЦЬ.,крыніца: ru
-5qkgwkhwxsdmg_gz.modifier[2]/explanation,ebc4ea1166c9e0dd,Ніякіх колабаў з Ультра-Віялетай.,крыніца: ru
+5qkgwkhwxsdmg_gz.modifier[2]/explanation,ebc4ea1166c9e0dd,Ніякіх калабаў з Ультра-Віялетай.,крыніца: ru
 7aburnb4jua0jw2j/alternative1,4d08bde5f8c52d62,"Яна пачынае круціцца пад дажджом, небяспечна адхіляючыся ад курсу…",
 7aburnb4jua0jw2j/alternative2,6422c18ad24759e3,"Яна круціцца ў паветры, тузаная ветрам, і небяспечна адхіляецца ад курсу…",
 7aburnb4jua0jw2j/alternative3,159a0cc508ec5b4d,"Яна пачынае круціцца, яе сілуэт — як спадарожнік на начным небе. Ёй наканавана разбіцца…",
@@ -3221,9 +3221,9 @@ yjucmvwwgnhz4paw/alternative1,fa015067976665da,Я тут скончыла. Ус�
 00hloz72jtdrt4q_/alternative1,b1f8fe23aa9ce4f0,"«Так, так. Сцэна гістарычнага камунізму так і кіпіць ідэямі».",
 1ghuoz2a_pqn_e6b.modifier[0]/explanation,ee7ca37c8f469aa0,Слухала пантовыя ідэі.,крыніца: ru
 1ghuoz2a_pqn_e6b.modifier[10]/explanation,20d8f3c835b5cea5,У яго на губах памада.,крыніца: ru
-1ghuoz2a_pqn_e6b.modifier[11]/explanation,f4731d1b34123c4c,Зброя па запаветах Вана.,крыніца: ru
+1ghuoz2a_pqn_e6b.modifier[11]/explanation,f4731d1b34123c4c,Зброя па запаветах Ванга.,крыніца: ru
 1ghuoz2a_pqn_e6b.modifier[12]/explanation,8a47b3860210b42c,ВА́НГАНЫ.,крыніца: ru
-1ghuoz2a_pqn_e6b.modifier[13]/explanation,f4731d1b34123c4c,Зброя па запаветах Вана.,крыніца: ru
+1ghuoz2a_pqn_e6b.modifier[13]/explanation,f4731d1b34123c4c,Зброя па запаветах Ванга.,крыніца: ru
 1ghuoz2a_pqn_e6b.modifier[1]/explanation,8e1fd48746c6f569,Слухала купу фанабэрыстых ідэй.,крыніца: ru
 1ghuoz2a_pqn_e6b.modifier[2]/explanation,b787009b707094c9,Пнула кацёл.,крыніца: ru
 1ghuoz2a_pqn_e6b.modifier[3]/explanation,ebe16abfe624c4a0,Высяленне — не пантова.,крыніца: ru
@@ -3384,7 +3384,7 @@ c_xtjurfptl64_ib.modifier[4]/explanation,a105fd038b555c09,"Сказала, шт�
 f4dnlog1f77vepd3/alternative1,41e84b6613473a13,"«Хм-м. Асцярожна з гэтым эфірам. Аднойчы я паверыла, што ў мяне раман з адным з генералаў Нестара, — прайшло некалькі дзён, пакуль я зразумела, што ён проста плод газетнай качкі. — Яна ўздыхае. — Я дагэтуль адчуваю на языку смак медалёў на яго лацкане».",
 ijza1i9fux2kyh4i/alternative1,d5ba6e7a45f57368,"«Твайго таксама няма, КАСКАД. Апошні раз яго бачылі з крыкам, што выбягае за ўваходныя дзверы, калі я слушна помню. А я помню».",
 ijza1i9fux2kyh4i/alternative2,a1922b9b95469e69,"«Твайго таксама няма, КАСКАД. Апошні раз яго бачылі, як ён выскокваў з майго акна, калі я слушна помню. А я помню».",
-jkl7ptes64uu92yq/alternative1,f6d8ad939e574a62,"«Непрыродна ж гэта, беднае ты стварэнне. Нядзіўна, што табе хочацца насіць гэтую… сваю маскіроўку».",
+jkl7ptes64uu92yq/alternative1,f6d8ad939e574a62,"«Ненатуральна ж гэта, беднае ты стварэнне. Нядзіўна, што табе хочацца насіць гэтую… сваю маскіроўку».",
 k8jsbti2m7oudssh/alternative1,d54a49fbeefbcf83,«Вы ведаеце спявачку пад імем Ультра-Віялета?»,
 kqq_n6g7uttol0kz/alternative1,3235534c9d261def,"«Аперант, субкамандантэ зноў за сваё».",
 mgnc9waj7iv0xt6x/alternative1,5ffd1d7892d66be9,"«Прабач, гэта ўсё яшчэ частка праверкі? Хіба не <i>ты</i> павінна вылучаць тэзісы і ўсё такое?»",
@@ -3394,7 +3394,7 @@ qq6cmzzsu9au2uog/alternative1,585b7d9deb226ff9,«Мне яшчэ не прыхо
 qq6cmzzsu9au2uog/alternative2,982a03b0947687f2,"«Я чакаю паведамлення ад EMTERR, факсаў не прыходзіла?»",
 tbat5ifoec0w1n62/alternative1,cc1b8c4b1b986bb2,"«Вось твае <i>здымкі</i>. І, не саромеючыся, скажу: табе павінна быць сорамна».",
 tp_whsrmz44vgtc9/alternative1,9c2e4e434d68ff00,«Расстрэльныя каманды? Гэта твой „іранічны“ камунізм ва ўсёй красе?»,
-y4qzf239hi02wdj4/alternative1,4fa6a248cbddc5f9,"«Гэта насамрэч даволі прыемна, калі ўжо змірыўся з агульнай нудай ад усяго гэтага. Рэкамендую трошкі эфіру, калі табе цяжка да гэтага дайсці».",
+y4qzf239hi02wdj4/alternative1,4fa6a248cbddc5f9,"«Гэта насамрэч даволі прыемна, калі ўжо змірыўся з агульнай млявасцю ад усяго гэтага. Рэкамендую трошкі эфіру, калі табе цяжка да гэтага дайсці».",
 y6lbk2inbfvlca0j/alternative1,487df03e3514e66d,«Ён ужо не зусім падобны на чалавека. Быццам душа яго цалкам пакінула».,
 y6lbk2inbfvlca0j/alternative2,b5c6d29d28a87eab,«Ён ляжыць тварам у падлогу. Быццам на яго напаў нейкі дробнабуржуазны дэман».,
 04kerng34v64s2zw/alternative1,d843416a6e21a923,"«Так ці інакш, мне хутка на вячэрні перапынак. Пэўна, дзесьці ёсць яшчэ адзін аперант, які размяк у сваім постгістарычным матэрыялізме. Добрага дня, КАСКАД».",
@@ -3498,7 +3498,7 @@ zq8a4koirnqaksib/alternative1,c4f3d23aa1a00537,"(Працягваць.) «Я т�
 8p8i6e4jedudhfli/description,1d0217132ba35df9,Узважыць варыянты.,
 9ptcuj8gfbozaerv.modifier[0]/explanation,7fd6d3cee794c71e,Філасофскі прыход,крыніца: ru
 9ptcuj8gfbozaerv.modifier[1]/explanation,1c2f9bd87b718d2f,Не можаш засяродзіцца.,крыніца: ru
-9ptcuj8gfbozaerv.modifier[2]/explanation,a6d817f9592bcf22,Ужо сутыкалася з <i>касмічнай дзівакоўшчынай</i>.,крыніца: ru
+9ptcuj8gfbozaerv.modifier[2]/explanation,a6d817f9592bcf22,Ужо сутыкалася з <i>касмічнай дзіўнасцю</i>.,крыніца: ru
 9ptcuj8gfbozaerv.modifier[3]/explanation,8a180127ab4dea98,Адчула дзіўнае гравітацыйнае прыцягненне.,крыніца: ru
 9ptcuj8gfbozaerv.modifier[4]/explanation,bff04fae161dfb2d,Хранічная сумнявальніца ў рэальнасці.,крыніца: ru
 9ptcuj8gfbozaerv.modifier[5]/explanation,bb9d3f80a56fa023,Занадта крутая для <i>разважанняў</i>.,крыніца: ru
@@ -3838,7 +3838,7 @@ bafp22emlygdwask/alternative1,6d8af7cd83ae1a94,"«„Жалезны пялёст
 bafp22emlygdwask/alternative2,2959cdc647676183,"«Быў адзін, што спадабаўся Карачцы. Як жа ён, халера, называўся… „Дні кумквата“? Сабраў шалёную кучу ўзнагарод некалькі гадоў таму». Ён паціскае плячыма. «Не мая тэма, але, не ведаю, вы ж абедзве дамы».",
 bafp22emlygdwask/alternative3,117d54ab92eb7170,"«„Драпежны звер“ даў жару па поўнай. Нуль дыялогаў, толькі перастрэлкі, кікфліпы, цыцкі. Настойліва рэкамендую».",
 bafp22emlygdwask/alternative4,543c102273929dbe,"«Эээ… неяк даўно пра старога знялі кіно, яго круцілі па тэлевізары». Ён чухае патыліцу, не сустракаючыся з табой позіркам. «Такое сабе. Мяне і Роланда зляпілі ў аднаго персанажа. І пацан-акцёр быў ніякі. Слухай, ведаеш што — лепш не глядзі».",
-bafp22emlygdwask/alternative5,29cc222fbcf598d3,"«А, ты бачыла „Оргію на чацвярых“? Купка літаратараў у службовай камандзіроўцы пускаецца ў разгул. Несімуляваны сэкс. Двое з мужыкоў — бабы…» Ён задумваецца. «Хаця, курва, гэта, мусіць, была парнуха. Але ўсё адно годная».",
+bafp22emlygdwask/alternative5,29cc222fbcf598d3,"«А, ты бачыла „Оргію на чацвярых“? Купка літаратараў у службовай камандзіроўцы пускаецца ў разгул. Несімуляваны секс. Двое з мужыкоў — бабы…» Ён задумваецца. «Хаця, курва, гэта, мусіць, была парнуха. Але ўсё адно годная».",
 bafp22emlygdwask/alternative6,c3c67318834e078e,"«У мяне ўсё, тыгровая кіска. Высмактаны дашчэнту. Варыянты скончыліся».",
 cp6au473ok4pbweq/alternative1,6023b59dbf73a6de,«Яны завалілі боса?» Ён аблізвае куточак рота. «Тваю ж маць».,
 mren52reqm7qigig/alternative1,ee1d22721f1bdc64,"«Я Септымус, яго малодшы сын, апошні з гнязда, numero siete, самы ненавісны малеча Партафіра. Ты не ведала?»",
@@ -3850,7 +3850,7 @@ oll4rp9l2odirdxy/alternative5,4c5c89c1f37f01de,"«Дык чаго табе?» Ё
 oll4rp9l2odirdxy/alternative6,a7ce3560f37a66fa,"«Дык чаго табе?» Ён круціць самакат вакол руля. «Ты фанатка Нестара, ці проста павайбаваць са мной? Абодва варыянты нармалёва», — кажа ён, стрымліваючы пазяханне.",
 ppwm9fvbrokx0yje/alternative1,1df0171d10670a0d,"«Я так і ведаў, што ты не сапраўдны коп — ім начхаць на дзярмо накшталт мяне. Кантрабанда трымае культуру жывой, запомні».",
 rqs3gpv0imu4xqrl/alternative1,ce97114deb46c5d9,«„Раздвоенае капыта“». Ён падымае пальцы ў жэсце з двума д'ябальскімі ражкамі.,
-rqs3gpv0imu4xqrl/alternative2,6b7a18c83bb62a92,"«Bertha & Berthold. Дуэт гарлавога спявання з Ансаўны. Цалкам акапэла, часам пускаюць кроў проста на сцэне. З дапамогай <i>п'явак</i>».",
+rqs3gpv0imu4xqrl/alternative2,6b7a18c83bb62a92,"«Bertha & Berthold. Дуэт гарлавога спявання з Ансаўны. Цалкам акапэльна, часам пускаюць кроў проста на сцэне. З дапамогай <i>п'явак</i>».",
 rqs3gpv0imu4xqrl/alternative3,9a37755055d6fafb,"«The Mass Starvation Orchestra. Забойныя гармоніі, але трахацца пад іх — суцэльная пакута».",
 rqs3gpv0imu4xqrl/alternative4,fa63d3268ddbbde0,"«Jackoff». Ён шмыгае носам. «Разам, адно слова».",
 rqs3gpv0imu4xqrl/alternative5,fa55f213d1cb5ebf,"«Ёсць такі тып, ладзіць публічныя супольныя спевы, завецца Томі Бэйбі. Пол незразумелы. Лысы ўшчэнт. Магчыма, насамрэч немаўля… але ж ён метры два ў вышыню».",
@@ -3870,7 +3870,7 @@ wnt041h_q7o0bgcc.modifier[4]/explanation,a0027585349e11c5,"Спытала, ці 
 wnt041h_q7o0bgcc.modifier[5]/explanation,d97945e29508074a,Тыгрыца са сноў.,крыніца: ru
 wr5g91vo7tddfh2_/alternative1,305e2b36b1b5e98f,«Я ведаю. Гэта павінна была быць я».,
 skjt5dr521c2z7qb/alternative1,ac726afa4635fa7e,"«Далучайся ўжо, Ві». (Згуляць ноту сі.)",
-32eaud2e3smvqeed.modifier[0]/explanation,02d5add93419031d,Паслядоўніца Вана.,крыніца: ru
+32eaud2e3smvqeed.modifier[0]/explanation,02d5add93419031d,Паслядоўніца Ванга.,крыніца: ru
 32eaud2e3smvqeed.modifier[1]/explanation,0060bd4b973d2658,<i>Гэтым разам</i> без кулі.,крыніца: ru
 32eaud2e3smvqeed.modifier[2]/explanation,320dc562c5fa9a78,Казавокі ведае.,крыніца: ru
 32eaud2e3smvqeed.modifier[3]/explanation,4dc80dd000346adc,У поўнай форме.,крыніца: ru
@@ -3889,10 +3889,10 @@ korel_po8wrpjsz3.modifier[4]/explanation,2692aede60ca7470,Паранаідаль
 korel_po8wrpjsz3.modifier[5]/explanation,be60dd29807dccde,Хранічная разважальніца.,крыніца: ru
 pt2l_e3zffs896i4.modifier[0]/explanation,0919f24f1bd2c7ce,Страціла эфект нечаканасці.,крыніца: ru
 pt2l_e3zffs896i4.modifier[1]/explanation,44e2fa21ccd730e2,Эфект нечаканасці.,крыніца: ru
-pt2l_e3zffs896i4.modifier[2]/explanation,050e71eb011af4bd,Прыхільніца Вана.,крыніца: ru
+pt2l_e3zffs896i4.modifier[2]/explanation,050e71eb011af4bd,Прыхільніца Ванга.,крыніца: ru
 pt2l_e3zffs896i4.modifier[3]/explanation,0060bd4b973d2658,<i>Гэтым разам</i> без кулі.,крыніца: ru
 vx31kjfnp1gsx23b/alternative1,b73e74e27204d93e,"Смалісты недакурак касяка пакідае горкі прысмак у роце, калі тук-тук заязджае на адзінотную стаянку.",
-wgizrjusidcc9y37.modifier[0]/explanation,02d5add93419031d,Паслядоўніца Вана.,крыніца: ru
+wgizrjusidcc9y37.modifier[0]/explanation,02d5add93419031d,Паслядоўніца Ванга.,крыніца: ru
 wgizrjusidcc9y37.modifier[1]/explanation,44e2fa21ccd730e2,Эфект нечаканасці.,крыніца: ru
 wgizrjusidcc9y37.modifier[2]/explanation,0060bd4b973d2658,<i>Гэтым разам</i> без кулі.,крыніца: ru
 wgizrjusidcc9y37.modifier[3]/explanation,4dc80dd000346adc,У поўнай форме.,крыніца: ru
@@ -3921,7 +3921,7 @@ k9o8vah1mq7cjpfy.modifier[3]/explanation,697064700727edeb,Усё адно ўсё
 k9o8vah1mq7cjpfy.modifier[4]/explanation,dc61e51867c92556,Бацька не ўхваляе.,крыніца: ru
 nih3ovu4d4d5wcno.modifier[0]/explanation,523e8220280f8a38,Знаёмая з адным палітэканомам.,крыніца: ru
 nih3ovu4d4d5wcno.modifier[1]/explanation,717bd72a5b6b1528,Прымітыўнае Назапашванне.,крыніца: ru
-nih3ovu4d4d5wcno.modifier[2]/explanation,a4fc48da682235bd,Дыпламаваная дурыня.,крыніца: ru
+nih3ovu4d4d5wcno.modifier[2]/explanation,a4fc48da682235bd,Дыпламаваная дурында.,крыніца: ru
 nih3ovu4d4d5wcno.modifier[3]/explanation,dc61e51867c92556,Бацька не ўхваляе.,крыніца: ru
 nih3ovu4d4d5wcno.modifier[4]/explanation,ff2766f715556673,Развіты свет не спадзяецца на магію.,крыніца: ru
 nih3ovu4d4d5wcno.modifier[5]/explanation,5f4a7294008955a2,Рэйтынгі сусветнай тусоўкі.,крыніца: ru
@@ -3934,7 +3934,7 @@ qnpjozgc93vohq0z/alternative1,9fea7127761c4be4,«Мой бацька…» Ён �
 vc3f2849d2mhigra/alternative1,8e715ef099b8c9db,«Ты вярнулася. І ты ўсё яшчэ… ага. Не мог не заўважыць. Гэта».,
 wqnq1o94pt7mgnrl/alternative1,3411764adc0d79aa,«У мяне ёсць яшчэ пытанні пра глабальную сцэну…»,
 7dp7ujmhtu_7hmmz/alternative1,6b6546b1107fbc21,"«Значыць, мы ўсё ж на галаву вышэй… моцна іх разнеслі».",
-7dp7ujmhtu_7hmmz/alternative2,8bf1d37dad0dadfb,«Мы з табой выкараскаліся… гэта ўжо паўцуды».,
+7dp7ujmhtu_7hmmz/alternative2,8bf1d37dad0dadfb,«Мы з табой выкараскаліся… гэта ўжо паўцуда».,
 7dp7ujmhtu_7hmmz/alternative3,68f49748c5821262,«Для пратакола… і ані халеры я не стамілася. Проста кулю схапіла».,
 7dp7ujmhtu_7hmmz/alternative4,65f31289218c0c5f,«Усё ўжо скончылася… Мы перамаглі».,
 9osnr88f9i7oqnx_/alternative1,c64ea9a63c659026,"«Што за соплі, МАЛАДАЯ КРОЎ? Мы перамаглі».",
@@ -3966,7 +3966,7 @@ zv9gb1xv7gr6cx0m/alternative1,c199a97b963f57a9,«Ясна. Чарговыя па
 4_whla3s3irxwygb.modifier[1]/explanation,9578f1ec00d5eec6,Самаробная фігнюшка.,крыніца: ru
 4_whla3s3irxwygb.modifier[2]/explanation,d64b9526b51d2a72,Схапіла кулю.,крыніца: ru
 4_whla3s3irxwygb.modifier[3]/explanation,9e597e9ec04bb6be,Ухілілася ад яго стрэлу.,крыніца: ru
-4_whla3s3irxwygb.modifier[4]/explanation,9b0aac5b4568dce2,СОСКАД.,крыніца: ru
+4_whla3s3irxwygb.modifier[4]/explanation,9b0aac5b4568dce2,САСКАД.,крыніца: ru
 4_whla3s3irxwygb.modifier[5]/explanation,48c16eef3f2312d5,Проста дыпламатыя двух дыпламатаў.,крыніца: ru
 4_whla3s3irxwygb.modifier[6]/explanation,5f2347f20e289748,Кліент з індывідуальным падыходам.,крыніца: ru
 4qohzzk0fh4i435g/alternative1,3dd555806f860ea8,"«Ты ж сама казала, што яны пераканаўчыя. На іх яшчэ ніхто не скардзіўся. Хоць, мусіць, я ўсё роўна б не пачуў. Яны анэхаічныя».",
@@ -3994,12 +3994,12 @@ p1iaqbdv95klsz0g.modifier[0]/explanation,33b7e4ac45ad832f,Пакалечаны �
 p1iaqbdv95klsz0g.modifier[1]/explanation,2b612662fdcd1f70,Ветэранка-збройніца.,крыніца: ru
 p1iaqbdv95klsz0g.modifier[2]/explanation,f8e8f94775b2335e,Ты зацыкленая на цацках.,крыніца: ru
 p1iaqbdv95klsz0g.modifier[3]/explanation,a0c7783b2766ed78,Дзіўныя асацыяцыі з цягніком-веліканкай.,крыніца: ru
-p1iaqbdv95klsz0g.modifier[4]/explanation,baf7bc1d92714914,Інструмент «накачкі і скіду».,крыніца: ru
+p1iaqbdv95klsz0g.modifier[4]/explanation,baf7bc1d92714914,Інструмент «накачкі і зліцця».,крыніца: ru
 p1iaqbdv95klsz0g.modifier[5]/explanation,a86a0a4e183ac01b,Уладальніку яго не хапае.,крыніца: ru
 p1iaqbdv95klsz0g.modifier[6]/explanation,bbe85a0bc39681aa,"Фрэдэрык паказаў, як трэба.",крыніца: ru
 sl0fm2koa1yiqbjg/alternative1,e67a4c045ed27dfe,"Ты ўжо сабрала сваю зброю, больш тут няма чаго рабіць — пакуль што.",
 sn1j93pucwq8tplu.modifier[0]/explanation,91839726da6187b0,Асновы зброі невядомыя.,крыніца: ru
-sn1j93pucwq8tplu.modifier[1]/explanation,8486939d89f1e7a3,Спасцігла філасофію Вана.,крыніца: ru
+sn1j93pucwq8tplu.modifier[1]/explanation,8486939d89f1e7a3,Спасцігла філасофію Ванга.,крыніца: ru
 sn1j93pucwq8tplu.modifier[2]/explanation,0d3083a1f0edd97d,Вывучыла схемы.,крыніца: ru
 sn1j93pucwq8tplu.modifier[3]/explanation,e84b054c542ae2a1,Самае цвёрдае ядро.,крыніца: ru
 sn1j93pucwq8tplu.modifier[4]/explanation,cd3ac8c605ea6974,Адрамантавала цягнік.,крыніца: ru
@@ -4027,7 +4027,7 @@ edgsvikmiodc2bfy.modifier[10]/explanation,3ca860ca72e42ee1,Пасланніца.
 edgsvikmiodc2bfy.modifier[1]/explanation,93d1d3a4f89307fd,Дакранулася да сінтэзатара.,крыніца: ru
 edgsvikmiodc2bfy.modifier[2]/explanation,1be76179acf17303,Якая поп-зорка?,крыніца: ru
 edgsvikmiodc2bfy.modifier[3]/explanation,66e6d63a9366bd1c,Інтрыгуючая шпіёнская аўра.,крыніца: ru
-edgsvikmiodc2bfy.modifier[4]/explanation,2e38c98ca88d3541,Колаб па пропуску.,крыніца: ru
+edgsvikmiodc2bfy.modifier[4]/explanation,2e38c98ca88d3541,Калаб па пропуску.,крыніца: ru
 edgsvikmiodc2bfy.modifier[5]/explanation,09097dd6905ce563,Выгляд «я мастачка».,крыніца: ru
 edgsvikmiodc2bfy.modifier[6]/explanation,f203da743499a617,Музычныя здольнасці.,крыніца: ru
 edgsvikmiodc2bfy.modifier[7]/explanation,c53afa2ecafa57fa,Катастрафічнае выступленне.,крыніца: ru
@@ -4037,8 +4037,8 @@ ezt9pivujof6qazu.modifier[0]/explanation,aaac7abb44c62616,Узарвала ПС�
 ezt9pivujof6qazu.modifier[1]/explanation,423748729f2b2640,Паклоннікі метэарыта.,крыніца: ru
 ezt9pivujof6qazu.modifier[2]/explanation,2e2f2e08008c197e,Мастацкі сабатаж.,крыніца: ru
 ezt9pivujof6qazu.modifier[3]/explanation,e91608a5ced735be,Чула галасы з космасу.,крыніца: ru
-ezt9pivujof6qazu.modifier[4]/explanation,1c48139ad2f145d6,З «колабам» не склалася.,крыніца: ru
-ezt9pivujof6qazu.modifier[5]/explanation,6abd1f41ec020112,Колабу быць.,крыніца: ru
+ezt9pivujof6qazu.modifier[4]/explanation,1c48139ad2f145d6,З «калабам» не склалася.,крыніца: ru
+ezt9pivujof6qazu.modifier[5]/explanation,6abd1f41ec020112,Калабу быць.,крыніца: ru
 ezt9pivujof6qazu.modifier[6]/explanation,0550b05e4707cf6c,«Грала» на сінтэзатары.,крыніца: ru
 ezt9pivujof6qazu.modifier[7]/explanation,19ec55a268e44f5b,Пэўнае чуццё мелодыі.,крыніца: ru
 ezt9pivujof6qazu.modifier[8]/explanation,d8db3fbe8d77c52b,Пакетнік нешта падазрае.,крыніца: ru
@@ -4075,7 +4075,7 @@ op9p494tmfdi8k0n/alternative1,1ecd6e92b0f691f7,"«Тут раней быў му�
 op9p494tmfdi8k0n/alternative2,8de1414b6d11c8fc,«Хтосьці пакінуў велізарную пасылку. Што ў ёй — незразумела».,
 op9p494tmfdi8k0n/alternative3,5b4a7523810c2972,"«Людзі проста кідаюць смецце абы-дзе, ведаеш? Раней не заўважаў».",
 op9p494tmfdi8k0n/alternative4,a36cfe64b8b2b16a,«Нічога новага. Але я гляджу ў абодва».,
-pyl8v_lqmlng_a9w.modifier[0]/explanation,bb0ca1ee52d568ff,Ведаеш Шлях Вана.,крыніца: ru
+pyl8v_lqmlng_a9w.modifier[0]/explanation,bb0ca1ee52d568ff,Ведаеш Шлях Ванга.,крыніца: ru
 pyl8v_lqmlng_a9w.modifier[1]/explanation,a925816848580bb4,З металам на «ты».,крыніца: ru
 pyl8v_lqmlng_a9w.modifier[2]/explanation,edf1942f09ce16a0,Падлеткі цябе не палохаюць.,крыніца: ru
 pyl8v_lqmlng_a9w.modifier[3]/explanation,f2aa8ca2817ac7f7,Сутыкнулася з паэзіяй.,крыніца: ru
@@ -4109,11 +4109,11 @@ zs9kt54vwosoktmt/alternative1,e00da0842ae03dfd,«Зноў пра Яну…»,
 0panwdevu_y1pebn.modifier[6]/explanation,79ccbb453bb0b8eb,Вучэнне Рамзеса.,крыніца: ru
 0panwdevu_y1pebn.modifier[7]/explanation,90bb128f6783beb4,Усталёўніца цвыркуноў.,крыніца: ru
 0panwdevu_y1pebn.modifier[8]/explanation,00f1d9c8c56ffa74,Хімера «Санатына».,крыніца: ru
-0panwdevu_y1pebn.modifier[9]/explanation,1c09d5510167e3f0,Адфаксавана.,крыніца: ru
+0panwdevu_y1pebn.modifier[9]/explanation,1c09d5510167e3f0,Адпраўлена па факсу.,крыніца: ru
 _qdh2tdf_ucftcxv.modifier[0]/explanation,823ceae47a649ef7,Адрамантавала прынтар.,крыніца: ru
 _qdh2tdf_ucftcxv.modifier[1]/explanation,c8714ed5ad88181c,З'едзены факс.,крыніца: ru
 _qdh2tdf_ucftcxv.modifier[2]/explanation,eef80e1ff91f3668,Патузала рычажок.,крыніца: ru
-_qdh2tdf_ucftcxv.modifier[3]/explanation,31ef90a7ae361e79,Распазнала ведзьмаўскія штучкі.,крыніца: ru
+_qdh2tdf_ucftcxv.modifier[3]/explanation,31ef90a7ae361e79,Распазнала вядзьмарскія штучкі.,крыніца: ru
 _qdh2tdf_ucftcxv.modifier[4]/explanation,ccdf9c4fcd3edd6d,Ведаеш пра «ІНТЭРФЕЙС».,крыніца: ru
 0yo9l6ypotd27uxi.modifier[0]/explanation,0387a38a9069f379,Ты гучыш як паэтка.,крыніца: ru
 0yo9l6ypotd27uxi.modifier[10]/explanation,7a8241b55488a0f8,Люстэрка траўмы.,крыніца: ru
@@ -4151,7 +4151,7 @@ _qdh2tdf_ucftcxv.modifier[4]/explanation,ccdf9c4fcd3edd6d,Ведаеш пра «
 4w9voudlb_5_bfq1/alternative2,cf81faf04a19bd47,"«СІЛУЭТ. Прагаліна. Давай, калі ласка, вернемся да прагаліны». (Працягнуць.)",
 4w9voudlb_5_bfq1/alternative3,58a2cb00648f5a29,"«Мяне страшэнна заводзіць, але, на жаль, нам трэба пагаварыць пра прагаліну». (Працягнуць.)",
 5qdu_kufhwczllvn.modifier[0]/explanation,3cb07fbd2988a26c,Самаробны пісталет.,крыніца: ru
-5qdu_kufhwczllvn.modifier[1]/explanation,25fadb686ef6477f,Ван з табой.,крыніца: ru
+5qdu_kufhwczllvn.modifier[1]/explanation,25fadb686ef6477f,Ванг з табой.,крыніца: ru
 5qdu_kufhwczllvn.modifier[2]/explanation,58165d19a46042a1,Помста — гэта ты.,крыніца: ru
 5qdu_kufhwczllvn.modifier[3]/explanation,e679afaf948c20d4,Сама атрымала кулю.,крыніца: ru
 5qdu_kufhwczllvn.modifier[4]/explanation,1a88e8ce59339c47,Дыега ў захапленні.,крыніца: ru
@@ -4334,7 +4334,7 @@ ipue4l6q918sgftm.modifier[0]/explanation,b25ea12dc1ab4e82,Патраціла ч�
 ipue4l6q918sgftm.modifier[1]/explanation,ced32796dcb5be6f,"Ах, ты дзяўчына.",крыніца: ru
 ipue4l6q918sgftm.modifier[2]/explanation,2ec842fea86a0f1d,Роднасць з цемрай.,крыніца: ru
 ipue4l6q918sgftm.modifier[3]/explanation,b5277ed3b7532860,Цёмнае адзенне.,крыніца: ru
-ipue4l6q918sgftm.modifier[4]/explanation,5bcd7e75db876b6e,Міготныя агні? <i>Тут</i>?,крыніца: ru
+ipue4l6q918sgftm.modifier[4]/explanation,5bcd7e75db876b6e,Мігатлівыя агні? <i>Тут</i>?,крыніца: ru
 ipue4l6q918sgftm.modifier[5]/explanation,0959a3c12f9ded9c,Не тыя боты.,крыніца: ru
 ipue4l6q918sgftm.modifier[6]/explanation,996d8875e190c8cb,На дыбачках.,крыніца: ru
 ipue4l6q918sgftm.modifier[7]/explanation,8cff0631c2187133,Падазрэнне рэдактара.,крыніца: ru
@@ -4358,7 +4358,7 @@ qlktj44la83olcz0/alternative1,0570b9cb55e0dff1,"«Добра, Гершэл. Ня
 rqjvnwfmp41d6fmb/alternative1,ae257228c96facf0,"«Беражы сябе, Гершэл».",
 rqjvnwfmp41d6fmb/alternative2,0c0eb70fe74ced4f,"«Беражы сябе, КАСКАД».",
 shpv005gsgxl0c8i/alternative1,7eab5344ca5167fc,Ты зноў глядзіш на гінкё — і гэта ўжо не сімвал тваіх мінулых няўдач і будучых прадчуванняў. Гэта проста дрэва.,
-shpv005gsgxl0c8i/alternative2,68e9a7fdd7171e02,Ты зноў глядзіш на гінкё — і гэта ўжо не рэквізіт тваёй параноідальнай псіходрамы. Гэта проста дрэва.,
+shpv005gsgxl0c8i/alternative2,68e9a7fdd7171e02,Ты зноў глядзіш на гінкё — і гэта ўжо не рэквізіт тваёй паранаідальнай псіходрамы. Гэта проста дрэва.,
 shpv005gsgxl0c8i/alternative3,8e94f11b3534d2fa,Ты зноў глядзіш на гінкга — і гэта ўжо не сімвал твайго „жорсткага“ ўяўлення пра сябе. Гэта проста дрэва.,
 shpv005gsgxl0c8i/alternative4,02733cc7f8d00f66,"Ты зноў глядзіш на гінкё — і гэта ўжо не мігатлівы плод уяўлення. Гэта проста дрэва.
 ",
@@ -4667,7 +4667,7 @@ y8cwqzc4pxb7ba9g.modifier[7]/explanation,8b82c9e2c2832e35,Стрэліла ў з
 y8cwqzc4pxb7ba9g.modifier[8]/explanation,669239c8d97f0552,Убачыла тлеючы круг.,крыніца: ru
 y8cwqzc4pxb7ba9g.modifier[9]/explanation,50084bf37a473dfe,Падслухала з Рамзесам.,крыніца: ru
 y5ryu9msyf4y_989/alternative1,4da73c7c4c4269c5,"Ты робіш крок назад і аглядаеш усю сукупнасць сваіх дэкаратыўных намаганняў: тры незаўважныя плакаты, што здаюцца яшчэ драбнейшымі ад велічыні пустаты вакол іх.",
-3mwzbux7srfnqmui.modifier[0]/explanation,67b303259e1f4870,Прамысловая гісторыца.,крыніца: ru
+3mwzbux7srfnqmui.modifier[0]/explanation,67b303259e1f4870,Прамысловая гістарычка.,крыніца: ru
 3mwzbux7srfnqmui.modifier[1]/explanation,3ba4f726ce3b8214,Базарнае мінулае Кармуны.,крыніца: ru
 3mwzbux7srfnqmui.modifier[2]/explanation,58272adb33a02c1e,Нераспакаваныя скрыні.,крыніца: ru
 3mwzbux7srfnqmui.modifier[3]/explanation,6bdd1677e3a0080a,Задуменная курыльшчыца.,крыніца: ru
@@ -4684,7 +4684,7 @@ wn0hyk8iuz6l6k7g/alternative5,01cf26362cb638d5,"Яна абдумвае, ці н
 2g1vsyl5jh23gx41.modifier[1]/explanation,c91cfb0b8d00ea62,Паспрабавала ўзламаць код.,крыніца: ru
 2g1vsyl5jh23gx41.modifier[2]/explanation,2f5a9f035c21676d,Калі ласка… больш ніякіх лічбаў.,крыніца: ru
 2g1vsyl5jh23gx41.modifier[3]/explanation,803ca0c57f391413,Пляваць — значыць не паважаць.,крыніца: ru
-2g1vsyl5jh23gx41.modifier[4]/explanation,bf3caf53a96fbaa2,Цзіцянь Ван бы справіўся.,крыніца: ru
+2g1vsyl5jh23gx41.modifier[4]/explanation,bf3caf53a96fbaa2,Цзіцянь Ванг бы справіўся.,крыніца: ru
 2g1vsyl5jh23gx41.modifier[5]/explanation,0f6ddb7f5518ddec,Няма жадання шукаць «тое самае».,крыніца: ru
 2g1vsyl5jh23gx41.modifier[6]/explanation,e0ccdaa0f5faad4f,Знаёмы малюнак сузор'я.,крыніца: ru
 2g1vsyl5jh23gx41.modifier[7]/explanation,37794089bfb9c348,Няма каму асудзіць.,крыніца: ru
@@ -4749,16 +4749,16 @@ ufyd_aqy8ems6ego.modifier[6]/explanation,4947821339fe5661,Лодачніку н�
 ufyd_aqy8ems6ego.modifier[7]/explanation,6eb48938180fe56d,Інжынер на слупе заўважыў падазроную актыўнасць.,крыніца: ru
 3ufqph28u6h6u0rc.modifier[0]/explanation,269da14939f0e2a7,Крохкая парода.,крыніца: ru
 3ufqph28u6h6u0rc.modifier[1]/explanation,a705318af0d4f417,Пад покрывам цемры.,крыніца: ru
-3ufqph28u6h6u0rc.modifier[2]/explanation,80138d8e01c3f519,Дробная злачынніца.,крыніца: ru
+3ufqph28u6h6u0rc.modifier[2]/explanation,80138d8e01c3f519,Дробная злачынка.,крыніца: ru
 3ufqph28u6h6u0rc.modifier[3]/explanation,5434c72cda149e3a,Куды ні плюнь — усюды замкнёна.,крыніца: ru
-3ufqph28u6h6u0rc.modifier[4]/explanation,fa1bed376e2a54cc,Па курсе паветраны збочэнец.,крыніца: ru
+3ufqph28u6h6u0rc.modifier[4]/explanation,fa1bed376e2a54cc,Па курсе паветраны збочанец.,крыніца: ru
 3ufqph28u6h6u0rc.modifier[5]/explanation,90643c9d5d568588,Пад асудлівым позіркам.,крыніца: ru
 3ufqph28u6h6u0rc.modifier[6]/explanation,eef67e1a24218c66,Аматарка выбіваць дзверы.,крыніца: ru
 t9hley1wdq3xt8e9.modifier[0]/explanation,269da14939f0e2a7,Крохкая парода.,крыніца: ru
 t9hley1wdq3xt8e9.modifier[1]/explanation,a705318af0d4f417,Пад покрывам цемры.,крыніца: ru
-t9hley1wdq3xt8e9.modifier[2]/explanation,80138d8e01c3f519,Дробная злачынніца.,крыніца: ru
+t9hley1wdq3xt8e9.modifier[2]/explanation,80138d8e01c3f519,Дробная злачынка.,крыніца: ru
 t9hley1wdq3xt8e9.modifier[3]/explanation,5434c72cda149e3a,Куды ні плюнь — усюды замкнёна.,крыніца: ru
-t9hley1wdq3xt8e9.modifier[4]/explanation,fa1bed376e2a54cc,Па курсе паветраны збочэнец.,крыніца: ru
+t9hley1wdq3xt8e9.modifier[4]/explanation,fa1bed376e2a54cc,Па курсе паветраны збочанец.,крыніца: ru
 t9hley1wdq3xt8e9.modifier[5]/explanation,90643c9d5d568588,Пад асудлівым позіркам.,крыніца: ru
 t9hley1wdq3xt8e9.modifier[6]/explanation,324328b5bea12aab,Святло гасне.,крыніца: ru
 t9hley1wdq3xt8e9.modifier[7]/explanation,eef67e1a24218c66,Аматарка выбіваць дзверы.,крыніца: ru
@@ -5013,7 +5013,7 @@ post_concussion_effect/description,8a678c5a5f118f1f,ТКТКТК,крыніца:
 5wx6kji8e9sezuh_/alternative1,32f27a167b5adfe8,«Да таго ж і хлусіць яна хрэнава».,крыніца: ru
 mlk4phjy69bo86ck/alternative1,5b384b2497cf712c,«Са мной гэта не пройдзе. — Яна робіць глыбокі ўдых. — Зноў ты хлусіш. Хворая».,крыніца: ru
 9nt2tkonlzwgn_8n.modifier[0]/explanation,efee6fe8f5e576a5,Назвала яе імя.,крыніца: ru
-9nt2tkonlzwgn_8n.modifier[1]/explanation,b3a887c29bc31a7d,Неперажыты сэксуальны вопыт.,крыніца: ru
+9nt2tkonlzwgn_8n.modifier[1]/explanation,b3a887c29bc31a7d,Неперажыты сексуальны вопыт.,крыніца: ru
 9nt2tkonlzwgn_8n.modifier[2]/explanation,3f2db1a892183af0,Яна кахае цябе.,крыніца: ru
 9nt2tkonlzwgn_8n.modifier[3]/explanation,4f537fb355598ca2,Спытала ў яе пра СКАКУНА.,крыніца: ru
 9nt2tkonlzwgn_8n.modifier[4]/explanation,86ff47a44f3c7931,Пранікненне.,крыніца: ru
@@ -5032,7 +5032,7 @@ nwasfpc62n2s0ts_/alternative1,88ba80ca62869d29,Апалае лісце ледз�
 nwasfpc62n2s0ts_/alternative2,e7a3484a4c45a020,"Апалае лісце ледзь чутна хрусціць пад нагамі. Дзень ляжыць перад табой, як на далоні.",крыніца: ru
 nwasfpc62n2s0ts_/alternative3,b8d091b2c666a20e,"Апалае лісце ледзь чутна хрусціць пад нагамі. Дзень звядае, саступаючы месца змярканню.",крыніца: ru
 nwasfpc62n2s0ts_/alternative4,bcc3e874cb1fc047,Апалае лісце ледзь чутна хрусціць пад нагамі. Ноч ужо атачыла цябе.,крыніца: ru
-pbcoln9e06gjkbnp.modifier[0]/explanation,bb0ca1ee52d568ff,Спасцігла Шлях Вана.,крыніца: ru
+pbcoln9e06gjkbnp.modifier[0]/explanation,bb0ca1ee52d568ff,Спасцігла Шлях Ванга.,крыніца: ru
 pbcoln9e06gjkbnp.modifier[1]/explanation,a925816848580bb4,З металам на «ты».,крыніца: ru
 pbcoln9e06gjkbnp.modifier[2]/explanation,edf1942f09ce16a0,Падлеткі цябе не палохаюць.,крыніца: ru
 pbcoln9e06gjkbnp.modifier[3]/explanation,f2aa8ca2817ac7f7,Пазнаёмілася з паэзіяй.,крыніца: ru
