@@ -6,11 +6,11 @@
   "hint_lang": "ru",
   "lint_args": [
     "--tag-re",
-    "(?<!<)</?(?:shy|b|em|strong|color(?:=[^<>]*)?)>",
+    "(?<!<)</?(?:shy|u|b|em|strong|color(?:=[^<>]*)?)>",
     "--skip",
     "endpunct"
   ],
-  "credits": "Нейрапераклад: мадэль DeepSeek 4.1-Flash пад кіраўніцтвам Арцёма Кузняцова",
+  "credits": "Нейрапераклад: мадэль DeepSeek 4.1-Flash пад кіраўніцтвам Арцёма Кузняцова (чалавекам цалкам не вычытаны)",
   "unity": {
     "data_dir": "ZeroParades_Data",
     "bundles": "ZeroParades_Data/StreamingAssets/aa/StandaloneWindows64",
@@ -33,6 +33,17 @@
       "997bd53a567ef5d457721758bc6bcd16.bundle"
     ]
   },
-  "from_original": "(?s)\\[[^]]*\\]|.+",
-  "last_resort": "ru"
+  "from_original": "(?s).+",
+  "last_resort": "ru",
+  "release": {
+    "title": "Беларускі пераклад Zero Parades",
+    "version": "0.9.0",
+    "changes": "Першы выпуск. Дыялогі, прадметы, журнал, інтэрфейс і беларускія літары ў шрыфтах.",
+    "exe": "ZeroParades.exe",
+    "file": "ZeroParades_BE",
+    "replaces": "Русский",
+    "menu": "Налады → Мова тэксту",
+    "contents": "У перакладзе {strings} радкоў дыялогаў, апісанняў прадметаў, заданняў і інтэрфейсу.\nЧастка іншамоўных рэплік застаецца на мове арыгінала.\nКалі гульня ўжо па-беларуску, мяняць мову не трэба.",
+    "how": "Ён запісвае\nпераклад у табліцу рускай мовы, дадае ў шрыфты літары І/і і Ў/ў\nі абнаўляе catalog.bin ды catalog.hash. Арыгіналы захоўваюцца побач\nз пашырэннем .orig."
+  }
 }
