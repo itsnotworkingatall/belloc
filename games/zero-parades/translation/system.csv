@@ -396,7 +396,7 @@ menu/button_blocked_save,11353605129e4ba7,Захаванне заблакіра�
 menu/button_blocked_thought,f023957f876a1bd8,"Толькі думкай, запісанай аднойчы",крыніца: ru
 menu/button_blocked_title,2b5716e3b90ff1f3,Заблакіравана,крыніца: ru
 menu/button_close,a7a4033657e89fc9,Закрыць,крыніца: ru
-menu/button_continue,a6badcdbcbd9c0aa,Працягнуць,крыніца: ru | ?: зверыць з англійскім тэкстам і праверыць у гульні
+menu/button_continue,a6badcdbcbd9c0aa,Для iOS і Android.,крыніца: ru | ?: зверыць з англійскім тэкстам і праверыць у гульні
 menu/button_delete,3058f887a78ffd80,Выдаліць,крыніца: ru
 menu/button_handicap,5f2d72dfd712bb1c,Панізіць узровень навыку,крыніца: ru
 menu/button_hold_title,0b749c235fdf6d24,"Утрымлівайце, каб",крыніца: ru
@@ -891,9 +891,9 @@ skillchecks/check_result_failure,7a382591fb5e3fed,Няўдача,крыніца:
 skillchecks/check_result_success,402a33d0ca1ce364,Поспех,крыніца: ru
 skillchecks/description_red,177503b58c571458,Перакінуць нельга,крыніца: ru
 skillchecks/description_white,db5648a0b913e9a8,Можна перакінуць,крыніца: ru
-skillchecks/dice_label_advantage,13e4a0e4bddc1174,Трэба выкінуць не менш за {0} з 2 найбольшымі значэннямі,крыніца: ru
-skillchecks/dice_label_disadvantage,74b08f75b619860b,Трэба выкінуць не менш за {0} з 2 найменшымі значэннямі,крыніца: ru
-skillchecks/dice_label_regular,992c78c641dc581d,Трэба выкінуць не менш за {0},крыніца: ru
+skillchecks/dice_label_advantage,13e4a0e4bddc1174,Трэба не менш за {0} на 2 найбольшых кубіках,крыніца: ru
+skillchecks/dice_label_disadvantage,74b08f75b619860b,Трэба не менш за {0} на 2 найменшых кубіках,крыніца: ru
+skillchecks/dice_label_regular,992c78c641dc581d,Трэба не менш за {0},крыніца: ru
 skillchecks/dice_label_roll,63fdd431967e8f52,Кінуць кубікі: {0},крыніца: ru
 skillchecks/difficulty_10,4164849b400472ea,Чакайце роспачы,крыніца: ru
 skillchecks/difficulty_11,60cc4d0611d66891,Патрэбны цуд,крыніца: ru
@@ -922,16 +922,16 @@ skillchecks/result_modal_label_vs,8a5edab282632443,\|/,крыніца: ru
 skillchecks/roll_type_critical_fail,39b2c6a2a301bffe,Стоадсоткавая няўдача,крыніца: ru
 skillchecks/roll_type_critical_success,6a581e050e5bfb2c,Стоадсоткавы поспех,крыніца: ru
 skillchecks/skill_check_modifier_cannot_exert,ff06e0c8e8321f93,Намаганне недаступнае. {0} на высокім узроўні.,крыніца: ru
-skillchecks/skill_modal_auto_save_only_modifier_description,a888167830a67a46,Толькі аўтазахаванне,крыніца: ru | ?: зверыць з англійскім тэкстам і праверыць у гульні
+skillchecks/skill_modal_auto_save_only_modifier_description,a888167830a67a46,Толькі аднаразовы запіс,крыніца: ru | ?: зверыць з англійскім тэкстам і праверыць у гульні
 skillchecks/skill_modal_difficulty_percentage,a3ec732ad5054da7,[{0}%],
 skillchecks/skill_modal_disadvantage_modifier_description,54dbaef636fcc0c7,Аслабленне праз эфект статусу,крыніца: ru
 skillchecks/skill_modal_dissonance_modifier_description_format,eb33aa53b01de5d1,Супярэчнасць з падмацаванай думкай «{0}»,крыніца: ru
 skillchecks/skill_modal_faculty_modifier_description_format,6511e35a00ddb096,Усе навыкі катэгорыі «{0}»,крыніца: ru
 skillchecks/skill_modal_level_up_block_modifier_description,a00644508de97e85,{0},
 skillchecks/skill_modal_modifier_value_format,daf77d8f8b7d417f,[{0}],
-skillchecks/skill_modal_no_exert_modifier_description,ae9e69fa8ac3d816,Нельга прыкласці намаганне.,крыніца: ru | ?: зверыць з англійскім тэкстам і праверыць у гульні
+skillchecks/skill_modal_no_exert_modifier_description,ae9e69fa8ac3d816,Аптымізаваная абмежаваная сустрэча.,крыніца: ru | ?: зверыць з англійскім тэкстам і праверыць у гульні
 skillchecks/skill_modal_pressure_modifier_description_format,a5965b6d5b37d8d8,{0} пад ціскам,крыніца: ru
-skillchecks/skill_modal_time_bonus_modifier_description,f6e05193fde107fc,Бонус за час.,крыніца: ru | ?: зверыць з англійскім тэкстам і праверыць у гульні
+skillchecks/skill_modal_time_bonus_modifier_description,f6e05193fde107fc,Ценявая Раць.,крыніца: ru | ?: зверыць з англійскім тэкстам і праверыць у гульні
 skillchecks/skill_modal_total_modifiers_format,761d88ceb2d34770, [{0}],крыніца: ru
 skillchecks/type_label_anti_passive,f5a378797c2cab76,Антыпасіўная праверка,крыніца: ru
 skillchecks/type_label_passive,7d34aa8ce578c753,Пасіўная праверка,крыніца: ru
