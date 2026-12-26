@@ -152,13 +152,13 @@ effects/thought_effect_counterStatus,10866a9df5f8be5b,{0} {1},
 effects/thought_effect_counterXp,e89889614b9edd35,+{0} XP,крыніца: ru
 effects/thought_effect_disadvantage_underlined,e93dcf5655c9dda8,Штраф да праверак: <u>{0}</u>,крыніца: ru
 effects/thought_effect_disadvantage,447cb43e34e307de,Штраф да праверак: {0},крыніца: ru
-effects/thought_effect_easyMode,882a2f2d7a009d99,У наладах гульні цяпер можна выбраць рэжым «Занадта юная для шпіянажу».,крыніца: ru
+effects/thought_effect_easyMode,882a2f2d7a009d99,У меню налад гульні даступная опцыя «Занадта юная для шпіянажу».,крыніца: ru
 effects/thought_effect_efficientExerting,40b53c8429070548,Намаганні на праверках «{0}» каштуюць {2} — {1} адз.,крыніца: ru
 effects/thought_effect_elevatedEffect,b0c82c0a9e702b49,Дае эфект статусу «{0}»,крыніца: ru
 effects/thought_effect_equippedCounter,41515a8500164fb1,Дае {0}{1} сол,крыніца: ru
 effects/thought_effect_equippedXp,5e6f663989dd779e,+{0}% вопыту за ўзнагароды,крыніца: ru
 effects/thought_effect_levelUp,6e30a6e35a976185,Бонус {0} да ўсіх навыкаў,крыніца: ru
-effects/thought_effect_lose_reinforced_effects,4393c423b5bc5541,Часовая страта эфектаў падмацавання,крыніца: ru
+effects/thought_effect_lose_reinforced_effects,4393c423b5bc5541,Тымчасовая страта эфектаў падмацавання,крыніца: ru
 effects/thought_effect_movementSpeed,c292519978c1cf0d,+{0}% да хуткасці руху,крыніца: ru
 effects/thought_effect_noExert,0396268fed0fb242,{1}: бонус {0} да праверак,крыніца: ru
 effects/thought_effect_noLevel,5131525b4aa59588,Павысіць узровень навыкаў немагчыма,крыніца: ru
@@ -218,9 +218,9 @@ hud/tutorial_look,9022e10fe6027ee0,Разгледзець,крыніца: ru
 hud/tutorial_move,1088d0948a15cb8b,Рух,крыніца: ru
 hud/tutorial_objective,e5bd6176687f3893,Прагляд мэт,крыніца: ru
 hud/tutorial_sprint,717c958a16b1861b,Бег,крыніца: ru
-hud/tutorial_zoom,a56a34b87baa71aa,Маштаб камеры,крыніца: ru
+hud/tutorial_zoom,a56a34b87baa71aa,Зум камеры,крыніца: ru
 inventory/area_label_doll,dc32095f710e16e9,B. ВІЗУАЛЬНЫЯ ЗВЕСТКІ,крыніца: ru
-inventory/area_label_info,5f952fc842ce159d,D. РАЗДРУКОЎКА З ДАНЫМІ,крыніца: ru
+inventory/area_label_info,5f952fc842ce159d,D. РАЗДРУКОЎКА З ДАДЗЕНЫМІ,крыніца: ru
 inventory/area_label_items,b6268f8d6b76e4a7,C. ІНВЕНТАР,крыніца: ru
 inventory/area_label_stats,ba1f76ebc967338a,A. ДАСЬЕ АПЕРАНТА,крыніца: ru
 inventory/doll_label_face,0b8f66f17ebebd39,Мал. 1 — ТВАР,крыніца: ru
@@ -391,12 +391,12 @@ menu/build_type_relation,1d85446cdc631c52,Харызматык,крыніца: r
 menu/button_back,1a9fb1f3cf8e189a,Назад,крыніца: ru
 menu/button_begin,4bf43dbdc5e2a046,Пачаць,крыніца: ru
 menu/button_blocked_instruction,6dc2b8e49b87384d,Перазапішыце або выдаліце захаванні,крыніца: ru
-menu/button_blocked_number,591545fcd37e3f4f,Больш няма месца для захаванняў,крыніца: ru
+menu/button_blocked_number,591545fcd37e3f4f,Дасягнуты максімум захаванняў,крыніца: ru
 menu/button_blocked_save,11353605129e4ba7,Захаванне заблакіравана,крыніца: ru
 menu/button_blocked_thought,f023957f876a1bd8,"Толькі думкай, запісанай аднойчы",крыніца: ru
 menu/button_blocked_title,2b5716e3b90ff1f3,Заблакіравана,крыніца: ru
 menu/button_close,a7a4033657e89fc9,Закрыць,крыніца: ru
-menu/button_continue,a6badcdbcbd9c0aa,Працягнуць,крыніца: ru | ?: зверыць з англійскім тэкстам і праверыць у гульні
+menu/button_continue,a6badcdbcbd9c0aa,Для iOS і Android.,крыніца: ru
 menu/button_delete,3058f887a78ffd80,Выдаліць,крыніца: ru
 menu/button_handicap,5f2d72dfd712bb1c,Панізіць узровень навыку,крыніца: ru
 menu/button_hold_title,0b749c235fdf6d24,"Утрымлівайце, каб",крыніца: ru
@@ -410,7 +410,7 @@ menu/button_reset_controls,073fb3213005d421,Вярнуць налады кіра
 menu/button_reset_display,8f00067a5dfbc78a,Вярнуць налады экрана па змаўчанні,крыніца: ru
 menu/button_reset_gameplay,5ec3d66d83f8a2a4,Вярнуць налады гульні па змаўчанні,крыніца: ru
 menu/button_reset_visuals,df6e2975e616eb23,Вярнуць налады графікі па змаўчанні,крыніца: ru
-menu/button_reset,14b4afa6ab38f7e4,Скінуць,крыніца: ru
+menu/button_reset,14b4afa6ab38f7e4,Скід,крыніца: ru
 menu/button_save,b4d30cae52894cf0,Захаваць,крыніца: ru
 menu/button_skip,35716d53aa28fdc2,Прапусціць,крыніца: ru
 menu/category_button_continue,a42aee58d60a7d2a,Працягнуць,крыніца: ru
@@ -422,9 +422,9 @@ menu/category_button_mind_palace,b0688da929d94c74,За кулісамі,крын
 menu/category_button_new,6f7120a639d37d26,Новая гульня,крыніца: ru
 menu/category_button_save,b4d30cae52894cf0,Захаваць,крыніца: ru
 menu/category_button_settings,985b5e0f2ccf1ba0,Налады,крыніца: ru
-menu/category_button_store_link,8abb21d8d9f540a8,Адкрыць старонку ў краме,крыніца: ru
-menu/category_button_store,23e3c70647461aed,Крама,крыніца: ru
-menu/category_button_wishlist,29b1a39b135a2991,Дадаць у спіс жаданняў,крыніца: ru
+menu/category_button_store_link,8abb21d8d9f540a8,Адкрыць старонку ў магазіне,крыніца: ru
+menu/category_button_store,23e3c70647461aed,Магазін,крыніца: ru
+menu/category_button_wishlist,29b1a39b135a2991,Дадаць у спіс пажаданага,крыніца: ru
 menu/content_description_adult,7f599efca6a5fd3c,"Гульня ўтрымлівае нецэнзурную лексіку, а таксама згадкі ўжывання забароненых рэчываў, фізічнага гвалту і дыскрымінацыі.",крыніца: ru
 menu/content_description_headphones,d826297071ba37b2,Рэкамендуем выкарыстоўваць навушнікі для зручнасці гульні.,крыніца: ru
 menu/content_description_narrative,39d6cfb46a1166b6,Кожны ваш выбар важны і можа паўплываць на сюжэт і працэс праходжання гульні.,крыніца: ru
@@ -446,7 +446,7 @@ menu/file_label_time,6711f073ab8b7dfc,Час,крыніца: ru
 menu/game_never_saved_message,48328e3dcadf5cbf,Для гэтага праходжання адсутнічае файл захавання.,крыніца: ru
 menu/generic_popup_cancel,7c47f7292ba4f2ae,Адмяніць,крыніца: ru
 menu/generic_popup_confirm,27bca309f5f89bc6,Пацвердзіць,крыніца: ru
-menu/initial_title,a538c5897aa2c73a,Стандартныя налады,крыніца: ru
+menu/initial_title,a538c5897aa2c73a,Налады па змаўчанні,крыніца: ru
 menu/notification_delete_save_failure,603826f6393d8434,Не ўдалося выдаліць захаванне,крыніца: ru
 menu/notification_load_failure,9742788c336ad9d7,Не ўдалося загрузіць гульню,крыніца: ru
 menu/notification_save_delete_success,32d311864d592165,Захаванне выдалена,крыніца: ru
@@ -459,17 +459,17 @@ menu/photosensitivity_warning_description,900acd6bb6fa96e7,"У гульні ёс
 Будзьце асцярожныя.",крыніца: ru
 menu/photosensitivity_warning_title,19b2c178bb346a53,Папярэджанне аб святлоадчувальнасці,крыніца: ru
 menu/save_label_format,e09b14848ae6328a,{0} — {1},крыніца: ru
-menu/save_toast_quicksaved,4d95610ce9c610a5,Хуткае захаванне створана,крыніца: ru
-menu/save_toast_savingblocked,99d8e44e8ea92ca7,Хуткае захаванне недаступнае,крыніца: ru
-menu/saving_icon_description,709060891bb31b4f,"Гульня рэгулярна захоўваецца аўтаматычна. Не выходзьце з гульні, пакуль на экране відаць значок аўтазахавання.",крыніца: ru
+menu/save_toast_quicksaved,4d95610ce9c610a5,Хуткае захаванне паспяховае,крыніца: ru
+menu/save_toast_savingblocked,99d8e44e8ea92ca7,Хуткае захаванне немагчымае,крыніца: ru
+menu/saving_icon_description,709060891bb31b4f,"Гульня рэгулярна захоўваецца аўтаматычна. Калі ласка, не выключайце гульню, калі адлюстроўваецца значок аўтазахавання.",крыніца: ru
 menu/setting_description_auto-select,634ce88ad89529b1,Аўтаматычны выбар аб'ектаў паблізу падчас перамяшчэння.,крыніца: ru
 menu/setting_description_control_conditioning,82f50d70853fc433,Адкрывае або закрывае меню абумоўлення.,крыніца: ru
 menu/setting_description_control_inventory,82a31d81c45951a2,Адкрывае або закрывае меню інвентару.,крыніца: ru
 menu/setting_description_control_journal,68a4e8f20e2664d6,Адкрывае або закрывае меню журнала.,крыніца: ru
 menu/setting_description_control_lookat,1fe7f986c4955f01,Камера рухаецца насустрач курсору мышы.,крыніца: ru
 menu/setting_description_control_map,ee0c692d3c1bf433,Адкрывае або закрывае меню карты.,крыніца: ru
-menu/setting_description_easy,6fc74e7e71e4d0aa,Зніжае складанасць усіх актыўных праверак (чырвоных і белых) на 1.,крыніца: ru
-menu/setting_description_stepped_scroll,7088de9fe9b0914e,Тэкст дыялогу адразу пераходзіць да наступнай часткі без плаўнай пракруткі.,крыніца: ru
+menu/setting_description_easy,6fc74e7e71e4d0aa,"Калі гэтая налада ўключана, складанасць усіх актыўных праверак (чырвоных і белых) зніжаецца на 1.",крыніца: ru
+menu/setting_description_stepped_scroll,7088de9fe9b0914e,"Калі гэтая налада ўключана, дыялог будзе адразу пераходзіць на наступны раздзел, а не плаўна пракручвацца.",крыніца: ru
 menu/setting_name_auto-select,c736bda9a548fb3b,Аўтавыбар,крыніца: ru
 menu/setting_name_control_cancel,f64473d04818c1ba,Назад / адмена,крыніца: ru
 menu/setting_name_control_conditioning,988d8a0872c713ba,Абумоўленне,крыніца: ru
@@ -503,15 +503,15 @@ menu/setting_name_control_desc_revert,84737834bbc5676b,Паказвае кант
 menu/setting_name_control_desc_scrolldown,a8a6668e64c6ee10,Пракрутка інтэрфейсу і дыялогаў уніз.,крыніца: ru
 menu/setting_name_control_desc_scrollreset,645600a605bc733f,Скідвае пракрутку і вяртае ў пачатак.,крыніца: ru
 menu/setting_name_control_desc_scrollup,294d8b1bc4946102,Пракрутка інтэрфейсу і дыялогаў уверх.,крыніца: ru
-menu/setting_name_control_desc_selectoption1,4e84e40c7d860f9a,Выбірае адказ 1 у дыялогу.,крыніца: ru
-menu/setting_name_control_desc_selectoption2,6ec1e0b36fa104dc,Выбірае адказ 2 у дыялогу.,крыніца: ru
-menu/setting_name_control_desc_selectoption3,b42e3328eaf6e1aa,Выбірае адказ 3 у дыялогу.,крыніца: ru
-menu/setting_name_control_desc_selectoption4,a533aa84857e15f4,Выбірае адказ 4 у дыялогу.,крыніца: ru
-menu/setting_name_control_desc_selectoption5,bc7a8e394343173c,Выбірае адказ 5 у дыялогу.,крыніца: ru
-menu/setting_name_control_desc_selectoption6,4032ba169dc59f5c,Выбірае адказ 6 у дыялогу.,крыніца: ru
-menu/setting_name_control_desc_selectoption7,e704603452bcf64f,Выбірае адказ 7 у дыялогу.,крыніца: ru
-menu/setting_name_control_desc_selectoption8,6f7e83f2a42b9676,Выбірае адказ 8 у дыялогу.,крыніца: ru
-menu/setting_name_control_desc_selectoption9,8e41029c58d4d89d,Выбірае адказ 9 у дыялогу.,крыніца: ru
+menu/setting_name_control_desc_selectoption1,4e84e40c7d860f9a,Выберыце наладу 1 для дыялогаў,крыніца: ru
+menu/setting_name_control_desc_selectoption2,6ec1e0b36fa104dc,Выберыце наладу 2 для дыялогаў,крыніца: ru
+menu/setting_name_control_desc_selectoption3,b42e3328eaf6e1aa,Выберыце наладу 3 для дыялогаў,крыніца: ru
+menu/setting_name_control_desc_selectoption4,a533aa84857e15f4,Выберыце наладу 4 для дыялогаў,крыніца: ru
+menu/setting_name_control_desc_selectoption5,bc7a8e394343173c,Выберыце наладу 5 для дыялогаў,крыніца: ru
+menu/setting_name_control_desc_selectoption6,4032ba169dc59f5c,Выберыце наладу 6 для дыялогаў,крыніца: ru
+menu/setting_name_control_desc_selectoption7,e704603452bcf64f,Выберыце наладу 7 для дыялогаў,крыніца: ru
+menu/setting_name_control_desc_selectoption8,6f7e83f2a42b9676,Выберыце наладу 8 для дыялогаў,крыніца: ru
+menu/setting_name_control_desc_selectoption9,8e41029c58d4d89d,Выберыце наладу 9 для дыялогаў,крыніца: ru
 menu/setting_name_control_desc_show_tooltips,6d7488dfd3f9aa8b,Адлюстроўвае падказкі на экране,крыніца: ru
 menu/setting_name_control_desc_sprint,c3b822fae79b0b8f,"Націсніце або ўтрымлівайце, каб бегчы.",крыніца: ru
 menu/setting_name_control_desc_tableft,561d3599c4d41c24,Пераход да папярэдняй укладкі меню.,крыніца: ru
@@ -525,7 +525,7 @@ menu/setting_name_control_desc_uiselect,9a1507e2035d99a5,Выбар актыўн
 menu/setting_name_control_desc_uiup,f622a10717d83b82,Пераход да наступнага элемента інтэрфейсу зверху.,крыніца: ru
 menu/setting_name_control_desc_zoomin,b0b696e540fb421c,Набліжае камеру.,крыніца: ru
 menu/setting_name_control_desc_zoomout,beb5ecb744db1cda,Аддаляе камеру.,крыніца: ru
-menu/setting_name_control_desc_zoomreset,4feea61753017a9b,Вяртае стандартны маштаб камеры.,крыніца: ru
+menu/setting_name_control_desc_zoomreset,4feea61753017a9b,Вяртае значэнне зума камеры па змаўчанні.,крыніца: ru
 menu/setting_name_control_dossier,db560d7ee6fd9733,Дасье,крыніца: ru
 menu/setting_name_control_exert,e0f7a5d8ccfacd52,Укл./выкл. дзеянне,крыніца: ru
 menu/setting_name_control_interactablenext,e8b1921ccbbf42f6,Выбраць наступны прадмет,крыніца: ru
@@ -551,21 +551,21 @@ menu/setting_name_control_quicksave,c478cf1289938213,Хуткае захаван
 menu/setting_name_control_revert,b9b86803adc02587,Адмяніць дзеянне,крыніца: ru
 menu/setting_name_control_run,519d23b8e434c4ff,Бег па кнопцы,крыніца: ru
 menu/setting_name_control_scrolldown,7c4314648eeb214b,Пракруціць уніз,крыніца: ru
-menu/setting_name_control_scrollreset,d7230c018ec31bcf,Скінуць пракрутку,крыніца: ru
+menu/setting_name_control_scrollreset,d7230c018ec31bcf,Скід пракруткі,крыніца: ru
 menu/setting_name_control_scrollup,d79700ff37dadb57,Пракруціць уверх,крыніца: ru
 menu/setting_name_control_selectabove,cf1654162f638981,Выбраць зверху,крыніца: ru
 menu/setting_name_control_selectbelow,7c39d1319c344ccb,Выбраць ніжэй,крыніца: ru
 menu/setting_name_control_selectleft,33322478f5541fad,Выбраць злева,крыніца: ru
-menu/setting_name_control_selectoption1,8bfbbd3a9939cc3f,Выбраць адказ 1,крыніца: ru
-menu/setting_name_control_selectoption2,c8659e0b7afcdcab,Выбраць адказ 2,крыніца: ru
-menu/setting_name_control_selectoption3,406e4cb7f4e09a40,Выбраць адказ 3,крыніца: ru
-menu/setting_name_control_selectoption4,a27c3429ea070aff,Выбраць адказ 4,крыніца: ru
-menu/setting_name_control_selectoption5,21134f2b941d4efd,Выбраць адказ 5,крыніца: ru
-menu/setting_name_control_selectoption6,26835114b4a4a9a0,Выбраць адказ 6,крыніца: ru
-menu/setting_name_control_selectoption7,3bfc643c745a9a91,Выбраць адказ 7,крыніца: ru
-menu/setting_name_control_selectoption8,2e195a88654556ce,Выбраць адказ 8,крыніца: ru
-menu/setting_name_control_selectoption9,0a8edbca4e20fe73,Выбраць адказ 9,крыніца: ru
-menu/setting_name_control_selectoptions,69fb7ca57cb81bb5,Выбраць адказ,крыніца: ru
+menu/setting_name_control_selectoption1,8bfbbd3a9939cc3f,Выберыце наладу 1,крыніца: ru
+menu/setting_name_control_selectoption2,c8659e0b7afcdcab,Выберыце наладу 2,крыніца: ru
+menu/setting_name_control_selectoption3,406e4cb7f4e09a40,Выберыце наладу 3,крыніца: ru
+menu/setting_name_control_selectoption4,a27c3429ea070aff,Выберыце наладу 4,крыніца: ru
+menu/setting_name_control_selectoption5,21134f2b941d4efd,Выберыце наладу 5,крыніца: ru
+menu/setting_name_control_selectoption6,26835114b4a4a9a0,Выберыце наладу 6,крыніца: ru
+menu/setting_name_control_selectoption7,3bfc643c745a9a91,Выберыце наладу 7,крыніца: ru
+menu/setting_name_control_selectoption8,2e195a88654556ce,Выберыце наладу 8,крыніца: ru
+menu/setting_name_control_selectoption9,0a8edbca4e20fe73,Выберыце наладу 9,крыніца: ru
+menu/setting_name_control_selectoptions,69fb7ca57cb81bb5,Выберыце налады тэксту,крыніца: ru
 menu/setting_name_control_selectright,5ece2e69038d058a,Выбраць справа,крыніца: ru
 menu/setting_name_control_select,ef6c061f6e7cc6af,Выбар / узаемадзеянне,крыніца: ru
 menu/setting_name_control_show_tooltips,723ae4508b0e8bb8,Паказаць падказкі,крыніца: ru
@@ -579,8 +579,8 @@ menu/setting_name_control_uiselect,38aa0ac1ffe1a361,Выбраць,крыніц�
 menu/setting_name_control_unassigned,f3120930eaec19b4,Не прызначана,крыніца: ru
 menu/setting_name_control_zoomin,bfb85a01780afd3e,Наблізіць,крыніца: ru
 menu/setting_name_control_zoomout,8e6a41ecd087ebe2,Аддаліць,крыніца: ru
-menu/setting_name_control_zoomreset,b2a719a3dfa551d6,Скінуць маштаб,крыніца: ru
-menu/setting_name_easy,3a640405e1ba84bb,Занадта юная для шпіянажу,крыніца: ru
+menu/setting_name_control_zoomreset,b2a719a3dfa551d6,Скід зума,крыніца: ru
+menu/setting_name_easy,3a640405e1ba84bb,Падручнік юнага шпіёна,крыніца: ru
 menu/setting_name_stepped_scroll,ecacb9791e687240,Ступеньчатая пракрутка,крыніца: ru
 menu/settings_audio_filter_slider_label,232debc5c3e6c154,{0} кГц,крыніца: ru
 menu/settings_audio_slider_label,6c04e61698da54fc,{0}%,
@@ -618,88 +618,88 @@ menu/settings_controls_section_xb_controller,1ccc4f663c36a5e6,Геймпад,к�
 menu/settings_definition_hpf,e1b5496bf25a8167,"Выберыце, як моцна прыглушаць нізкія частоты. Гэтая налада ў асноўным уплывае на гукавыя эфекты і музыку.",крыніца: ru
 menu/settings_definition_lpf,50764723c75bf9ea,"Выберыце, як моцна прыглушаць высокія частоты. Гэтая налада ў асноўным уплывае на гукі навакольнага асяроддзя і галасы.",крыніца: ru
 menu/settings_definition_speaker,6060a2b95816c522,"Выберыце, колькі аўдыяканалаў трэба выкарыстоўваць.",крыніца: ru
-menu/settings_delete_analytics_popup,8b9518be4ee939e6,Выдаліць аналітычныя даныя?,крыніца: ru
-menu/settings_delete_analytics_title,54610620b8d8af31,Выдаліць аналітычныя даныя,крыніца: ru
-menu/settings_description_aliasing,80803a076507ec21,Згладжвае краі аб'ектаў і тэкстур.,крыніца: ru
-menu/settings_description_aspect,846cfa291d072800,Падладжвае выяву пад выбраныя суадносіны бакоў. У поўнаэкранным рэжыме па краях экрана з'явяцца чорныя палосы.,крыніца: ru
-menu/settings_description_autosave,ee7ef4a14681ddf4,"Калі аўтазахаванне ўключана, гульня рэгулярна стварае новыя файлы захаванняў.",крыніца: ru
-menu/settings_description_camerafollow,39bd784f2590782a,"Выберыце, як хутка камера будзе рухацца за персанажам.",крыніца: ru
-menu/settings_description_cameraoffset,32213bf4e334c71a,"Выберыце, як хутка камера будзе рухацца за курсорам каля краю экрана.",крыніца: ru
-menu/settings_description_contrast,002bc5b76e17c52f,"Робіць колеры ярчэйшымі, а фон меню цямнейшым.",крыніца: ru
-menu/settings_description_cues,87445c5d8490801b,Паказвае тлумачальныя надпісы побач з крыніцамі гуку.,крыніца: ru
-menu/settings_description_cursor,8d2c41ddab27b8a6,"Выберыце памер курсора мышы.
+menu/settings_delete_analytics_popup,8b9518be4ee939e6,Выдаліць аналітычныя дадзеныя?,крыніца: ru
+menu/settings_delete_analytics_title,54610620b8d8af31,Выдаліць аналітычныя дадзеныя,крыніца: ru
+menu/settings_description_aliasing,80803a076507ec21,"Калі гэтая налада ўключана, краі аб'ектаў і тэкстур будуць згладжаны.",крыніца: ru
+menu/settings_description_aspect,846cfa291d072800,"Экран будзе адаптаваны пад выбраныя суадносіны бакоў. Калі выбраны паўнаэкранны рэжым, па краях экрана з'явяцца чорныя палосы.",крыніца: ru
+menu/settings_description_autosave,ee7ef4a14681ddf4,"Уключае або выключае аўтазахаванне. Калі яно ўключана, гульня рэгулярна стварае новыя файлы захаванняў.",крыніца: ru
+menu/settings_description_camerafollow,39bd784f2590782a,"Выберыце, з якой хуткасцю камера будзе ісці за гульцом.",крыніца: ru
+menu/settings_description_cameraoffset,32213bf4e334c71a,"Выберыце, з якой хуткасцю камера будзе ісці за курсорам пры набліжэнні да мяжы экрана.",крыніца: ru
+menu/settings_description_contrast,002bc5b76e17c52f,"Калі гэтая налада ўключана, колеры становяцца ярчэйшымі, а фоны меню замяняюцца на больш цёмныя.",крыніца: ru
+menu/settings_description_cues,87445c5d8490801b,"Калі гэтая налада ўключана, побач з крыніцамі гуку будуць з'яўляцца тлумачальныя надпісы.",крыніца: ru
+menu/settings_description_cursor,8d2c41ddab27b8a6,"Змяніце памер курсора мышы.
 
-Калі выбраць «Сістэмны», курсор будзе паказваць аперацыйная сістэма. Гэта паменшыць затрымку.",крыніца: ru
-menu/settings_description_customuicolors,f20dee6ff38d868d,"Змяніце колеры асобных элементаў інтэрфейсу, каб іх было лягчэй заўважыць.",крыніца: ru
-menu/settings_description_display_,c293235285703ee8,"Выберыце, як паказваць акно гульні на экране.",крыніца: ru
-menu/settings_description_dyslexic,d9663000a71bc671,"Змяняе шрыфт інтэрфейсу на такі, які лягчэй чытаць людзям з дыслексіяй.",крыніца: ru
-menu/settings_description_facultyofactioncolor,4676fb1347d0708f,Выберыце колер фізічных здольнасцей і звязаных з імі навыкаў.,крыніца: ru
-menu/settings_description_facultyofintellectcolor,d3365ef5d4e9dd75,Выберыце колер інтэлектуальных здольнасцей і звязаных з імі навыкаў.,крыніца: ru
-menu/settings_description_facultyofrelationcolor,67ef5d52acf288e2,Выберыце колер сацыяльных здольнасцей і звязаных з імі навыкаў.,крыніца: ru
-menu/settings_description_gamma,4337f060fd47517d,"Адрэгулюйце гаму так, каб круг злева быў ледзь прыкметны.",крыніца: ru
-menu/settings_description_hold_to_click_ns2,21e01a2f013f8e1a,"Каб націснуць кнопку, затрымайце палец на экране або ўтрымлівайце кнопку мышы. Час утрымання можна змяніць.",крыніца: ru
-menu/settings_description_hold_to_click,6afe58d087252859,"Каб націск спрацаваў, утрымлівайце кнопку мышы. Час утрымання можна змяніць.",крыніца: ru
+«Сістэмны» выкарыстоўвае вашу аперацыйную сістэму для адлюстравання курсора мышы, каб паменшыць затрымку.",крыніца: ru
+menu/settings_description_customuicolors,f20dee6ff38d868d,"Дазваляе змяняць колеры некаторых элементаў інтэрфейсу, каб зрабіць ключавыя элементы больш прыкметнымі.",крыніца: ru
+menu/settings_description_display_,c293235285703ee8,"Рэгулюе тое, як акно гульні размешчана на экране манітора.",крыніца: ru
+menu/settings_description_dyslexic,d9663000a71bc671,"Калі гэтая налада ўключана, шрыфт функцыянальных тэкставых элементаў замяняецца на адаптаваны для дыслексікаў.",крыніца: ru
+menu/settings_description_facultyofactioncolor,4676fb1347d0708f,Выбар колеру карыстальніка для фізічных здольнасцей і звязаных з імі навыкаў.,крыніца: ru
+menu/settings_description_facultyofintellectcolor,d3365ef5d4e9dd75,Выбар колеру карыстальніка для інтэлектуальных здольнасцей і звязаных з імі навыкаў.,крыніца: ru
+menu/settings_description_facultyofrelationcolor,67ef5d52acf288e2,Выбар колеру карыстальніка для сацыяльных здольнасцей і звязаных з імі навыкаў.,крыніца: ru
+menu/settings_description_gamma,4337f060fd47517d,"Скарэкціруйце гаму ў гульні так, каб яна адпавядала наладам графікі вашага манітора. Круг злева павінен быць ледзь прыкметны",крыніца: ru
+menu/settings_description_hold_to_click_ns2,21e01a2f013f8e1a,"Калі гэтая налада ўключана і выкарыстоўваюцца сэнсарны экран або кіраванне мышшу, неабходна ўтрымліваць кнопку або дотык на працягу пэўнага часу, перш чым націск будзе зарэгістраваны. Час утрымання можна змяніць.",крыніца: ru
+menu/settings_description_hold_to_click,6afe58d087252859,"Калі гэтая налада ўключана, кнопкі мышы неабходна ўтрымліваць на працягу пэўнага часу, перш чым націск будзе зарэгістраваны. Час утрымання можна змяніць.",крыніца: ru
 menu/settings_description_hold,a473141799582163,"Выберыце, як доўга трэба ўтрымліваць кнопку, каб выканаць адпаведнае дзеянне.",крыніца: ru
 menu/settings_description_hud,4cb0c22b714e81b0,Хавае карыстальніцкі інтэрфейс на карце свету.,крыніца: ru
 menu/settings_description_icons,3631637dc8d9db04,"Выберыце, якія значкі будуць паказвацца пры выкарыстанні кантролера.",крыніца: ru
-menu/settings_description_language_switch,52aedfaa691f99cb,Пераключыце тэкст гульні на выбраную мову.,крыніца: ru
-menu/settings_description_language,7b5b5530921caac0,Змяняе мову тэксту ў гульні.,крыніца: ru
-menu/settings_description_loudness,2e522b3ae93fbe5b,Пры запуску гульні агульная гучнасць аўтаматычна змяняецца да 70%.,крыніца: ru
-menu/settings_description_mixing,2599bad55ed7c65c,Падладжвае баланс гуку пад вашу прыладу.,крыніца: ru
+menu/settings_description_language_switch,52aedfaa691f99cb,Пераключыце тэкст гульні на іншую выбраную мову.,крыніца: ru
+menu/settings_description_language,7b5b5530921caac0,Мяняе мову тэкстаў у гульні.,крыніца: ru
+menu/settings_description_loudness,2e522b3ae93fbe5b,Аўтаматычна ўстанаўлівае агульны ўзровень гучнасці на 70% пры запуску гульні.,крыніца: ru
+menu/settings_description_mixing,2599bad55ed7c65c,Аптымізуе баланс гуку для вашага канкрэтнага прыстасавання.,крыніца: ru
 menu/settings_description_monitor,92952ca85f4fb3c4,"Выберыце, на якім экране будзе адлюстроўвацца гульня.",крыніца: ru
-menu/settings_description_motion,94a1384a4ded0fe3,"Запавольвае рухі камеры падчас пераходаў і анімацыі, робіць іх больш плаўнымі.",крыніца: ru
-menu/settings_description_mouse,50be554a0179c963,Утрымлівае курсор мышы ў межах акна гульні.,крыніца: ru
-menu/settings_description_mute,4be17fe33bc736cd,"Выключае гук, калі акно гульні неактыўнае.",крыніца: ru
-menu/settings_description_notification_dot,da9d1302485639c6,Выберыце колер кропак апавяшчэнняў.,крыніца: ru
-menu/settings_description_outlinecolor,c2b3e97fce6a385a,"Выберыце колер абводкі прадметаў, з якімі можна ўзаемадзейнічаць.",крыніца: ru
+menu/settings_description_motion,94a1384a4ded0fe3,"Калі гэтая налада ўключана, хуткасць і рэзкасць рухаў камеры падчас пераходаў і анімацый будуць зніжаны.",крыніца: ru
+menu/settings_description_mouse,50be554a0179c963,"Калі гэтая налада ўключана, курсор мышы не будзе выходзіць за межы акна гульні.",крыніца: ru
+menu/settings_description_mute,4be17fe33bc736cd,"Адключае гук у гульні, калі акно гульні неактыўнае.",крыніца: ru
+menu/settings_description_notification_dot,da9d1302485639c6,Карыстальніцкі колер для кропак апавяшчэння.,крыніца: ru
+menu/settings_description_outlinecolor,c2b3e97fce6a385a,"Карыстальніцкі колер для абводкі прадметаў, з якімі можна ўзаемадзейнічаць.",крыніца: ru
 menu/settings_description_outlinethickness,497501c6e543b3b2,"Выберыце таўшчыню абводкі прадметаў, з якімі можна ўзаемадзейнічаць.",крыніца: ru
 menu/settings_description_panning,1dd0cbff35efa381,Рэгулюе баланс левага і правага аўдыяканалаў.,крыніца: ru
-menu/settings_description_photosensitivity,3ab85b0533900e02,Прыбірае яркія выбліскі з візуальных эфектаў і анімацыі.,крыніца: ru
-menu/settings_description_profiles,dfaa9a54fc79f443,Выберыце налады эквалайзера з улікам асаблівасцей вашага слыху.,крыніца: ru
-menu/settings_description_redcheckcolor,30db13bf548a14ec,Выберыце колер чырвоных праверак.,крыніца: ru
+menu/settings_description_photosensitivity,3ab85b0533900e02,"Калі гэтая налада ўключана, у візуальных эфектах і анімацыях не будзе яркіх выбліскаў.",крыніца: ru
+menu/settings_description_profiles,dfaa9a54fc79f443,"Змяніце прэсет эквалайзера так, каб ён кампенсаваў розныя тыпы пагаршэння слыху.",крыніца: ru
+menu/settings_description_redcheckcolor,30db13bf548a14ec,Карыстальніцкі колер для чырвоных праверак.,крыніца: ru
 menu/settings_description_refreshrate,03d9aac023f2916f,Задае частату абнаўлення экрана ў поўнаэкранным рэжыме.,крыніца: ru
-menu/settings_description_render,d955fc345f42129a,"Выберыце якасць графікі. На старых прыладах гульня можа працаваць плаўней, калі знізіць якасць.",крыніца: ru
+menu/settings_description_render,d955fc345f42129a,"Рэгулюе агульную якасць рэндэрынгу графікі ў гульні. На старых прыстасаваннях гульня будзе працаваць больш плаўна, калі знізіць гэтую наладу.",крыніца: ru
 menu/settings_description_scaling,c54c393d17a0d848,Мяняе памер інтэрфейсу.,крыніца: ru
 menu/settings_description_sensitivity,37de8a44292608e1,Рэгулюе адчувальнасць элементаў кіравання рухам.,крыніца: ru
-menu/settings_description_sensor,c8926841f42deffb,Зацямняе экран падчас страшных сцэн і сцэн з крывёю ці падрабязным паказам гвалту.,крыніца: ru
-menu/settings_description_speech,8ab1e3982674e02f,"Агучвае назвы пунктаў меню і апісанні элементаў інтэрфейсу, калі вы выбіраеце іх або наводзіце на іх курсор.",крыніца: ru
-menu/settings_description_sprint,bb799493f6646168,"Каб пераключацца паміж хадой і бегам, дастаткова націснуць клавішу адзін раз. Утрымліваць яе не трэба.",крыніца: ru
-menu/settings_description_textsize,de43959bf718d1a4,Змяняе памер тэксту інтэрфейсу.,крыніца: ru
-menu/settings_description_textspeed,fc86ae7efadf48b7,"Вызначае, як доўга на экране застаюцца выпадковыя рэплікі, думкі і апавяшчэнні.",крыніца: ru
+menu/settings_description_sensor,c8926841f42deffb,"Калі гэтая налада ўключана, падчас страшных сцэн, сцэн з крывёю і графічнай жорсткасцю экран будзе цямнець.",крыніца: ru
+menu/settings_description_speech,8ab1e3982674e02f,"Калі гэтая налада ўключана, пры навядзенні курсора або выбары элемента інтэрфейсу будзе прайгравацца яго агучанае апісанне. Таксама начытвае назвы пунктаў на экране меню.",крыніца: ru
+menu/settings_description_sprint,bb799493f6646168,"Пры ўключэнні гэтай налады рэжым бегу і хадзьбы будзе пераключацца націскам, а не ўтрыманнем клавішы.",крыніца: ru
+menu/settings_description_textsize,de43959bf718d1a4,Мяняе памер функцыянальнага тэксту.,крыніца: ru
+menu/settings_description_textspeed,fc86ae7efadf48b7,"Рэгулюе час, на працягу якога выпадковыя рэплікі, думкі і апавяшчэнні будуць заставацца адкрытымі.",крыніца: ru
 menu/settings_description_twitchTimer,be40a9f9e03177ef,Змяняе працягласць таймера галасавання Twitch.,крыніца: ru
-menu/settings_description_twitch,a6206fd398288ddc,Гледачы Twitch змогуць бачыць меню персанажа і з вашага дазволу галасаваць за варыянты адказаў у дыялогах і задачы ў журнале.,крыніца: ru
+menu/settings_description_twitch,a6206fd398288ddc,Пры ўключэнні гэтай налады гледачы Twitch змогуць бачыць меню персанажа і з дазволу гульца галасаваць за прапанаваныя ў дыялогах і часопісе варыянты.,крыніца: ru
 menu/settings_description_usecustomoutlinecolor,9d51fa2534a2dca9,"Дазваляе змяніць колер абводкі ўсіх прадметаў, з якімі можна ўзаемадзейнічаць.",крыніца: ru
 menu/settings_description_vibration_nx2,bb0f78e00aa9f8f6,Рэгулюе ўзровень вібрацыі,крыніца: ru
 menu/settings_description_vibration_ps5,bb0f78e00aa9f8f6,Рэгулюе ўзровень вібрацыі,крыніца: ru
 menu/settings_description_vibration_xbox,bb0f78e00aa9f8f6,Рэгулюе ўзровень вібрацыі,крыніца: ru
 menu/settings_description_vibration,5e79fd59d89c4bf7,Рэгулюе ўзровень вібрацыі.,крыніца: ru
 menu/settings_description_visibility,729d502f973a7803,"Выберыце, наколькі трэба наблізіцца да аб'екта, каб вакол яго з'явілася абводка.",крыніца: ru
-menu/settings_description_voiceover,b990b56f680d6677,"Выберыце, чые галасы будуць чуваць у гульні.",крыніца: ru
-menu/settings_description_volumeenvironment,524ad1dadf356f36,"Рэгулюе гучнасць гукаў асяроддзя, напрыклад шуму ветру.",крыніца: ru
+menu/settings_description_voiceover,b990b56f680d6677,"Выбар галасоў, якія будуць чутныя па ходу гульні.",крыніца: ru
+menu/settings_description_volumeenvironment,524ad1dadf356f36,"Рэгулюе ўзровень гучнасці гукаў навакольнага асяроддзя, напрыклад ветру.",крыніца: ru
 menu/settings_description_volumemaster,d8d7362fcf0c5ca9,Рэгулюе максімальную агульную гучнасць гульні.,крыніца: ru
 menu/settings_description_volumemusic,51bbc6324bf540ad,Рэгулюе гучнасць фонавай музыкі.,крыніца: ru
-menu/settings_description_volumesfx,79cc8fe84b515269,"Рэгулюе гучнасць гукавых эфектаў, напрыклад крокаў, ляскату дзвярэй і стрэлаў.",крыніца: ru
-menu/settings_description_volumeui,b2edb8c35c5812fe,Рэгулюе гучнасць гукаў у меню і пры націсканні кнопак.,крыніца: ru
-menu/settings_description_volumevoice,641fa5a2428fdf21,Рэгулюе гучнасць рэплік персанажаў.,крыніца: ru
-menu/settings_description_vsync,a7da838c00722810,"Сінхранізуе частату кадраў з частатой абнаўлення манітора, каб пазбегнуць разрываў выявы.
-Частата кадраў (FPS) пры гэтым можа знізіцца.",крыніца: ru
-menu/settings_description_walkable,af5cfeddc3d92b23,"Паказвае межы прасторы, па якой можна хадзіць.",крыніца: ru
-menu/settings_description_zoom,a812bfe5b97f71d8,Камера аўтаматычна набліжаецца і аддаляецца ўслед за рухамі персанажа.,крыніца: ru
+menu/settings_description_volumesfx,79cc8fe84b515269,"Рэгулюе гучнасць асабліва прыкметных сюжэтных гукаў: крокаў, ляпання дзвярэй або стрэлаў.",крыніца: ru
+menu/settings_description_volumeui,b2edb8c35c5812fe,Рэгулюе ўзровень гучнасці гукаў пры ўзаемадзеянні з меню і кнопкамі.,крыніца: ru
+menu/settings_description_volumevoice,641fa5a2428fdf21,Рэгулюе гучнасць агучаных рэплік персанажаў.,крыніца: ru
+menu/settings_description_vsync,a7da838c00722810,"Сінхранізуе частату кадраў у гульні з частатой абнаўлення манітора, каб прадухіліць разрывы выявы.
+Можа паменшыць разрывы выявы і частату кадраў у секунду (FPS), каб павысіць прадукцыйнасць.",крыніца: ru
+menu/settings_description_walkable,af5cfeddc3d92b23,"Калі гэтая налада ўключана, вы будзеце бачыць межы прасторы, па якой можна хадзіць.",крыніца: ru
+menu/settings_description_zoom,a812bfe5b97f71d8,"Калі гэтая налада ўключана, камера будзе аўтаматычна набліжацца і аддаляцца, ідучы за рухамі гульца.",крыніца: ru
 menu/settings_dialogue_preview_entry_entity,41b8d57805b80799,Апавядальнік,крыніца: ru
-menu/settings_dialogue_preview_entry,f3fd86ed232ae73c,Час брацца за справу!,
-menu/settings_dialogue_preview_option_check,dd14cbbf0e74909a,Агледзецца.,
-menu/settings_dialogue_preview_option_text1,70d5d966f6b50e54,Я гатовая!,
-menu/settings_dialogue_preview_option_text2,91f1edacb30bed06,З чаго пачнём?,
+menu/settings_dialogue_preview_entry,f3fd86ed232ae73c,"Lorem ipsum dolor sit amet, elit!",
+menu/settings_dialogue_preview_option_check,dd14cbbf0e74909a,Lorem ipsum dolor sit amet.,
+menu/settings_dialogue_preview_option_text1,70d5d966f6b50e54,Lorem ipsum dolor sit amet!,
+menu/settings_dialogue_preview_option_text2,91f1edacb30bed06,Lorem ipsum dolor sit amet?,
 menu/settings_fps_limit_description,7613628cedb050e3,"Устанаўлівае мяжу частаты кадраў у секунду (FPS) у гульні пры адключанай вертыкальнай сінхранізацыі.
 Памяншэнне гэтага параметра можа знізіць ваганні частаты кадраў і павысіць прадукцыйнасць.",крыніца: ru
 menu/settings_fps_limit_format,45160b46c331c8d5,{0} FPS,крыніца: ru
 menu/settings_fps_limit_off,2bf45ab33f8d8032,Без абмежаванняў,крыніца: ru
 menu/settings_fps_limit_title,f70f30216498f3b4,Абмежаванне частаты кадраў,крыніца: ru
-menu/settings_label_hectohertz,cfc2306966a8805d,гГц,крыніца: ru
-menu/settings_label_kilohertz_,d497ef154bbfb3ab,кГц,крыніца: ru
+menu/settings_label_hectohertz,cfc2306966a8805d,ГГц,крыніца: ru
+menu/settings_label_kilohertz_,d497ef154bbfb3ab,КГц,крыніца: ru
 menu/settings_label_off,3c151fb25ab8d86a,Выкл.,крыніца: ru
 menu/settings_label_on,e27b7a6dbd22996e,Укл.,крыніца: ru
-menu/settings_monitor_description,5434b962b17572ef,Выберыце манітор для гульні.,крыніца: ru
+menu/settings_monitor_description,5434b962b17572ef,Устанаўлівае манітор для вываду гульні.,крыніца: ru
 menu/settings_monitor_title,69de0b918b2259ea,Манітор,крыніца: ru
 menu/settings_name_aliasing,49e62fcace442de4,Згладжванне,крыніца: ru
 menu/settings_name_aspect,06ab2d4273d53d38,Фікс. суадносіны бакоў,крыніца: ru
@@ -711,8 +711,8 @@ menu/settings_name_control_confirmtext,cadcc95f8317fd9d,Пацвердзіць �
 menu/settings_name_cues,155e1dd0fadd7c8f,Гукавыя падказкі,крыніца: ru
 menu/settings_name_cursor,5ab3d29ba178eb16,Памер курсора,крыніца: ru
 menu/settings_name_display_,1ed66bd6092c5fbd,Рэжым экрана,крыніца: ru
-menu/settings_name_dyslexic,32b86bdca9988d45,Шрыфт для людзей з дыслексіяй,крыніца: ru
-menu/settings_name_gamma,f01b07c0689d1c9d,Гама,крыніца: ru
+menu/settings_name_dyslexic,32b86bdca9988d45,Шрыфт для дыслексікаў,крыніца: ru
+menu/settings_name_gamma,f01b07c0689d1c9d,Налады гамы,крыніца: ru
 menu/settings_name_hold_to_click_ns2,f2414a987475c17e,Утрымліваць для націску/дотыку,крыніца: ru
 menu/settings_name_hold_to_click,50f9ecfee7ec7c8d,Утрымліваць для націску,крыніца: ru
 menu/settings_name_hold,b73cdbf2dac5b285,Час утрымання,крыніца: ru
@@ -723,25 +723,25 @@ menu/settings_name_language_switch,88cf7d8b69b801a5,Выбраць мову,кр
 menu/settings_name_language,858c65f71b97fec9,Мова тэксту,крыніца: ru
 menu/settings_name_loudness,1068c478faa8081c,Гучнасць пры запуску,крыніца: ru
 menu/settings_name_lpf,9c92a69e0e5d7600,Фільтр нізкіх частот,крыніца: ru
-menu/settings_name_mixing,cf80c37f82f869cd,Рэжым мікшавання,крыніца: ru
-menu/settings_name_motion,dfdd3f58ad1fb7ac,Плаўны рух камеры,крыніца: ru
-menu/settings_name_mouse,e1a5b2fdd6e3fcd1,Абмежаваць рух курсора,крыніца: ru
-menu/settings_name_mute,845a5342a2fd4407,Выключаць гук у фоне,крыніца: ru
-menu/settings_name_outlinecolor,d768cb2e8cf8346b,Уласны колер абводкі,крыніца: ru
+menu/settings_name_mixing,cf80c37f82f869cd,Рэжым накладання,крыніца: ru
+menu/settings_name_motion,dfdd3f58ad1fb7ac,Адключыць анімацыі,крыніца: ru
+menu/settings_name_mouse,e1a5b2fdd6e3fcd1,Фіксацыя мышы,крыніца: ru
+menu/settings_name_mute,845a5342a2fd4407,Адключыць гук у фоне,крыніца: ru
+menu/settings_name_outlinecolor,d768cb2e8cf8346b,Карыстальніцкі колер для абводкі,крыніца: ru
 menu/settings_name_outlinethickness,e9513f2526f02f30,Таўшчыня абводкі,крыніца: ru
-menu/settings_name_panning,92dc48e1ae1c158f,Баланс каналаў,крыніца: ru
+menu/settings_name_panning,92dc48e1ae1c158f,Мона-панарамаванне,крыніца: ru
 menu/settings_name_photosensitivity,7be4ffe04f010c87,Святлоадчувальнасць,крыніца: ru
 menu/settings_name_profiles,3513fbe356abedc7,Профілі адаптацыі гуку,крыніца: ru
 menu/settings_name_render,aa8314781d37b49d,Якасць рэндэрынгу,крыніца: ru
 menu/settings_name_scaling,4b1bcafb1ea04fda,Маштабаванне інтэрфейсу,крыніца: ru
 menu/settings_name_sensitivity,d65b01c014258c0a,Адчувальнасць мышы/джойсціка,крыніца: ru
-menu/settings_name_sensor,bfb2565b88e9d5fe,Зацямняць страшныя сцэны,крыніца: ru
+menu/settings_name_sensor,bfb2565b88e9d5fe,Сэнсар палохаючага кантэнту,крыніца: ru
 menu/settings_name_speaker_ps5,f00522c09952f7f6,Тып гуку,крыніца: ru
 menu/settings_name_speaker,f00522c09952f7f6,Тып гуку,крыніца: ru
-menu/settings_name_speech,731091fd8f72816f,Агучванне тэксту,крыніца: ru
-menu/settings_name_sprint,26f41a23d4826e45,Пераключаць бег націскам,крыніца: ru
+menu/settings_name_speech,731091fd8f72816f,Тэкст у маўленне,крыніца: ru
+menu/settings_name_sprint,26f41a23d4826e45,Бег па націску клавішы,крыніца: ru
 menu/settings_name_textsize,fbbfdb37a5ba0fba,Памер тэксту,крыніца: ru
-menu/settings_name_textspeed,be50cbd20ed253d2,Час паказу тэксту,крыніца: ru
+menu/settings_name_textspeed,be50cbd20ed253d2,Хуткасць з'яўлення тэксту,крыніца: ru
 menu/settings_name_twitchTimer,a7fcd1d4a201f952,Працягласць таймера Twitch,крыніца: ru
 menu/settings_name_twitch,78eb07db9e9e8903,Інтэграцыя з Twitch,крыніца: ru
 menu/settings_name_vibration_nx2,a6ed5cda70c875ac,Вібрацыя,крыніца: ru
@@ -749,16 +749,16 @@ menu/settings_name_vibration_ps5,a6ed5cda70c875ac,Вібрацыя,крыніц�
 menu/settings_name_vibration_xbox,a6ed5cda70c875ac,Вібрацыя,крыніца: ru
 menu/settings_name_vibration,a6ed5cda70c875ac,Вібрацыя,крыніца: ru
 menu/settings_name_visibility,eadeb5647fd50877,Падсвятленне дзеянняў,крыніца: ru
-menu/settings_name_voiceover,9d76028f7ae76bfa,Агучванне,крыніца: ru
-menu/settings_name_volumeenvironment,984a092a190e6516,Гучнасць гукаў асяроддзя,крыніца: ru
+menu/settings_name_voiceover,9d76028f7ae76bfa,Галасавое суправаджэнне,крыніца: ru
+menu/settings_name_volumeenvironment,984a092a190e6516,Гучнасць гукаў навакольнага асяроддзя,крыніца: ru
 menu/settings_name_volumemaster,406cb89b031f831b,Агульная гучнасць,крыніца: ru
 menu/settings_name_volumemusic,cc5de0e402b020a6,Гучнасць музыкі,крыніца: ru
-menu/settings_name_volumesfx,425e9092631be0cc,Гучнасць эфектаў,крыніца: ru
-menu/settings_name_volumeui,ac679d9de2a90a53,Гучнасць інтэрфейсу,крыніца: ru
+menu/settings_name_volumesfx,425e9092631be0cc,Гучнасць гукавых эфектаў,крыніца: ru
+menu/settings_name_volumeui,ac679d9de2a90a53,Гучнасць гукаў у інтэрфейсе,крыніца: ru
 menu/settings_name_volumevoice,9c8b77512ce24ae0,Гучнасць галасоў,крыніца: ru
-menu/settings_name_vsync,93f449e666ba13bc,Вертыкальная сінхранізацыя,крыніца: ru
+menu/settings_name_vsync,93f449e666ba13bc,Верт. сінхранізацыя,крыніца: ru
 menu/settings_name_walkable,814525b2eb17717e,Паказваць межы лакацыі,крыніца: ru
-menu/settings_name_zoom,a632033649c7e5fd,Дынамічнае маштабаванне,крыніца: ru
+menu/settings_name_zoom,a632033649c7e5fd,Дынамічны зум,крыніца: ru
 menu/settings_option_cursor_extra,6f0a30372b739214,Вельмі вялікі,крыніца: ru
 menu/settings_option_cursor_hardware,bb86915009ae3156,Сістэмны,крыніца: ru
 menu/settings_option_cursor_large,05489fd33e1bea98,Вялікі,крыніца: ru
@@ -766,7 +766,7 @@ menu/settings_option_cursor_med,84ab7f7de9c01285,Сярэдні,крыніца: 
 menu/settings_option_cursor_small,05c191c0c7cc026c,Маленькі,крыніца: ru
 menu/settings_option_display_both,585cdc77b15b4073,Поўны экран у акне,крыніца: ru
 menu/settings_option_display_full,f42c392566b53120,Поўны экран,крыніца: ru
-menu/settings_option_display_windowed,801312e94754f07e,У акне,крыніца: ru
+menu/settings_option_display_windowed,801312e94754f07e,Аконны,крыніца: ru
 menu/settings_option_icons_automatic,353cf589e95b3c85,Аўтаматычна,крыніца: ru
 menu/settings_option_icons_nintendo,0bee31ac676c1c2c,Nintendo,
 menu/settings_option_icons_none,43e5ab70f691a6a6,Не,крыніца: ru
@@ -810,36 +810,36 @@ menu/settings_option_voice_narrator,26084f504db9eadd,Толькі апавяда
 menu/settings_option_voice_none,43e5ab70f691a6a6,Не,крыніца: ru
 menu/settings_panning_format,aa3819d669c0dac6,Л:{0}% П:{1}%,крыніца: ru
 menu/settings_percentage_format,6c04e61698da54fc,{0}%,
-menu/settings_play_test_sounds_title,438f7e0968de25d7,Прайграць пробны гук,крыніца: ru
+menu/settings_play_test_sounds_title,438f7e0968de25d7,Прайграць тэставы ўзор аўдыя,крыніца: ru
 menu/settings_refresh_rate_format,1f5aecbe9a841890,{0} Гц,крыніца: ru
-menu/settings_resolution_description,c19d9693c4aadd65,Выберыце раздзяляльнасць экрана. Пры меншай раздзяляльнасці гульня можа працаваць хутчэй. У аконным рэжыме памер акна зменіцца адпаведна.,крыніца: ru
+menu/settings_resolution_description,c19d9693c4aadd65,Устанаўлівае раздзяляльнасць экрана ў гульні. Памяншэнне гэтага параметра можа павысіць прадукцыйнасць. У аконным рэжыме памер акна падладзіцца пад раздзяляльнасць.,крыніца: ru
 menu/settings_resolution_dropdown_format,7ced487d00faeabc,{0} x {1} ({2}:{3}),
 menu/settings_resolution_popup,fb0a454e9a8f767d,"Змяніць раздзяляльнасць?
-(Адмена праз {0} с)",крыніца: ru
+(Адмена праз {0} сек)",крыніца: ru
 menu/settings_resolution_title,66e8aa762f6db8c4,Раздзяляльнасць экрана,крыніца: ru
 menu/settings_share_analytics_description,725122cc1da529b7,"Аналітыка дазваляе ZA/UM збіраць ананімныя даныя пра ваша праходжанне, каб у далейшым паляпшаць баланс і іншыя функцыі гульні.",крыніца: ru
-menu/settings_share_analytics_title,fa08db646b6ef5be,Перадаваць аналітычныя даныя,крыніца: ru
+menu/settings_share_analytics_title,fa08db646b6ef5be,Перадаваць аналітычныя дадзеныя,крыніца: ru
 menu/settings_steamdeck_performance_warning,f50d32512369ee4d,Павышэнне значэння можа негатыўна паўплываць на прадукцыйнасць і час працы акумулятара Steam Deck.,крыніца: ru
-menu/settings_stop_test_sounds_title,ec16406d33c7ea91,Спыніць пробны гук,крыніца: ru
+menu/settings_stop_test_sounds_title,ec16406d33c7ea91,Спыніць тэставы ўзор аўдыя,крыніца: ru
 menu/settings_tab_accessibility,6a9fc21a2bd3941d,Спецыяльныя магчымасці,крыніца: ru
 menu/settings_tab_audio,6a40ca96136a54a0,Гук,крыніца: ru
 menu/settings_tab_controls,a4bba03c40fd1c0a,Кіраванне,крыніца: ru
 menu/settings_tab_display,c062341615dcc59a,Экран,крыніца: ru
 menu/settings_tab_gameplay,6c22a0dcc7bbc406,Гульнявы працэс,крыніца: ru
 menu/settings_tab_visuals,f573c252a73dd165,Графіка,крыніца: ru
-menu/settings_title_customuicolors,9cf3f58025a28fa7,Уласныя колеры інтэрфейсу,крыніца: ru
+menu/settings_title_customuicolors,9cf3f58025a28fa7,Карыстальніцкія колеры для інтэрфейсу,крыніца: ru
 menu/settings_title_facultyofactioncolor,785142fcac11fa61,Колер фізічных здольнасцей,крыніца: ru
 menu/settings_title_facultyofintellectcolor,88a3adc8f9e0b2ce,Колер інтэлектуальных здольнасцей,крыніца: ru
 menu/settings_title_facultyofrelationcolor,a7132419dce4b7ab,Колер сацыяльных здольнасцей,крыніца: ru
 menu/settings_title_notification_dot_color,36338bb540fb5d6a,Колер кропкі апавяшчэння,крыніца: ru
 menu/settings_title_redcheckcolor,361d745704307074,Колер чырвонай праверкі,крыніца: ru
 menu/settings_title_refreshrate,106137c126ee49d4,Частата абнаўлення,крыніца: ru
-menu/settings_title_usecustomoutlinecolor,d768cb2e8cf8346b,Уласны колер абводкі,крыніца: ru
+menu/settings_title_usecustomoutlinecolor,d768cb2e8cf8346b,Карыстальніцкі колер для абводкі,крыніца: ru
 menu/settings_twitch_connect_account_button,fb01aa8e4b69a096,Прывязаць акаўнт Twitch,крыніца: ru
 menu/settings_twitch_description_connected,dd97e07899a69f3b,Падключана да: {0},крыніца: ru
 menu/settings_twitch_description_error,a97a86e21ccf7464,Ваш канал не ў эфіры ці для яго не ўказана катэгорыя «{0}».,крыніца: ru
 menu/settings_twitch_disconnect_account_button,82613841a7b96012,Адвязаць акаўнт Twitch,крыніца: ru
-menu/settings_twitch_duration,91ceaed9bc274b4c,{0} с,крыніца: ru
+menu/settings_twitch_duration,91ceaed9bc274b4c,{0} сек.,крыніца: ru
 menu/settings_vsync_mode_full,dba44d1fabff0c38,Укл.: макс. частата абнаўлення,крыніца: ru
 menu/settings_vsync_mode_half,d571452f0070c83f,Укл.: 1/2 частаты абнаўлення,крыніца: ru
 menu/settings_vsync_mode_off,3c151fb25ab8d86a,Выкл.,крыніца: ru
@@ -922,16 +922,16 @@ skillchecks/result_modal_label_vs,8a5edab282632443,\|/,крыніца: ru
 skillchecks/roll_type_critical_fail,39b2c6a2a301bffe,Стоадсоткавая няўдача,крыніца: ru
 skillchecks/roll_type_critical_success,6a581e050e5bfb2c,Стоадсоткавы поспех,крыніца: ru
 skillchecks/skill_check_modifier_cannot_exert,ff06e0c8e8321f93,Намаганне недаступнае. {0} на высокім узроўні.,крыніца: ru
-skillchecks/skill_modal_auto_save_only_modifier_description,a888167830a67a46,Толькі аўтазахаванне,крыніца: ru | ?: зверыць з англійскім тэкстам і праверыць у гульні
+skillchecks/skill_modal_auto_save_only_modifier_description,a888167830a67a46,Толькі аднаразовы запіс,крыніца: ru
 skillchecks/skill_modal_difficulty_percentage,a3ec732ad5054da7,[{0}%],
 skillchecks/skill_modal_disadvantage_modifier_description,54dbaef636fcc0c7,Аслабленне праз эфект статусу,крыніца: ru
 skillchecks/skill_modal_dissonance_modifier_description_format,eb33aa53b01de5d1,Супярэчнасць з падмацаванай думкай «{0}»,крыніца: ru
 skillchecks/skill_modal_faculty_modifier_description_format,6511e35a00ddb096,Усе навыкі катэгорыі «{0}»,крыніца: ru
 skillchecks/skill_modal_level_up_block_modifier_description,a00644508de97e85,{0},
 skillchecks/skill_modal_modifier_value_format,daf77d8f8b7d417f,[{0}],
-skillchecks/skill_modal_no_exert_modifier_description,ae9e69fa8ac3d816,Нельга прыкласці намаганне.,крыніца: ru | ?: зверыць з англійскім тэкстам і праверыць у гульні
+skillchecks/skill_modal_no_exert_modifier_description,ae9e69fa8ac3d816,Аптымізаваная абмежаваная сустрэча.,крыніца: ru
 skillchecks/skill_modal_pressure_modifier_description_format,a5965b6d5b37d8d8,{0} пад ціскам,крыніца: ru
-skillchecks/skill_modal_time_bonus_modifier_description,f6e05193fde107fc,Бонус за час.,крыніца: ru | ?: зверыць з англійскім тэкстам і праверыць у гульні
+skillchecks/skill_modal_time_bonus_modifier_description,f6e05193fde107fc,Ценявая Раць.,крыніца: ru
 skillchecks/skill_modal_total_modifiers_format,761d88ceb2d34770, [{0}],крыніца: ru
 skillchecks/type_label_anti_passive,f5a378797c2cab76,Антыпасіўная праверка,крыніца: ru
 skillchecks/type_label_passive,7d34aa8ce578c753,Пасіўная праверка,крыніца: ru
@@ -1404,7 +1404,7 @@ in_defiance/description,f96df416adc1edc2,"Мегамаштабная здзел�
 in_defiance.subTasks{marco_contact}/name,a128cba7f76202c7,Атрымаць ад Марка наводку на дзіўнага тыпа ў навушніках,крыніца: ru
 in_defiance.subTasks{marco_contact}.updates{marco_saw_kal}/entry,0636de9fb5115c19,"Марка бачыў, як дзіўны тып у навушніках карыстаўся паштовай скрыняй непадалёк.",крыніца: ru
 in_defiance.subTasks{marco_contact}.updates{marco_update}/entry,2cd31dc3f09c0483,"У Марка няма новых звестак пра дзіўнага тыпа ў навушніках, але ён сочыць за сітуацыяй, як можа.",крыніца: ru
-in_defiance.subTasks{marco_contact}.updates{uv_cosplayers}/entry,6c61e50c7ad86c13,"Касплееры Ультра-Віялеты кажуць, што ў дзіўнага тыпу ў навушніках былі вусы і бэжавы плашч.",крыніца: ru
+in_defiance.subTasks{marco_contact}.updates{uv_cosplayers}/entry,6c61e50c7ad86c13,"Касплееры Ультра-Віялеты кажуць, што ў дзіўнага тыпу ў навушніках былі вусы і бежавы плашч.",крыніца: ru
 in_defiance.subTasks{marco_contact}.updates{yana_concern}/entry,52142cb42346c8c2,Яна хвалюецца за Марка.,крыніца: ru
 in_defiance.subTasks{marco_contact}.updates{yana_marco}/entry,bdbdfe84c726ffe5,"Амаль хлопец Яны, Марка, цяпер «на сцэне» і ідзе па следу дзіўнага тыпу ў навушніках.",крыніца: ru
 in_defiance.subTasks{tempo_device}/name,d7f832a241f456d7,"Высветліць, чым <i>насамрэч</i> займаўся Тэмпа з прыладай для імпрынтынгу",крыніца: ru
@@ -2818,7 +2818,7 @@ zzv7mx3gk2isw7z2/alternative1,df4d4b02de4c4fc1,«…»,
 2v1afmpt_76_pyq6.modifier[7]/explanation,44f2d165f2e05a22,Мазахістка.,крыніца: ru
 2v1afmpt_76_pyq6.modifier[8]/explanation,77fc4f08ff9158e3,Скарысталася яе няўпэўненасцю.,крыніца: ru
 2v1afmpt_76_pyq6.modifier[9]/explanation,b9cecfa4dda90eb5,Увесь час усё псавала.,крыніца: ru
-40jtl5c_a2ed2ind/alternative1,edcf0c45a26332ab,"«Усё, што існуе па-за межамі імперыі, нічога не вартае». Яна выдыхае. «Бывай, Гершэл».",
+40jtl5c_a2ed2ind/alternative1,edcf0c45a26332ab,"«Toute chose qui existe en dehors de l'empire est une chose sans valeur». Яна выдыхае. «Бывай, Гершэл».",
 5brf8nt1a83lchz7.modifier[0]/explanation,b9cecfa4dda90eb5,Увесь час усё псавала.,крыніца: ru
 5brf8nt1a83lchz7.modifier[10]/explanation,9a0f12c648a1b49b,Шмат гаварыла.,крыніца: ru
 5brf8nt1a83lchz7.modifier[11]/explanation,d7df7df877753e64,На выгляд непрабіўная.,крыніца: ru
@@ -3808,7 +3808,7 @@ evsfj5jlwelv391x.modifier[6]/explanation,bd905fe481206731,Тэлевізар у 
 evsfj5jlwelv391x.modifier[7]/explanation,63e390fdc7303a4d,Скаардынаваныя пальцы.,крыніца: ru
 xwtk2lbas4njjx0q.modifier[0]/explanation,6a66fb0754e22628,Прачытала сведчанне пра дыстанцыйнае назіранне.,крыніца: ru
 xwtk2lbas4njjx0q.modifier[1]/explanation,2c914c7c9b601e4b,Вывучыла справаздачу пра фазаванне.,крыніца: ru
-xwtk2lbas4njjx0q.modifier[2]/explanation,a295e6b368026f00,Знайшла мізэрныя пайкі.,крыніца: ru
+xwtk2lbas4njjx0q.modifier[2]/explanation,a295e6b368026f00,Знайшла жалкія пайкі.,крыніца: ru
 xwtk2lbas4njjx0q.modifier[3]/explanation,e2ecf0f49017dda3,Улічыла цвіль.,крыніца: ru
 i4bbsvwmvbqayihg/alternative1,1daeb354ff08928e,"Убачымся, Ві. [Сысці.]",
 klfnhswl6ztbh9ek/alternative1,eed5fc79b86b9d8e,"Ты глядзіш уверх на Ультра-Віялету, схопленую пасярод песні, закутую ў пурпур. Музыка ліецца з суседняга дынаміка нізкай якасці.",
@@ -4250,7 +4250,7 @@ rtlkal4cbiui5sez.modifier[8]/explanation,15fd7749b57aa7ed,Расставіла �
 rtlkal4cbiui5sez.modifier[9]/explanation,7124aba98313ff9e,Убранні.,крыніца: ru
 n1_llqrg8euutwgn.modifier[0]/explanation,6a66fb0754e22628,Прачытала сведчанне пра дыстанцыйнае назіранне.,крыніца: ru
 n1_llqrg8euutwgn.modifier[1]/explanation,2c914c7c9b601e4b,Вывучыла справаздачу пра фазаванне.,крыніца: ru
-n1_llqrg8euutwgn.modifier[2]/explanation,a295e6b368026f00,Знайшла мізэрныя пайкі.,крыніца: ru
+n1_llqrg8euutwgn.modifier[2]/explanation,a295e6b368026f00,Знайшла жалкія пайкі.,крыніца: ru
 n1_llqrg8euutwgn.modifier[3]/explanation,e2ecf0f49017dda3,Улічыла цвіль.,крыніца: ru
 lqkxz3dt_lz7l8j_/alternative1,d1fb562f8199e22c,"«Ты <i>ўпэўнена</i>, што ўсё ў парадку?»",
 wv62b367hkqdhmu8/alternative1,d1fb562f8199e22c,"«Ты <i>ўпэўнена</i>, што ўсё ў парадку?»",
@@ -4544,7 +4544,7 @@ v3dxo0af1jhk6vxl.modifier[4]/explanation,ea608219b27c47af,Чула пра Уль
 v3dxo0af1jhk6vxl.modifier[5]/explanation,98d9d36af78347c9,Ужо бывала тут.,крыніца: ru
 cih6c3qgi39bsqhb.modifier[0]/explanation,22a5a9c4d736058d,"Ведаеш, што пераплёт кволы.",крыніца: ru
 cih6c3qgi39bsqhb.modifier[1]/explanation,2905da07a2027262,Хірургічны досвед.,крыніца: ru
-cih6c3qgi39bsqhb.modifier[2]/explanation,00f998dc5fb4a0d9,Моцная хватка.,крыніца: ru
+cih6c3qgi39bsqhb.modifier[2]/explanation,00f998dc5fb4a0d9,Чапкі хват.,крыніца: ru
 cih6c3qgi39bsqhb.modifier[3]/explanation,99c7aca34c519c21,Змрочнае сваяцтва.,крыніца: ru
 cih6c3qgi39bsqhb.modifier[4]/explanation,882a8cc6f2141ee2,Лёгкая вільготнасць.,крыніца: ru
 cih6c3qgi39bsqhb.modifier[5]/explanation,abc41b795f509145,Чытала збочаныя коміксы.,крыніца: ru
@@ -4938,7 +4938,7 @@ vbt4629tqbdo399g.modifier[2]/explanation,bc750f44c1743e1f,Крутая прыл�
 vbt4629tqbdo399g.modifier[3]/explanation,2b7577d119962124,Зрабіла іх усіх.,крыніца: ru
 tlhbsig73c6anc6y.modifier[0]/explanation,6a66fb0754e22628,Прачытала сведчанне пра дыстанцыйнае назіранне.,крыніца: ru
 tlhbsig73c6anc6y.modifier[1]/explanation,2c914c7c9b601e4b,Вывучыла справаздачу пра фазаванне.,крыніца: ru
-tlhbsig73c6anc6y.modifier[2]/explanation,a295e6b368026f00,Знайшла мізэрныя пайкі.,крыніца: ru
+tlhbsig73c6anc6y.modifier[2]/explanation,a295e6b368026f00,Знайшла жалкія пайкі.,крыніца: ru
 tlhbsig73c6anc6y.modifier[3]/explanation,e2ecf0f49017dda3,Улічыла цвіль.,крыніца: ru
 vx4v_ccxy3h9vf9e.modifier[0]/explanation,3becac866d97db18,Невядомае паходжанне.,крыніца: ru
 vx4v_ccxy3h9vf9e.modifier[1]/explanation,928456e80c9e3e70,Міколаг-аматарка.,крыніца: ru
@@ -4948,7 +4948,7 @@ vx4v_ccxy3h9vf9e.modifier[4]/explanation,575bd6dccf717908,Цяпер апера�
 vx4v_ccxy3h9vf9e.modifier[5]/explanation,bd5293d0c497424a,Холад забівае споры.,крыніца: ru
 aw42si1ymmb7xmh_.modifier[0]/explanation,6a66fb0754e22628,Прачытала сведчанне пра дыстанцыйнае назіранне.,крыніца: ru
 aw42si1ymmb7xmh_.modifier[1]/explanation,2c914c7c9b601e4b,Вывучыла справаздачу пра фазаванне.,крыніца: ru
-aw42si1ymmb7xmh_.modifier[2]/explanation,a295e6b368026f00,Знайшла мізэрныя пайкі.,крыніца: ru
+aw42si1ymmb7xmh_.modifier[2]/explanation,a295e6b368026f00,Знайшла жалкія пайкі.,крыніца: ru
 aw42si1ymmb7xmh_.modifier[3]/explanation,e2ecf0f49017dda3,Улічыла цвіль.,крыніца: ru
 02f5dxef2k2snf9e/alternative1,3cd34bc1999d9724,«Гэта жанчына. Яна не можа заснуць. Па-сапраўднаму не спала ўжо шмат месяцаў».,
 45mciodutlc9jvjp/alternative1,ecde22f29e250ab6,"«Ён не памёр, ён проста ў дэлірыі».",
