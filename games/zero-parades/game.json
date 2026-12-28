@@ -37,8 +37,8 @@
   "last_resort": "ru",
   "release": {
     "title": "Беларускі пераклад Zero Parades",
-    "version": "0.9.0",
-    "changes": "Першы выпуск. Дыялогі, прадметы, журнал, інтэрфейс і беларускія літары ў шрыфтах.",
+    "version": "0.9.1",
+    "changes": "Паляпшэнні дыялогаў, праўка памылак нейраперакладу.",
     "exe": "ZeroParades.exe",
     "file": "ZeroParades_BE",
     "replaces": "Русский",
