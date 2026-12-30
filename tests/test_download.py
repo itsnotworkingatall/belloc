@@ -5,9 +5,12 @@ import hashlib
 import io
 import os
 import shutil
+import ssl
+import sys
 import tempfile
 import unittest
 import urllib.error
+import urllib.request
 from unittest.mock import patch
 
 from belloc import catalog
@@ -122,6 +125,46 @@ class DownloadTest(unittest.TestCase):
             catalog.download(self.entry(), self.cache)
         self.assertIn("Праверце сувязь", str(cm.exception))
         self.assertEqual(len(server.ranges), 1 + catalog.RETRIES)
+
+    def test_certificate_failure_stops_and_keeps_part(self):
+        """Сертыфікат адхілены пасля абрыву. Не паўтараць запыт і не губляць .part."""
+        cert = ssl.SSLCertVerificationError("certificate has expired")
+        server = self.serve(4000, urllib.error.URLError(cert))
+        with self.assertRaises(SystemExit) as cm:
+            catalog.download(self.entry(), self.cache)
+        self.assertIn("сертыфікат", str(cm.exception).lower())
+        self.assertIn("certificate has expired", str(cm.exception))
+        self.assertNotIn("VPN", str(cm.exception))
+        self.assertEqual(server.ranges, [None, "bytes=4000-"])
+        with open(self.part(), "rb") as f:
+            self.assertEqual(f.read(), DATA[:4000])
+        self.assertFalse(os.path.exists(os.path.join(self.cache, "pkg-1.0.zip")))
+
+    def test_direct_certificate_failure_is_not_a_disk_error(self):
+        server = self.serve(ssl.SSLCertVerificationError("hostname mismatch"))
+        with self.assertRaisesRegex(SystemExit, "TLS.*hostname mismatch"):
+            catalog.download(self.entry(), self.cache)
+        self.assertEqual(server.ranges, [None])
+
+    def test_network_error_in_urlerror_still_retries(self):
+        server = self.serve(urllib.error.URLError(TimeoutError()))
+        catalog.download(self.entry(), self.cache)
+        self.assertEqual(server.ranges, [None, None])
+
+    def test_https_context(self):
+        """Праверка імя і сертыфіката патрэбная ўсім тром кліентам, у тым ліку на Windows."""
+        for opener in (catalog._opener, catalog._cover_opener, catalog._external_opener):
+            handler, = [h for h in opener.handlers if isinstance(h, urllib.request.HTTPSHandler)]
+            with patch.object(handler, "do_open") as send:
+                handler.https_open(urllib.request.Request(URL))
+            context = send.call_args.kwargs["context"]
+            if sys.platform == "win32":
+                import truststore
+                self.assertIsInstance(context, truststore.SSLContext)
+            else:
+                self.assertIsInstance(context, ssl.SSLContext)
+            self.assertEqual(context.verify_mode, ssl.CERT_REQUIRED)
+            self.assertTrue(context.check_hostname)
 
     def test_disk_error_is_not_retried(self):
         server = self.serve()

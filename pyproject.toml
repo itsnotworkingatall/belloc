@@ -9,7 +9,10 @@ description = "Беларускія пераклады гульняў і інс�
 requires-python = ">=3.12"
 license = "GPL-3.0-or-later"
 license-files = ["LICENSE"]
-dependencies = ["pycryptodome"]                            # подпіс каталога (Ed25519)
+dependencies = [
+    "pycryptodome",                               # подпіс каталога (Ed25519)
+    "truststore==0.10.5; sys_platform == 'win32'",  # праверка сертыфікатаў праз Windows
+]
 
 [project.optional-dependencies]
 lint = ["spylls==0.1.7"]                                   # hunspell без праграмы hunspell (Windows)

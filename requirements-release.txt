@@ -723,6 +723,9 @@ texture2ddecoder==1.0.6 \
     --hash=sha256:f84f52dea5cd8da6774960edbe41d3880e5a2a09fe28548b3cb6e947ccbbd1f2
 tpk-ar==0.2.4 \
     --hash=sha256:d64897e5a0bcddd58e8a7d4dd922f372da984a0f98bc3b460ec869aab906ee78
+truststore==0.10.5 \
+    --hash=sha256:30d36967ccaded5cbb38d602c433f53600036c79d502f4533a49b60a03bbefcd \
+    --hash=sha256:9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c
 unitypy==1.25.4 \
     --hash=sha256:05ce3cd2afee9886eb9579ff4848a67ccc8a749a7f906a0e08960df89169733a \
     --hash=sha256:087ccc1d893294a4e3dac36b753f4af60cb7ba482facca959b640c61293db243 \

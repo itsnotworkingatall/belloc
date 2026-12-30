@@ -301,6 +301,7 @@ docs/new-game.md». Для [рэдактуры гатовага пераклад
 | [ooz](https://github.com/powzix/ooz) праз [pyooz](https://github.com/zao/pyooz) (GPL-3.0) | Powzix; zao | распакоўка Oodle ў паках Unreal; кола для exe і лаўнчара збіраем самі з замацаваных камітаў (`.github/workflows/pyooz.yml`), поўныя зыходнікі — у рэлізе `pyooz-0.0.8.1` |
 | [UnityPy](https://github.com/K0lb3/UnityPy) (MIT) | K0lb3 | чытанне і запіс файлаў Unity |
 | [fontTools](https://github.com/fonttools/fonttools) (MIT) | праект fontTools | беларускія літары ў шрыфтах |
+| [truststore](https://github.com/sethmlarson/truststore) (MIT) | Seth Michael Larson, David Glick | праверка сертыфікатаў праз Windows |
 
 ## Ліцэнзія
 

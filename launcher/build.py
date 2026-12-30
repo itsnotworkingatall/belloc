@@ -92,7 +92,7 @@ def build() -> str:
            "--icon", os.path.join(HERE, "icon.ico"),            # exe ў Правадніку і на панэлі задач
            "--add-data", os.path.join(HERE, "icon.ico") + os.pathsep + ".",   # акно (app.ICON)
            "--exclude-module", "tkinter",
-           *history, *tools, *engine_args(), os.path.join(HERE, "app.py")]
+           *release.TLS_METADATA, *history, *tools, *engine_args(), os.path.join(HERE, "app.py")]
     print("PyInstaller: лаўнчар…")
     subprocess.run(cmd, check=True, cwd=work, stdout=subprocess.DEVNULL)
     print("PyInstaller: запускальнік…")
