@@ -1,14 +1,14 @@
 {
  "schema": 1,
  "launcher": {
-  "version": "0.9.5",
-  "date": "2026-12-28",
-  "changes": "На Windows можна ўсталяваць беларускі пераклад The Witcher Adventure Game для зборкі Steam 1202166.",
-  "page": "https://github.com/stopthatnoise/belloc/releases/tag/launcher-v0.9.5",
+  "version": "0.9.6",
+  "date": "2026-12-31",
+  "changes": "Выпраўлена памылка сертыфіката пры спампоўванні з GitHub на Windows. Калі лаўнчар не абнаўляецца, націсніце «Спампаваць» і абнавіце яго ўручную.",
+  "page": "https://github.com/stopthatnoise/belloc/releases/tag/launcher-v0.9.6",
   "package": {
-   "url": "https://github.com/stopthatnoise/belloc/releases/download/launcher-v0.9.5/belloc-launcher_0.9.5.zip",
-   "sha256": "c85636b73ee9fe014fd04c4ed6c2ca05bfe8f48f6f6b54769a91ad9036fd2912",
-   "size": 111207183
+   "url": "https://github.com/stopthatnoise/belloc/releases/download/launcher-v0.9.6/belloc-launcher_0.9.6.zip",
+   "sha256": "53b9fff68efe4b3f116e2cc1a420b79ce8942b39b25f4e0bfe8801ae68208b64",
+   "size": 111238513
   }
  },
  "games": {
@@ -1728,5 +1728,5 @@
    "added": "2026-12-27"
   }
  },
- "updated": "2026-12-29"
+ "updated": "2026-12-31"
 }
