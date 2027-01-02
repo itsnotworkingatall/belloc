@@ -19,6 +19,8 @@
 
     "monolithic_table"  "ruLocalizationTable"  — імя MonoBehaviour з табліцай
     "table_bundle"      "g5ib…_assets_all*.bundle"  — дзе табліца (glob у bundles)
+    "extra_keys"        ["item/alternativeNames_1"] — дадатковыя ключы, калі яны
+                                                 ёсць у англійскіх даных гульні (схема 9)
     "tables"            {"dialogue": "…", "entities": "…"}  — правілы «ключ → табліца»
     "rest_table"        "system"               — табліца для ўсяго астатняга;
                                                  калі `tables` няма — усе радкі сюды
@@ -57,7 +59,7 @@ StringTable падстаноўкі няма, і payload такую гульню 
                 выкінуў бы такія радкі), sync пазначае іх «крыніца: <мова>»
 
 Версія схемы пакета для лаўнчара і ўсталёўшчыка залежыць ад тыпу табліцы.
-Для маналітнай табліцы дастаткова схемы 3. Для StringTable без каталога
+Для маналітнай табліцы патрэбна схема 3, з extra_keys — 9. Для StringTable без каталога
 падыходзіць схема 1, з catalog.json — 2, а з catalog.bin і catalog.hash — 5.
 Раней бінарны каталог абнаўляўся толькі для маналітных табліц.
 """

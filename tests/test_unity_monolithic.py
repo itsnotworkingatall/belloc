@@ -6,17 +6,18 @@
 ніводнага файла гульні і ніводнага радка яе тэксту.
 """
 import hashlib
+import json
 import os
 import struct
 import sys
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "core"))
 
-from belloc import payload as payload_mod  # noqa: E402
+from belloc import config, payload as payload_mod, tables  # noqa: E402
 from belloc.engines import unity_localization  # noqa: E402
 from belloc.engines.unity_localization import catalog_bin, english, monolithic  # noqa: E402
 from belloc.engines.unity_localization.apply import _targets, payload  # noqa: E402
@@ -49,6 +50,75 @@ class SourceRowsTest(unittest.TestCase):
     def test_no_table_text_as_original(self):
         rows, _ = monolithic.source_rows({"k": "табліца"}, {})
         self.assertEqual(rows, {})
+
+
+class ExtraKeysTest(unittest.TestCase):
+    """Дзве назвы ў базе гульні, адна ў табліцы мовы. Бандл і запіс на дыск імітуем."""
+    FIRST = "item/alternativeNames_0"
+    SECOND = "item/alternativeNames_1"
+
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        root = Path(tmp.name)
+        (root / "aa").mkdir()
+        (root / "aa" / "test.bundle").touch()
+        sec = {"bundles": "aa", "data_dir": "data", "preview_locale": "ru",
+               "monolithic_table": "T", "table_bundle": "*.bundle",
+               "extra_keys": [self.SECOND, "missing"]}
+        self.loc = config.Loc("test", str(root), str(root / "local"), "Тэст", unity_localization.NAME,
+                              raw={"unity": sec}, local_raw={"game_dir": str(root)}, last_resort="ru")
+        self.data = {"m_keys": [self.FIRST], "m_values": ["А"]}
+        self.obj = Mock()
+        self.obj.type.name = "MonoBehaviour"
+        self.obj.read_typetree.return_value = {"m_Name": "T", "m_data": self.data}
+        db = Mock()
+        db.type.name = "MonoBehaviour"
+        db.read_typetree.return_value = {"references": {"RefIds": [{"rid": 1, "data": {
+            "m_shortName": "item", "m_alternativeNames": ["A", "B", "C"]}}]}}
+        self.enterContext(patch("UnityPy.load", return_value=Mock(objects=[self.obj, db])))
+        self.save = self.enterContext(patch("belloc.engines.unity.bundles.save"))
+
+    def install(self, strings):
+        p = payload_mod.build_payload(self.loc, unity_localization)
+        p["strings"] = {"system": strings}
+        return unity_localization.apply(self.loc.game_dir, p, out=self.loc.build, log=lambda _: None)
+
+    def test_extract_sync_and_patch(self):
+        unity_localization.extract(self.loc)
+        for lang, expected in [("en", {self.FIRST: "A", self.SECOND: "B"}), ("ru", {self.FIRST: "А"})]:
+            path = Path(self.loc.source, lang + ".json")
+            self.assertEqual(json.loads(path.read_text(encoding="utf-8")), {"system": expected})
+        tables.sync(self.loc)
+        path = tables.table_path(self.loc, "system")
+        rows = tables.read_csv(path)
+        self.assertEqual(rows[1], {"key": self.SECOND, "src_hash": tables.src_hash("B"), "bel": "", "note": ""})
+        rows[1]["bel"] = "Другая"
+        tables.write_csv(path, rows, tables.REPO_COLS)
+        tables.sync(self.loc)
+        p = payload_mod.build_payload(self.loc, unity_localization)
+        self.assertEqual(p["strings"], {"system": {self.SECOND: "Другая"}})
+        p["strings"]["system"].update({"missing": "Няма", "item/alternativeNames_2": "Трэцяя"})
+        result = unity_localization.apply(self.loc.game_dir, p, out=self.loc.build, log=lambda _: None)
+        self.assertEqual(result, {"strings": 1, "missing": 2, "placeholders": 0})
+        self.assertEqual(self.data, {"m_keys": [self.FIRST, self.SECOND], "m_values": ["А", "Другая"]})
+        self.obj.save_typetree.assert_called_once()
+        self.save.assert_called_once()
+
+    def test_existing_key_and_placeholder(self):
+        self.loc.raw["from_original"] = ".+"
+        self.install({self.FIRST: "Першая"})
+        self.assertEqual(self.data["m_keys"], [self.FIRST])
+        self.install({self.SECOND: "[]"})
+        self.assertEqual(self.data["m_values"], ["Першая", "B"])
+        self.install({self.SECOND: "Другая"})
+        self.assertEqual(self.data, {"m_keys": [self.FIRST, self.SECOND], "m_values": ["Першая", "Другая"]})
+
+    def test_misaligned_table(self):
+        self.data["m_values"].clear()
+        with self.assertRaisesRegex(SystemExit, "m_keys"):
+            self.install({self.SECOND: "Другая"})
+        self.save.assert_not_called()
 
 
 class LastResortTest(unittest.TestCase):
@@ -254,6 +324,20 @@ class FromOriginalTest(unittest.TestCase):
 
 class PayloadTest(unittest.TestCase):
     BASE = {"bundles": "aa/Win", "preview_locale": "ru"}
+
+    def test_extra_keys(self):
+        sec = {**self.BASE, "monolithic_table": "T", "table_bundle": "*.bundle",
+               "crc_catalog_bin": "aa/catalog.bin", "hash_file": "aa/catalog.hash"}
+        p = payload(FakeLoc({**sec, "extra_keys": ["x", "x", "y"]}))
+        self.assertEqual(p["schema"], 9)
+        self.assertLessEqual(p["schema"], payload_mod.SCHEMA)
+        self.assertEqual(p["extra_keys"], ["x", "y"])
+        self.assertEqual(payload(FakeLoc({**sec, "extra_keys": []}))["schema"], 3)
+        for keys in ("x", [""], [1], None):
+            with self.subTest(keys=keys), self.assertRaises(SystemExit):
+                payload(FakeLoc({**sec, "extra_keys": keys}))
+        with self.assertRaises(SystemExit):
+            payload(FakeLoc({**self.BASE, "extra_keys": ["x"]}))
 
     def test_schema_three(self):
         p = payload(FakeLoc({**self.BASE, "monolithic_table": "T", "table_bundle": "*.bundle"}))

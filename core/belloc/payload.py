@@ -10,7 +10,8 @@
                 з застаўкамі раёнаў; 5 — Unity StringTable з catalog.bin;
                 6 — Northlight COTR v2 для Alan Wake II;
                 7 — Northlight для Firebreak, Control і першага Alan Wake;
-                8 — Unity TextAsset CSV з секцыяй scenes). SCHEMA —
+                8 — Unity TextAsset CSV з секцыяй scenes;
+                9 — Unity Localization з дадатковымі ключамі маналітнай табліцы). SCHEMA —
                 найбольшая версія, якую разумее гэты код
   engine        імя рухавіка ("engine" з game.json)
   game_id, game імя папкі ў games/ і назва гульні
@@ -37,7 +38,7 @@ import os
 from . import tables
 from .config import Loc
 
-SCHEMA = 8
+SCHEMA = 9
 
 
 def build_payload(loc: Loc, engine) -> dict:

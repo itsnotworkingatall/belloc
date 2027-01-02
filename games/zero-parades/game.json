@@ -20,6 +20,7 @@
     ],
     "preview_locale": "ru",
     "monolithic_table": "ruLocalizationTable",
+    "extra_keys": ["frederick/alternativeNames_1"],
     "table_bundle": "g5ibkj7vdwf2g67g_assets_all*.bundle",
     "tables": {
       "dialogue": "/dialog_lines",
