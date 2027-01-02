@@ -1,4 +1,4 @@
-# Праверкі кожнага PR і main: тэсты на сінтэтычных фікстурах і змесціва games/
+# Праверкі кожнага PR: падпісаны каталог, тэсты на сінтэтычных фікстурах і змесціва games/
 # (tests/test_games.py — game.json, payload, CSV толькі з нашым слоем, гласарый,
 # лакальныя шляхі). Тэкстаў і файлаў гульняў у CI няма і не будзе.
 #
@@ -9,8 +9,6 @@ name: CI
 
 on:
   pull_request:
-  push:
-    branches: [main]
 
 permissions:
   contents: read
@@ -20,7 +18,42 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  content:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      checks: ${{ steps.scope.outputs.checks }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 2  # каміт зліцця PR і абодва яго бацькі
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Выбраць праверкі паводле змен у PR
+        id: scope
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: python -X utf8 tests/ci_content.py >> "$GITHUB_OUTPUT"
+      - name: Залежнасці для зборкі пакета Glacier
+        if: steps.scope.outputs.glacier == 'true'
+        run: python -m pip install ".[glacier]"
+      - name: Залежнасць для праверкі подпісу
+        if: contains(steps.scope.outputs.checks, 'test_published_catalog') && steps.scope.outputs.glacier != 'true'
+        run: python -m pip install pycryptodome
+      - name: Праверыць змененае змесціва
+        if: steps.scope.outputs.checks != 'full'
+        env:
+          PYTHONPATH: core:tests
+          CHECKS: ${{ steps.scope.outputs.checks }}
+          BELLOC_TEST_GAMES: ${{ steps.scope.outputs.games }}
+        run: python -X utf8 -m unittest -v ${CHECKS:?}
+
   test:
+    needs: content
+    if: needs.content.outputs.checks == 'full'
     name: tests (${{ matrix.os }})
     strategy:
       fail-fast: false
@@ -42,24 +75,30 @@ jobs:
         run: python -m pip install ".[lint,unity,glacier,unreal,telltale,launcher]"
       - name: PySide6 імпартуецца (без яго тэсты акна моўчкі прапускаюцца)
         run: python -c "from PySide6.QtWidgets import QApplication"
-      - name: Тэсты і змесціва games/
+      - name: Тэсты, каталог і змесціва games/
         env:
           PYTHONPATH: core
           QT_QPA_PLATFORM: offscreen
         run: python -X utf8 -m unittest discover -s tests -v
 
-  # Абавязковая праверка `tests` у правілах main — адна на ўсю матрыцу: заданні
-  # матрыцы завуцца «tests (windows-latest)» і «tests (ubuntu-latest)», і без гэтага
-  # задання праверкі `tests` не было б зусім (PR чакалі б яе вечна).
+  # Абавязковая праверка main. Прапусціць матрыцу можна толькі пасля паспяховай
+  # праверкі змесціва. Збой выбару тэстаў таксама мусіць блакаваць зліццё.
   tests:
-    needs: test
-    # always(): інакш пры падзенні матрыцы заданне прапускаецца, а прапушчаную
-    # абавязковую праверку GitHub лічыць пройдзенай
+    needs: [content, test]
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Усе заданні матрыцы прайшлі
+      - name: Усе патрэбныя праверкі прайшлі
         env:
-          RESULT: ${{ needs.test.result }}
-        run: test "$RESULT" = success
+          CONTENT: ${{ needs.content.result }}
+          CHECKS: ${{ needs.content.outputs.checks }}
+          MATRIX_RESULT: ${{ needs.test.result }}
+        run: |
+          test "$CONTENT" = success
+          test -n "$CHECKS"
+          if [ "$CHECKS" = full ]; then
+            test "$MATRIX_RESULT" = success
+          else
+            test "$MATRIX_RESULT" = skipped
+          fi

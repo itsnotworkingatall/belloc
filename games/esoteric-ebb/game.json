@@ -4,7 +4,7 @@
  "steam_appid": 2057760,
  "source_lang": "en",
  "hint_lang": null,
- "credits": "Нейрапераклад: мадэль GPT-6.3 Astra High. Кіраўнік праекта: Віталь Аляхновіч. Пераклад прайшоў рэдактуру, і жывая вычытка працягваецца.",
+ "credits": "Нейрапераклад: мадэль GPT-6.3 Astra High. Кіраўнік праекта: Віталь Аляхновіч. Пераклад прайшоў рэдактуру, але чалавек яшчэ не вычытаў тэкст цалкам.",
  "_from_original": "Заглушка [] адпавядае фрагменту ў Official. Захоўваем пазіцыю сярод фраз, разметку і пунктуацыю. Гл. STYLE.md.",
  "from_original": "\\A[^\\w\\[\\]]+\\Z|\\[\\]|(?<=\"</i>)[\\s\\S]+|[âêąę]\\b|(?<![</=\\w])(?:\\w(?:[^\\[\\]<>\"«»!?()'.âêąę-]|[âêąę](?=\\w)|(?<=\\w)['-](?=\\w))*[^\\Wâêąę]|\\w)",
  "csv_folder": {
@@ -24,7 +24,7 @@
    "Glossary_AdditionalMatchRule_4": "Грамадзянства,Грамадзянствам",
    "Glossary_AdditionalMatchRule_8": "Азгаліст,Азгаліста,Азгалістам,Азгалістамі,Азгалістаў,Азгалістка,Азгалістку,Азгалісты",
    "Glossary_AdditionalMatchRule_9": "Норвік,Норвіка,Норвікам,Норвіку",
-   "Glossary_AdditionalMatchRule_13": "Маг,Мага,Магам,Магамі,Магаў,Магі",
+   "Glossary_AdditionalMatchRule_13": "Маг,Магам,Магамі,Магаў,Магі,мага{.}{?}{ голымі}{ лепшых}{ высокага}{ (},{гэтага }{такога }{легендарнага }мага,@мага{-},@Мага{-}",
    "Glossary_AdditionalMatchRule_14": "Тольстад,Тольстада,Тольстадам,Тольстадзе,Тольстаду",
    "Glossary_AdditionalMatchRule_16": "Ватэрлейн,Ватэрлейна,Ватэрлейнам,Ватэрлейне,Ватэрлейну",
    "Glossary_AdditionalMatchRule_17": "Узбярэжжа,Узбярэжжам",
@@ -141,7 +141,7 @@
    "Glossary_AdditionalMatchRule_378": "Аднаўленне,Аднаўленнем",
    "Glossary_AdditionalMatchRule_381": "Патрыярх,Патрыярха,Патрыярхам,Патрыярхаў,Патрыярху,Патрыярхі",
    "Glossary_AdditionalMatchRule_383": "Нотык,Нотыка,Нотыкам",
-   "Glossary_AdditionalMatchRule_386": "Месяц,Месяца,Месяцамі,Месяцаў,Месяцы",
+   "Glossary_AdditionalMatchRule_386": "@Месяц,Месяца,{Крывавы }{КРЫВАВЫ }{бачыш }{ноч }{ні }месяц,{на небе }месяцы",
    "Glossary_AdditionalMatchRule_387": "Сонца,Сонцам",
    "Glossary_AdditionalMatchRule_389": "Гірыкут,Гірыкута",
    "Glossary_AdditionalMatchRule_391": "Мінатаўр,Мінатаўра",
@@ -226,7 +226,7 @@
  },
  "release": {
   "title": "Беларускі пераклад Esoteric Ebb для галінкі Steam localization",
-  "version": "0.9.1",
+  "version": "0.9.3",
   "exe": "Esoteric Ebb.exe",
   "file": "EsotericEbb_BE",
   "language_name": "Беларуская",
@@ -234,6 +234,6 @@
   "contents": "Пераклад працуе толькі на галінцы localization у Steam.\nЗачыніце гульню. У бібліятэцы Steam націсніце правай кнопкай мышы на Esoteric Ebb.\nВыберыце Properties → Game Versions & Betas → localization (Localization Branch).\nДачакайцеся абнаўлення гульні і ўсталюйце пераклад.\nУ гульні выберыце Settings → Language → Беларуская.\n\nПеракладзены дыялогі, заданні і інтэрфейс — усяго {strings} радкоў.",
   "how": "Ён стварае папку беларускай мовы ў каталогу гульні.\nEsoteric Ebb_Data/StreamingAssets/Localization/Belarusian\nАрыгінальныя файлы і іншыя мовы застаюцца без змен.",
   "readme": "release/readme.txt",
-  "changes": "Толькі для галінкі localization у Steam. Скарочаны подпісы інтэрфейсу, удакладнены падказкі і правілы спасылак на гульнявы слоўнік."
+  "changes": "Толькі для галінкі localization у Steam. Удакладнены рэплікі Ользіс і яе першая загадка. У размове са Снэлам пра начлег адноўлены двухсэнсоўны жарт. Усяго зменена 34 радкі."
  }
 }

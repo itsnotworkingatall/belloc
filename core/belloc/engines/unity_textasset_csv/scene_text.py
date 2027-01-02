@@ -25,11 +25,14 @@ from collections import defaultdict
 
 import UnityPy
 
+from ...tables import regex
+
 TABLE = "19-scenes"
 DEFAULT_FILES = r"level\d+|resources\.assets|sharedassets\d+\.assets"
 REBUILT = ("(ChangeVar)", "(Conditional)", "CodeVariable")
 VAR_RE = re.compile(r"^(\S(?:.*\S)?) = -?\d+$")
-LETTERS = re.compile(r"[A-Za-z]{2,}")
+# У дэкаратыўным кодзе літары могуць раздзяляцца лічбамі і знакамі.
+LETTERS = re.compile(r"[A-Za-z][^A-Za-z\s]{0,2}[A-Za-z]")
 
 
 def scene_files(data_dir: str, pattern: str = DEFAULT_FILES) -> list[str]:
@@ -50,15 +53,15 @@ def _go_name(tm) -> str:
         return "?"
 
 
-def scan(data_dir: str, known, ignore=(), ignore_re=(), pattern: str = DEFAULT_FILES
-         ) -> dict[str, list[str]]:
+def scan(data_dir: str, known, ignore=(), ignore_re=(), pattern: str = DEFAULT_FILES,
+         *, include=None) -> dict[str, list[str]]:
     """{англійскі тэкст: [«файл: GameObject», …]} — тое, што трэба перакласці.
 
     known(text) → True, калі тэкст ужо ёсць у CSV гульні (параўнанне — як у
     гульні, Localization.FormatString). ignore / ignore_re — тэксты і
     рэгулярныя выразы для тэкстаў, якія не чапаем (плэйсхолдары, імёны).
     """
-    skip_re = [re.compile(r) for r in ignore_re]
+    skip_re = [regex(r, "scenes.ignore_re") for r in ignore_re]
     ignore = set(ignore)
 
     def skip(t):
@@ -77,7 +80,9 @@ def scan(data_dir: str, known, ignore=(), ignore_re=(), pattern: str = DEFAULT_F
                 if m and not known(m.group(1)) and not skip(m.group(1)):
                     found[m.group(1)].append(f"{rel}: зменная ({text})")
                 continue
-            if not LETTERS.search(text) or known(text) or skip(text):
+            if not LETTERS.search(text) and not (include and include(text)):
+                continue
+            if known(text) or skip(text):
                 continue
             found[text].append(f"{rel}: {go}")
     return dict(found)

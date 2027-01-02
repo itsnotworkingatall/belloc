@@ -13,6 +13,7 @@
 | `glacier` | 007 First Light | LOCR/DLGE у `.rpkg` → свой `chunkNpatchM.rpkg` і `patchlevel` |
 | `idtech` | Indiana Jones and the Great Circle | `lang/strings` мовы, якую займае беларуская, у кантэйнеры `.resources` (id Tech 7): новыя даныя — у канец таго ж файла, хэшы FarmHash кантэйнера пералічваюцца |
 | `telltale` | The Wolf Among Us | `.landb` у `.ttarch2` → наборы-перавызначэнні BelLoc побач з архівамі гульні; бітмапавыя шрыфты, Lua, надпісы на тэкстурах |
+| `unity-twag` | The Witcher Adventure Game | Unity 4.7.2f1 для Windows, Steam 1202166. Карткі, моўны слоўнік, правілы, SRT, растравыя шрыфты NGUI і назвы месцаў. Падрыхтоўка Mono.Cecil для CLI праз `python -m belloc.twag_tools`. |
 | `seven-days-csv` | 7 Days to Die | шматмоўны `Data/Config/Localization.csv`, замена слупка `english` па ключы і адбітку зыходнага тэксту, акрамя радкоў `NoTranslate` |
 | `csv-folder` | Esoteric Ebb | гульня сама чытае папку мовы з CSV па ID — пішам сваю папку |
 | `battletech-csv` | BATTLETECH | плоская табліца `strings_<культура>.csv` (2 слупкі, `U+001F`, `\n`): наш тэкст — у калонку рускай мовы; крыніца па радку EN → DE; субтытры — `subtitles.csv` (`file, idx, bel, note`) у рэпазіторыі, `<відэа>-Russian.srt` з `.orig`/`.bel` пры apply; TMP 1.x шрыфты і `RussianFontLocTable` — `battletech_csv/fonts.py` |

@@ -62,7 +62,7 @@ def _extract_monolithic(loc: Loc, sec: dict, bundles: str, out: str, meta: dict)
     # трапляюць: іх крыніца — сама табліца праз last_resort (sync пазначыць іх
     # «крыніца: <мова>», і яны пойдуць на вычытку асобным спісам)
     eng = english.all_texts(base)
-    rows, no_source = monolithic.source_rows(table, eng)
+    rows, no_source = monolithic.source_rows(table, eng, extra=monolithic.extra_keys(sec))
     need_last_resort(loc, hint, len(no_source))
     _write_json(os.path.join(out, f"{hint}.json"), monolithic.split(table, rules, rest))
     _write_json(os.path.join(out, f"{loc.source_lang}.json"), monolithic.split(rows, rules, rest))

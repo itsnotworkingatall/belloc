@@ -28,8 +28,8 @@
 
 | гульня | пераклад |
 |---|---|
-| Silver Pines | **[1.3](https://github.com/stopthatnoise/belloc/releases/tag/silver-pines-v1.3)** |
-| Pony Island | **[1.0](https://github.com/stopthatnoise/belloc/releases/tag/pony-island-v1.0)** |
+| Silver Pines | **[1.4](https://github.com/stopthatnoise/belloc/releases/tag/silver-pines-v1.4)** |
+| Pony Island | **[1.1](https://github.com/stopthatnoise/belloc/releases/tag/pony-island-v1.1)** — лаўнчар з 0.9.4 |
 | 007 First Light | **[1.4](https://github.com/stopthatnoise/belloc/releases/tag/007-first-light-v1.4)** |
 | Indiana Jones and the Great Circle | **[0.9.2](https://github.com/stopthatnoise/belloc/releases/tag/indiana-jones-great-circle-v0.9.2)** — праверка ў гульні працягваецца |
 | Probably Stolen | **[0.9.1](https://github.com/stopthatnoise/belloc/releases/tag/probably-stolen-v0.9.1)** — праверка ў гульні працягваецца |
@@ -44,8 +44,9 @@
 | FBC: Firebreak | **[0.9](https://github.com/stopthatnoise/belloc/releases/tag/fbc-firebreak-v0.9)** — тэставая версія. Лаўнчар з 0.8.0 або асобны ўсталёўшчык |
 | Drunken Goddess Reflux | **[0.9.1](https://github.com/stopthatnoise/belloc/releases/tag/drunken-goddess-reflux-v0.9.1)** — тэставая версія, толькі Windows. Лаўнчар з 0.8.0 або асобны ўсталёўшчык |
 | Zero Parades | **[0.9.0](https://github.com/stopthatnoise/belloc/releases/tag/zero-parades-v0.9.0)** — Нейрапераклад: мадэль DeepSeek 4.1-Flash пад кіраўніцтвам Арцёма Кузняцова (чалавекам цалкам не вычытаны). У гульні правераны выбарачна |
-| Esoteric Ebb | **[0.9.1](https://github.com/stopthatnoise/belloc/releases/tag/esoteric-ebb-v0.9.1)** — толькі для галінкі [`localization` у Steam](games/esoteric-ebb/README.md#як-падрыхтаваць-гульню). Лаўнчар 0.8.2 або навейшы ці асобны ўсталёўшчык |
+| Esoteric Ebb | **[0.9.3](https://github.com/stopthatnoise/belloc/releases/tag/esoteric-ebb-v0.9.3)** — толькі для галінкі [`localization` у Steam](games/esoteric-ebb/README.md#як-падрыхтаваць-гульню). Лаўнчар 0.8.2 або навейшы ці асобны ўсталёўшчык |
 | 7 Days to Die | **[0.9.0](https://github.com/stopthatnoise/belloc/releases/tag/7-days-to-die-v0.9.0)** — аўтар перакладу Дзед Агей, нейрапераклад, чалавекам цалкам не вычытаны. Лаўнчар 0.9.0 або асобны ўсталёўшчык |
+| The Witcher Adventure Game | **[0.9.0](https://github.com/stopthatnoise/belloc/releases/tag/the-witcher-adventure-game-v0.9.0)** — аўтар перакладу Дзед Агей. Толькі Windows, зборка Steam 1202166. Лаўнчар з 0.9.5 або [асобны ўсталёўшчык](games/the-witcher-adventure-game/README.md#спампаваць) |
 | It Takes Two | **0.1.0** — [пераклад супольнасці](https://gitlab.com/xivez.nj/it-takes-two-belarusian) ад Rrrrrrrr, нейрапераклад, чалавекам цалкам не вычытаны. Лаўнчар 0.9.0 спампоўвае мод з GitLab аўтара |
 
 Усе выпускі — у [Releases](https://github.com/stopthatnoise/belloc/releases). Windows можа
@@ -60,7 +61,7 @@ Linux (і NixOS) — лаўнчар з зыходнікаў: [docs/linux.md](doc
 пераклады. Тут можна выправіць памылку ў перакладзе, дадаць новую гульню ці
 навучыць інструменты новаму рухавіку.
 
-**Мадэль для перакладу — толькі топавая** (зараз — Claude Opus 5.5). Слабейшыя
+**Мадэль для перакладу — толькі топавая** (гл. [AGENTS.md](AGENTS.md)). Слабейшыя
 мадэлі часцей калькуюць рускія звароты, блытаюць род і ты/вы, губляюць тэгі і
 плэйсхолдары — лінтэр ловіць не ўсё, і вычытка такога перакладу даражэйшая за
 розніцу ў кошце мадэлі.
@@ -98,8 +99,9 @@ local/           (не ў git) тэксты і файлы вашай копіі 
 прадметаў», «лісты і нататкі». Кожную пачку бярэ свой агент. Агенты працуюць
 адначасова і адзін аднаму не замінаюць: кожны піша толькі ў свой файл.
 
-Над імі — **каардынатар**: галоўная сесія Claude Code, з якой гаворыце вы. Ён
-раздае пачкі, збірае гатовае і вядзе гласарый.
+**Каардынатар** — агент, з якім вы размаўляеце ў асноўнай сесіі. Ён раздае
+пачкі, збірае гатовае і вядзе гласарый. У адной сесіі можна праходзіць пачкі
+па чарзе.
 
 Пачкі ідуць **хвалямі**. Спачатку — назвы і дыялогі, потым — тэксты, дзе гэтыя
 назвы ўжываюцца: так прадмет у апісанні завецца так сама, як у інвентары.
@@ -230,7 +232,7 @@ flowchart TD
 ### Перакласці гульню або дапамагчы з перакладам
 
 Трэба: Windows, [Python 3.12](https://www.python.org/downloads/), [git](https://git-scm.com/),
-купленая гульня ў Steam і [Claude Code](https://claude.com/claude-code) з топавай мадэллю.
+купленая гульня ў Steam і агент з топавай мадэллю, напрыклад Codex або [Claude Code](https://claude.com/claude-code).
 
 ```bash
 git clone https://github.com/stopthatnoise/belloc
@@ -245,11 +247,18 @@ python -m venv .venv
 Гульню `extract` шукае ў Steam сам; калі не знайшоў — пакладзіце шлях у
 `local/<гульня>/local.json`: `{"game_dir": "D:/…"}`.
 
-Далей адкрыйце ў гэтай папцы Claude Code — ён сам прачытае правілы з
-[AGENTS.md](AGENTS.md). Скажыце, што рабіць: «перакладзі пачку `<пачка>` гульні
-`<гульня>` па docs/agent-brief.md» або «давай перакладзём новую гульню па
-docs/new-game.md». Для [рэдактуры гатовага перакладу](docs/editing.md)
-ёсць асобнае заданне ў [docs/editor-brief.md](docs/editor-brief.md).
+Адкрыйце корань рэпазіторыя ў Codex або Claude Code. Абодва карыстаюцца
+[агульнымі правіламі](AGENTS.md). Калі ваш агент не чытае `AGENTS.md`
+аўтаматычна, папрасіце яго прачытаць гэты файл перад працай.
+
+Для [рэдактуры гатовага перакладу](docs/editing.md) ёсць асобнае
+[заданне рэдактару](docs/editor-brief.md).
+
+Можна пачаць з аднаго з гэтых заданняў.
+
+- «Падрыхтуй пачкі першай хвалі для `<гульня>` паводле docs/new-game.md».
+- «Перакладзі падрыхтаваную пачку `<пачка>` гульні `<гульня>` паводле docs/agent-brief.md».
+- «Правер першыя пачкі гульні `<гульня>` паводле docs/editor-brief.md і падрыхтуй прапановы».
 
 Калі каардынатар перанясе пераклад у агульныя табліцы, запусціце
 [праверкі](docs/new-game.md#5-праверкі). Пасля [рэдактуры](docs/new-game.md#6-рэдактура-гатовых-табліц)
@@ -300,6 +309,7 @@ docs/new-game.md». Для [рэдактуры гатовага пераклад
 | [ooz](https://github.com/powzix/ooz) праз [pyooz](https://github.com/zao/pyooz) (GPL-3.0) | Powzix; zao | распакоўка Oodle ў паках Unreal; кола для exe і лаўнчара збіраем самі з замацаваных камітаў (`.github/workflows/pyooz.yml`), поўныя зыходнікі — у рэлізе `pyooz-0.0.8.1` |
 | [UnityPy](https://github.com/K0lb3/UnityPy) (MIT) | K0lb3 | чытанне і запіс файлаў Unity |
 | [fontTools](https://github.com/fonttools/fonttools) (MIT) | праект fontTools | беларускія літары ў шрыфтах |
+| [truststore](https://github.com/sethmlarson/truststore) (MIT) | Seth Michael Larson, David Glick | праверка сертыфікатаў праз Windows |
 
 ## Ліцэнзія
 

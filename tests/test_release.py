@@ -12,6 +12,7 @@ import sys
 import tempfile
 import unittest
 from contextlib import redirect_stdout
+from unittest.mock import patch
 
 HERE = os.path.dirname(__file__)
 sys.path.insert(0, os.path.join(HERE, "..", "core"))
@@ -80,6 +81,29 @@ class ReleaseTest(unittest.TestCase):
         self.assertNotIn("замест мовы", text)
         self.assertNotIn("None", text)
         self.assertIn("ВЫДАЛЕННЕ", text)
+
+    def test_installer_engine_message(self):
+        p = release.release_payload(self.loc, paradox)
+        path = os.path.join(self.tmp, "payload.json")
+        with open(path, "w", encoding="utf-8", newline="\n") as f:
+            json.dump(payload.dump(p), f, ensure_ascii=False)
+        argv = ["--game", self.gamedir, "--install"]
+        with (
+            patch.object(installer, "remind"),
+            patch.object(installer, "game_running", return_value=False),
+            patch.object(paradox, "apply", side_effect=SystemExit("Патрэбны арыгінал")),
+            patch.object(installer.state, "write") as write,
+            patch("builtins.input", side_effect=["так", ""]) as answer,
+            redirect_stdout(io.StringIO()) as out,
+        ):
+            self.assertEqual(installer.main(argv, path), 1)
+            self.assertIn("Патрэбны арыгінал", out.getvalue())
+            self.assertNotIn("Гатова", out.getvalue())
+            self.assertIn("Enter", answer.call_args.args[0])
+            with self.assertRaisesRegex(SystemExit, "Патрэбны арыгінал"):
+                installer.main(argv + ["--yes"], path)
+            self.assertEqual(answer.call_count, 2)
+            write.assert_not_called()
 
     def test_installer(self):
         p = release.release_payload(self.loc, paradox)

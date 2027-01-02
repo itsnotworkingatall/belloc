@@ -104,7 +104,7 @@ def main(argv=None, payload_path: str | None = None, catalog_src: str = catalog.
 
     action = "install" if args.install else "uninstall" if args.uninstall else None
     if not action:
-        now = "пераклад усталяваны" if engine.installed(game, payload) else "пераклад не ўсталяваны"
+        now = "пераклад усталяваны" if engine.installed(game, payload) else "пераклад belloc не ўсталяваны"
         print(f"Стан: {now}\n")
         print("  1 — усталяваць / абнавіць пераклад")
         print("  2 — выдаліць пераклад (вярнуць арыгінал)")
@@ -126,6 +126,13 @@ def main(argv=None, payload_path: str | None = None, catalog_src: str = catalog.
             engine.restore(game, payload, print)
             state.remove(game)
             print("\nГатова: гульня зноў з арыгінальнымі файламі.")
+    except SystemExit as exc:
+        # У інтарактыўным рэжыме пакідаем час прачытаць падказку рухавіка.
+        if auto or not isinstance(exc.code, str):
+            raise
+        print(f"\n{exc.code}")
+        pause(auto)
+        return 1
     except PermissionError as e:
         print(f"\nНе атрымалася запісаць файл ({e.filename}). Зачыніце гульню; калі гульня ў "
               "Program Files — запусціце ўсталёўшчык ад імя адміністратара.")

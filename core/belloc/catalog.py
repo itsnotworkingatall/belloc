@@ -65,6 +65,7 @@ import re
 import shutil
 import socket
 import ssl
+import sys
 import tempfile
 import time
 import urllib.error
@@ -234,6 +235,14 @@ def _redirects(check):
             if not check(newurl):
                 raise urllib.error.URLError(f"перанакіраванне не туды: {newurl}")
             return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+    if sys.platform == "win32":
+        # OpenSSL можа выбраць пратэрмінаваны прамежкавы сертыфікат з кэша CA.
+        # Няхай ланцужок правярае Windows. Глабальны кантэкст Python не змяняем.
+        import truststore
+        context = truststore.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+        context.set_alpn_protocols(["http/1.1"])
+        return urllib.request.build_opener(HttpsOnly, urllib.request.HTTPSHandler(context=context))
     return urllib.request.build_opener(HttpsOnly)
 
 
@@ -364,9 +373,16 @@ def _mb(n: int) -> str:
     return f"{n / (1 << 20):.1f}".replace(".", ",")
 
 
+def _cert_error(e: BaseException) -> ssl.SSLCertVerificationError | None:
+    reason = e.reason if isinstance(e, urllib.error.URLError) else e
+    return reason if isinstance(reason, ssl.SSLCertVerificationError) else None
+
+
 def _transient(e: BaseException) -> bool:
     """Ці варта паўтарыць спробу: абрыў, тайм-аўт, збой сервера — так; 404, чужое перанакіраванне
     і памылкі дыска (няма месца, файл заняты) — не: паўтор іх не выправіць."""
+    if _cert_error(e) is not None:
+        return False
     if isinstance(e, urllib.error.HTTPError):
         return e.code >= 500 or e.code == 429
     if isinstance(e, urllib.error.URLError):
@@ -484,6 +500,11 @@ def download(entry: dict, cache: str, timeout: float = 60, progress=None) -> str
         try:
             got = _fetch(pkg["url"], part, limit, timeout, progress, mod=mod)
         except (ValueError, OSError, http.client.HTTPException) as e:
+            cert = _cert_error(e)
+            if cert is not None:
+                detail = getattr(cert, "verify_message", None) or str(cert)
+                raise SystemExit(f"Пакет не спампаваны. Сертыфікат сервера не прайшоў праверку TLS "
+                                 f"({detail}). Праверце дату і час на камп’ютары.") from e
             if _transient(e):                       # у т. л. ConnectionError з _fetch: спробы скончыліся
                 raise SystemExit(f"Пакет не спампаваны: {e}. Праверце сувязь (або VPN) і паспрабуйце "
                                  "яшчэ раз — спампоўка працягнецца з таго ж месца.")

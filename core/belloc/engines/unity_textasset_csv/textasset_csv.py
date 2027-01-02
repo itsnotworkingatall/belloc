@@ -151,7 +151,14 @@ def scan_scenes(s: dict, src: str, rows, data_dir: str) -> dict[str, list[str]]:
         return t in exact or (en is not None and not (en.islower() and en != t))
 
     c = s.get("scenes", {})
-    return scene_text.scan(data_dir, known, c.get("ignore", []), c.get("ignore_re", []))
+    extra = set(c.get("include_hashes", []))
+    found = scene_text.scan(data_dir, known, c.get("ignore", []), c.get("ignore_re", []),
+                            include=lambda t: key_hash(t) in extra)
+    # Для дакладнага пошуку ключ з іншым рэгістрам — асобны запіс.
+    for text in c.get("extra_keys", []):
+        if text not in exact:
+            found.setdefault(text, ["дадатковы ключ лакалізацыі"])
+    return found
 
 
 def key_hash(key: str) -> str:
@@ -267,7 +274,8 @@ def patch_file(s: dict, src: str, rel: str, base: str, dest: str, tr: dict,
                 raise SystemExit(f"пасля запісу не супадае: {bad[:3]}")
             log.append(f"тэкст: {n} радкоў")
             if (scene or scene is None and scene_tr) and "scenes" in s:
-                found = scene if scene is not None else                     scan_scenes(s, src, layout(s, src, d.m_Script), os.path.dirname(base))
+                found = scene if scene is not None else scan_scenes(
+                    s, src, layout(s, src, d.m_Script), os.path.dirname(base))
                 pairs = sorted((en, scene_bel(en)) for en in found if scene_bel(en))
                 hdr = [unescape(v) for v in SPLIT.split(records(new)[s.get("header_row", 1)][0])]
                 cols = {"en": hdr.index(s["langs"][src]), "target": hdr.index(s["langs"][s["target"]])}

@@ -277,6 +277,8 @@ def check_exe(exe: str, modules: list[str]):
 
 
 LOCK = os.path.join(ROOT, "requirements-release.txt")
+# У метаданых truststore ёсць ліцэнзія MIT. Яна патрэбная і ў лаўнчары, і ва ўсталёўшчыках.
+TLS_METADATA = ["--copy-metadata", "truststore"] if sys.platform == "win32" else []
 
 
 def check_lock():
@@ -305,6 +307,9 @@ def build(loc: Loc) -> str:
     if "ooz" in getattr(engine, "PYINSTALLER", []):
         oodle.check()                    # у exe — толькі наша зборка pyooz (GPL: зыходнікі побач)
     tools = retoc.bundle_args() if loc.engine == "unreal-iostore" else []
+    if loc.engine == "unity-twag":
+        from . import twag_tools
+        tools = twag_tools.bundle_args()
     work = os.path.join(loc.build, "package")
     shutil.rmtree(work, ignore_errors=True)
     os.makedirs(work)
@@ -329,7 +334,7 @@ def build(loc: Loc) -> str:
            # --collect-submodules з --paths модулі не знаходзіць (exe быў без рухавіка), таму яўна
            *[x for m in engine_modules(engine) for x in ("--hidden-import", m)],
            *[x for d in data for x in ("--add-data", d)],
-           *tools, *getattr(engine, "PYINSTALLER", []), INSTALLER]
+           *TLS_METADATA, *tools, *getattr(engine, "PYINSTALLER", []), INSTALLER]
     print("PyInstaller…")
     subprocess.run(cmd, check=True, cwd=work, stdout=subprocess.DEVNULL)
     exe = os.path.join(work, "dist", name + ".exe")

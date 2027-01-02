@@ -1,0 +1,27 @@
+{
+ "name": "The Witcher Adventure Game",
+ "engine": "unity-twag",
+ "steam_appid": 303800,
+ "source_lang": "en",
+ "fallback_lang": "pl",
+ "hint_lang": null,
+ "credits": "Нейрапераклад, цалкам чалавекам не вычытаны. Аўтар перакладу — Дзед Агей (https://t.me/Dzed_Ahey).",
+ "twag": {},
+ "lint_args": [
+  "--tag-re",
+  "<[^<>\\n]+>|\\[[^\\]\\n]+\\]|\\\\n|&\\w+;"
+ ],
+ "release": {
+  "title": "The Witcher Adventure Game — беларускі пераклад",
+  "version": "0.9.0",
+  "exe": "TheWitcherAdventureGame.exe",
+  "file": "the-witcher-adventure-game-bel",
+  "replaces": "Polski",
+  "language_name": "Беларуская",
+  "menu": "Options → Language",
+  "readme": "release/readme.txt",
+  "contents": "Інтэрфейс, карткі, правілы, тытры, назвы на мапе і субтытры. Толькі для Windows, зборка Steam 1202166.",
+  "how": "Усталёўшчык правярае і змяняе тры файлы Unity і Assembly-CSharp.dll. Побач з імі захоўваюцца копіі арыгіналаў з пашырэннем .orig.",
+  "changes": "Першы тэставы выпуск для belloc на аснове беларусізатара 1.0."
+ }
+}

@@ -75,7 +75,8 @@ def build() -> str:
     from games import VERSION
     release.check_lock()                 # тыя ж залежнасці, што ў requirements-release.txt
     oodle.check()                        # лаўнчар нясе ўсе рухавікі, у тым ліку ooz.pyd
-    tools = retoc.bundle_args()
+    from belloc import twag_tools
+    tools = retoc.bundle_args() + twag_tools.bundle_args()
     work = os.path.join(ROOT, "local", "launcher")
     for d in ("dist", "stub"):
         shutil.rmtree(os.path.join(work, d), ignore_errors=True)
@@ -91,7 +92,7 @@ def build() -> str:
            "--icon", os.path.join(HERE, "icon.ico"),            # exe ў Правадніку і на панэлі задач
            "--add-data", os.path.join(HERE, "icon.ico") + os.pathsep + ".",   # акно (app.ICON)
            "--exclude-module", "tkinter",
-           *history, *tools, *engine_args(), os.path.join(HERE, "app.py")]
+           *release.TLS_METADATA, *history, *tools, *engine_args(), os.path.join(HERE, "app.py")]
     print("PyInstaller: лаўнчар…")
     subprocess.run(cmd, check=True, cwd=work, stdout=subprocess.DEVNULL)
     print("PyInstaller: запускальнік…")

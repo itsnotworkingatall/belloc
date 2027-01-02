@@ -5,7 +5,7 @@ name: Nix
 
 on:
   pull_request:
-    paths: &nix_paths
+    paths:
       - "core/**"
       - "launcher/**"
       - "pyproject.toml"
@@ -13,9 +13,6 @@ on:
       - "flake.lock"
       - "nix/**"
       - ".github/workflows/nix.yml"
-  push:
-    branches: [main]
-    paths: *nix_paths
 
 permissions:
   contents: read

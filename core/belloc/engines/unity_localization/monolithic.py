@@ -22,7 +22,8 @@
 Правілы — рэгуляркі tables.regex (без паўтору ў паўторы): ключ правяраецца па
 чарзе, перамагае першае; падыходзіць — search, а не fullmatch.
 
-Запіс: значэнне па ключы замяняецца толькі там, дзе ключ ёсць у табліцы гульні.
+Па змаўчанні запісваем толькі наяўныя ключы. Выключэнне — `extra_keys`:
+калі ключ ёсць у англійскіх даных гульні, яго можна дадаць у табліцу мовы.
 Ключоў, якіх у гэтай версіі гульні няма, і радкоў, дзе `[]` не ўдалося
 падставіць, лічыць асобна: яны не губляюцца моўчкі, як у рэжыме StringTable.
 """
@@ -31,15 +32,38 @@ from __future__ import annotations
 from ... import tables
 
 
+def extra_keys(settings: dict) -> list[str]:
+    """Аднолькавая праверка спіса ў game.json і ў пакеце перакладу."""
+    keys = settings.get("extra_keys", [])
+    if not isinstance(keys, list) or not all(isinstance(k, str) and k.strip() for k in keys):
+        raise SystemExit("unity: extra_keys мусіць быць спісам непустых ключоў")
+    if keys and not settings.get("monolithic_table"):
+        raise SystemExit("unity: extra_keys патрабуе monolithic_table")
+    return list(dict.fromkeys(keys))
+
+
+def _additional(keys, have, eng: dict[str, str]):
+    """Толькі пацверджаныя ў гэтай зборцы ключы, якіх бракуе ў табліцы."""
+    for key in keys:
+        if key not in have and eng.get(key):
+            yield key
+
+
+def _columns(tree: dict) -> tuple[list, list]:
+    data = tree.get("m_data") or {}
+    keys, values = data.get("m_keys"), data.get("m_values")
+    if not isinstance(keys, list) or not isinstance(values, list) or len(keys) != len(values):
+        raise SystemExit(f"«{tree['m_Name']}»: пашкоджана пара m_keys і m_values")
+    return keys, values
+
+
 def table_of(bundle: str, name: str) -> dict[str, str]:
     """{ключ: тэкст} маналітнай табліцы `name` з бандла; парадак — як у гульні."""
     from ..unity.bundles import monobehaviours
     for _, t in monobehaviours(bundle):
         if t.get("m_Name") == name:
-            if "m_data" not in t:
-                raise SystemExit(f"«{name}»: няма поля m_data — гэта не маналітная табліца")
-            data = t["m_data"]
-            return dict(zip(data.get("m_keys", []), data.get("m_values", [])))
+            keys, values = _columns(t)
+            return dict(zip(keys, values))
     raise SystemExit(f"у бандле няма аб'екта «{name}»")
 
 
@@ -55,14 +79,15 @@ def split(rows: dict[str, str], rules: dict[str, str], rest: str) -> dict[str, d
     return {name: vals for name, vals in out.items() if vals}
 
 
-def source_rows(table: dict[str, str], eng: dict[str, str]) -> tuple[dict[str, str], list[str]]:
+def source_rows(table: dict[str, str], eng: dict[str, str], *, extra=()) -> tuple[dict[str, str], list[str]]:
     """(арыгінал па ключах табліцы ў яе парадку, ключы без арыгінала).
 
-    Лішнія ключы `eng` (палі, якіх у табліцы няма) адсякаюцца: склад і парадак
-    радкоў задае табліца гульні. Радкі без арыгінала ў вынік не трапляюць — іх
+    Пасля ключоў табліцы ідуць дадатковыя з `extra_keys`, без выдуманай
+    падказкі на мове табліцы. Радкі без арыгінала ў вынік не трапляюць — іх
     крыніца сама табліца (last_resort), а не падробны «арыгінал».
     """
     rows = {key: eng[key] for key in table if key in eng}
+    rows.update((k, eng[k]) for k in _additional(extra, table, eng))
     return rows, [key for key in table if key not in eng]
 
 
@@ -76,7 +101,7 @@ def original(src: dict[str, str], key: str, current: str) -> str:
 
 
 def write(base: str, dst: str, name: str, want: dict[str, str], orig=None,
-          pat=None) -> tuple[int, int, int]:
+          pat=None, *, extra=()) -> tuple[int, int, int]:
     """Запісаць пераклад у табліцу `name` → (запісана, няма ў гульні, без пары для `[]`).
 
     orig(env) -> {ключ: тэкст арыгінала} — калі ёсць, `[]` у перакладзе замяняюцца
@@ -86,7 +111,7 @@ def write(base: str, dst: str, name: str, want: dict[str, str], orig=None,
     import UnityPy
     from ..unity.bundles import save
     env = UnityPy.load(base)
-    src = orig(env) if orig is not None and pat is not None else {}
+    src = orig(env) if orig is not None and (pat is not None or extra) else {}
     for o in env.objects:
         if o.type.name != "MonoBehaviour":
             continue
@@ -96,9 +121,13 @@ def write(base: str, dst: str, name: str, want: dict[str, str], orig=None,
             continue
         if t.get("m_Name") != name:
             continue
-        data = t.get("m_data", {})
-        keys, values = data.get("m_keys", []), data.get("m_values", [])
+        keys, values = _columns(t)
         have = set(keys)
+        for key in _additional(extra, have, src):
+            if want.get(key):
+                keys.append(key)
+                values.append(want[key])
+                have.add(key)
         done = left = 0
         for i, key in enumerate(keys):
             text = want.get(key)

@@ -8,9 +8,7 @@ name: Дыстрыбутывы
 on:
   pull_request:
     paths: ["core/**", "launcher/**", "installer/**", "tests/**", "pyproject.toml",
-            "docs/linux.md", ".github/workflows/distros.yml"]
-  push:
-    branches: [main]
+            ".github/workflows/distros.yml"]
   schedule:
     - cron: "17 4 * * 1"     # раз на тыдзень: Arch і Fedora мяняюць Python без нашых камітаў
   workflow_dispatch:

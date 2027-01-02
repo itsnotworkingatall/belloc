@@ -11,9 +11,9 @@ VendingMachine_CoinReturn,15e31597794efac4,ВЯРТАННЕ МАНЕТ,
 FuseBox_FuseSlot_40A,ad21fd267473fa86,Тут ёсць гняздо для засцерагальніка на 40 А.,
 FuseBox_FuseSlot_20A,38caa660f8cec592,Тут ёсць гняздо для засцерагальніка на 20 А.,
 Phone_ReturnCoins_Empty,45236a796de7884d,Пуста.,
-Phone_ReturnCoins_OneCoin,e36abb8735e1d82e,Унутры заставалася адна манета.,
-Phone_ReturnCoins_MultipleCoins,133751c5bac591cb,Унутры заставалася некалькі манет.,
-VHS_Shelf_RearViewLies,04f2bd4960132468,"Люстэрка хлусіць
+Phone_ReturnCoins_OneCoin,e36abb8735e1d82e,Засталася адна манета.,
+Phone_ReturnCoins_MultipleCoins,133751c5bac591cb,Засталося некалькі манет.,
+VHS_Shelf_RearViewLies,04f2bd4960132468,"Хлусня ў люстэрку
 Забойстваў: 0","назвы фільмаў на VHS — вольна, пад тэму дарогі/машын"
 VHS_Shelf_FInaleLastExit,921e3b1e2d41522d,"Фінал: апошні з'езд
 Забойстваў: 2",
@@ -21,9 +21,9 @@ VHS_Shelf_DriverKills,1fb7a55fd647aec4,"Кіроўца забівае
 Забойстваў: 6",
 VHS_Shelf_RedLightDeadNight,1b51f5f04a863083,"Чырвонае святло, мёртвая ноч
 Забойстваў: 0",
-VHS_Shelf_HitchhikersRide,33b92619c6fd211b,"Паездка аўтаспынам
+VHS_Shelf_HitchhikersRide,33b92619c6fd211b,"Паездка аўтаспыншчыцы
 Забойстваў: 8",
-VHS_Shelf_MidnightCollision,63a95784ea6ef7af,"Апоўначнае сутыкненне
+VHS_Shelf_MidnightCollision,63a95784ea6ef7af,"Сутыкненне апоўначы
 Забойстваў: 22",
 VHS_Shelf_TheFirstPain,76d5e34f4d80b3a8,"Першы боль
 Забойстваў: 4",
@@ -36,7 +36,7 @@ VHS_Shelf_NoBrakesNoMercy,7aff094e144cc2c8,"Без тармазоў, без лі
 Apartment_Supervisor_Wall_ItCameForTheRest,3e7fcd630db32f2b,Яно прыйшло па астатніх,
 WashingMachine_Tokens,f8fee9d086d3e083,4 жэтоны за пранне,
 Garland_InLovingMemory,8f70e5d39dc6ad44,Светлай памяці,
-Garland_FatherJacobFoster,699f78cdf9b00a49,Айцец Джэйкаб Фостэр,
+Garland_FatherJacobFoster,699f78cdf9b00a49,айца Джэйкаба Фостэра,
 CogsPuzzle_InsertCrank,405b1e70d946ec67,"Устаўце корбу, каб падаць ток",
 CogsPuzzle_SluiceGate,b5a5c6a2703c6bb9,Шлюз,
 NewspaperStand_PleasePayHere,103134481c5b948f,Плаціце тут,
@@ -59,8 +59,8 @@ Phone_Call,d6e645b7d2b2da64,Выклік,
 Phone_InsertCoin,d2451241dec7d6f0,Кіньце манету,
 Phone_DialNumber,6bbc19b981ffc660,Набярыце нумар,
 VendingMachine_Instructions,ba334ae69bc18aea,"Інструкцыя
-Кіньце манеты ўнізе
+Кіньце манеты ў шчыліну ўнізе
 Увядзіце літару і лічбу
 Націсніце «Купіць» і забярыце тавар!",
 VendingMachine_Buy,64e3cb0e4960ba69,Купіць,
-VendingMachine_Cancel,19766ed6ccb2f4a3,Адмена,
+VendingMachine_Cancel,19766ed6ccb2f4a3,Скасаваць,

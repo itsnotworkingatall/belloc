@@ -1,4 +1,4 @@
-"""Змесціва games/: тое, што CI правярае ў кожным PR без файлаў і тэкстаў гульняў.
+"""Змесціва games/: праверкі без файлаў і тэкстаў гульняў.
 
 game.json чытаецца, payload збіраецца (з ім — праверкі шляхоў і рэгулярак), CSV —
 толькі наш слой (key, src_hash, bel, note; без ctx: з гульні), гласарый без памылак,
@@ -44,11 +44,20 @@ class GamesTest(unittest.TestCase):
         os.environ.pop("BELLOC_LOCAL", None)
         cls.tmp.cleanup()
 
+    def games_for(self, group):
+        selected = os.environ.get("BELLOC_TEST_GAMES")
+        if not selected:
+            return GAMES
+        games = json.loads(selected)[group]
+        self.assertTrue(games)
+        self.assertFalse(set(games) - set(GAMES))
+        return games
+
     def test_games_found(self):
         self.assertGreaterEqual(len(GAMES), 1)
 
     def test_config_and_payload(self):
-        for gid in GAMES:
+        for gid in self.games_for("csv"):
             with self.subTest(gid):
                 loc = config.load(os.path.join(ROOT, "games", gid))
                 self.assertEqual(loc.id, gid)
@@ -63,7 +72,7 @@ class GamesTest(unittest.TestCase):
                     self.assertTrue(rel.get("language_name") or rel.get("replaces"))
 
     def test_translation_csv(self):
-        for gid in GAMES:
+        for gid in self.games_for("csv"):
             with self.subTest(gid):
                 base = os.path.join(ROOT, "games", gid, "translation")
                 paths = glob.glob(os.path.join(base, "**", "*.csv"), recursive=True)
@@ -82,7 +91,7 @@ class GamesTest(unittest.TestCase):
                                          f"{rel} {key}: ctx: з гульні ў note")
 
     def test_glossary(self):
-        for gid in GAMES:
+        for gid in self.games_for("glossary"):
             with self.subTest(gid):
                 loc = config.load(os.path.join(ROOT, "games", gid))
                 data = glossary.load_layers(loc.glossaries)
@@ -93,7 +102,7 @@ class GamesTest(unittest.TestCase):
                     self.assertFalse(overrides - keys, f"Невядомыя ключы меню: {overrides - keys}")
 
     def test_no_local_paths(self):
-        for gid in GAMES:
+        for gid in self.games_for("paths"):
             with self.subTest(gid):
                 for p in glob.glob(os.path.join(ROOT, "games", gid, "**", "*"), recursive=True):
                     if os.path.isdir(p) or p.endswith((".ttf", ".otf", ".png", ".ico", ".csv")):

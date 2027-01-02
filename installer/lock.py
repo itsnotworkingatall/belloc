@@ -22,7 +22,7 @@ from packaging.requirements import Requirement
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(os.path.dirname(HERE), "requirements-release.txt")
 # pyproject.toml: залежнасць ядра + extras unity, glacier, unreal, telltale, launcher, release
-ROOTS = ["pycryptodome", "UnityPy", "numpy", "Pillow", "fonttools", "lz4", "texture2ddecoder",
+ROOTS = ["pycryptodome", "truststore", "UnityPy", "numpy", "Pillow", "fonttools", "lz4", "texture2ddecoder",
          "etcpak", "opencv-python-headless", "PySide6-Essentials", "pyinstaller"]
 SKIP = {"pyooz"}
 

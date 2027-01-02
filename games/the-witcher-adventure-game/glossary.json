@@ -1,0 +1,982 @@
+{
+ "names": {
+  "Ard Carraigh": {
+   "bel": "Ард Карэг"
+  },
+  "Brokilon": {
+   "bel": "Бракілон"
+  },
+  "Cintra": {
+   "bel": "Цынтра"
+  },
+  "Dol Blathanna": {
+   "bel": "Доль Блатана"
+  },
+  "Duén Canell": {
+   "bel": "Дуэн Канэль"
+  },
+  "Ellander": {
+   "bel": "Эландэр"
+  },
+  "Jaruga": {
+   "bel": "Яруга",
+   "alt": [
+    "Ярузе"
+   ]
+  },
+  "Kaer Morhen": {
+   "bel": "Каэр Морхен"
+  },
+  "Mahakam": {
+   "bel": "Махакам"
+  },
+  "Maribor": {
+   "bel": "Марыбар"
+  },
+  "Novigrad": {
+   "bel": "Навіград"
+  },
+  "Oxenfurt": {
+   "bel": "Оксенфурт"
+  },
+  "Rivia": {
+   "bel": "Рывія"
+  },
+  "Shaerrawedd": {
+   "bel": "Шаэравед"
+  },
+  "Tretogor": {
+   "bel": "Трэтагор"
+  },
+  "Vengerberg": {
+   "bel": "Венгерберг"
+  },
+  "Wyzima": {
+   "bel": "Вызіма"
+  },
+  "Lodge of Sorceresses": {
+   "bel": "Ложа Чараўніц"
+  },
+  "Ithlinne": {
+   "bel": "Ітліна"
+  },
+  "Geralt of Rivia": {
+   "bel": "Геральт з Рывіі"
+  },
+  "Dandelion": {
+   "bel": "Казялец",
+   "alt": [
+    "Казяльца",
+    "Казяльцу",
+    "Казяльцом",
+    "Казяльцы"
+   ]
+  },
+  "Triss Merigold": {
+   "bel": "Трыс Мерыгольд"
+  },
+  "Yarpen": {
+   "bel": "Ярпен"
+  },
+  "Shani": {
+   "bel": "Шані"
+  },
+  "Vesemir": {
+   "bel": "Весемір"
+  },
+  "Foltest": {
+   "bel": "Фольтэст"
+  },
+  "Vincent Meis": {
+   "bel": "Вінсэнт Мэйс"
+  },
+  "Carmen": {
+   "bel": "Кармэн"
+  },
+  "Toruviel": {
+   "bel": "Тарувіель"
+  },
+  "Lambert": {
+   "bel": "Ламберт"
+  },
+  "Siegfried of Denesle": {
+   "bel": "Зігфрыд з Дэнэсле"
+  },
+  "Alzur": {
+   "bel": "Альзур"
+  },
+  "Cahir": {
+   "bel": "Кагір"
+  },
+  "Milva": {
+   "bel": "Мільва"
+  },
+  "Dijkstra": {
+   "bel": "Дыйкстра"
+  },
+  "Codringher": {
+   "bel": "Кодрынгер"
+  },
+  "Regis": {
+   "bel": "Рэгіс"
+  },
+  "Vilgefortz": {
+   "bel": "Вільгефорц"
+  },
+  "Melitele": {
+   "bel": "Мелітэле"
+  },
+  "Philippa Eilhart": {
+   "bel": "Філіпа Эйльхарт"
+  },
+  "Ciri": {
+   "bel": "Цыры"
+  },
+  "Yennefer": {
+   "bel": "Енэфер"
+  },
+  "Iorveth": {
+   "bel": "Ёрвет"
+  },
+  "Keira Metz": {
+   "bel": "Кейра Мец"
+  },
+  "Sabrina Glevissig": {
+   "bel": "Сабрына Глевісіг"
+  },
+  "Fringilla Vigo": {
+   "bel": "Фрынгілья Віга"
+  },
+  "Margarita Laux- Antille": {
+   "bel": "Маргарыта Ло-Анціль"
+  },
+  "Nenneke": {
+   "bel": "Нэнэке"
+  },
+  "Rience": {
+   "bel": "Рыенс"
+  },
+  "Vivaldi": {
+   "bel": "Вівальдзі"
+  },
+  "Blasco Grant": {
+   "bel": "Бласка Грант"
+  },
+  "Vernon Roche": {
+   "bel": "Вернан Рашэ"
+  },
+  "Bernie Hofmeier": {
+   "bel": "Берні Гофмаер"
+  },
+  "Myhrman": {
+   "bel": "Мірман"
+  },
+  "Yannic Brass": {
+   "bel": "Янік Брас"
+  },
+  "Xavier Moran": {
+   "bel": "Ксаверый Моран"
+  },
+  "Regan Dahlerg": {
+   "bel": "Рэган Дальберг"
+  },
+  "Paulie Dahlberg": {
+   "bel": "Полі Дальберг"
+  },
+  "Giaccomo Vitti": {
+   "bel": "Джакама Віці"
+  },
+  "Marcel Schultz": {
+   "bel": "Марсэль Шульц"
+  },
+  "Kreve": {
+   "bel": "Крэве"
+  },
+  "Eithne": {
+   "bel": "Эйтнэ"
+  },
+  "Nilfgaard": {
+   "bel": "Нільфгаард"
+  },
+  "Pontar": {
+   "bel": "Понтар"
+  },
+  "Temeria": {
+   "bel": "Тэмерыя"
+  },
+  "Kaedwen": {
+   "bel": "Каэдвен"
+  },
+  "Redania": {
+   "bel": "Рэданія"
+  },
+  "Nazair": {
+   "bel": "Назаір"
+  },
+  "sorceress": {
+   "bel": "чараўніца"
+  },
+  "halfling": {
+   "bel": "нізушак"
+  },
+  "vodyanoi": {
+   "bel": "вадзянікі"
+  },
+  "Ys": {
+   "bel": "Іс"
+  },
+  "Brouver Hoog": {
+   "bel": "Брувер Гоог"
+  },
+  "Crow Pass": {
+   "bel": "Вароніны перавал",
+   "note": "У апісанні бою на картцы назва ўжо вядомая з загалоўка."
+  },
+  "Dyryk": {
+   "bel": "Дырык"
+  },
+  "Wolfwrangler": {
+   "bel": "Ваўкавод"
+  },
+  "Lilith": {
+   "bel": "Ліліт"
+  },
+  "Finth": {
+   "bel": "Фінт"
+  },
+  "Horst Yensen": {
+   "bel": "Горст Енсэн"
+  },
+  "Lambert Hus-Roy": {
+   "bel": "Ламберт Гус-Рой"
+  },
+  "Sheldon Skaggs": {
+   "bel": "Шэлдан Скагс"
+  },
+  "Teleri Drouhard": {
+   "bel": "Тэлеры Друар"
+  },
+  "armorer": {
+   "bel": "збройнік"
+  },
+  "Yaren Bolt": {
+   "bel": "Ярэн Болт"
+  },
+  "Zoltan": {
+   "bel": "Золтан"
+  },
+  "Madame Carole": {
+   "bel": "мадам Кароль"
+  },
+  "Brigida Papebrock": {
+   "bel": "Брыгіда Папеброк"
+  },
+  "dryad": {
+   "bel": "дрыяда"
+  },
+  "Ysgith": {
+   "bel": "Ісгіт"
+  },
+  "Fen": {
+   "bel": "Фэн"
+  },
+  "Einar": {
+   "bel": "Эйнар"
+  },
+  "Eager Thighs": {
+   "bel": "«Гарачыя Сцёгны»"
+  },
+  "Crispin the Pawnbroker": {
+   "bel": "Крыспін з ламбарда"
+  },
+  "Anezka": {
+   "bel": "Анэжка"
+  },
+  "Giverna": {
+   "bel": "Гіверна"
+  },
+  "Rivetta": {
+   "bel": "Рывета"
+  },
+  "Taliss": {
+   "bel": "Таліс"
+  },
+  "Countess De Luxiov": {
+   "bel": "графіня дэ Люксіёў"
+  },
+  "Miriam": {
+   "bel": "Мірыям"
+  },
+  "Leah": {
+   "bel": "Лея"
+  },
+  "Hannah": {
+   "bel": "Ганна"
+  },
+  "Valley of Flowers": {
+   "bel": "Даліна Кветак"
+  },
+  "Zerrikanian": {
+   "bel": "зэрыканскі"
+  },
+  "Savolla": {
+   "bel": "Савола"
+  },
+  "diviner": {
+   "bel": "вяшчуння"
+  },
+  "sorcerer": {
+   "bel": "чараўнік"
+  },
+  "Yarpen Zigrin": {
+   "bel": "Ярпен Зігрын"
+  }
+ },
+ "terms": {
+  "Witcher": {
+   "bel": "вядзьмар",
+   "alt": [
+    "ведзьмара",
+    "ведзьмару"
+   ]
+  },
+  "Witcher Sign": {
+   "bel": "Знак"
+  },
+  "Witcher Gear": {
+   "bel": "Рыштунак"
+  },
+  "Witcher Medallion": {
+   "bel": "Медальён ведзьмара"
+  },
+  "Witcher’s": {
+   "bel": "вядзьмарскі"
+  },
+  "elven": {
+   "bel": "эльфаўскі"
+  },
+  "Wild Hunt": {
+   "bel": "Дзікае Паляванне"
+  },
+  "Salamandra": {
+   "bel": "Саламандра"
+  },
+  "dwarf": {
+   "bel": "красналюд"
+  },
+  "dwarven": {
+   "bel": "красналюдскі"
+  },
+  "dimeritium": {
+   "bel": "дзвімерыт"
+  },
+  "White Frost": {
+   "bel": "Белая Стынь"
+  },
+  "Fisstech": {
+   "bel": "фістэх"
+  },
+  "Griffin": {
+   "bel": "Грыфон"
+  },
+  "Nidhogg": {
+   "bel": "Нідхёг"
+  },
+  "Striga": {
+   "bel": "Стрыга"
+  },
+  "Elemental": {
+   "bel": "Элементаль",
+   "note": "На картцы EBC_6 у адным полі паўтараецца ключ EBC_4. Для EBC_6 ужываем «Драўг»."
+  },
+  "Leshen": {
+   "bel": "Лясун"
+  },
+  "Draug": {
+   "bel": "Драўг"
+  },
+  "Dagon": {
+   "bel": "Дагон"
+  },
+  "Frightener": {
+   "bel": "Хімера"
+  },
+  "Kikimore": {
+   "bel": "Кікімара"
+  },
+  "Wraith": {
+   "bel": "Прывід"
+  },
+  "Barghest": {
+   "bel": "Баргест"
+  },
+  "Troll": {
+   "bel": "Троль"
+  },
+  "Siren": {
+   "bel": "Сірэна"
+  },
+  "Harpy": {
+   "bel": "Гарпія"
+  },
+  "Fleder": {
+   "bel": "Фледэр"
+  },
+  "Endraga": {
+   "bel": "Эндрыяга"
+  },
+  "Gravier": {
+   "bel": "Гравейр"
+  },
+  "Ghoul": {
+   "bel": "Гуль"
+  },
+  "Drowner": {
+   "bel": "Тапельнік"
+  },
+  "Nilfgaardian": {
+   "bel": "Нільфгаардзец",
+   "alt": [
+    "нільфгаардскі"
+   ]
+  },
+  "Bandit": {
+   "bel": "Бандыт"
+  },
+  "Echinops": {
+   "bel": "Эхінопс"
+  },
+  "Phantom": {
+   "bel": "Фантом"
+  },
+  "Wolf": {
+   "bel": "Воўк"
+  },
+  "Cockatrice": {
+   "bel": "Кураліск"
+  },
+  "Bear": {
+   "bel": "Мядзведзь"
+  },
+  "Nekker": {
+   "bel": "Накер"
+  },
+  "Quen": {
+   "bel": "Квен"
+  },
+  "Igni": {
+   "bel": "Ігні"
+  },
+  "Heliotrop": {
+   "bel": "Геліятроп"
+  },
+  "Yrden": {
+   "bel": "Ірдэн"
+  },
+  "Aard": {
+   "bel": "Аард"
+  },
+  "Axii": {
+   "bel": "Аксій"
+  },
+  "Potion": {
+   "bel": "эліксір"
+  },
+  "Blizzard Potion": {
+   "bel": "Завея"
+  },
+  "Brock Potion": {
+   "bel": "Барсук"
+  },
+  "Petri's Philtre": {
+   "bel": "Зелле Петры"
+  },
+  "Maribor Forest": {
+   "bel": "Лес Марыбара"
+  },
+  "De Vries' Extract": {
+   "bel": "Экстракт дэ Врые"
+  },
+  "White Raffard's Decoction": {
+   "bel": "Зелле Раффарда Белага"
+  },
+  "Zeugl's Vigor": {
+   "bel": "Энергія рыгера"
+  },
+  "Anathema": {
+   "bel": "Анафема"
+  },
+  "Mahakam Battle Hammer": {
+   "bel": "Махакамскі баявы молат"
+  },
+  "Mahakam Battle Axe": {
+   "bel": "Махакамская баявая сякера"
+  },
+  "Place of Power": {
+   "bel": "Месца Сілы"
+  },
+  "Dimeritium Amulet": {
+   "bel": "Амулет з дзвімерыту"
+  },
+  "Dimeritium Helmet": {
+   "bel": "Шлем з дзвімерыту"
+  },
+  "Alzur's Thunder": {
+   "bel": "Гром Альзура"
+  },
+  "Alzur's Shield": {
+   "bel": "Шчыт Альзура"
+  },
+  "Spell": {
+   "bel": "заклён"
+  },
+  "Magical Object": {
+   "bel": "магічны прадмет"
+  },
+  "Skill": {
+   "bel": "уменне"
+  },
+  "Friend": {
+   "bel": "сябар",
+   "alt": [
+    "сябра",
+    "сябру",
+    "сябры"
+   ]
+  },
+  "Armor": {
+   "bel": "даспехі"
+  },
+  "Weapon": {
+   "bel": "зброя"
+  },
+  "Item": {
+   "bel": "прадмет"
+  },
+  "hero": {
+   "bel": "герой"
+  },
+  "player": {
+   "bel": "гулец"
+  },
+  "active player": {
+   "bel": "актыўны гулец"
+  },
+  "turn": {
+   "bel": "ход"
+  },
+  "round": {
+   "bel": "раўнд"
+  },
+  "action": {
+   "bel": "дзеянне"
+  },
+  "action space": {
+   "bel": "ячэйка дзеяння"
+  },
+  "hero sheet": {
+   "bel": "аркуш героя"
+  },
+  "game board": {
+   "bel": "гульнявое поле"
+  },
+  "location": {
+   "bel": "месца"
+  },
+  "region": {
+   "bel": "рэгіён"
+  },
+  "adjacent": {
+   "bel": "суседні"
+  },
+  "route": {
+   "bel": "шлях"
+  },
+  "sea route": {
+   "bel": "марскі шлях"
+  },
+  "obstacle": {
+   "bel": "перашкода"
+  },
+  "obstacle zone": {
+   "bel": "зона перашкод"
+  },
+  "monster": {
+   "bel": "пачвара"
+  },
+  "enemy": {
+   "bel": "вораг"
+  },
+  "battle": {
+   "bel": "бой"
+  },
+  "combat": {
+   "bel": "бой"
+  },
+  "magic": {
+   "bel": "магія"
+  },
+  "diplomacy": {
+   "bel": "дыпламатыя"
+  },
+  "lead": {
+   "bel": "зачэпка"
+  },
+  "proof": {
+   "bel": "доказ"
+  },
+  "valuable information": {
+   "bel": "каштоўныя звесткі"
+  },
+  "victory point": {
+   "bel": "пераможнае ачко"
+  },
+  "VP": {
+   "bel": "ПА"
+  },
+  "quest": {
+   "bel": "заданне"
+  },
+  "main quest": {
+   "bel": "галоўнае заданне"
+  },
+  "side quest": {
+   "bel": "пабочнае заданне"
+  },
+  "support quest": {
+   "bel": "заданне падтрымкі"
+  },
+  "task": {
+   "bel": "задача"
+  },
+  "reward": {
+   "bel": "узнагарода"
+  },
+  "consequences": {
+   "bel": "наступствы"
+  },
+  "deck": {
+   "bel": "калода"
+  },
+  "card": {
+   "bel": "картка"
+  },
+  "development card": {
+   "bel": "картка развіцця"
+  },
+  "investigation card": {
+   "bel": "картка расследавання"
+  },
+  "quest card": {
+   "bel": "картка задання"
+  },
+  "good fortune": {
+   "bel": "добры лёс"
+  },
+  "foul fate": {
+   "bel": "ліхі лёс"
+  },
+  "war track": {
+   "bel": "шкала вайны"
+  },
+  "marker": {
+   "bel": "маркер"
+  },
+  "token": {
+   "bel": "жэтон"
+  },
+  "charge": {
+   "bel": "зарад"
+  },
+  "gold": {
+   "bel": "золата"
+  },
+  "coin": {
+   "bel": "манета"
+  },
+  "wound": {
+   "bel": "рана"
+  },
+  "minor wound": {
+   "bel": "лёгкая рана"
+  },
+  "Vampire Oil": {
+   "bel": "Алей супраць вампіраў"
+  },
+  "investigation": {
+   "bel": "расследаванне"
+  },
+  "development": {
+   "bel": "развіццё"
+  },
+  "combat lead": {
+   "bel": "чырвоная зачэпка"
+  },
+  "magic lead": {
+   "bel": "сіняя зачэпка"
+  },
+  "diplomacy lead": {
+   "bel": "фіялетавая зачэпка"
+  },
+  "severe wound": {
+   "bel": "цяжкая рана"
+  },
+  "attack": {
+   "bel": "атака"
+  },
+  "defense": {
+   "bel": "абарона"
+  },
+  "die": {
+   "bel": "кубік"
+  },
+  "roll": {
+   "bel": "кідок"
+  },
+  "reroll": {
+   "bel": "перакінуць"
+  },
+  "discard": {
+   "bel": "скінуць"
+  },
+  "draw": {
+   "bel": "узяць"
+  },
+  "spend": {
+   "bel": "выдаткаваць"
+  },
+  "receive": {
+   "bel": "атрымаць"
+  },
+  "suffer": {
+   "bel": "атрымаць"
+  },
+  "travel": {
+   "bel": "падарожжа"
+  },
+  "fast travel": {
+   "bel": "хуткае падарожжа"
+  },
+  "investigate": {
+   "bel": "расследаванне"
+  },
+  "develop": {
+   "bel": "развіццё"
+  },
+  "rest": {
+   "bel": "адпачынак"
+  },
+  "command": {
+   "bel": "загад"
+  },
+  "sing": {
+   "bel": "спеў"
+  },
+  "prepare": {
+   "bel": "падрыхтоўка"
+  },
+  "brew": {
+   "bel": "зварыць эліксір"
+  },
+  "companion": {
+   "bel": "спадарожнік"
+  },
+  "trait": {
+   "bel": "рыса"
+  },
+  "supply": {
+   "bel": "запас"
+  },
+  "delayed": {
+   "bel": "затрыманы"
+  },
+  "heal": {
+   "bel": "вылечыць"
+  },
+  "bruxa": {
+   "bel": "брукса"
+  },
+  "wyvern": {
+   "bel": "віверна"
+  },
+  "The Viy of Maribor": {
+   "bel": "Вій з Марыбара"
+  },
+  "succubus": {
+   "bel": "сукуб"
+  },
+  "oren": {
+   "bel": "арэн"
+  },
+  "oakbeast": {
+   "bel": "дубачвара"
+  },
+  "Nauzicaa": {
+   "bel": "«Наўзікаа»"
+  },
+  "Tome of Polyglottery": {
+   "bel": "«Кніга паліглота»"
+  },
+  "korred": {
+   "bel": "карэд"
+  },
+  "foglet": {
+   "bel": "туманнік"
+  },
+  "Belletyn": {
+   "bel": "Белетайн"
+  },
+  "operation": {
+   "bel": "аперацыя"
+  },
+  "common marker": {
+   "bel": "агульны маркер"
+  },
+  "opponent": {
+   "bel": "сапернік"
+  },
+  "setback": {
+   "bel": "няўдача"
+  },
+  "battle die": {
+   "bel": "баявы кубік"
+  },
+  "hero dice": {
+   "bel": "кубікі героя"
+  },
+  "Graveyard Tarantula": {
+   "bel": "могілкавы тарантул"
+  },
+  "Second Nilfgaard War": {
+   "bel": "Другая вайна з Нільфгаардам"
+  },
+  "basilisk": {
+   "bel": "васіліск"
+  },
+  "Elder Blood": {
+   "bel": "Старэйшая Кроў"
+  },
+  "elder speech": {
+   "bel": "Старэйшая Мова"
+  },
+  "the Final Age": {
+   "bel": "Час Канца"
+  },
+  "Enchanting Voice": {
+   "bel": "Чароўны голас"
+  },
+  "Epic Ballad": {
+   "bel": "Эпічная балада"
+  },
+  "Clever Minstrel": {
+   "bel": "Хітры менестрэль"
+  },
+  "Silver Tongue": {
+   "bel": "Залатавуст"
+  },
+  "Winning Smile": {
+   "bel": "Абаяльная ўсмешка"
+  },
+  "Crow's Shroud": {
+   "bel": "Покрыва крумкача"
+  },
+  "Hailstorm": {
+   "bel": "Град"
+  },
+  "Teleportation": {
+   "bel": "Тэлепартацыя"
+  },
+  "Wall of Flame": {
+   "bel": "Сцяна агню"
+  },
+  "Divination": {
+   "bel": "Вяшчунства"
+  },
+  "Magic Tome": {
+   "bel": "Кніга магіі"
+  },
+  "Crystal Ball": {
+   "bel": "Крыштальны шар"
+  },
+  "Dowsing Rod": {
+   "bel": "Пошукавая лаза"
+  },
+  "Amulet of Power": {
+   "bel": "Амулет сілы"
+  },
+  "Lodge Ring": {
+   "bel": "Пярсцёнак Ложы"
+  },
+  "Large Shield": {
+   "bel": "Вялікі шчыт"
+  },
+  "Dwarven Chainmail": {
+   "bel": "Красналюдская кальчуга"
+  },
+  "Temerian Dagger": {
+   "bel": "Тэмерскі кінжал"
+  },
+  "Keg": {
+   "bel": "Барылка"
+  },
+  "Dwarven Amulet": {
+   "bel": "Красналюдскі амулет"
+  },
+  "Diplomatic Immunity": {
+   "bel": "Ахоўная грамата"
+  },
+  "Dwarven Banner": {
+   "bel": "Красналюдская харугва"
+  },
+  "Dwarven Maps": {
+   "bel": "Красналюдскія карты"
+  },
+  "Ancient Signet": {
+   "bel": "Старажытны сыгнет"
+  },
+  "Dwarven Chronicles": {
+   "bel": "Красналюдскія летапісы"
+  },
+  "discard pile": {
+   "bel": "стос скіду"
+  },
+  "ritual": {
+   "bel": "рытуал"
+  },
+  "play area": {
+   "bel": "гульнявая зона"
+  },
+  "Bribe": {
+   "bel": "падкуп"
+  },
+  "Vivaldi Bank": {
+   "bel": "Банк Вівальдзі"
+  },
+  "genie": {
+   "bel": "геній"
+  },
+  "finding spell": {
+   "bel": "пошукавыя чары"
+  }
+ },
+ "menu": {
+  "Cancel": {
+   "bel": "Скасаваць"
+  },
+  "Options": {
+   "bel": "Налады"
+  },
+  "Rules": {
+   "bel": "Правілы"
+  },
+  "Quit": {
+   "bel": "Выйсці"
+  },
+  "Tutorial": {
+   "bel": "Навучанне"
+  },
+  "Credits": {
+   "bel": "Стваральнікі"
+  }
+ }
+}

@@ -14,31 +14,31 @@ PauseHint_Dropdown_Body,f721d773f02d2756,"Спускайцеся з выступ
 
 Націсніце <color=white><b>Уніз</b></color>, каб павіснуць на выступе. Потым яшчэ раз — каб саскочыць.",
 PauseHint_Storage_Title,35f168fbc834293f,Сховішча,
-PauseHint_Storage_Body,3c46ccc1a71339e5,"Каб перакладваць прадметы паміж інвентаром і сховішчам, выкарыстоўвайце дзеянне <color=""white>Перамясціць</color>.
+PauseHint_Storage_Body,3c46ccc1a71339e5,"Каб пераносіць прадметы паміж інвентаром і сховішчам, выберыце «<color=""white>Перакласці</color>».
 
-Месца ў інвентары вельмі мала, бярыце толькі самае неабходнае.",
+У інвентары вельмі мала месца. Бярыце толькі самае неабходнае.",
 PauseHint_Attacking_Melee_Title,dbacc8ccae71d4dc,Атакі блізкага бою,
 PauseHint_Attacking_Melee_Body,a1f84ab838eb8d0e,"Зброяй блізкага бою можна атакаваць двума спосабамі.
 
 <color=white><b>Націсніце</b></color> {input_0}, каб хутка ўдарыць.
 
-<color=white><b>Утрымлівайце</b></color> {input_0}, каб замахнуцца і ўдарыць зверху.",
+<color=white><b>Утрымлівайце</b></color> {input_0}, каб замахнуцца, і адпусціце, каб ударыць зверху.",
 PauseHint_Equipping_Melee_Title,114d10fd009e0055,Экіпіроўка зброі блізкага бою,
 PauseHint_Equipping_Melee_Body,99733b2dae8a328f,"Адкрыйце <color=white><b>Інвентар</b></color>, каб экіпіраваць зброю блізкага бою, напрыклад канцылярскі нож.
 
-Выберыце зброю і выберыце дзеянне <color=white><b>Экіпіраваць</b></color>.",
+Выберыце зброю і націсніце «<color=white><b>Экіпіраваць</b></color>».",
 PauseHint_Equipping_Firearm_Title,89068c155ac9021c,Экіпіроўка зброі далёкага бою,
 PauseHint_Equipping_Firearm_Body,484e360df7407a81,"Адкрыйце <color=white><b>Інвентар</b></color>, каб экіпіраваць агнястрэльную зброю.",
 PauseHint_Keyring_Title,4a8cbbf9b0b99d53,Вязка ключоў,
-PauseHint_Keyring_Body,b463ca3a9b4060e7,"Ключы з інвентару можна <color=""white>аб'яднаць</color> з вязкай, каб вызваліць месца ў інвентары.
+PauseHint_Keyring_Body,b463ca3a9b4060e7,"Каб вызваліць месца ў інвентары, ключы можна <color=""white>аб'яднаць</color> з вязкай.
  
-<color=""white>Выкарыстайце</color> вязку, каб дастаць ключы, што ў ёй захоўваюцца.",
+<color=""white>Выкарыстайце</color> вязку, каб дастаць з яе ключы.",
 PauseHint_Dodge_Title,ca0a8c8dd2d87259,Ухіленне ад ворагаў,
 PauseHint_Dodge_Body,53c6c7503aa19bac,"<color=white><b>Націсніце</b></color> {input_0}, рухаючыся ў які-небудзь бок, каб праскочыць міма ворагаў.",
 PauseHint_ReloadingWeapons_Title,4c6c9cffd5b9e274,Перазарадка зброі,
-PauseHint_ReloadingWeapons_Body,6b30650153e22351,"Націсніце <color=white><b>Перазарадка</b></color> падчас прыцэльвання, каб пачаць перазараджаць.
+PauseHint_ReloadingWeapons_Body,6b30650153e22351,"Падчас прыцэльвання націсніце кнопку «<color=white><b>Перазарадка</b></color>».
 
-Націсніце <color=white><b>Перазарадка</color></b> яшчэ раз, калі індыкатар у вылучанай зоне, каб уставіць патрон.",
+Калі індыкатар трапіць у вылучаную зону, яшчэ раз націсніце «<color=white><b>Перазарадка</color></b>», каб зарадзіць зброю.",
 PauseHint_InputLabel_Attack,4cd548f3cc29cf9c,Атака,
 PauseHint_InputLabel_Reload,bdc090ec61e3fcfc,Перазарадка,
 PauseHint_InputLabel_Dodge,53e75daf07ad06bd,Ухіленне,
@@ -46,16 +46,16 @@ PauseHint_Attacking_Ranged_Title,3c89b302f9fd687b,Атакі далёкага б
 PauseHint_Attacking_Ranged_Body,94ce973e4c93cc21,"Утрымлівайце {input_0}, каб прыцэліцца, а потым націсніце {input_1}, каб стрэліць.
 
 Цэліцца можна, толькі калі зброя далёкага бою <color=white><b>экіпіраваная</b></color>.",
-PauseHint_InputLabel_Aim,28427fa78a230e42,Прыцэльванне,
+PauseHint_InputLabel_Aim,28427fa78a230e42,Прыцэліцца,
 PauseHint_Melee_Durability_Body,506ea2a49eaf5e07,"Зброя блізкага бою зношваецца ад удараў і з часам ламаецца.
 
 Зламаная зброя значна менш дзейсная. 
 
-Зброю можна адрамантаваць, аб'яднаўшы яе з рамонтнымі прадметамі, напрыклад з <b><color=white>армаваным скотчам</color></b>.",
+Каб адрамантаваць зброю, аб'яднайце яе, напрыклад, з <b><color=white>армаваным скотчам</color></b>.",
 PauseHint_Melee_Durability_Title,e5fb6eafc4b6f3dd,Трываласць зброі,
 PauseHint_InputLabel_Secondary,d50594218af63108,Дадатковы прадмет,вычытана: скарочана ў параўнанні з RU — подпіс кнопкі
 PauseHint_Using_Secondary_Title,aa37351fc52224e0,Дадатковыя і кідальныя прадметы,
-PauseHint_Using_Secondary_Body,2fa756ce951d991d,"Утрымліваючы <color=white><b>Прыцэльванне</b></color>, націсніце <color=white><b>Дадатковае дзеянне</b></color>, каб скарыстаць (кінуць) прадмет.",
+PauseHint_Using_Secondary_Body,2fa756ce951d991d,"Утрымлівайце кнопку «<color=white><b>Прыцэліцца</b></color>» і націсніце «<color=white><b>Дадатковае дзеянне</b></color>», каб выкарыстаць або кінуць прадмет.",
 PauseHint_LoreReader_Title,9025d8de731fe2b8,Нататкі па справе,
 PauseHint_LoreReader_Body,8878975996ce5e33,Знойдзеныя важныя дакументы трапляюць на карту — іх можна перачытаць пазней.,
 PauseHint_Artifacts_Title,0fdac9e4a161363b,Памятныя рэчы,
@@ -79,11 +79,11 @@ Hint_Repair,506ea2a49eaf5e07,"Зброя блізкага бою зношвае�
 
 Зламаная зброя значна менш дзейсная. 
 
-Зброю можна адрамантаваць, аб'яднаўшы яе з рамонтнымі прадметамі, напрыклад з <b><color=white>армаваным скотчам</color></b>.",
-Hint_CombineHealing,c5a509903245d6e8,"Аб'ядноўвайце прадметы праз пункт «Аб'яднаць» у меню прадмета.
+Каб адрамантаваць зброю, аб'яднайце яе, напрыклад, з <b><color=white>армаваным скотчам</color></b>.",
+Hint_CombineHealing,c5a509903245d6e8,"У меню прадмета выберыце «Аб'яднаць».
 
-Аб'ядноўвайце травы з бутэлькамі, каб атрымаць лячэбныя <color=white><b>тонікі</b></color>.",
+Каб прыгатаваць лячэбныя <color=white><b>тонікі</b></color>, аб'ядноўвайце травы з пустымі бутэлькамі.",
 PauseHint_QuickUseItem_Title,68d170443b8611ce,Хуткае выкарыстанне,
-PauseHint_QuickUseItem_Description,ba23ee350626d67f,"Націсніце {input_0} і {input_1}, каб выбраць прадмет, а потым {input_2}, каб яго выкарыстаць.
+PauseHint_QuickUseItem_Description,ba23ee350626d67f,"Выберыце прадмет кнопкай {input_0} або {input_1}, а потым націсніце {input_2}, каб яго выкарыстаць.
 
 Так можна хутка ўжываць, напрыклад, лячэбныя прадметы, не адкрываючы інвентар.",

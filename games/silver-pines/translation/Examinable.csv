@@ -3,21 +3,21 @@ Examinable_Prompt_Yes,85a39ab345d672ff,Так,
 Examinable_Prompt_No,1ea442a134b2a184,Не,
 Examinable_Prompt_Cancel,19766ed6ccb2f4a3,Скасаваць,
 Shared_Door_DestroyablePadlock,e3a541268e975c24,Заіржавеў наглуха.,
-Diner_Jukebox_1,e4ea8bbf15a63f54,Музычны аўтамат поўны пласцінак з настальгіяй па пяцідзясятых. ,
+Diner_Jukebox_1,e4ea8bbf15a63f54,У музычным аўтамаце поўна пласцінак са старымі добрымі мелодыямі пяцідзясятых. ,
 Diner_Jukebox_2,41c990668795944a,Уключыць?,
 Shared_KeypadLocked_1,253e8fa2636d0245,"Дзверы замкнёныя. Каб адчыніць, патрэбны код.",
 Diner_NewspaperStand_1,559e71ecd21fec48,Газетная стойка. Унутры — нумар «Срэбнай газеты».,
 Outskirts_Item_Melee_Knife_1,b067a72f9a761467,Сабаку пасеклі на шматкі.,
-Outskirts_Item_Melee_Knife_2,4b01ca202a1b6297,"У цела ўваткнуты канцылярскі нож, перароблены на самаробны кінжал.",
+Outskirts_Item_Melee_Knife_2,4b01ca202a1b6297,"У цела ўваткнуты канцылярскі нож, перароблены на зброю.",
 Shared_DoorOneWay_UnlockArea_1,cdd7b848a6791692,Адамкнуць дзверы?,
 Motel_BearShelves_1,9b0fe74509a25e21,Паліцы застаўленыя фарфоравымі мядзведзямі.,
 Motel_BearShelves_2,b5da7793bacdc082,Разнастайнасць уражвае.,
 Motel_Interior_Shop_StaffPicture_1,33d26b799aac8765,На сцяне — фотаздымак персаналу матэля.,
 Motel_Interior_Shop_StaffPicture_2,93f969eeac864a8c,...ён моцна пашкоджаны.,
-Shared_Ladder_Lowerable_1,b10d5de9a80e338c,Апусціць лесвіцу?,
+Shared_Ladder_Lowerable_1,b10d5de9a80e338c,Апусціць драбіны?,
 Shared_KeypadNoPower,bc9c58fa1ac79e27,Кодавая панэль без току. Не спрацуе.,
 Diner_Main_Payphone_No_Signal_A_1,9efe1764f00ee734,Зламаны таксафон. Не працуе.,
-Shared_Door_Locked_Elsewhere,3146b453813c4952,Дзверы замкнёныя. Адчыняюцца недзе ў іншым месцы.,
+Shared_Door_Locked_Elsewhere,3146b453813c4952,Дзверы замкнёныя. Адмыкаюцца з іншага месца.,
 Outskirts_Downtown_Ferry_FirstInteract_A_1,63bf9b5c408202ad,Запусціць паром?,
 Examinable_Prompt_Kill_Eddie,ae789121c35ef66f,Забіць Эдзі Вельвета,
 Examinable_Prompt_Leave,fc6e4a408d56be96,Пайсці,вычытана: варыянт выбару ў сцэне з Эдзі; RU «Уйти». Не назва канцоўкі «Уцёкі»
@@ -48,7 +48,7 @@ BassTrophy01_Interact_2,e22feda364dc1bb8,Націснуць кнопку?,
 Animated_Curtains_Curtain_Interact_1,defbd3c01fe9a257,Рассунуць шторы?,
 Flow_Control_Valve_Examinable_1,17f62fafa17b7ab8,"На трубах — вентыль, што рэгулюе паток.",
 Flow_Control_Valve_Examinable_2,5928a5c2e6a46c5e,Адкрыць?,
-LadderMetal4m_Lowerable_1,b10d5de9a80e338c,Апусціць лесвіцу?,
+LadderMetal4m_Lowerable_1,b10d5de9a80e338c,Апусціць драбіны?,
 Player_Boat_Workshop_Variant_Boat_Repair_1,be012c656f87cee7,У лодкі няма матора.,
 Minigame_Mailbox_1,bf88343e6bbb99ec,"Паштовая скрыня замкнёная. Каб адчыніць, патрэбны ключ.",
 Minigame_interactable_Screw_1,ccebf69aed85f600,Вечка прыкручана шрубамі.,
@@ -56,7 +56,7 @@ Apartment_Supervisor_Wall_MinigameContent_WallText_1,3319b87736b2c79d,На сц�
 Apartment_Supervisor_Wall_MinigameContent_WallText_2,702bfa08339e26ef,"ЯНО ПРЫЙШЛО ПА АСТАТНІХ
 ",
 Apartment_WashingMachine_Hatch_DoorKnob_Locked_1,d693dc1899b274d9,Дзверцы пральнай машыны замкнёныя.,
-Apartment_WashingMachine_MinigamesCanvas_TokenSlot_1,8a5af6584649ed32,"Тут прарэз, каб кідаць жэтоны для пральні",
+Apartment_WashingMachine_MinigamesCanvas_TokenSlot_1,8a5af6584649ed32,Сюды кідаюць жэтоны для пральні,
 Apartment_Window_Peak_Items_Elevator_Button_1,74d10919d6500a07,Бачу на стале кнопку.,вычытана: Elevator_Button — кнопка ад ліфта (RU памылкова «пуговица»)
 Apartment_Window_Peak_Items_Elevator_Button_2,6a1aa7860761bfc7,Праз шчыліну мне да яе не дацягнуцца.,
 Church_CubeGate_PanelBG_CubeSlot_0_1,5885c2a652ed4ad6,"Тут ёсць паз, куды, здаецца, можна нешта ўставіць.",
@@ -98,7 +98,7 @@ Motel_Pool_Grate_Interacts_NetInteract_2,2df4b34cdb821b74,Рукой мне не
 Apartment_1C_Painter_Unfinished Painting_Examinable_1,bc12858f262d6257,Недамаляваны партрэт жанчыны.,
 Apartment_1C_Painter_Unfinished Painting_Examinable_2,3c1766f8c0bf5cd9,"Чым даўжэй на яго глядзіш, тым мацнее трывога.",
 Apartment_1C_Painter_Writing stuff_1,ce57ccd94c6bff4f,На сцяне нешта напісана.,
-Apartment_1C_Painter_Writing stuff_2,73a510b9e227f312,Пад некалькімі слаямі тоўстай фарбы нічога не прачытаць.,
+Apartment_1C_Painter_Writing stuff_2,73a510b9e227f312,Пад некалькімі тоўстымі пластамі фарбы нічога не прачытаць.,
 Apartment_2B_Alcohol_Still_Alcohol Still_1,bd8c1a12dac05057,Самаробны самагонны апарат.,
 Apartment_2B_Alcohol_Still_Alcohol Still_2,a2c7fb859231846f,Унутры яшчэ засталося трохі вадкасці.,
 Apartment_2B_Alcohol_Still_Alcohol Still_3,3293d9da704226c0,"Каб была пустая бутэлька, я мог бы нацадзіць у яе трохі.",
@@ -112,7 +112,7 @@ Apartment_Basement_Laundry_Back_Pickup_Lore_Book_2,399d8ea5ba24dd81,Вада я�
 Apartment_Basement_Storage_Storage2Props_Item_Melee_Cutter_1,208f81f72bc962a6,"Іржавы рэзак для паперы. Лязо, здаецца, ледзь трымаецца.",
 Apartment_Basement_Storage_Storage2Props_Item_Melee_Cutter_2,8aebdc95e33b61ba,Выдраць яго?,
 Apartment_Exterior_Front_Rubble01_Examinable_1,50cca8be3f1a1baa,Падлогу балкона і парэнчы разбіла ўшчэнт.,
-Apartment_Exterior_Front_Rubble01_Examinable_2,4c098641f9815542,"Здаецца, звалілася з трэцяга паверха.",
+Apartment_Exterior_Front_Rubble01_Examinable_2,4c098641f9815542,"Здаецца, усё гэта звалілася з трэцяга паверха.",
 Apartment_Save_Examinable_1,1add659b776900d3,Незавершаны насценны роспіс.,
 Apartment_Save_Examinable_2,8db51d6a7d4a4787,"Не магу зразумець, што тут будзе, але ў ім ёсць нешта дзіўна асабістае.",
 Church_Chapel_Interior_Walker_Seat_Open_Interact_Rest_1,eba001e8361a0517,Крыху адпачыць?,
@@ -124,10 +124,10 @@ Church_Funeral_Home_Interior_LootCrate01_1,d57abb1ffaf11114,Вечка прыа�
 Church_Funeral_Home_Interior_LootCrate01_2,54035010869cece1,Зазірнуць у труну?,
 Church_Funeral_Home_Interior_NoteBook01_Examinable_1,29ab45b4d78bd99f,На стале ляжыць журнал пахавальнага бюро.,
 Church_Funeral_Home_Interior_NoteBook01_Examinable_2,aa03ab138cd7495f,Прачытаць?,
-Church_Funeral_Home_Interior_PrivateSign_Examinable_1,42b3922533b50313,"Верхні паверх — дом сям'і Эшбрук.
-Дзякуем, што паважаеце наша асабістае жыццё.
+Church_Funeral_Home_Interior_PrivateSign_Examinable_1,42b3922533b50313,"На верхнім паверсе жыве сям'я Эшбрук.
+Просім нас не турбаваць. Дзякуем.
 ",
-Church_Hill_Church_Hall_MissionsBoard_Examinable_1,d52e04c8c7d3928c,"Дошка, дзе царква адзначае бягучыя місіі.",
+Church_Hill_Church_Hall_MissionsBoard_Examinable_1,d52e04c8c7d3928c,Дошка з аб'явамі пра царкоўныя місіі.,
 Church_Hill_Church_Hall_MissionsBoard_Examinable_2,4d832fd6cd5598f1,"Падобна, ужо даўно ніводнай не было.",
 Downtown_Apartment_Street_Examinable_1,54fdda88181198a8,Машына гарыць.,
 Downtown_Apartment_Street_Examinable_2,65a1cc180cb596b4,У агні нешта блішчыць.,
@@ -140,10 +140,10 @@ Downtown_Dock_Workshop_Lore_Outskirts_Beach_BoatHatch_1_1,441f44f0a03ca0c1,Ін�
 Downtown_Dock_Workshop_Lore_Outskirts_Beach_BoatHatch_1_2,b01f30b23cf46741,"Моцна пашкоджаная, але сёе-тое яшчэ можна прачытаць.",
 Downtown_Ferry_Landing_Examinable_1,be37e17dee81499d,Абрыўкі сарванай аб'явы пра зніклага чалавека. ,
 Downtown_Ferry_Landing_Examinable_2,4ee80974773f8c41,Ледзь можна прачытаць.,
-Downtown_Ferry_Landing_Examinable_3,aee6a91f648fcbd1,"Валанцёрскі пошу...  .....атрад
+Downtown_Ferry_Landing_Examinable_3,aee6a91f648fcbd1,"Валанцёрская пошу...  .....група
 Эліс Бэйкер
 Збор каля .......................... Сільвер-Пай.....
-Забяспечым :....оямі. Вазьміце з сабой дажджавое адзенне ...........","абрыўкі слоў наўмысныя (Volunteer Search Party / Meet outside the … / drinks): «Валанцёрскі пошукавы атрад», «напоямі»"
+Забяспечым :....оямі. Вазьміце з сабой плашчы ад дажджу ...........","абрыўкі слоў наўмысныя (Volunteer Search Party / Meet outside the … / drinks): «Валанцёрскі пошукавы атрад», «напоямі»"
 Downtown_High_St_Alley_Examinable_1,3e85529b621b9b0d,ПРАЕЗД ЗАКРЫТЫ — СТЫХІЙНАЕ БЕДСТВА,вычытана: шыльда; WEATHER EMERGENCY → «стыхійнае бедства» (RU «чрезвычайная погодная ситуация»)
 Downtown_High_St_Alley_Tunnel_Poster_2,33e4ff29a63f12a6,Рэклама ветлячэбніцы. У куце нехта накрэмзаў Чырвоную птушку.,вычытана: Red Bird з вялікай — сімвал (Items: Статуэтка чырвонай птушкі)
 Downtown_Liqour_Store_Sewer_Closed_Examinable_1,17f62fafa17b7ab8,"На трубах — вентыль, што рэгулюе паток.",
@@ -158,7 +158,7 @@ Downtown_Movie_Projector_MovieProjector_Examinable_1,c8c9466c5a140ac3,"Прае�
 Downtown_Movie_Projector_MovieProjector_Examinable_2,7659fd361ef97a91,Але кінастужкі ў ім няма.,
 Downtown_Peak_Gondola_CableCar_02_Ride_Interact_1,940f016572d6bda4,Запусціць канатную дарогу?,
 Downtown_Rabbit_Hole_Interior_Stage_Curtain_Opened_Wall_Minigame_1,2590e9de071ff3ca,Сцяна ўся ў расколінах і няроўных латках.,
-Downtown_Rabbit_Hole_Interior_Stage_Curtain_Opened_Wall_Minigame_2,8f458a109c78f045,У самым цэнтры — пара паглыбленняў ідэальнай кальцавой формы.,
+Downtown_Rabbit_Hole_Interior_Stage_Curtain_Opened_Wall_Minigame_2,8f458a109c78f045,Пасярэдзіне — два паглыбленні ў форме ідэальна роўных кольцаў.,
 Downtown_Sewer_Save_Examinable_1,9675d23a3b2c5987,"Тэрмінал паказвае нейкі «Стан патоку» для сістэм A, B і C.",
 Downtown_Waterway_West_Tunnel_Examinable_1,dd1d351edcce7dac,"НЕ ЗАГАРОДЖВАЦЬ
 Аварыйны выхад з мэрыі",
@@ -185,7 +185,7 @@ Motel_Interior_Game_Main_AmmoDispenser_Interactable_Full_2,29f49f4e600ca9a2,"Ш�
 Motel_Interior_Grizzly_Room_Suite_Minigame_Polaroids_GuitarCase_1,4465768bf29d5a6c,На ложку ляжыць футарал ад гітары.,
 Motel_Interior_Grizzly_Room_Suite_Minigame_Polaroids_GuitarCase_2,5928a5c2e6a46c5e,Адкрыць?,
 Motel_Interior_Shop_Examinable_1,31459b80d14cdf91,Касавы апарат.,
-Motel_Interior_Shop_Examinable_2,41d46c7ef0e26a8f,Яго ўжо выграблі.,
+Motel_Interior_Shop_Examinable_2,41d46c7ef0e26a8f,З яго ўжо ўсё выграблі.,
 Motel_Interior_Shop_LootWeaponLockerBig01_1,d3423d39060bb0ac,У шафцы — драбавік і пачак карцечы.,
 Motel_Interior_Shop_LootWeaponLockerBig01_2,6e7147892a963df8,"Каб адчыніць, патрэбны код.",
 Nightmare_Apartment_Woods_Ruin_Ruin_Examinable_1,90780b12ad491fb1,"Тое, што ў яме, галоднае.",
@@ -199,7 +199,7 @@ Nightmare_Studio_Descent_Electric_Box_Interact_Examinable_1,81ba97a45d239cf7,А�
 Nightmare_Studio_Gun_Room_TVVHSInteract_1,f59ab04bb2edb976,Тут тэлевізар з падключаным відэамагнітафонам.,
 Nightmare_Studio_Gun_Room_Examinable_Tape_Sleeve_1,f6e3db8653390a06,На ложку ляжыць пусты футарал ад відэакасеты.,
 Nightmare_Studio_Gun_Room_Examinable_Tape_Sleeve_2,a46ec8df1f558c65,На вокладцы напісана: «Каханне».,вычытана: назва відэакасеты «Love» — «Каханне» (RU «Люблю»); узгадніць з Misc_Studio_Red_Tape_Description
-Nightmare_Studio_Logic_Interact_Portal_1,2e40b3e7969d3d23,Знутры ідзе слабая пульсацыя.,
+Nightmare_Studio_Logic_Interact_Portal_1,2e40b3e7969d3d23,Унутры нешта слаба пульсуе.,
 Nightmare_Studio_Logic_Interact_Portal_ComicCutsceneTrigger_1,d5c3cfd6aa6093e1,"Адкрылася дзірка. Здаецца, яна зробленая для цябе.","you у арыгінале — у нас «цябе», як унутраны голас"
 Nightmare_Studio_Logic_Interact_Portal_ComicCutsceneTrigger_2,93e8b73b214dce86,Залезці ў дзірку?,
 Nightmare_Studio_Sewer_Open_Examinable_1,7cc2eaf65d49738d,"Па трубе, здаецца, цячэ вадкасць. На ёй вентыль.",
@@ -214,7 +214,7 @@ Outskirts_Diner_WC_Item_Misc_Jewelry_Box_1,db93f9851e023c31,На ракавін�
 Outskirts_Ferry_Landing_LoomisParkStatue_Examinable_1,cd3d4d36fbf75d98,Рука статуі раскрываецца і вызваляе звон.,
 Outskirts_Ferry_Landing_FerryOffice_Examinable_1,85b00aa10f31a725,Цэнтр Сільвер-Пайнс — проста на тым беразе.,
 Outskirts_Ferry_Landing_FerryOffice_Examinable_2,1310690e5fc644e8,Адсюль усё здаецца такім спакойным.,
-Outskirts_Ferry_Landing_Office_FerryLight01_1,7219b407056d12be,"На пульце ёсць пераключальнік, каб выклікаць паром на ланцугу.",
+Outskirts_Ferry_Landing_Office_FerryLight01_1,7219b407056d12be,"На пульце ёсць пераключальнік, каб выклікаць паром на ланцуговай цязе.",
 Outskirts_Ferry_Landing_Office_FerryLight01_2,c53a63ad5d3cfe94,Выклікаць?,
 Outskirts_Motel_Road_CrimsonBearPoster01_Interact_1,0759e028700d05ba,Матэль бачыў лепшыя часы.,
 Outskirts_Shore_Shack_FurnaceExaminables_Examinable_Normal_1,de86b03593715ada,Печ гудзе ад жару.,
@@ -253,7 +253,7 @@ Riverside_Gasstation_Save_Special_Door_Scripting_Examinable_1,cdd7b848a6791692,�
 Riverside_Sheriff_Exterior_BG_Map_1,f777240e35d520a8,Карта раёна Рыверсайд на ўсходзе Сільвер-Пайнс.,
 Sheriff_Backlot_Alley_Item_Misc_Sheriff_Projector_Slide_1_1,47237482e403ec40,Падраныя дакументы і смецце.,
 Sheriff_Backlot_Alley_Item_Misc_Sheriff_Projector_Slide_1_2,9b35cc25ce5b0881,Сярод хламу — дзіўны нумарны знак.,
-Sheriff_Basement_Holding_Interactable_Signup_1,1cfa12105f9b4ce1,"Невялікая дошка, каб запісвацца на пакой для допытаў.",
+Sheriff_Basement_Holding_Interactable_Signup_1,1cfa12105f9b4ce1,"На дошчачцы пазначаюць, калі і кім заняты пакой для допытаў.",
 Sheriff_Basement_Storage_Key_Board_1,dc8f77f985108b61,На ключніцы застаўся адзін ключ.,
 Sheriff_Basement_Storage_Lore_Sheriff_Safe_Instruction_1,7861ea269d7c6fbb,Старонка са старой інструкцыі да сейфа.,
 Sheriff_Cell_Item_Misc_Sheriff_Handle_Examinable_1,9dde73a84ce87f07,У суседняй камеры нешта пабліскае.,
@@ -262,7 +262,7 @@ Sheriff_Cold_Storage_Left_Hatch_Openable_Hatch_1,6297023145428e06,У халад�
 Sheriff_Cold_Storage_Pulled_Out_Corpse_Interact_1,ba4ff7994bc6c217,На насілках — цела.,
 Sheriff_Cold_Storage_Pulled_Out_Corpse_Interact_2,3ad1e530f892cac7,Агледзець бліжэй?,
 Sheriff_Interrogation_Examinable_1,117dfe2c5ff95fda,На стале касетны магнітафон.,
-Sheriff_Lobby_DungeonMap_1,3932db6992748569,Пажарны план будынка офіса шэрыфа.,
+Sheriff_Lobby_DungeonMap_1,3932db6992748569,План эвакуацыі з офіса шэрыфа на выпадак пажару.,
 Sheriff_Locker_LootLocker02_1,6c9f127307b8ff0c,"Замкнёна. Каб адчыніць, патрэбны ключ.",
 Sheriff_Lockup_Crowbar_In_Lockup_Examinable_1,fed8b02036c13527,У сховішчы доказаў ляжыць лом.,
 Sheriff_Lockup_Crowbar_In_Lockup_Examinable_2,b74e86bdb00ada45,Мне да яго не дацягнуцца.,
@@ -270,7 +270,7 @@ Sheriff_Office_Lore_Sheriff_Missing_Girl_Memo_1,fe3c6fb4e440d074,На стале
 Sheriff_Office_Lore_Sheriff_Missing_Girl_Memo_2,f387c9a4a4038fc4,Адна старонка пазначаная закладкай.,
 Sheriff_Reception_Lore_Lore_Sheriff_Prints_1,205d68c7827ad24e,У смеццевым кошыку — вырваная з дзённіка старонка.,
 Studio_Exterior_Entrance_Item_Enabled_Item_Misc_Ring_Box_Star_3_1,92227d4a2673a56f,Яе ўжо няма.,вычытана: She's gone — «Яе ўжо няма» (RU «Она мертва»)
-Studio_Exterior_Entrance_Item_Enabled_Item_Misc_Ring_Box_Star_3_2,ad1f8e56b1077e75,У руцэ яна нешта сціскае.,
+Studio_Exterior_Entrance_Item_Enabled_Item_Misc_Ring_Box_Star_3_2,ad1f8e56b1077e75,Яна ўсё яшчэ нешта сціскае ў руцэ.,
 Studio_Exterior_Entrance_Item_Enabled_Item_Misc_Ring_Box_Star_3_3,7d11e3c542e15661,Узяць?,
 Studio_Exterior_Front_Examinable_1,b6464ad5cbb3eb4b,Краты ліўневага калектара разагнутыя.,
 Studio_Exterior_Front_Examinable_2,1ef0d67577fd4a59,Тут нехта пралазіў.,
@@ -299,7 +299,7 @@ Peak_BG_Map,a97212e5ddf52e2e,Карта схілаў гары Сіа-Копа.,
 Studio_BG_Map,0a05dee11bf7b47b,Карта тэрыторыі тэлецэнтра Thelend.,
 Outskirts_Tunnel_Item_Artifact_DamageReduction_Iron_Ball_A_1,c77580c8b392ff25,У галаве пачвары засеў іржавы металічны шар.,
 Outskirts_Trail_Examinable_A_1,11cbc9c2ddbf7627,Ледзь падобнае на чалавека... Больш не варушыцца.,
-Park_Townhall_Basement_Corridor_Interact_1_B_1,ad9b2f320e8e2a3b,"Форма выгарала, унутры засталася зацвярдзелая маска.",
+Park_Townhall_Basement_Corridor_Interact_1_B_1,ad9b2f320e8e2a3b,Форма згарэла. Унутры засталася зацвярдзелая маска.,
 Park_Townhall_Basement_Corridor_Interact_1_B_2,13e45ff22db9c316,Занадта гарачая — рукой не возьмеш.,
 Apartment_3C_Lore_Lore_Apartment_Stalker_Diary_A_1,bfef7ae52e55c107,На ложку ляжыць дзённік. Амаль усе старонкі вырваныя.,
 Church_Funeral_Home_Interior_Examinable_A_1,5c68ce0d1fd501b7,Ваенныя рэліквіі і палявая форма.,
@@ -320,7 +320,7 @@ Downtown_Gazette_Interior_Lore_Lore_Downtown_Newspaper_Gazette_2,0e80e8f6e3b8bcc
 Downtown_Market_St_Sewer_Useable_Poster_2,9b511bf29f1de13b,"Небяспечна! Не спускайцеся ў каналізацыю падчас паводкі. Каб знізіць узровень вады, адкрыйце паўднёвы шлюз у доках.",
 Nightmare_Apartment_Woods_Lighthouse_Item_Misc_Feathers_A_1,0602520457bd373f,Гняздо знутры высланае пер'ем.,
 Nightmare_Apartment_Woods_Stairs_Item_Injured_Bird_A_1,1d3af25f06451e4c,У пагнутай клетцы сядзіць маленькая птушка.,
-Nightmare_Apartment_Woods_Beach_Item_Misc_Flesh_A_1,34a7cfddabe550ec,Гэтая істота павольна раскладаецца. З тушы капаюць камякі чорнай плоці.,
+Nightmare_Apartment_Woods_Beach_Item_Misc_Flesh_A_1,34a7cfddabe550ec,Істота паволі расплываецца. З тушы сцякаюць згусткі чорнай плоці.,
 Outskirts_Shore_Shack_Examinable_Normal_B_1,27de28b20daf97aa,Жар занадта моцны.,
 Downtown_Apartment_Street_BurningCarExamine_B_1,27de28b20daf97aa,Жар занадта моцны.,
 Apartment_4B_ExaminableVHSTapes_A_1,35f54b6063a344e6,Калекцыя відэакасет VHS. ,
@@ -331,7 +331,7 @@ Park_Townhall_Level3_Corridor_Interactable_1_B_1,b34cdc801bf138f3,Нічога �
 Apartment_3C_Examinable_A_1,77fa7a25f5f4c44a,Тут скразняк. На люстэрку нешта напісана:,
 Apartment_3C_Examinable_A_2,ce03c0206577a1a8,«У люстэрку ёсць яшчэ нехта».,
 ShogunZine1_ShogunZine1_A_1,d3760fa36be86e48,На падлозе ляжыць часопіс.,
-ShogunZine1_ShogunZine1_A_2,b37f7b745d23db9c,"у ім поўна тэорый змовы на мяжы параноі, сумнеўных сведчанняў відавочцаў і ўрадавых «уцечак».","з малой літары, як у EN"
+ShogunZine1_ShogunZine1_A_2,b37f7b745d23db9c,"У ім поўна тэорый змовы на мяжы параноі, сумнеўных сведчанняў відавочцаў і ўрадавых «уцечак».","з малой літары, як у EN"
 Downtown_Market_St_Sewer_Examinable_A_1,d96b4203422eba53,Люк наглуха задраены. Не адкрыць.,
 Apartment_BG_Map,280d53803c167e6a,Карта жылога дома «Юніян».,
 Sewer_Tank_Gate_Bell_A_1,a32c4a7c34a21ba8,У рэзервуары на металічным ланцугу вісіць звон.,

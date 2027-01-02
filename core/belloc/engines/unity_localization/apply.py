@@ -13,6 +13,7 @@ import os
 from ...config import Loc
 from ...install.paths import inside, name as one
 from ...install.target import Target, write_to
+from . import monolithic
 from .common import SECTION, _shared, _string_bundle, _string_bundles
 
 
@@ -40,6 +41,10 @@ def payload(loc: Loc) -> dict:
         # абнаўленне. Інакш гульня адкіне зменены бандл праз несупадзенне CRC.
         p.update(crc_catalog_bin=sec["crc_catalog_bin"], hash_file=sec["hash_file"],
                  schema=3 if sec.get("monolithic_table") else 5)
+    extra = monolithic.extra_keys(sec)
+    if extra:
+        # Стары лаўнчар прапусціў бы новыя ключы пры ўсталёўцы.
+        p.update(extra_keys=extra, schema=9)
     return p
 
 
@@ -97,19 +102,19 @@ def _want(payload: dict) -> tuple[dict[str, str], int]:
 
 def _apply_monolithic(game_dir: str, payload: dict, out: str | None, log) -> dict:
     from ... import tables
-    from . import english, monolithic
+    from . import english
     bundles = inside(game_dir, payload["bundles_dir"])
     table = _one(bundles, payload["table_bundle"])
     want, clash = _want(payload)
     pat = tables.from_original(payload.get("from_original"))
+    extra = monolithic.extra_keys(payload)
 
     log("Тэкст…")
     done = [0, 0, 0]
 
     def write_table(base, dst):
         done[:] = monolithic.write(base, dst, payload["monolithic_table"], want,
-                                   orig=english.all_texts if pat is not None else None,
-                                   pat=pat)
+                                   orig=english.all_texts, pat=pat, extra=extra)
 
     crc = _write_bundle(game_dir, payload, table, out, write_table, log)
     log(f"  запісана радкоў: {done[0]}"

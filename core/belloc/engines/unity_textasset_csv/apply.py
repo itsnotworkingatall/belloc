@@ -11,7 +11,12 @@ from .common import SECTION
 
 
 def payload(loc: Loc) -> dict:
-    return {"textasset_csv": loc.section(SECTION), "source_lang": loc.source_lang}
+    section = loc.section(SECTION)
+    result = {"textasset_csv": section, "source_lang": loc.source_lang}
+    # Нават без дадатковых ключоў стары лаўнчар прапускае кароткія надпісы пры сканаванні.
+    if "scenes" in section:
+        result["schema"] = 8
+    return result
 
 
 def check_path(payload: dict) -> str:

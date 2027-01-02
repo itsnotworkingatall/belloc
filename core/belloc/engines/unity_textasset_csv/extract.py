@@ -5,6 +5,7 @@ import json
 import os
 
 from ...config import Loc
+from ...install.paths import inside
 from ...install.target import Target
 from .common import SECTION
 
@@ -30,8 +31,8 @@ def extract(loc: Loc, out: str | None = None):
     s = loc.section(SECTION)
     out = out or loc.source
     os.makedirs(out, exist_ok=True)
-    data_dir = loc.game(s["data_dir"])
-    path = Target(os.path.join(data_dir, s["assets"])).source()     # не наш патч
+    data_dir = inside(loc.game_dir, s["data_dir"])
+    path = Target(inside(data_dir, s["assets"])).source()     # не наш патч
     _, _, _, text = read_table(path, s["textasset"])
     rows = layout(s, loc.source_lang, text)
     langs = list(s["langs"])
