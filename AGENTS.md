@@ -12,10 +12,20 @@
   праз `git fetch origin main` і стварыце ад яе асобную галінку ў новым
   працоўным дрэве (`git worktree add --no-track -b <галінка> local/wt-<задача> origin/main`).
   Спачатку праверце `git status` і `git worktree list`, каб не закрануць чужую працу.
-- Каманды запускаць з кораня рэпазіторыя. У PowerShell без актывацыі асяроддзя
-  замест `python` у прыкладах ужываць `.\.venv\Scripts\python.exe`. У асобным
-  працоўным дрэве ў `local/wt-*` шлях да таго ж Python — `..\..\.venv\Scripts\python.exe`.
-  Задайце `$env:PYTHONPATH = "core"`, каб запускаць код менавіта з гэтага дрэва.
+- Каманды запускайце з кораня таго працоўнага дрэва, якое змяняеце. У PowerShell
+  без актывацыі асяроддзя замест `python` у прыкладах ужывайце `& $py`.
+  У асноўнай папцы задайце `$py = ".\.venv\Scripts\python.exe"`.
+  У дрэве `local/wt-*` адкрыйце асобную сесію PowerShell і выканайце наступныя каманды.
+
+  ```powershell
+  $py = "..\..\.venv\Scripts\python.exe"
+  $env:PYTHONPATH = "core"
+  if (-not $env:BELLOC_LOCAL) { $env:BELLOC_LOCAL = (Resolve-Path ..).Path }
+  ```
+
+  Так Python бярэ код з гэтага дрэва, а `belloc` знаходзіць крыніцы, пачкі
+  і прыватныя гульні ў агульнай папцы `local/`. Калі `BELLOC_LOCAL` ужо зададзена,
+  захоўваецца ваш шлях. Змены ў агульных файлах бачныя з усіх дрэў.
 - Перад працай з гульнёй прачытаць яе `games/<гульня>/README.md` і `STYLE.md`.
   Для прыватнай гульні шукаць іх у `local/private/games/<гульня>/`.
 - Калі даручана перакласці гатовую пачку, працаваць паводле
@@ -152,5 +162,5 @@ MPL-2.0, GPL) — і з падзякай аўтарам у README; код без
 ```powershell
 $env:PYTHONPATH = "core"
 $env:QT_QPA_PLATFORM = "offscreen"
-.\.venv\Scripts\python.exe -X utf8 -m unittest discover -s tests -v
+& $py -X utf8 -m unittest discover -s tests -v
 ```
